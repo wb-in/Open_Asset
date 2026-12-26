@@ -311,7 +311,7 @@ def backup_from_factory(
             and blender_src is not None
             and blender_src.exists()
             and game_glb_path is not None
-            and (sf3d_updated or src_copied or not game_glb_path.exists())
+            and (sf3d_updated or src_copied or not game_glb_path.exists() or not (blender_stats or {}).get('uvSafe'))
         )
         if blender_needed and (blender_limit <= 0 or blender_runs < blender_limit or sf3d_updated):
             print(f"  [Blender] Polishing {base} (max_tris={blender_max_tris})...", flush=True)

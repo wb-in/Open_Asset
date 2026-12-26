@@ -10,7 +10,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import inspect
 import json
 import sys
 from collections import deque
@@ -31,7 +30,6 @@ def _parse_args() -> argparse.Namespace:
     ap.add_argument("input_glb", type=Path)
     ap.add_argument("output_glb", type=Path)
     ap.add_argument("--max-tris", type=int, default=15000)
-    ap.add_argument("--weld-dist", type=float, default=0.0004)
     ap.add_argument("--min-island-ratio", type=float, default=0.005)
     ap.add_argument("--json-out", type=Path, default=None)
     return ap.parse_args(argv)
@@ -103,7 +101,7 @@ def _ground_and_center(obj) -> tuple[list[float], list[float]]:
     cx = 0.5 * (min(xs) + max(xs))
     cy = 0.5 * (min(ys) + max(ys))
     min_z = min(zs)
-    # In Blender Z-up, moving Z by -min_z places the model floor at glTF Y = 0.0.
+    # In Blender Z-up, moving Z by -min_z seats the model flush on glTF floor Y = 0.0.
     obj.location += Vector((-cx, -cy, -min_z))
     _select_only(obj)
     bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
@@ -122,7 +120,6 @@ def _polish_materials(obj) -> None:
         if mat.use_nodes and mat.node_tree:
             for node in mat.node_tree.nodes:
                 if node.type == "BSDF_PRINCIPLED":
-                    # Clamp extreme shiny/matte values safely across Blender 3.x & 4.x
                     if "Metallic" in node.inputs and not node.inputs["Metallic"].is_linked:
                         node.inputs["Metallic"].default_value = min(0.25, max(0.0, node.inputs["Metallic"].default_value))
                     if "Roughness" in node.inputs and not node.inputs["Roughness"].is_linked:
@@ -153,33 +150,30 @@ def main() -> int:
     verts_before = len(obj.data.vertices)
     tris_before = _count_tris(obj.data)
 
-    # 1. BMesh cleanup: weld tiny seam doubles, drop micro-dust islands, recalc outward normals
+    # 1. Remove tiny floating dust islands ONLY (do NOT weld across UV seams!)
     bm = bmesh.new()
     bm.from_mesh(obj.data)
-    welded_info = bmesh.ops.remove_doubles(bm, verts=list(bm.verts), dist=args.weld_dist) if args.weld_dist > 0 else {}
     removed_islands = _remove_tiny_islands(bm, args.min_island_ratio)
-    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
     bm.to_mesh(obj.data)
     bm.free()
     obj.data.update()
 
-    verts_after_weld = len(obj.data.vertices)
-    welded_verts = max(0, verts_before - verts_after_weld)
-
-    # 2. Smart UV-preserving decimation only when above mobile budget
+    # 2. UV-safe Decimation: delimit={'UV'} strictly prevents collapsing across UV islands!
     tris_cur = _count_tris(obj.data)
     decimated = False
     if args.max_tris > 0 and tris_cur > args.max_tris:
-        ratio = max(0.08, min(0.98, args.max_tris / float(tris_cur)))
+        ratio = max(0.10, min(0.98, args.max_tris / float(tris_cur)))
         mod = obj.modifiers.new(name="MobileDecimate", type="DECIMATE")
         mod.decimate_type = "COLLAPSE"
         mod.ratio = ratio
         mod.use_collapse_triangulate = True
+        if hasattr(mod, "delimit"):
+            mod.delimit = {"UV"}
         _select_only(obj)
         bpy.ops.object.modifier_apply(modifier=mod.name)
         decimated = True
 
-    # 3. Clean smooth shading (Blender 3.x & 4.x safe)
+    # 3. Clean smooth shading (Blender 3.x / 4.x / 5.x safe)
     if len(obj.data.polygons) > 0:
         obj.data.polygons.foreach_set("use_smooth", [True] * len(obj.data.polygons))
     obj.data.update()
@@ -213,9 +207,10 @@ def main() -> int:
         "trisBefore": tris_before,
         "vertsAfter": len(obj.data.vertices),
         "trisAfter": _count_tris(obj.data),
-        "weldedVerts": welded_verts,
+        "weldedVerts": 0,
         "removedIslands": removed_islands,
         "decimated": decimated,
+        "uvSafe": True,
         "maxTris": args.max_tris,
         "bboxMinBlenderZUp": bmin,
         "bboxMaxBlenderZUp": bmax,
