@@ -9,13 +9,34 @@
   "hdModel": "mmorpg_treasure_chest_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
-  "gameModel": null,
-  "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
-  "blenderStats": null,
+  "gameModel": "mmorpg_treasure_chest_sf3d_game.glb",
+  "blenderStatus": "Blender 5.0.1 OK: 42,297->15,000 tris, welded=4481, dropped_islands=0",
+  "blenderStats": {
+    "blenderVersion": "5.0.1",
+    "vertsBefore": 25626,
+    "trisBefore": 42297,
+    "vertsAfter": 7500,
+    "trisAfter": 15000,
+    "weldedVerts": 4481,
+    "removedIslands": 0,
+    "decimated": true,
+    "maxTris": 15000,
+    "bboxMinBlenderZUp": [
+      -0.4907,
+      -0.4641,
+      0.0
+    ],
+    "bboxMaxBlenderZUp": [
+      0.4907,
+      0.4641,
+      0.8026
+    ],
+    "bytes": 1840056
+  },
   "previewStats": {
-    "vertices": 26558,
-    "triangles": 42297,
-    "bytes": 2787656
+    "vertices": 10001,
+    "triangles": 15000,
+    "bytes": 1840056
   },
   "models": {
     "mmorpg_treasure_chest_sf3d.glb": {
@@ -31,7 +52,14 @@
       "texSize": 1024,
       "vertices": 26558,
       "triangles": 42297
+    },
+    "mmorpg_treasure_chest_sf3d_game.glb": {
+      "filename": "mmorpg_treasure_chest_sf3d_game.glb",
+      "engine": "SF3D_GAME",
+      "sizeBytes": 1840056,
+      "vertices": 10001,
+      "triangles": 15000
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:25:43.336416+00:00"
+  "lastSyncedUtc": "2026-12-26T18:28:39.039756+00:00"
 }
