@@ -95,3 +95,9 @@
 - Fixed `scripts/render_preview.py` 180° camera flip (`FRONT=180°`, `HERO 3/4=218°`, `RIGHT=270°`, `BACK=0°`).
 - Upgraded `scripts/vault_sync.py` with `--project-hd` integration, per-asset `mirrorBack` metadata control (auto-seeded `true` only for symmetrical weapon keywords), and HD preview generation.
 - Added complete AI agent operating manual at `.internal/AGENTS.md` (mirrored as minimal public-safe `AGENTS.md` inside `wb-in/HF_3d`).
+
+### Live End-to-End Verification (`51927458947` + `51927845669`)
+- Added public-safe `AGENTS.md` to `wb-in/HF_3d` (`5a8c3cd`) pointing authorized agents to private `wb-in/Open_Asset/.internal/AGENTS.md`.
+- Generated **`mmorpg_runic_hammer`** via SF3D (`51927458947`, `82.2s`): `646.5 KB` raw (`5,972` verts / `8,788` tris, `1` component, `open_edges=0`, `signed_vol=+0.01440`, `black_tris 116 -> 0`, `62,413` gutter px).
+- Automatic `Vault Sync & 24h Cleanup` (`51927845669`) installed `opencv-python-headless` + `trimesh` automatically and **HD-upgraded ALL 7 vault assets** to `*_sf3d_hd.glb` (`1024×1024`) + `hd_compare.jpg` + fixed 180° `preview.jpg`!
+- `mmorpg_runic_hammer_sf3d_hd.glb`: `1,194,668 B`, `yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK`. Visual verdict: **GREAT** chunky shape, dark forged steel, gold bands, wood/leather grip on front & back; small cyan runes slightly soft/speckled at `1024` (use `2048` for hero weapons if extra rune sharpness needed).

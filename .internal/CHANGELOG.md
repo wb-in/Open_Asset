@@ -2,6 +2,11 @@
 
 **© 2026 Tamal Mitra — All Rights Reserved.**
 
+## 2026-12-26 — Live `mmorpg_runic_hammer` & Full 7-Asset Auto-HD Rollout
+- Committed public-safe `AGENTS.md` + `input/mmorpg_runic_hammer.png` (`[skip-triposr]`) to `wb-in/HF_3d` (`5a8c3cd`).
+- Built `mmorpg_runic_hammer_sf3d.glb` via SF3D (`51927458947`, `646.5 KB`, `8,788` tris, `open_edges=0`, `black_tris 116 -> 0`, `82.2s`).
+- Verified automatic `Vault Sync & 24h Cleanup` (`51927845669`) live: auto-installed HD deps and generated `*_sf3d_hd.glb` + `hd_compare.jpg` + fixed 180° `preview.jpg` for **all 7 assets** (`1000978019`, `oak_tree`, `mmorpg_battle_axe` w/ `mirror=True`, `mmorpg_crystal_rock`, `mmorpg_health_potion`, `mmorpg_treasure_chest`, `mmorpg_runic_hammer` `IoU=0.97 mirror=True`).
+
 ## 2026-12-26 — AI Agent Setup & Automated HD Texture Pipeline
 - Added proprietary AI Agent Operating Manual (`.internal/AGENTS.md`) covering architecture, privacy, legal credit, asset prompt standards, SF3D workflow settings, HD projection rules, and verified benchmarks.
 - Added hardened proprietary `scripts/project_texture.py` (v3 with aspect-safe PBR resize, fixed `BACK` pitch, `--compare-out`, default `mirror=False`).
