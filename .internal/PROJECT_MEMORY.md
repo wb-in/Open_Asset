@@ -101,3 +101,8 @@
 - Generated **`mmorpg_runic_hammer`** via SF3D (`51927458947`, `82.2s`): `646.5 KB` raw (`5,972` verts / `8,788` tris, `1` component, `open_edges=0`, `signed_vol=+0.01440`, `black_tris 116 -> 0`, `62,413` gutter px).
 - Automatic `Vault Sync & 24h Cleanup` (`51927845669`) installed `opencv-python-headless` + `trimesh` automatically and **HD-upgraded ALL 7 vault assets** to `*_sf3d_hd.glb` (`1024×1024`) + `hd_compare.jpg` + fixed 180° `preview.jpg`!
 - `mmorpg_runic_hammer_sf3d_hd.glb`: `1,194,668 B`, `yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK`. Visual verdict: **GREAT** chunky shape, dark forged steel, gold bands, wood/leather grip on front & back; small cyan runes slightly soft/speckled at `1024` (use `2048` for hero weapons if extra rune sharpness needed).
+
+### Goblin King End-to-End Test (Actions-Only Token Verified)
+- **`goblin_king`** (`c145807`, SF3D `51930062741`, Vault Sync `51930504175`): dispatched **live using the restricted Actions-Only token** (`actions=write`, `contents=read`).
+- Raw `goblin_king_sf3d.glb`: `1,610,780 B` | HD `goblin_king_sf3d_hd.glb`: `2,314,292 B` (`23,300` verts / `29,250` tris, `yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK`).
+- Visual verdict: **EXCELLENT MMORPG boss character** — crisp grinning face, amber eyes, gold crown, bronze pauldrons, spiked mace, rich crimson cape on **BACK with zero face mirroring**! Minor softness on crown tips & tight clearance where mace crosses front of knees.

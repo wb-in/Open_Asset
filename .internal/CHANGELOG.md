@@ -2,6 +2,11 @@
 
 **© 2026 Tamal Mitra — All Rights Reserved.**
 
+## 2026-12-26 — Goblin King Built End-to-End via Actions-Only Token
+- Generated clean white-background `goblin_king.png` (`805,112 B`), uploaded (`c145807`, `[skip-triposr]`), and triggered `local-cpu-sf3d.yml` (`51930062741`) **using the restricted Actions-Only token**.
+- Automatic `Vault Sync & 24h Cleanup` (`51930504175`) archived raw + generated `goblin_king_sf3d_hd.glb` (`2.21 MB`, `29,250` tris, `IoU=0.91`, `mirror=False`) + `hd_compare.jpg` + `preview.jpg` (catalog total = `8`).
+- Visual check: **BEST character result yet** — clean royal crimson back cape, zero mirrored face, crisp front/side/3/4 silhouette.
+
 ## 2026-12-26 — Live `mmorpg_runic_hammer` & Full 7-Asset Auto-HD Rollout
 - Committed public-safe `AGENTS.md` + `input/mmorpg_runic_hammer.png` (`[skip-triposr]`) to `wb-in/HF_3d` (`5a8c3cd`).
 - Built `mmorpg_runic_hammer_sf3d.glb` via SF3D (`51927458947`, `646.5 KB`, `8,788` tris, `open_edges=0`, `black_tris 116 -> 0`, `82.2s`).
