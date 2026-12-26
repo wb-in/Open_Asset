@@ -1,0 +1,34 @@
+{
+  "id": "zth_guild_banner",
+  "name": "zth_guild_banner",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "zth_guild_banner_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=184 pitch=-8 IoU=0.97 match=0.55 mirror=False OK",
+  "previewStats": {
+    "vertices": 5004,
+    "triangles": 7400,
+    "bytes": 953160
+  },
+  "models": {
+    "zth_guild_banner_sf3d.glb": {
+      "filename": "zth_guild_banner_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 535412
+    },
+    "zth_guild_banner_sf3d_hd.glb": {
+      "filename": "zth_guild_banner_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 953160,
+      "mirrorBack": false,
+      "texSize": 1024,
+      "vertices": 5004,
+      "triangles": 7400
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T14:25:12.445520+00:00"
+}

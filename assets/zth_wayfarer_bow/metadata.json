@@ -18,10 +18,8 @@
     "zth_wayfarer_bow_sf3d.glb": {
       "filename": "zth_wayfarer_bow_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 347660,
-      "vertices": 2471,
-      "triangles": 2946
+      "sizeBytes": 347660
     }
   },
-  "lastSyncedUtc": "2026-12-26T12:55:17.288235+00:00"
+  "lastSyncedUtc": "2026-12-26T14:25:19.965033+00:00"
 }

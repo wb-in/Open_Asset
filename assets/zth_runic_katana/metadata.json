@@ -1,0 +1,27 @@
+{
+  "id": "zth_runic_katana",
+  "name": "zth_runic_katana",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": null,
+  "hdCompareFile": null,
+  "hdStatus": "yaw=182 pitch=0 IoU=0.71 match=-0.12 mirror=False SKIPPED (poor match, original kept)",
+  "previewStats": {
+    "vertices": 1334,
+    "triangles": 1851,
+    "bytes": 341676
+  },
+  "models": {
+    "zth_runic_katana_sf3d.glb": {
+      "filename": "zth_runic_katana_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 341676,
+      "vertices": 1334,
+      "triangles": 1851
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T14:25:19.317415+00:00"
+}
