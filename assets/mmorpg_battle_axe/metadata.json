@@ -3,21 +3,32 @@
   "name": "mmorpg_battle_axe",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": true,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "mmorpg_battle_axe_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
   "previewStats": {
     "vertices": 6408,
     "triangles": 8400,
-    "bytes": 692104
+    "bytes": 1361608
   },
   "models": {
     "mmorpg_battle_axe_sf3d.glb": {
       "filename": "mmorpg_battle_axe_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 692104,
+      "sizeBytes": 692104
+    },
+    "mmorpg_battle_axe_sf3d_hd.glb": {
+      "filename": "mmorpg_battle_axe_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 1361608,
+      "mirrorBack": true,
+      "texSize": 1024,
       "vertices": 6408,
       "triangles": 8400
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:17.082589+00:00"
+  "lastSyncedUtc": "2026-12-26T09:25:00.510289+00:00"
 }

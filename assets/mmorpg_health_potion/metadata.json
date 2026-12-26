@@ -3,21 +3,32 @@
   "name": "mmorpg_health_potion",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
   "previewStats": {
     "vertices": 20302,
     "triangles": 27858,
-    "bytes": 1451248
+    "bytes": 2152604
   },
   "models": {
     "mmorpg_health_potion_sf3d.glb": {
       "filename": "mmorpg_health_potion_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 1451248,
+      "sizeBytes": 1451248
+    },
+    "mmorpg_health_potion_sf3d_hd.glb": {
+      "filename": "mmorpg_health_potion_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 2152604,
+      "mirrorBack": false,
+      "texSize": 1024,
       "vertices": 20302,
       "triangles": 27858
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:17.653302+00:00"
+  "lastSyncedUtc": "2026-12-26T09:25:17.107394+00:00"
 }

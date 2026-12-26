@@ -1,0 +1,34 @@
+{
+  "id": "mmorpg_runic_hammer",
+  "name": "mmorpg_runic_hammer",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": true,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "mmorpg_runic_hammer_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
+  "previewStats": {
+    "vertices": 6320,
+    "triangles": 8788,
+    "bytes": 1194668
+  },
+  "models": {
+    "mmorpg_runic_hammer_sf3d.glb": {
+      "filename": "mmorpg_runic_hammer_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 661996
+    },
+    "mmorpg_runic_hammer_sf3d_hd.glb": {
+      "filename": "mmorpg_runic_hammer_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 1194668,
+      "mirrorBack": true,
+      "texSize": 1024,
+      "vertices": 6320,
+      "triangles": 8788
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T09:25:21.101806+00:00"
+}

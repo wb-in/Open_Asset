@@ -3,26 +3,37 @@
   "name": "1000978019",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "1000978019_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=160 pitch=-8 IoU=0.78 match=0.39 mirror=False OK",
   "previewStats": {
     "vertices": 14637,
     "triangles": 17000,
-    "bytes": 1135220
+    "bytes": 1790924
   },
   "models": {
     "1000978019_sf3d.glb": {
       "filename": "1000978019_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 1135220,
-      "vertices": 14637,
-      "triangles": 17000
+      "sizeBytes": 1135220
     },
     "1000978019.glb": {
       "filename": "1000978019.glb",
       "engine": "TripoSR",
       "sizeBytes": 520404
+    },
+    "1000978019_sf3d_hd.glb": {
+      "filename": "1000978019_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 1790924,
+      "mirrorBack": false,
+      "texSize": 1024,
+      "vertices": 14637,
+      "triangles": 17000
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:16.983565+00:00"
+  "lastSyncedUtc": "2026-12-26T09:24:56.133093+00:00"
 }

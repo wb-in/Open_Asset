@@ -3,21 +3,32 @@
   "name": "oak_tree",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "oak_tree_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
   "previewStats": {
     "vertices": 41593,
     "triangles": 41592,
-    "bytes": 2544424
+    "bytes": 3432264
   },
   "models": {
     "oak_tree_sf3d.glb": {
       "filename": "oak_tree_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 2544424,
+      "sizeBytes": 2544424
+    },
+    "oak_tree_sf3d_hd.glb": {
+      "filename": "oak_tree_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 3432264,
+      "mirrorBack": false,
+      "texSize": 1024,
       "vertices": 41593,
       "triangles": 41592
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:18.430885+00:00"
+  "lastSyncedUtc": "2026-12-26T09:25:49.454589+00:00"
 }

@@ -3,21 +3,32 @@
   "name": "mmorpg_crystal_rock",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "mmorpg_crystal_rock_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
   "previewStats": {
     "vertices": 21392,
     "triangles": 32110,
-    "bytes": 1502880
+    "bytes": 2180064
   },
   "models": {
     "mmorpg_crystal_rock_sf3d.glb": {
       "filename": "mmorpg_crystal_rock_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 1502880,
+      "sizeBytes": 1502880
+    },
+    "mmorpg_crystal_rock_sf3d_hd.glb": {
+      "filename": "mmorpg_crystal_rock_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 2180064,
+      "mirrorBack": false,
+      "texSize": 1024,
       "vertices": 21392,
       "triangles": 32110
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:17.383822+00:00"
+  "lastSyncedUtc": "2026-12-26T09:25:08.503311+00:00"
 }

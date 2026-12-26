@@ -3,21 +3,32 @@
   "name": "mmorpg_treasure_chest",
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
   "sourceFile": "source.png",
   "previewFile": "preview.jpg",
+  "hdModel": "mmorpg_treasure_chest_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
   "previewStats": {
     "vertices": 26558,
     "triangles": 42297,
-    "bytes": 1948128
+    "bytes": 2787656
   },
   "models": {
     "mmorpg_treasure_chest_sf3d.glb": {
       "filename": "mmorpg_treasure_chest_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 1948128,
+      "sizeBytes": 1948128
+    },
+    "mmorpg_treasure_chest_sf3d_hd.glb": {
+      "filename": "mmorpg_treasure_chest_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 2787656,
+      "mirrorBack": false,
+      "texSize": 1024,
       "vertices": 26558,
       "triangles": 42297
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:40:18.045306+00:00"
+  "lastSyncedUtc": "2026-12-26T09:25:35.670740+00:00"
 }

@@ -2,151 +2,251 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T07:40:18.431628+00:00",
-  "totalAssets": 6,
+  "updatedAtUtc": "2026-12-26T09:25:49.455394+00:00",
+  "totalAssets": 7,
   "assets": [
     {
       "id": "1000978019",
       "name": "1000978019",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "1000978019_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=160 pitch=-8 IoU=0.78 match=0.39 mirror=False OK",
       "previewStats": {
         "vertices": 14637,
         "triangles": 17000,
-        "bytes": 1135220
+        "bytes": 1790924
       },
       "models": {
         "1000978019_sf3d.glb": {
           "filename": "1000978019_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 1135220,
-          "vertices": 14637,
-          "triangles": 17000
+          "sizeBytes": 1135220
         },
         "1000978019.glb": {
           "filename": "1000978019.glb",
           "engine": "TripoSR",
           "sizeBytes": 520404
+        },
+        "1000978019_sf3d_hd.glb": {
+          "filename": "1000978019_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1790924,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 14637,
+          "triangles": 17000
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:16.983565+00:00"
+      "lastSyncedUtc": "2026-12-26T09:24:56.133093+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
       "name": "mmorpg_battle_axe",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": true,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "mmorpg_battle_axe_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
       "previewStats": {
         "vertices": 6408,
         "triangles": 8400,
-        "bytes": 692104
+        "bytes": 1361608
       },
       "models": {
         "mmorpg_battle_axe_sf3d.glb": {
           "filename": "mmorpg_battle_axe_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 692104,
+          "sizeBytes": 692104
+        },
+        "mmorpg_battle_axe_sf3d_hd.glb": {
+          "filename": "mmorpg_battle_axe_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1361608,
+          "mirrorBack": true,
+          "texSize": 1024,
           "vertices": 6408,
           "triangles": 8400
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:17.082589+00:00"
+      "lastSyncedUtc": "2026-12-26T09:25:00.510289+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
       "name": "mmorpg_crystal_rock",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "mmorpg_crystal_rock_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
       "previewStats": {
         "vertices": 21392,
         "triangles": 32110,
-        "bytes": 1502880
+        "bytes": 2180064
       },
       "models": {
         "mmorpg_crystal_rock_sf3d.glb": {
           "filename": "mmorpg_crystal_rock_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 1502880,
+          "sizeBytes": 1502880
+        },
+        "mmorpg_crystal_rock_sf3d_hd.glb": {
+          "filename": "mmorpg_crystal_rock_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2180064,
+          "mirrorBack": false,
+          "texSize": 1024,
           "vertices": 21392,
           "triangles": 32110
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:17.383822+00:00"
+      "lastSyncedUtc": "2026-12-26T09:25:08.503311+00:00"
     },
     {
       "id": "mmorpg_health_potion",
       "name": "mmorpg_health_potion",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
       "previewStats": {
         "vertices": 20302,
         "triangles": 27858,
-        "bytes": 1451248
+        "bytes": 2152604
       },
       "models": {
         "mmorpg_health_potion_sf3d.glb": {
           "filename": "mmorpg_health_potion_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 1451248,
+          "sizeBytes": 1451248
+        },
+        "mmorpg_health_potion_sf3d_hd.glb": {
+          "filename": "mmorpg_health_potion_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2152604,
+          "mirrorBack": false,
+          "texSize": 1024,
           "vertices": 20302,
           "triangles": 27858
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:17.653302+00:00"
+      "lastSyncedUtc": "2026-12-26T09:25:17.107394+00:00"
+    },
+    {
+      "id": "mmorpg_runic_hammer",
+      "name": "mmorpg_runic_hammer",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": true,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "mmorpg_runic_hammer_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
+      "previewStats": {
+        "vertices": 6320,
+        "triangles": 8788,
+        "bytes": 1194668
+      },
+      "models": {
+        "mmorpg_runic_hammer_sf3d.glb": {
+          "filename": "mmorpg_runic_hammer_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 661996
+        },
+        "mmorpg_runic_hammer_sf3d_hd.glb": {
+          "filename": "mmorpg_runic_hammer_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1194668,
+          "mirrorBack": true,
+          "texSize": 1024,
+          "vertices": 6320,
+          "triangles": 8788
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T09:25:21.101806+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
       "name": "mmorpg_treasure_chest",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "mmorpg_treasure_chest_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
       "previewStats": {
         "vertices": 26558,
         "triangles": 42297,
-        "bytes": 1948128
+        "bytes": 2787656
       },
       "models": {
         "mmorpg_treasure_chest_sf3d.glb": {
           "filename": "mmorpg_treasure_chest_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 1948128,
+          "sizeBytes": 1948128
+        },
+        "mmorpg_treasure_chest_sf3d_hd.glb": {
+          "filename": "mmorpg_treasure_chest_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2787656,
+          "mirrorBack": false,
+          "texSize": 1024,
           "vertices": 26558,
           "triangles": 42297
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:18.045306+00:00"
+      "lastSyncedUtc": "2026-12-26T09:25:35.670740+00:00"
     },
     {
       "id": "oak_tree",
       "name": "oak_tree",
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
       "sourceFile": "source.png",
       "previewFile": "preview.jpg",
+      "hdModel": "oak_tree_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
       "previewStats": {
         "vertices": 41593,
         "triangles": 41592,
-        "bytes": 2544424
+        "bytes": 3432264
       },
       "models": {
         "oak_tree_sf3d.glb": {
           "filename": "oak_tree_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 2544424,
+          "sizeBytes": 2544424
+        },
+        "oak_tree_sf3d_hd.glb": {
+          "filename": "oak_tree_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 3432264,
+          "mirrorBack": false,
+          "texSize": 1024,
           "vertices": 41593,
           "triangles": 41592
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:40:18.430885+00:00"
+      "lastSyncedUtc": "2026-12-26T09:25:49.454589+00:00"
     }
   ]
 }
