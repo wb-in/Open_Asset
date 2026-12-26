@@ -203,7 +203,7 @@ def _render_panel(
 def render_contact_sheet(glb_path: Path, out_jpg: Path, title: str | None = None) -> dict:
     pos_n, faces, face_rgb, vert_count, tri_count = _load_glb(glb_path)
     panel_size = 420
-    views = [("FRONT", 0.0, 8.0), ("HERO 3/4", 38.0, 12.0), ("RIGHT", 90.0, 8.0), ("BACK", 180.0, 10.0)]
+    views = [("FRONT", 180.0, 8.0), ("HERO 3/4", 218.0, 12.0), ("RIGHT", 270.0, 8.0), ("BACK", 0.0, 10.0)]
 
     header_h = 40
     footer_h = 30

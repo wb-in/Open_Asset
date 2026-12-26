@@ -89,3 +89,9 @@
 - SF3D exports `alphaMode="OPAQUE"` and bright white reflections on transparent glass can punch real holes into upper flask shoulders (`mmorpg_health_potion`). Avoid glossy glass props or paint them matte.
 - SF3D warm CPU batch throughput confirmed: `~95s` first model (cold init), `~56-57s` per subsequent model.
 - `VAULT_TOKEN` live & verified: `wb-in/HF_3d` workflow `Vault Sync & 24h Cleanup` (run `51916756742`) automatically backed up all 4 MMORPG assets and rendered `preview.jpg` contact sheets for all 6 asset folders.
+
+## 5. Automated HD Projection & Agent Onboarding (2026-12-26)
+- Proprietary v3 HD texture projection deployed to `scripts/project_texture.py` (`--tex-size 1024`, default `mirror=False`, opt-in `--mirror` for symmetrical flat weapons, edge+NCC matching with `150°–210°` SF3D prior, bounded per-channel color transfer, aspect-safe secondary PBR downscaling, negated pitch on `BACK` preview panel, 5-panel `hd_compare.jpg`).
+- Fixed `scripts/render_preview.py` 180° camera flip (`FRONT=180°`, `HERO 3/4=218°`, `RIGHT=270°`, `BACK=0°`).
+- Upgraded `scripts/vault_sync.py` with `--project-hd` integration, per-asset `mirrorBack` metadata control (auto-seeded `true` only for symmetrical weapon keywords), and HD preview generation.
+- Added complete AI agent operating manual at `.internal/AGENTS.md` (mirrored as minimal public-safe `AGENTS.md` inside `wb-in/HF_3d`).

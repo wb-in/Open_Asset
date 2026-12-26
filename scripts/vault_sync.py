@@ -1,4 +1,4 @@
-"""Proprietary HF_3d -> Open_Asset backup, preview renderer & safe 24h cleanup.
+"""Proprietary HF_3d -> Open_Asset backup, HD projection, preview renderer & safe 24h cleanup.
 
 Copyright (c) 2026 Tamal Mitra (tamalmitra1@gmail.com) — All Rights Reserved.
 NOT open source. Stored privately inside wb-in/Open_Asset.
@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import shutil
 import subprocess
 import time
@@ -18,6 +19,7 @@ from render_preview import render_contact_sheet
 
 SOURCE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 ENGINE_SUFFIXES = ("_sf3d", "_hunyuan", "_triposg")
+SYMMETRIC_WEAPON_RE = re.compile(r"(^|_)(axe|battle_axe|sword|greatsword|dagger|blade|hammer|warhammer|spear|mace|halberd|lance)(_|$)", re.I)
 
 
 def asset_base_name(stem: str) -> str:
@@ -26,6 +28,10 @@ def asset_base_name(stem: str) -> str:
         if base.lower().endswith(suf):
             return base[: -len(suf)]
     return base
+
+
+def default_mirror_back(base: str) -> bool:
+    return bool(SYMMETRIC_WEAPON_RE.search(base))
 
 
 def git_commit_epoch(repo_dir: Path, rel_path: str) -> float | None:
@@ -63,7 +69,33 @@ def rebuild_catalog(vault_dir: Path) -> int:
     return len(catalog)
 
 
-def backup_from_factory(factory_dir: Path, vault_dir: Path, render_missing: bool = True) -> dict[str, dict]:
+def _try_project_hd(raw_sf3d: Path, source_file: Path, hd_out: Path, compare_out: Path, mirror: bool, tex_size: int) -> tuple[bool, str]:
+    try:
+        from project_texture import process as project_process
+    except Exception as exc:
+        return False, f"HD projection skipped (missing dependency: {exc})"
+    try:
+        info, row = project_process(
+            str(raw_sf3d),
+            str(source_file),
+            str(hd_out),
+            mirror=mirror,
+            tex_size=tex_size,
+            compare_out=str(compare_out),
+        )
+        ok = row is not None and hd_out.exists()
+        return ok, info
+    except Exception as exc:
+        return False, f"HD projection error: {exc}"
+
+
+def backup_from_factory(
+    factory_dir: Path,
+    vault_dir: Path,
+    render_missing: bool = True,
+    project_hd: bool = False,
+    hd_tex_size: int = 1024,
+) -> dict[str, dict]:
     inp_dir = factory_dir / "input"
     dl_dir = factory_dir / "download"
     assets_dir = vault_dir / "assets"
@@ -89,22 +121,24 @@ def backup_from_factory(factory_dir: Path, vault_dir: Path, render_missing: bool
         src = sources.get(base)
         if not glbs and not src:
             continue
-
         folder = assets_dir / base
         folder.mkdir(parents=True, exist_ok=True)
         meta_file = folder / "metadata.json"
         meta = json.loads(meta_file.read_text(encoding="utf-8")) if meta_file.exists() else {}
         models_meta = meta.get("models", {})
-
         saved_src = meta.get("sourceFile")
+        src_copied = False
         if src is not None:
             dest_src = folder / f"source{src.suffix.lower()}"
             if not dest_src.exists() or dest_src.stat().st_size != src.stat().st_size:
                 shutil.copy2(src, dest_src)
+                src_copied = True
             saved_src = dest_src.name
 
-        best_glb = None
+        best_raw_glb = None
+        sf3d_glb = None
         needs_preview = False
+        sf3d_updated = False
         for g in glbs:
             dest_g = folder / g.name
             copied = False
@@ -119,24 +153,66 @@ def backup_from_factory(factory_dir: Path, vault_dir: Path, render_missing: bool
             }
             if copied:
                 needs_preview = True
-            if best_glb is None or engine == "SF3D":
-                best_glb = dest_g
+            if engine == "SF3D":
+                sf3d_glb = dest_g
+                if copied:
+                    sf3d_updated = True
+            if best_raw_glb is None or engine == "SF3D":
+                best_raw_glb = dest_g
 
+        mirror_back = bool(meta["mirrorBack"]) if "mirrorBack" in meta else default_mirror_back(base)
+        hd_file_name = meta.get("hdModel")
+        hd_compare_name = meta.get("hdCompareFile")
+        hd_status = meta.get("hdStatus")
+        hd_glb_path = (folder / f"{sf3d_glb.stem}_hd.glb") if sf3d_glb is not None else None
+        hd_compare_path = folder / "hd_compare.jpg"
+        src_path = (folder / saved_src) if saved_src else None
+
+        if (
+            project_hd
+            and sf3d_glb is not None
+            and src_path is not None
+            and src_path.exists()
+            and hd_glb_path is not None
+            and (sf3d_updated or src_copied or not hd_glb_path.exists())
+        ):
+            print(f"  [HD] Projecting {base} (mirror={mirror_back}, tex={hd_tex_size})...", flush=True)
+            ok, msg = _try_project_hd(sf3d_glb, src_path, hd_glb_path, hd_compare_path, mirror_back, hd_tex_size)
+            hd_status = msg
+            print(f"  [HD] {base}: {msg}", flush=True)
+            if ok:
+                hd_file_name = hd_glb_path.name
+                hd_compare_name = hd_compare_path.name if hd_compare_path.exists() else None
+                models_meta[hd_glb_path.name] = {
+                    "filename": hd_glb_path.name,
+                    "engine": "SF3D_HD",
+                    "sizeBytes": hd_glb_path.stat().st_size,
+                    "mirrorBack": mirror_back,
+                    "texSize": hd_tex_size,
+                }
+                needs_preview = True
+
+        preview_target = hd_glb_path if (hd_glb_path is not None and hd_glb_path.exists()) else best_raw_glb
         preview_file = folder / "preview.jpg"
         preview_stats = meta.get("previewStats")
-        if render_missing and best_glb is not None and (needs_preview or not preview_file.exists()):
-            preview_stats = render_contact_sheet(best_glb, preview_file, title=base)
-            models_meta[best_glb.name].update(
-                {"vertices": preview_stats["vertices"], "triangles": preview_stats["triangles"]}
-            )
+        if render_missing and preview_target is not None and (needs_preview or not preview_file.exists()):
+            preview_stats = render_contact_sheet(preview_target, preview_file, title=base)
+            if preview_target.name in models_meta:
+                models_meta[preview_target.name].update(
+                    {"vertices": preview_stats["vertices"], "triangles": preview_stats["triangles"]}
+                )
 
         meta = {
             "id": base,
             "name": base,
             "owner": "Tamal Mitra",
             "copyright": "Copyright (c) 2026 Tamal Mitra — All Rights Reserved",
+            "mirrorBack": mirror_back,
             "sourceFile": saved_src,
             "previewFile": "preview.jpg" if preview_file.exists() else None,
+            "hdModel": hd_file_name if (hd_glb_path is not None and hd_glb_path.exists()) else None,
+            "hdCompareFile": hd_compare_name if hd_compare_path.exists() else None,
+            "hdStatus": hd_status,
             "previewStats": preview_stats,
             "models": models_meta,
             "lastSyncedUtc": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -169,10 +245,8 @@ def cleanup_factory_older_than(
     now = time.time()
     cutoff = min_age_hours * 3600.0
     removed: list[str] = []
-
     dl_dir = factory_dir / "download"
     inp_dir = factory_dir / "input"
-
     if dl_dir.exists():
         for g in sorted(dl_dir.glob("*.glb")):
             base = asset_base_name(g.stem).lower()
@@ -190,7 +264,6 @@ def cleanup_factory_older_than(
             g.unlink()
             removed.append(f"download/{g.name}")
             print(f"  [cleared] download/{g.name} (verified in Open_Asset/assets/{base}/)")
-
     remaining_bases = {asset_base_name(p.stem).lower() for p in dl_dir.glob("*.glb")} if dl_dir.exists() else set()
     if inp_dir.exists():
         for s in sorted(inp_dir.iterdir()):
@@ -214,7 +287,6 @@ def cleanup_factory_older_than(
             s.unlink()
             removed.append(f"input/{s.name}")
             print(f"  [cleared] input/{s.name} (verified in Open_Asset/assets/{base}/)")
-
     return removed
 
 
@@ -222,32 +294,41 @@ def sync_factory_models_json(factory_dir: Path, repo_slug: str = "wb-in/HF_3d") 
     dl = factory_dir / "download"
     inp = factory_dir / "input"
     dl.mkdir(parents=True, exist_ok=True)
-    thumbs = {
-        p.stem.lower(): p.name
-        for p in inp.iterdir()
-        if p.is_file() and p.suffix.lower() in SOURCE_EXTS
-    } if inp.exists() else {}
+    thumbs = (
+        {
+            p.stem.lower(): p.name
+            for p in inp.iterdir()
+            if p.is_file() and p.suffix.lower() in SOURCE_EXTS
+        }
+        if inp.exists()
+        else {}
+    )
     models = []
     for p in sorted(dl.glob("*.glb")):
         lower = p.stem.lower()
         engine = "SF3D" if lower.endswith("_sf3d") else ("Hunyuan3D" if "hunyuan" in lower else ("TripoSG" if "triposg" in lower else "TripoSR"))
         base = asset_base_name(p.stem)
         thumb = thumbs.get(base.lower())
-        models.append({
-            "id": p.name,
-            "filename": p.name,
-            "name": base,
-            "engine": engine,
-            "sizeBytes": p.stat().st_size,
-            "updatedAt": None,
-            "modelUrl": f"download/{p.name}",
-            "fallbackUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/download/{p.name}",
-            "downloadUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/download/{p.name}",
-            "thumbUrl": f"input/{thumb}" if thumb else None,
-            "thumbFallbackUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/input/{thumb}" if thumb else None,
-            "githubUrl": f"https://github.com/{repo_slug}/blob/main/download/{p.name}",
-        })
-    (dl / "models.json").write_text(json.dumps({"repoUrl": f"https://github.com/{repo_slug}", "models": models}, indent=2) + "\n", encoding="utf-8")
+        models.append(
+            {
+                "id": p.name,
+                "filename": p.name,
+                "name": base,
+                "engine": engine,
+                "sizeBytes": p.stat().st_size,
+                "updatedAt": None,
+                "modelUrl": f"download/{p.name}",
+                "fallbackUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/download/{p.name}",
+                "downloadUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/download/{p.name}",
+                "thumbUrl": f"input/{thumb}" if thumb else None,
+                "thumbFallbackUrl": f"https://raw.githubusercontent.com/{repo_slug}/main/input/{thumb}" if thumb else None,
+                "githubUrl": f"https://github.com/{repo_slug}/blob/main/download/{p.name}",
+            }
+        )
+    (dl / "models.json").write_text(
+        json.dumps({"repoUrl": f"https://github.com/{repo_slug}", "models": models}, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
 
 def main() -> int:
@@ -257,9 +338,16 @@ def main() -> int:
     ap.add_argument("--cleanup", action="store_true")
     ap.add_argument("--min-age-hours", type=float, default=24.0)
     ap.add_argument("--no-render", action="store_true")
+    ap.add_argument("--project-hd", action="store_true", help="Run proprietary HD source projection on SF3D GLBs")
+    ap.add_argument("--hd-tex-size", type=int, default=1024, choices=[512, 1024, 2048])
     args = ap.parse_args()
-
-    backup_from_factory(args.factory_dir, args.vault_dir, render_missing=not args.no_render)
+    backup_from_factory(
+        args.factory_dir,
+        args.vault_dir,
+        render_missing=not args.no_render,
+        project_hd=args.project_hd,
+        hd_tex_size=args.hd_tex_size,
+    )
     if args.cleanup:
         removed = cleanup_factory_older_than(args.factory_dir, args.vault_dir, args.min_age_hours)
         if removed:

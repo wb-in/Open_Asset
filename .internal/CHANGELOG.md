@@ -2,6 +2,12 @@
 
 **© 2026 Tamal Mitra — All Rights Reserved.**
 
+## 2026-12-26 — AI Agent Setup & Automated HD Texture Pipeline
+- Added proprietary AI Agent Operating Manual (`.internal/AGENTS.md`) covering architecture, privacy, legal credit, asset prompt standards, SF3D workflow settings, HD projection rules, and verified benchmarks.
+- Added hardened proprietary `scripts/project_texture.py` (v3 with aspect-safe PBR resize, fixed `BACK` pitch, `--compare-out`, default `mirror=False`).
+- Fixed `scripts/render_preview.py` 180° flipped `FRONT`/`BACK` camera labels.
+- Upgraded `scripts/vault_sync.py` to run `--project-hd` automatically on SF3D assets, record `hdModel`/`hdCompareFile`/`hdStatus`/`mirrorBack`, and render `preview.jpg` from HD GLBs.
+
 ## 2026-12-26 — MMORPG 4-Asset Benchmark & Automated Vault Verified
 - Generated 4 MMORPG test props on `wb-in/HF_3d` via SF3D (`deeae18`, run `51916051541`): `mmorpg_crystal_rock`, `mmorpg_treasure_chest`, `mmorpg_health_potion`, `mmorpg_battle_axe` (all healed to `0` black UV triangles; warm speed `~56–57s` per model after `95s` init).
 - Verified `VAULT_TOKEN` automation live: `Vault Sync & 24h Cleanup` (run `51916756742`) automatically archived all 4 assets and rendered 4-angle `preview.jpg` contact sheets for all 6 folders inside private `wb-in/Open_Asset`.
