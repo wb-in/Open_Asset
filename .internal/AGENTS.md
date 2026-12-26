@@ -64,3 +64,8 @@ Before reporting an asset complete, **visually inspect `hd_compare.jpg` and `pre
 ## 4. What Works vs What Fails (Verified Benchmarks)
 - **Works Great:** Characters (`Storm Knight SF3D`), trees (`oak_tree`), rocky/crystal nodes (`mmorpg_crystal_rock`), chunky static loot props (`mmorpg_treasure_chest`), single chunky symmetrical weapons (`mmorpg_battle_axe`, `mmorpg_runic_hammer`).
 - **Weak / Avoid:** Multi-item weapon sheets, transparent glossy glass (`mmorpg_health_potion` — glare punches real holes + opaque plastic), hinged/animated lids (fused closed), thin floating hair/cloth cards.
+
+## 5. TripoSR Removed + Headless Blender Auto-Polish (2026-12-26)
+- **SF3D ONLY:** TripoSR (`local-cpu-3d.yml`, `run_triposr_cpu.py`, `requirements-cpu.txt`, UI buttons) is permanently removed from `wb-in/HF_3d` (archived `1000978019.glb` remains preserved in `Open_Asset/assets/1000978019/`).
+- **Automatic 3-Stage Asset Pipeline:** `SF3D` (`512`) → proprietary `scripts/project_texture.py` (`1024×1024` HD color, `*_sf3d_hd.glb`) → proprietary `scripts/blender_polish.py` (weld seam doubles, remove micro-dust islands, recalc outward normals, UV-preserving decimate to `15,000` tris max, smooth shading, floor-snap `Y=0`, center origin, PBR factor clamp → `*_sf3d_game.glb`) → `scripts/render_preview.py` (4-angle `preview.jpg` of final game GLB).
+- **Honest limits of headless Blender:** Cannot sculpt missing backs, separate fused weapons/lids, paint emissive/roughness masks, convert opaque glass into real fluid, or auto-rig characters with fused capes.

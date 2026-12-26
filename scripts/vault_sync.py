@@ -19,7 +19,7 @@ from render_preview import render_contact_sheet
 
 SOURCE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 ENGINE_SUFFIXES = ("_sf3d", "_hunyuan", "_triposg")
-SYMMETRIC_WEAPON_RE = re.compile(r"(^|_)(axe|battle_axe|sword|greatsword|dagger|blade|hammer|warhammer|spear|mace|halberd|lance)(_|$)", re.I)
+SYMMETRIC_WEAPON_RE = re.compile(r"(^|_)(axe|battle_axe|sword|greatsword|katana|dagger|blade|hammer|warhammer|spear|mace|halberd|lance)(_|$)", re.I)
 
 
 def asset_base_name(stem: str) -> str:
@@ -68,6 +68,86 @@ def rebuild_catalog(vault_dir: Path) -> int:
     (assets_dir / "CATALOG.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return len(catalog)
 
+
+
+BLENDER_SCRIPT = Path(__file__).resolve().parent / "blender_polish.py"
+PRIORITY_POLISH = (
+    "goblin_king",
+    "mmorpg_treasure_chest",
+    "oak_tree",
+    "mmorpg_runic_hammer",
+    "mmorpg_battle_axe",
+    "mmorpg_crystal_rock",
+)
+
+
+def _ensure_blender() -> tuple[str | None, str]:
+    found = shutil.which("blender")
+    if found:
+        return found, "found"
+    if shutil.which("apt-get") is None:
+        return None, "blender missing and apt-get unavailable"
+    try:
+        import os
+        env = dict(os.environ)
+        env["DEBIAN_FRONTEND"] = "noninteractive"
+        prefix = ["sudo"] if shutil.which("sudo") and os.geteuid() != 0 else []
+        print("  [Blender] Installing headless Blender via apt-get...", flush=True)
+        subprocess.check_call(prefix + ["apt-get", "update", "-qq"], env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.check_call(
+            prefix + ["apt-get", "install", "-y", "-qq", "--no-install-recommends", "blender"],
+            env=env,
+            stdout=subprocess.DEVNULL,
+        )
+        found = shutil.which("blender")
+        return (found, "installed") if found else (None, "blender binary missing after apt install")
+    except Exception as exc:
+        return None, f"install failed: {exc}"
+
+
+def _try_blender_polish(
+    in_glb: Path,
+    out_glb: Path,
+    max_tris: int = 15000,
+) -> tuple[bool, str, dict | None]:
+    if not BLENDER_SCRIPT.exists():
+        return False, "blender_polish.py missing", None
+    blender_bin, msg = _ensure_blender()
+    if not blender_bin:
+        return False, f"Blender skipped ({msg})", None
+    report_path = out_glb.parent / ".blender_report.json"
+    try:
+        cmd = [
+            blender_bin,
+            "--background",
+            "--python-exit-code", "1",
+            "--python", str(BLENDER_SCRIPT),
+            "--",
+            str(in_glb),
+            str(out_glb),
+            "--max-tris", str(max_tris),
+            "--json-out", str(report_path),
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+        if res.returncode != 0 or not out_glb.exists():
+            tail = (res.stderr or res.stdout or "").strip()[-240:]
+            return False, f"Blender failed (code {res.returncode}): {tail}", None
+        stats = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else None
+        if report_path.exists():
+            report_path.unlink()
+        if stats:
+            status = (
+                f"Blender {stats['blenderVersion'].split()[0]} OK: "
+                f"{stats['trisBefore']:,}->{stats['trisAfter']:,} tris, "
+                f"welded={stats['weldedVerts']}, dropped_islands={stats['removedIslands']}"
+            )
+        else:
+            status = "Blender OK"
+        return True, status, stats
+    except Exception as exc:
+        if report_path.exists():
+            report_path.unlink()
+        return False, f"Blender error: {exc}", None
 
 def _ensure_hd_deps() -> tuple[bool, str]:
     missing = []
@@ -119,6 +199,9 @@ def backup_from_factory(
     render_missing: bool = True,
     project_hd: bool = False,
     hd_tex_size: int = 1024,
+    polish_blender: bool = False,
+    blender_max_tris: int = 15000,
+    blender_limit: int = 6,
 ) -> dict[str, dict]:
     inp_dir = factory_dir / "input"
     dl_dir = factory_dir / "download"
@@ -137,7 +220,9 @@ def backup_from_factory(
             base = asset_base_name(p.stem).lower()
             glbs_by_base.setdefault(base, []).append(p)
 
-    all_bases = sorted(set(sources.keys()) | set(glbs_by_base.keys()))
+    prio_map = {k: i for i, k in enumerate(PRIORITY_POLISH)}
+    all_bases = sorted(set(sources.keys()) | set(glbs_by_base.keys()), key=lambda b: (prio_map.get(b, 999), b))
+    blender_runs = 0
     archived: dict[str, dict] = {}
 
     for base in all_bases:
@@ -216,7 +301,41 @@ def backup_from_factory(
                 }
                 needs_preview = True
 
-        preview_target = hd_glb_path if (hd_glb_path is not None and hd_glb_path.exists()) else best_raw_glb
+        game_file_name = meta.get("gameModel")
+        blender_status = meta.get("blenderStatus")
+        blender_stats = meta.get("blenderStats")
+        game_glb_path = (folder / f"{sf3d_glb.stem}_game.glb") if sf3d_glb is not None else None
+        blender_src = hd_glb_path if (hd_glb_path is not None and hd_glb_path.exists()) else sf3d_glb
+        blender_needed = (
+            polish_blender
+            and blender_src is not None
+            and blender_src.exists()
+            and game_glb_path is not None
+            and (sf3d_updated or src_copied or not game_glb_path.exists())
+        )
+        if blender_needed and (blender_limit <= 0 or blender_runs < blender_limit or sf3d_updated):
+            print(f"  [Blender] Polishing {base} (max_tris={blender_max_tris})...", flush=True)
+            b_ok, b_msg, b_stats = _try_blender_polish(blender_src, game_glb_path, max_tris=blender_max_tris)
+            blender_runs += 1
+            blender_status = b_msg
+            blender_stats = b_stats
+            print(f"  [Blender] {base}: {b_msg}", flush=True)
+            if b_ok:
+                game_file_name = game_glb_path.name
+                models_meta[game_glb_path.name] = {
+                    "filename": game_glb_path.name,
+                    "engine": "SF3D_GAME",
+                    "sizeBytes": game_glb_path.stat().st_size,
+                    "vertices": (b_stats or {}).get("vertsAfter"),
+                    "triangles": (b_stats or {}).get("trisAfter"),
+                }
+                needs_preview = True
+
+        preview_target = (
+            game_glb_path
+            if (game_glb_path is not None and game_glb_path.exists())
+            else (hd_glb_path if (hd_glb_path is not None and hd_glb_path.exists()) else best_raw_glb)
+        )
         preview_file = folder / "preview.jpg"
         preview_stats = meta.get("previewStats")
         if render_missing and preview_target is not None and (needs_preview or not preview_file.exists()):
@@ -237,6 +356,9 @@ def backup_from_factory(
             "hdModel": hd_file_name if (hd_glb_path is not None and hd_glb_path.exists()) else None,
             "hdCompareFile": hd_compare_name if hd_compare_path.exists() else None,
             "hdStatus": hd_status,
+            "gameModel": game_file_name if (game_glb_path is not None and game_glb_path.exists()) else None,
+            "blenderStatus": blender_status,
+            "blenderStats": blender_stats,
             "previewStats": preview_stats,
             "models": models_meta,
             "lastSyncedUtc": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -365,6 +487,9 @@ def main() -> int:
     ap.add_argument("--no-hd", action="store_true", help="Disable automatic HD source projection on SF3D GLBs")
     ap.add_argument("--project-hd", action="store_true", help="Enable HD projection (default: on)")
     ap.add_argument("--hd-tex-size", type=int, default=1024, choices=[512, 1024, 2048])
+    ap.add_argument("--no-blender", action="store_true", help="Disable automatic Blender mesh polish")
+    ap.add_argument("--blender-max-tris", type=int, default=15000)
+    ap.add_argument("--blender-limit", type=int, default=6, help="Max backlog models to polish per CI run (0 = all)")
     args = ap.parse_args()
     backup_from_factory(
         args.factory_dir,
@@ -372,6 +497,9 @@ def main() -> int:
         render_missing=not args.no_render,
         project_hd=not args.no_hd,
         hd_tex_size=args.hd_tex_size,
+        polish_blender=not args.no_blender,
+        blender_max_tris=args.blender_max_tris,
+        blender_limit=args.blender_limit,
     )
     if args.cleanup:
         removed = cleanup_factory_older_than(args.factory_dir, args.vault_dir, args.min_age_hours)

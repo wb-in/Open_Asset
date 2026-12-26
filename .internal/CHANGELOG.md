@@ -1,3 +1,8 @@
+## 2026-12-26 — Remove TripoSR & Add Headless Blender Auto-Polish
+- Removed TripoSR from `wb-in/HF_3d` (`run_triposr_cpu.py`, `requirements-cpu.txt`, `download/1000978019.glb`, `.github/workflows/local-cpu-3d.yml`, UI buttons/filters/radios).
+- Added proprietary `scripts/blender_polish.py` and wired it automatically into `scripts/vault_sync.py` (`SF3D → HD → Blender → preview.jpg`).
+- Added `katana` to symmetrical weapon auto-mirror list.
+
 # Changelog (Private)
 
 **© 2026 Tamal Mitra — All Rights Reserved.**

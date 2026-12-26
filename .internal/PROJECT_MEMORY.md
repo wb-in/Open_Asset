@@ -106,3 +106,8 @@
 - **`goblin_king`** (`c145807`, SF3D `51930062741`, Vault Sync `51930504175`): dispatched **live using the restricted Actions-Only token** (`actions=write`, `contents=read`).
 - Raw `goblin_king_sf3d.glb`: `1,610,780 B` | HD `goblin_king_sf3d_hd.glb`: `2,314,292 B` (`23,300` verts / `29,250` tris, `yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK`).
 - Visual verdict: **EXCELLENT MMORPG boss character** — crisp grinning face, amber eyes, gold crown, bronze pauldrons, spiked mace, rich crimson cape on **BACK with zero face mirroring**! Minor softness on crown tips & tight clearance where mace crosses front of knees.
+
+### Pipeline Upgrade: TripoSR Removed + Headless Blender Auto-Polish (2026-12-26)
+- Removed TripoSR completely from `wb-in/HF_3d` (`3276df9` + deleted `.github/workflows/local-cpu-3d.yml`). Backup `1000978019.glb` (`520,404 B`) remains preserved in `Open_Asset/assets/1000978019/`.
+- Added proprietary `scripts/blender_polish.py` (welds doubles, removes `<0.5%` micro-islands, recalculates outward normals, UV-preserving decimate `<=15,000` tris, smooth shading, centers X/Z & plants floor at `Y=0`, clamps PBR factors, writes `*_sf3d_game.glb`).
+- Wired automatically into `scripts/vault_sync.py` (default ON, `apt-get` installs Blender on Ubuntu CI, `blender_limit=6` backlog cap per run, prioritized hero assets first).
