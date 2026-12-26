@@ -10,16 +10,17 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
   "gameModel": "mmorpg_crystal_rock_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK: 32,110->14,999 tris, welded=4742, dropped_islands=0",
+  "blenderStatus": "Blender 5.0.1 OK: 32,110->15,000 tris, welded=0, dropped_islands=668",
   "blenderStats": {
     "blenderVersion": "5.0.1",
     "vertsBefore": 20791,
     "trisBefore": 32110,
-    "vertsAfter": 7501,
-    "trisAfter": 14999,
-    "weldedVerts": 4742,
-    "removedIslands": 0,
+    "vertsAfter": 9792,
+    "trisAfter": 15000,
+    "weldedVerts": 0,
+    "removedIslands": 668,
     "decimated": true,
+    "uvSafe": true,
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
       -0.4018,
@@ -29,14 +30,14 @@
     "bboxMaxBlenderZUp": [
       0.4018,
       0.3696,
-      0.8138
+      0.8139
     ],
-    "bytes": 1537200
+    "bytes": 1517268
   },
   "previewStats": {
-    "vertices": 10538,
-    "triangles": 14999,
-    "bytes": 1537200
+    "vertices": 9915,
+    "triangles": 15000,
+    "bytes": 1517268
   },
   "models": {
     "mmorpg_crystal_rock_sf3d.glb": {
@@ -56,10 +57,10 @@
     "mmorpg_crystal_rock_sf3d_game.glb": {
       "filename": "mmorpg_crystal_rock_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 1537200,
-      "vertices": 10538,
-      "triangles": 14999
+      "sizeBytes": 1517268,
+      "vertices": 9915,
+      "triangles": 15000
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:28:42.714763+00:00"
+  "lastSyncedUtc": "2026-12-26T18:35:56.358964+00:00"
 }

@@ -10,16 +10,17 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
   "gameModel": "mmorpg_battle_axe_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK: 8,400->8,390 tris, welded=1893, dropped_islands=0",
+  "blenderStatus": "Blender 5.0.1 OK: 8,400->7,577 tris, welded=0, dropped_islands=390",
   "blenderStats": {
     "blenderVersion": "5.0.1",
     "vertsBefore": 6090,
     "trisBefore": 8400,
-    "vertsAfter": 4197,
-    "trisAfter": 8390,
-    "weldedVerts": 1893,
-    "removedIslands": 0,
+    "vertsAfter": 4604,
+    "trisAfter": 7577,
+    "weldedVerts": 0,
+    "removedIslands": 390,
     "decimated": false,
+    "uvSafe": true,
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
       -0.1996,
@@ -31,12 +32,12 @@
       0.1613,
       0.947
     ],
-    "bytes": 1300460
+    "bytes": 1248736
   },
   "previewStats": {
-    "vertices": 6080,
-    "triangles": 8390,
-    "bytes": 1300460
+    "vertices": 4616,
+    "triangles": 7577,
+    "bytes": 1248736
   },
   "models": {
     "mmorpg_battle_axe_sf3d.glb": {
@@ -56,10 +57,10 @@
     "mmorpg_battle_axe_sf3d_game.glb": {
       "filename": "mmorpg_battle_axe_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 1300460,
-      "vertices": 6080,
-      "triangles": 8390
+      "sizeBytes": 1248736,
+      "vertices": 4616,
+      "triangles": 7577
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:28:41.682345+00:00"
+  "lastSyncedUtc": "2026-12-26T18:35:55.308149+00:00"
 }

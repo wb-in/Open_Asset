@@ -10,33 +10,34 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK",
   "gameModel": "goblin_king_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK: 29,250->14,999 tris, welded=7226, dropped_islands=0",
+  "blenderStatus": "Blender 5.0.1 OK: 29,250->14,998 tris, welded=0, dropped_islands=1584",
   "blenderStats": {
     "blenderVersion": "5.0.1",
     "vertsBefore": 21842,
     "trisBefore": 29250,
-    "vertsAfter": 7502,
-    "trisAfter": 14999,
-    "weldedVerts": 7226,
-    "removedIslands": 0,
+    "vertsAfter": 9731,
+    "trisAfter": 14998,
+    "weldedVerts": 0,
+    "removedIslands": 1584,
     "decimated": true,
+    "uvSafe": true,
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
-      -0.3682,
-      -0.294,
+      -0.3615,
+      -0.2939,
       0.0
     ],
     "bboxMaxBlenderZUp": [
-      0.3682,
-      0.294,
-      0.9322
+      0.3615,
+      0.2939,
+      0.9302
     ],
-    "bytes": 1698244
+    "bytes": 1621404
   },
   "previewStats": {
-    "vertices": 12211,
-    "triangles": 14999,
-    "bytes": 1698244
+    "vertices": 9810,
+    "triangles": 14998,
+    "bytes": 1621404
   },
   "models": {
     "goblin_king_sf3d.glb": {
@@ -56,10 +57,10 @@
     "goblin_king_sf3d_game.glb": {
       "filename": "goblin_king_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 1698244,
-      "vertices": 12211,
-      "triangles": 14999
+      "sizeBytes": 1621404,
+      "vertices": 9810,
+      "triangles": 14998
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:28:37.910634+00:00"
+  "lastSyncedUtc": "2026-12-26T18:35:51.459023+00:00"
 }
