@@ -1,0 +1,54 @@
+{
+  "owner": "Tamal Mitra",
+  "contact": "tamalmitra1@gmail.com",
+  "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
+  "updatedAtUtc": "2026-12-26T07:14:21.897236+00:00",
+  "totalAssets": 2,
+  "assets": [
+    {
+      "id": "1000978019",
+      "name": "1000978019",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": null,
+      "previewNote": "Auto-rendered on first HF_3d Vault Sync run after VAULT_TOKEN secret is added.",
+      "models": {
+        "1000978019_sf3d.glb": {
+          "filename": "1000978019_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1135220,
+          "vertices": 14637,
+          "triangles": 17000
+        },
+        "1000978019.glb": {
+          "filename": "1000978019.glb",
+          "engine": "TripoSR",
+          "sizeBytes": 520404,
+          "vertices": 9977,
+          "triangles": 19975
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:14:21.897236+00:00"
+    },
+    {
+      "id": "oak_tree",
+      "name": "oak_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": null,
+      "previewNote": "Auto-rendered on first HF_3d Vault Sync run after VAULT_TOKEN secret is added.",
+      "models": {
+        "oak_tree_sf3d.glb": {
+          "filename": "oak_tree_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 2544424,
+          "vertices": 41593,
+          "triangles": 41592
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:14:21.897236+00:00"
+    }
+  ]
+}
