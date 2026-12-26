@@ -79,3 +79,13 @@
 | `oak_tree` | SF3D | 2,544,424 B | 41,593 | 41,592 | 0 | 0 | Healed 1,209 black tris; sat `0.444->0.610`, `r=0.913` |
 | `chair_sf3d` (deleted on HF_3d) | SF3D | 949,612 B | 12,927 | 20,028 | 0 | 0 | Healed 139 black tris |
 | `cat_sf3d` (deleted on HF_3d) | SF3D | 976,440 B | 12,549 | 20,140 | 0 | 0 | Healed 107 black tris |
+| `mmorpg_crystal_rock` | SF3D | 1,502,880 B | 21,392 | 32,110 | 0 | 0 | Healed 214 black tris; sat `0.277->0.369`, `m=0.22`, `r=0.51`, `56.8s`. **Visual: GREAT** — crisp cyan crystals & mossy rock, zero holes, slightly simpler back face. |
+| `mmorpg_treasure_chest` | SF3D | 1,948,128 B | 26,558 | 42,297 | 3 | 0 | Healed 331 black tris; sat `0.402->0.541`, `m=0.22`, `r=0.54`, `56.9s`. **Visual: VERY GOOD** — padlock, brass studs, handles crisp; softer back, lid fused closed, matte brass. |
+| `mmorpg_health_potion` | SF3D | 1,451,248 B | 20,302 | 27,858 | 0 | 0 | Healed 331 black tris; sat `0.561->0.672`, `m=0.22`, `r=0.48`, `56.6s`. **Visual: MIXED/WEAK** — opaque red plastic (no glass), tilted stance, and **visible shoulder punch-through holes** caused by white specular glare. |
+| `mmorpg_battle_axe` | SF3D | 692,104 B | 6,408 | 8,400 | 0 | 0 | Healed 119 black tris; sat `0.231->0.322`, `m=0.22`, `r=0.48`, `95.4s`. **Visual: GOOD** — surprisingly sharp double blades, rune trim, thin edge profile; slight wavy facets & matte steel. |
+
+## 4. Known Issues & Next Verified Fixes
+- `scripts/render_preview.py` camera labels are rotated ~180° relative to SF3D front (`BACK` panel currently shows the true front face, `FRONT` panel shows the rear face). Fix yaw offset (`+180°`) on next script update.
+- SF3D exports `alphaMode="OPAQUE"` and bright white reflections on transparent glass can punch real holes into upper flask shoulders (`mmorpg_health_potion`). Avoid glossy glass props or paint them matte.
+- SF3D warm CPU batch throughput confirmed: `~95s` first model (cold init), `~56-57s` per subsequent model.
+- `VAULT_TOKEN` live & verified: `wb-in/HF_3d` workflow `Vault Sync & 24h Cleanup` (run `51916756742`) automatically backed up all 4 MMORPG assets and rendered `preview.jpg` contact sheets for all 6 asset folders.

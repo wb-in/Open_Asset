@@ -2,6 +2,12 @@
 
 **© 2026 Tamal Mitra — All Rights Reserved.**
 
+## 2026-12-26 — MMORPG 4-Asset Benchmark & Automated Vault Verified
+- Generated 4 MMORPG test props on `wb-in/HF_3d` via SF3D (`deeae18`, run `51916051541`): `mmorpg_crystal_rock`, `mmorpg_treasure_chest`, `mmorpg_health_potion`, `mmorpg_battle_axe` (all healed to `0` black UV triangles; warm speed `~56–57s` per model after `95s` init).
+- Verified `VAULT_TOKEN` automation live: `Vault Sync & 24h Cleanup` (run `51916756742`) automatically archived all 4 assets and rendered 4-angle `preview.jpg` contact sheets for all 6 folders inside private `wb-in/Open_Asset`.
+- Visual inspection verdict: **Crystal Rock (GREAT)**, **Treasure Chest (VERY GOOD — fused lid & matte brass)**, **Battle Axe (GOOD — sharp double blades, surprisingly clean thin profile)**, **Health Potion (MIXED/WEAK — opaque painted glass, tilted, and glare-induced shoulder holes)**.
+- Logged minor bug: `scripts/render_preview.py` camera labels are rotated ~180° relative to SF3D front (`BACK` shows front face).
+
 ## 2026-12-25 — Vault Setup & Oak Tree Generation
 - Replaced GPL v3 template in `wb-in/Open_Asset` with strict Proprietary All Rights Reserved license & full professional repo docs (`LICENSE`, `COPYRIGHT.md`, `NOTICE`, `CONTRIBUTING.md`, `SECURITY.md`, `README.md`).
 - Added private project continuity memory (`.internal/PROJECT_MEMORY.md`, `CHANGELOG.md`, `ROADMAP.md`).
