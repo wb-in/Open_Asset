@@ -9,6 +9,9 @@
   "hdModel": "zth_guild_quest_board_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=168 pitch=0 IoU=0.92 match=0.43 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 17179,
     "triangles": 28130,
@@ -30,5 +33,5 @@
       "triangles": 28130
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:18.441176+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.349136+00:00"
 }

@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 20302,
     "triangles": 27858,
@@ -30,5 +33,5 @@
       "triangles": 27858
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:24:59.666373+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.347506+00:00"
 }

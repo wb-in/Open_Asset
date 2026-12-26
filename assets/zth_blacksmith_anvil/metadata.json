@@ -9,6 +9,9 @@
   "hdModel": "zth_blacksmith_anvil_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-8 IoU=0.90 match=0.40 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 22178,
     "triangles": 36168,
@@ -30,5 +33,5 @@
       "triangles": 36168
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:09.690305+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.347843+00:00"
 }

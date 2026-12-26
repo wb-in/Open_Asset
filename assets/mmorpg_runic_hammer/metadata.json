@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_runic_hammer_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
+  "gameModel": null,
+  "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+  "blenderStats": null,
   "previewStats": {
     "vertices": 6320,
     "triangles": 8788,
@@ -30,5 +33,5 @@
       "triangles": 8788
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:24:59.666537+00:00"
+  "lastSyncedUtc": "2026-12-26T18:25:51.936233+00:00"
 }

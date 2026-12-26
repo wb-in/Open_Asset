@@ -9,6 +9,9 @@
   "hdModel": null,
   "hdCompareFile": null,
   "hdStatus": "yaw=182 pitch=0 IoU=0.71 match=-0.12 mirror=False SKIPPED (poor match, original kept)",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 1334,
     "triangles": 1851,
@@ -18,10 +21,8 @@
     "zth_runic_katana_sf3d.glb": {
       "filename": "zth_runic_katana_sf3d.glb",
       "engine": "SF3D",
-      "sizeBytes": 341676,
-      "vertices": 1334,
-      "triangles": 1851
+      "sizeBytes": 341676
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:19.317415+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:04.124383+00:00"
 }

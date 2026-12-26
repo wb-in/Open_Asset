@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_battle_axe_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
+  "gameModel": null,
+  "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+  "blenderStats": null,
   "previewStats": {
     "vertices": 6408,
     "triangles": 8400,
@@ -30,5 +33,5 @@
       "triangles": 8400
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:24:59.666044+00:00"
+  "lastSyncedUtc": "2026-12-26T18:25:56.123318+00:00"
 }

@@ -9,6 +9,9 @@
   "hdModel": "zth_guild_banner_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=184 pitch=-8 IoU=0.97 match=0.55 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 5004,
     "triangles": 7400,
@@ -30,5 +33,5 @@
       "triangles": 7400
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:12.445520+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.348168+00:00"
 }

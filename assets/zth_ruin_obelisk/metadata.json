@@ -9,6 +9,9 @@
   "hdModel": "zth_ruin_obelisk_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=0 IoU=0.96 match=0.17 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 9364,
     "triangles": 15271,
@@ -30,5 +33,5 @@
       "triangles": 15271
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:18.489898+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.349733+00:00"
 }

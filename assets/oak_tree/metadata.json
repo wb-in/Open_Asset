@@ -9,6 +9,9 @@
   "hdModel": "oak_tree_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
+  "gameModel": null,
+  "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+  "blenderStats": null,
   "previewStats": {
     "vertices": 41593,
     "triangles": 41592,
@@ -30,5 +33,5 @@
       "triangles": 41592
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:24:59.667429+00:00"
+  "lastSyncedUtc": "2026-12-26T18:25:47.578071+00:00"
 }

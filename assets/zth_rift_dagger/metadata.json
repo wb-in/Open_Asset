@@ -9,6 +9,9 @@
   "hdModel": "zth_rift_dagger_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-15 IoU=0.97 match=0.73 mirror=True OK",
+  "gameModel": null,
+  "blenderStatus": null,
+  "blenderStats": null,
   "previewStats": {
     "vertices": 3812,
     "triangles": 5168,
@@ -30,5 +33,5 @@
       "triangles": 5168
     }
   },
-  "lastSyncedUtc": "2026-12-26T14:25:18.441497+00:00"
+  "lastSyncedUtc": "2026-12-26T18:26:00.349426+00:00"
 }

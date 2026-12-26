@@ -2,7 +2,7 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T14:25:24.439387+00:00",
+  "updatedAtUtc": "2026-12-26T18:26:05.462441+00:00",
   "totalAssets": 21,
   "assets": [
     {
@@ -16,6 +16,9 @@
       "hdModel": "1000978019_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=160 pitch=-8 IoU=0.78 match=0.39 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 14637,
         "triangles": 17000,
@@ -42,7 +45,7 @@
           "triangles": 17000
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.665534+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.347145+00:00"
     },
     {
       "id": "goblin_king",
@@ -55,6 +58,9 @@
       "hdModel": "goblin_king_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 23300,
         "triangles": 29250,
@@ -76,7 +82,7 @@
           "triangles": 29250
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.665810+00:00"
+      "lastSyncedUtc": "2026-12-26T18:25:39.088881+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
@@ -89,6 +95,9 @@
       "hdModel": "mmorpg_battle_axe_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 6408,
         "triangles": 8400,
@@ -110,7 +119,7 @@
           "triangles": 8400
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.666044+00:00"
+      "lastSyncedUtc": "2026-12-26T18:25:56.123318+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
@@ -123,6 +132,9 @@
       "hdModel": "mmorpg_crystal_rock_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 21392,
         "triangles": 32110,
@@ -144,7 +156,7 @@
           "triangles": 32110
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.666220+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.346601+00:00"
     },
     {
       "id": "mmorpg_health_potion",
@@ -157,6 +169,9 @@
       "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 20302,
         "triangles": 27858,
@@ -178,7 +193,7 @@
           "triangles": 27858
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.666373+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.347506+00:00"
     },
     {
       "id": "mmorpg_runic_hammer",
@@ -191,6 +206,9 @@
       "hdModel": "mmorpg_runic_hammer_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 6320,
         "triangles": 8788,
@@ -212,7 +230,7 @@
           "triangles": 8788
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.666537+00:00"
+      "lastSyncedUtc": "2026-12-26T18:25:51.936233+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
@@ -225,6 +243,9 @@
       "hdModel": "mmorpg_treasure_chest_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 26558,
         "triangles": 42297,
@@ -246,7 +267,7 @@
           "triangles": 42297
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.667270+00:00"
+      "lastSyncedUtc": "2026-12-26T18:25:43.336416+00:00"
     },
     {
       "id": "oak_tree",
@@ -259,6 +280,9 @@
       "hdModel": "oak_tree_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": "Blender failed (code 1):  <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nLocation: /usr/lib/blender/scripts/modules/bpy/ops.py:109\n\n\nError: script failed, file: '/home/runner/work/HF_3d/HF_3d/_vault/scripts/blender_polish.py', exiting.",
+      "blenderStats": null,
       "previewStats": {
         "vertices": 41593,
         "triangles": 41592,
@@ -280,7 +304,7 @@
           "triangles": 41592
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:24:59.667429+00:00"
+      "lastSyncedUtc": "2026-12-26T18:25:47.578071+00:00"
     },
     {
       "id": "zth_blacksmith_anvil",
@@ -293,6 +317,9 @@
       "hdModel": "zth_blacksmith_anvil_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-8 IoU=0.90 match=0.40 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 22178,
         "triangles": 36168,
@@ -314,7 +341,7 @@
           "triangles": 36168
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:09.690305+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.347843+00:00"
     },
     {
       "id": "zth_guild_banner",
@@ -327,6 +354,9 @@
       "hdModel": "zth_guild_banner_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=184 pitch=-8 IoU=0.97 match=0.55 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 5004,
         "triangles": 7400,
@@ -348,7 +378,7 @@
           "triangles": 7400
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:12.445520+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.348168+00:00"
     },
     {
       "id": "zth_guild_greatsword",
@@ -361,6 +391,9 @@
       "hdModel": "zth_guild_greatsword_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=178 pitch=0 IoU=0.97 match=0.47 mirror=True OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 2991,
         "triangles": 4168,
@@ -382,7 +415,7 @@
           "triangles": 4168
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:12.445782+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.348519+00:00"
     },
     {
       "id": "zth_guild_lantern_post",
@@ -395,6 +428,9 @@
       "hdModel": "zth_guild_lantern_post_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=178 pitch=-7 IoU=0.94 match=0.33 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 6556,
         "triangles": 8448,
@@ -416,7 +452,7 @@
           "triangles": 8448
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:12.445984+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.348823+00:00"
     },
     {
       "id": "zth_guild_quest_board",
@@ -429,6 +465,9 @@
       "hdModel": "zth_guild_quest_board_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=168 pitch=0 IoU=0.92 match=0.43 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 17179,
         "triangles": 28130,
@@ -450,7 +489,7 @@
           "triangles": 28130
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:18.441176+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.349136+00:00"
     },
     {
       "id": "zth_rift_dagger",
@@ -463,6 +502,9 @@
       "hdModel": "zth_rift_dagger_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-15 IoU=0.97 match=0.73 mirror=True OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 3812,
         "triangles": 5168,
@@ -484,7 +526,7 @@
           "triangles": 5168
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:18.441497+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.349426+00:00"
     },
     {
       "id": "zth_ruin_obelisk",
@@ -497,6 +539,9 @@
       "hdModel": "zth_ruin_obelisk_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=0 IoU=0.96 match=0.17 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 9364,
         "triangles": 15271,
@@ -518,7 +563,7 @@
           "triangles": 15271
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:18.489898+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:00.349733+00:00"
     },
     {
       "id": "zth_runic_katana",
@@ -531,6 +576,9 @@
       "hdModel": null,
       "hdCompareFile": null,
       "hdStatus": "yaw=182 pitch=0 IoU=0.71 match=-0.12 mirror=False SKIPPED (poor match, original kept)",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 1334,
         "triangles": 1851,
@@ -540,12 +588,10 @@
         "zth_runic_katana_sf3d.glb": {
           "filename": "zth_runic_katana_sf3d.glb",
           "engine": "SF3D",
-          "sizeBytes": 341676,
-          "vertices": 1334,
-          "triangles": 1851
+          "sizeBytes": 341676
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:19.317415+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:04.124383+00:00"
     },
     {
       "id": "zth_scholar_staff",
@@ -558,6 +604,9 @@
       "hdModel": "zth_scholar_staff_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=0 IoU=0.88 match=0.39 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 3826,
         "triangles": 4272,
@@ -579,7 +628,7 @@
           "triangles": 4272
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:19.317656+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:04.125007+00:00"
     },
     {
       "id": "zth_warden_shield",
@@ -592,6 +641,9 @@
       "hdModel": "zth_warden_shield_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=178 pitch=-7 IoU=0.98 match=0.31 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 11732,
         "triangles": 19974,
@@ -613,7 +665,7 @@
           "triangles": 19974
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:19.318057+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:04.125535+00:00"
     },
     {
       "id": "zth_wayfarer_bow",
@@ -626,6 +678,9 @@
       "hdModel": null,
       "hdCompareFile": null,
       "hdStatus": "yaw=178 pitch=0 IoU=0.36 match=0.48 mirror=False SKIPPED (poor match, original kept)",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 2471,
         "triangles": 2946,
@@ -638,7 +693,7 @@
           "sizeBytes": 347660
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:19.965033+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:05.460470+00:00"
     },
     {
       "id": "zth_waystone_pillar",
@@ -651,6 +706,9 @@
       "hdModel": "zth_waystone_pillar_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=15 IoU=0.92 match=0.26 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 10134,
         "triangles": 15800,
@@ -672,7 +730,7 @@
           "triangles": 15800
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:24.438206+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:05.461007+00:00"
     },
     {
       "id": "zth_woldgate_arch",
@@ -685,6 +743,9 @@
       "hdModel": "zth_woldgate_arch_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.25 mirror=False OK",
+      "gameModel": null,
+      "blenderStatus": null,
+      "blenderStats": null,
       "previewStats": {
         "vertices": 15816,
         "triangles": 23700,
@@ -706,7 +767,7 @@
           "triangles": 23700
         }
       },
-      "lastSyncedUtc": "2026-12-26T14:25:24.438487+00:00"
+      "lastSyncedUtc": "2026-12-26T18:26:05.461443+00:00"
     }
   ]
 }
