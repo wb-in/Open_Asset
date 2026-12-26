@@ -1,0 +1,34 @@
+{
+  "id": "zth_woldgate_arch",
+  "name": "zth_woldgate_arch",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "zth_woldgate_arch_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.25 mirror=False OK",
+  "previewStats": {
+    "vertices": 15816,
+    "triangles": 23700,
+    "bytes": 2134932
+  },
+  "models": {
+    "zth_woldgate_arch_sf3d.glb": {
+      "filename": "zth_woldgate_arch_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 1294084
+    },
+    "zth_woldgate_arch_sf3d_hd.glb": {
+      "filename": "zth_woldgate_arch_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 2134932,
+      "mirrorBack": false,
+      "texSize": 1024,
+      "vertices": 15816,
+      "triangles": 23700
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T12:55:23.505385+00:00"
+}

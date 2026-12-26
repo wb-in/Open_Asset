@@ -1,0 +1,34 @@
+{
+  "id": "zth_rift_dagger",
+  "name": "zth_rift_dagger",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": true,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "zth_rift_dagger_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=180 pitch=-15 IoU=0.97 match=0.73 mirror=True OK",
+  "previewStats": {
+    "vertices": 3812,
+    "triangles": 5168,
+    "bytes": 921408
+  },
+  "models": {
+    "zth_rift_dagger_sf3d.glb": {
+      "filename": "zth_rift_dagger_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 469136
+    },
+    "zth_rift_dagger_sf3d_hd.glb": {
+      "filename": "zth_rift_dagger_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 921408,
+      "mirrorBack": true,
+      "texSize": 1024,
+      "vertices": 3812,
+      "triangles": 5168
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T12:55:03.148986+00:00"
+}

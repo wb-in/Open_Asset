@@ -1,0 +1,27 @@
+{
+  "id": "zth_wayfarer_bow",
+  "name": "zth_wayfarer_bow",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": null,
+  "hdCompareFile": null,
+  "hdStatus": "yaw=178 pitch=0 IoU=0.36 match=0.48 mirror=False SKIPPED (poor match, original kept)",
+  "previewStats": {
+    "vertices": 2471,
+    "triangles": 2946,
+    "bytes": 347660
+  },
+  "models": {
+    "zth_wayfarer_bow_sf3d.glb": {
+      "filename": "zth_wayfarer_bow_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 347660,
+      "vertices": 2471,
+      "triangles": 2946
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T12:55:17.288235+00:00"
+}

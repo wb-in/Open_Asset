@@ -1,0 +1,34 @@
+{
+  "id": "zth_warden_shield",
+  "name": "zth_warden_shield",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "zth_warden_shield_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=178 pitch=-7 IoU=0.98 match=0.31 mirror=False OK",
+  "previewStats": {
+    "vertices": 11732,
+    "triangles": 19974,
+    "bytes": 1436660
+  },
+  "models": {
+    "zth_warden_shield_sf3d.glb": {
+      "filename": "zth_warden_shield_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 949776
+    },
+    "zth_warden_shield_sf3d_hd.glb": {
+      "filename": "zth_warden_shield_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 1436660,
+      "mirrorBack": false,
+      "texSize": 1024,
+      "vertices": 11732,
+      "triangles": 19974
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T12:55:16.508378+00:00"
+}

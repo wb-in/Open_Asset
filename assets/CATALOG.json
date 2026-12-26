@@ -2,8 +2,8 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T09:50:02.643417+00:00",
-  "totalAssets": 8,
+  "updatedAtUtc": "2026-12-26T12:55:23.506191+00:00",
+  "totalAssets": 16,
   "assets": [
     {
       "id": "1000978019",
@@ -42,7 +42,7 @@
           "triangles": 17000
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:49:50.833295+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.924042+00:00"
     },
     {
       "id": "goblin_king",
@@ -76,7 +76,7 @@
           "triangles": 29250
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.641736+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.924358+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
@@ -110,7 +110,7 @@
           "triangles": 8400
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.642036+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.924620+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
@@ -144,7 +144,7 @@
           "triangles": 32110
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.642276+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.924801+00:00"
     },
     {
       "id": "mmorpg_health_potion",
@@ -178,7 +178,7 @@
           "triangles": 27858
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.642461+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.924987+00:00"
     },
     {
       "id": "mmorpg_runic_hammer",
@@ -212,7 +212,7 @@
           "triangles": 8788
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.642643+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.925168+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
@@ -246,7 +246,7 @@
           "triangles": 42297
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.642827+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.926613+00:00"
     },
     {
       "id": "oak_tree",
@@ -280,7 +280,272 @@
           "triangles": 41592
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:50:02.643002+00:00"
+      "lastSyncedUtc": "2026-12-26T12:54:53.926806+00:00"
+    },
+    {
+      "id": "zth_guild_greatsword",
+      "name": "zth_guild_greatsword",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": true,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_guild_greatsword_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=178 pitch=0 IoU=0.97 match=0.47 mirror=True OK",
+      "previewStats": {
+        "vertices": 2991,
+        "triangles": 4168,
+        "bytes": 802264
+      },
+      "models": {
+        "zth_guild_greatsword_sf3d.glb": {
+          "filename": "zth_guild_greatsword_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 380108
+        },
+        "zth_guild_greatsword_sf3d_hd.glb": {
+          "filename": "zth_guild_greatsword_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 802264,
+          "mirrorBack": true,
+          "texSize": 1024,
+          "vertices": 2991,
+          "triangles": 4168
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:54:57.989591+00:00"
+    },
+    {
+      "id": "zth_guild_lantern_post",
+      "name": "zth_guild_lantern_post",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_guild_lantern_post_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=178 pitch=-7 IoU=0.94 match=0.33 mirror=False OK",
+      "previewStats": {
+        "vertices": 6556,
+        "triangles": 8448,
+        "bytes": 1291160
+      },
+      "models": {
+        "zth_guild_lantern_post_sf3d.glb": {
+          "filename": "zth_guild_lantern_post_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 700896
+        },
+        "zth_guild_lantern_post_sf3d_hd.glb": {
+          "filename": "zth_guild_lantern_post_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1291160,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 6556,
+          "triangles": 8448
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:00.687206+00:00"
+    },
+    {
+      "id": "zth_rift_dagger",
+      "name": "zth_rift_dagger",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": true,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_rift_dagger_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=-15 IoU=0.97 match=0.73 mirror=True OK",
+      "previewStats": {
+        "vertices": 3812,
+        "triangles": 5168,
+        "bytes": 921408
+      },
+      "models": {
+        "zth_rift_dagger_sf3d.glb": {
+          "filename": "zth_rift_dagger_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 469136
+        },
+        "zth_rift_dagger_sf3d_hd.glb": {
+          "filename": "zth_rift_dagger_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 921408,
+          "mirrorBack": true,
+          "texSize": 1024,
+          "vertices": 3812,
+          "triangles": 5168
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:03.148986+00:00"
+    },
+    {
+      "id": "zth_ruin_obelisk",
+      "name": "zth_ruin_obelisk",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_ruin_obelisk_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=0 IoU=0.96 match=0.17 mirror=False OK",
+      "previewStats": {
+        "vertices": 9364,
+        "triangles": 15271,
+        "bytes": 1334828
+      },
+      "models": {
+        "zth_ruin_obelisk_sf3d.glb": {
+          "filename": "zth_ruin_obelisk_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 819148
+        },
+        "zth_ruin_obelisk_sf3d_hd.glb": {
+          "filename": "zth_ruin_obelisk_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1334828,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 9364,
+          "triangles": 15271
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:08.352346+00:00"
+    },
+    {
+      "id": "zth_scholar_staff",
+      "name": "zth_scholar_staff",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_scholar_staff_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=0 IoU=0.88 match=0.39 mirror=False OK",
+      "previewStats": {
+        "vertices": 3826,
+        "triangles": 4272,
+        "bytes": 1194904
+      },
+      "models": {
+        "zth_scholar_staff_sf3d.glb": {
+          "filename": "zth_scholar_staff_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 570272
+        },
+        "zth_scholar_staff_sf3d_hd.glb": {
+          "filename": "zth_scholar_staff_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1194904,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 3826,
+          "triangles": 4272
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:10.616775+00:00"
+    },
+    {
+      "id": "zth_warden_shield",
+      "name": "zth_warden_shield",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_warden_shield_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=178 pitch=-7 IoU=0.98 match=0.31 mirror=False OK",
+      "previewStats": {
+        "vertices": 11732,
+        "triangles": 19974,
+        "bytes": 1436660
+      },
+      "models": {
+        "zth_warden_shield_sf3d.glb": {
+          "filename": "zth_warden_shield_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 949776
+        },
+        "zth_warden_shield_sf3d_hd.glb": {
+          "filename": "zth_warden_shield_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 1436660,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 11732,
+          "triangles": 19974
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:16.508378+00:00"
+    },
+    {
+      "id": "zth_wayfarer_bow",
+      "name": "zth_wayfarer_bow",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": null,
+      "hdCompareFile": null,
+      "hdStatus": "yaw=178 pitch=0 IoU=0.36 match=0.48 mirror=False SKIPPED (poor match, original kept)",
+      "previewStats": {
+        "vertices": 2471,
+        "triangles": 2946,
+        "bytes": 347660
+      },
+      "models": {
+        "zth_wayfarer_bow_sf3d.glb": {
+          "filename": "zth_wayfarer_bow_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 347660,
+          "vertices": 2471,
+          "triangles": 2946
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:17.288235+00:00"
+    },
+    {
+      "id": "zth_woldgate_arch",
+      "name": "zth_woldgate_arch",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "zth_woldgate_arch_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.25 mirror=False OK",
+      "previewStats": {
+        "vertices": 15816,
+        "triangles": 23700,
+        "bytes": 2134932
+      },
+      "models": {
+        "zth_woldgate_arch_sf3d.glb": {
+          "filename": "zth_woldgate_arch_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1294084
+        },
+        "zth_woldgate_arch_sf3d_hd.glb": {
+          "filename": "zth_woldgate_arch_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2134932,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 15816,
+          "triangles": 23700
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T12:55:23.505385+00:00"
     }
   ]
 }
