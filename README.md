@@ -46,3 +46,6 @@ Open_Asset/
 
 ---
 **Owner & Author:** Tamal Mitra (`tamalmitra1@gmail.com`)
+
+## Authorized AI Agents
+Before modifying this repository or generating 3D assets, authorized agents should read `.internal/AGENTS.md` and `.internal/PROJECT_MEMORY.md` to preserve copyright, architecture, and quality standards.
