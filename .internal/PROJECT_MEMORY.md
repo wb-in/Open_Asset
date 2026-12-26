@@ -1,0 +1,81 @@
+# Private Project Memory & Continuity Spec
+
+> **CONFIDENTIAL — PRIVATE TO TAMAL MITRA (`tamalmitra1@gmail.com`)**
+> **© 2026 Tamal Mitra — All Rights Reserved.**
+> Do NOT copy this file into any public repository or GitHub Pages site.
+
+## 1. Repository Map
+| Repo | Visibility | Role |
+|---|---|---|
+| `wb-in/HF_3d` | Public (`has_pages: True`) | Factory workbench: runs TripoSR & SF3D on GitHub CPU + live web studio (`https://wb-in.github.io/HF_3d/`) |
+| `wb-in/Open_Asset` | **Private** (`has_pages: False`) | Permanent proprietary vault: stores source images, `.glb`s, `preview.jpg`s, `CATALOG.json`, proprietary scripts, and this private memory |
+| AI Studio Android App | Local workspace | **Storm Knight** native OpenGL ES 2.0 interactive 3D character viewer (`com.aistudio.stormknight.qvrtbx`) |
+
+## 2. Verified Non-Negotiable Features (Do-Not-Downgrade Checklist)
+
+### A. TripoSR CPU Pipeline (`wb-in/HF_3d/run_triposr_cpu.py` + `local-cpu-3d.yml`)
+- `scikit-image` marching cubes shim (CPU-safe).
+- Square-padding guard when `remove_bg=false`.
+- `[sheet-guard]` (`isolate_primary_subject`) crops Front subject from side-by-side turnaround sheets (`crop_sheet_front=true`).
+- Pre + post simplification cleanup (`area2 > 1e-22`), floater removal, Taubin smoothing (`10` iters), single `ensure_outward_winding()` after upright Y-up rotation, floor-snap (`minY = 0`), smooth unit normals.
+- Gentle vertex color vibrance/contrast boost (`1.25x`), `alphaMode="OPAQUE"`, `doubleSided=True`.
+- Skips cleanly when commit message includes `[skip-triposr]`.
+- Conflict-safe push: commits `.glb`s (excluding `*_sf3d.glb`) -> `pull --rebase --autostash` -> rebuilds `download/models.json` -> push.
+- Defaults: `mc_resolution="192"`, `smooth_iters="10"`, `color_saturation="1.25"`, `target_faces="20000"`.
+
+### B. SF3D CPU Pipeline (`wb-in/HF_3d/run_sf3d_cpu.py` + `local-cpu-sf3d.yml`)
+- Square-padding guard + `[sheet-guard]`.
+- UV-preserving welded 3D connected-component floater removal (`min_ratio=0.002`, min `25` tris).
+- UV-safe Taubin smoothing (`6` iters default, displacement clamp `0.012 * bbox_diag`).
+- Sliver threshold `area2 > 1e-22` (tightened from `1e-15` which punched `156-192` real holes).
+- Floor-snap (`minY = 0`), verified outward winding + `open_edges` logging.
+- Seamless welded smooth vertex normals.
+- **Unbaked Pure-Black UV Triangle Healer** (`_heal_unbaked_uv_triangles`, commit `083127c`):
+  - Auto-detects `flip_v` vs raw V-axis convention (safety guard skips if `>25%` faces look black).
+  - 7-sample check per face (centroid + 3 corners + 3 edge midpoints, `max(R,G,B) <= 4`).
+  - Welded 3D edge multi-source BFS (with vertex-welded fallback) duplicates ONLY affected triangle corners and copies nearest painted 3D neighbor's centroid UV.
+  - Verified live: `1000978019_sf3d.glb` = `0` black tris; `oak_tree_sf3d.glb` = `1,209 -> 0` black tris healed automatically.
+- **8-Pass UV Gutter Bleed** (`_dilate_uv_gutters_u8`, NumPy 1.x/2.x `int32` safe, no wrap-around): filled `54,639` border px on `oak_tree_sf3d.glb`.
+- Lossless **PNG** `baseColorTexture`, vibrance `1.45x`, contrast `1.08`, brightness `1.04`, bounded shadow gamma lift (`0.86..1.0`).
+- Neutral flat `(128, 128, 255)` `normalTexture` UV gutters.
+- Metallic/roughness safety caps (`max_metallic=0.22`, `min_roughness=0.48` default; `0.10`/`0.72` used for matte trees).
+- Explicit `alphaMode="OPAQUE"`, `doubleSided=True`.
+
+### C. HF_3d Studio Web UI (`index.html`, `styles.css`, `app.js`, `github-api.js`)
+- Dedicated **`SF3D only`** engine card (tags commit `[skip-triposr]`, keeps SF3D options visible).
+- **`SF3D Color Boost`** selector (`1.0x` / `1.45x` / `1.75x`).
+- **`Auto-remove background`** checkbox.
+- `?v=<git_sha>` cache-busting on `modelUrl` / `fallbackUrl` / `downloadUrl`.
+- Upload, progress polling, `<model-viewer>` 3.5.0 preview, download, and delete.
+
+### D. Storm Knight Android App (`com.aistudio.stormknight.qvrtbx`)
+- Bundled offline: `storm_knight_sf3d.glb` (`1000978019_sf3d.glb`, 14,637 verts / 17,000 tris) & `storm_knight_triposr.glb` (`1000978019.glb`, 9,977 verts / 19,975 tris).
+- Native pure-Kotlin **OpenGL ES 2.0** engine (`GlbLoader.kt`, `Shaders.kt`, `CharacterRenderer.kt`, `CharacterGlView.kt`):
+  - `GL_UNSIGNED_SHORT` indices (`<=65535` verts) with `GL_UNSIGNED_INT` fallback.
+  - Power-of-two mipmap guard for future synced textures.
+  - GLSL `.trimIndent()` (`#extension GL_OES_standard_derivatives` at col 0) + `pow(max(..., 0.0001), ...)` + `atan()` zero guards.
+  - Cook-Torrance GGX PBR lighting + tangent normal mapping + ACES filmic tone map + double-sided normal flip.
+  - Procedural actions: `Idle` breathing, `Strike` lunge, `Guard` crouch + shield dome, `Ascend` levitation spin, tap lightning ripple.
+  - Glowing circular rune pedestal + 72 additive storm ember particles + wireframe topology overlay.
+  - 3 lighting moods: `Storm`, `Forge`, `Studio`.
+  - Smooth orbit drag with momentum, pinch-zoom, single-tap haptic surge, double-tap reset.
+- Custom adaptive launcher icon (`#0A1324` corner-matched background + crowned storm helm foreground).
+- Local Google Fonts via `font-util`: `Cinzel`, `Plus Jakarta Sans`, `JetBrains Mono`.
+- Real OkHttp **Sync Latest from HF_3d** inside `InspectorSheet.kt` (validates glTF header, saves to `filesDir/synced_models/`).
+- Active synced model pair automatically surfaces in the top `EngineSwitchPill`.
+
+### E. Open_Asset Private Vault & Auto-Cleanup System
+- Proprietary All Rights Reserved legal suite (`LICENSE`, `COPYRIGHT.md`, `NOTICE`, `CONTRIBUTING.md`, `SECURITY.md`).
+- Headless CPU software renderer (`scripts/render_preview.py`) producing 4-angle `preview.jpg` contact sheets credited to `© 2026 Tamal Mitra`.
+- Proprietary sync + safe 24h cleanup engine (`scripts/vault_sync.py`) stored **privately** inside `Open_Asset`.
+- Safety rule: deletes from `HF_3d` ONLY when `age >= 24h` (verified via `fetch-depth: 0` git commit timestamp) AND exact byte-size match exists inside `Open_Asset/assets/<name>/`.
+- Push cooldown: `25` seconds between automated git pushes.
+
+## 3. Verified Asset Benchmarks
+| Asset | Engine | Size | Verts | Tris | Open Edges | Black Tris | Notes |
+|---|---|---:|---:|---:|---:|---:|---|
+| `1000978019` (Storm Knight) | SF3D | 1,135,220 B | 14,637 | 17,000 | 0 | 0 | 512×512 PNG color+normal, `m=0.22`, `r=0.48` |
+| `1000978019` (Storm Knight) | TripoSR | 520,404 B | 9,977 | 19,975 | 0 | — | Vertex color, `m=0.0`, `r=0.80` |
+| `oak_tree` | SF3D | 2,544,424 B | 41,593 | 41,592 | 0 | 0 | Healed 1,209 black tris; sat `0.444->0.610`, `r=0.913` |
+| `chair_sf3d` (deleted on HF_3d) | SF3D | 949,612 B | 12,927 | 20,028 | 0 | 0 | Healed 139 black tris |
+| `cat_sf3d` (deleted on HF_3d) | SF3D | 976,440 B | 12,549 | 20,140 | 0 | 0 | Healed 107 black tris |

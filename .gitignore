@@ -1,0 +1,25 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Secrets & local env (NEVER commit!)
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary render/sync workdirs
+_tmp/
+_vault/
+*.tmp
