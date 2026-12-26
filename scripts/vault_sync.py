@@ -69,11 +69,35 @@ def rebuild_catalog(vault_dir: Path) -> int:
     return len(catalog)
 
 
+def _ensure_hd_deps() -> tuple[bool, str]:
+    missing = []
+    for mod, pkg in (("cv2", "opencv-python-headless"), ("trimesh", "trimesh")):
+        try:
+            __import__(mod)
+        except Exception:
+            missing.append(pkg)
+    if not missing:
+        return True, "ok"
+    try:
+        import sys
+        print(f"  [HD] Installing runtime deps: {', '.join(missing)}", flush=True)
+        subprocess.check_call(
+            [sys.executable, "-m", "pip", "install", "--quiet", *missing],
+            stdout=subprocess.DEVNULL,
+        )
+        return True, "installed"
+    except Exception as exc:
+        return False, f"pip install failed: {exc}"
+
+
 def _try_project_hd(raw_sf3d: Path, source_file: Path, hd_out: Path, compare_out: Path, mirror: bool, tex_size: int) -> tuple[bool, str]:
+    ok_deps, dep_msg = _ensure_hd_deps()
+    if not ok_deps:
+        return False, f"HD projection skipped ({dep_msg})"
     try:
         from project_texture import process as project_process
     except Exception as exc:
-        return False, f"HD projection skipped (missing dependency: {exc})"
+        return False, f"HD projection skipped (import failed: {exc})"
     try:
         info, row = project_process(
             str(raw_sf3d),
@@ -338,14 +362,15 @@ def main() -> int:
     ap.add_argument("--cleanup", action="store_true")
     ap.add_argument("--min-age-hours", type=float, default=24.0)
     ap.add_argument("--no-render", action="store_true")
-    ap.add_argument("--project-hd", action="store_true", help="Run proprietary HD source projection on SF3D GLBs")
+    ap.add_argument("--no-hd", action="store_true", help="Disable automatic HD source projection on SF3D GLBs")
+    ap.add_argument("--project-hd", action="store_true", help="Enable HD projection (default: on)")
     ap.add_argument("--hd-tex-size", type=int, default=1024, choices=[512, 1024, 2048])
     args = ap.parse_args()
     backup_from_factory(
         args.factory_dir,
         args.vault_dir,
         render_missing=not args.no_render,
-        project_hd=args.project_hd,
+        project_hd=not args.no_hd,
         hd_tex_size=args.hd_tex_size,
     )
     if args.cleanup:
