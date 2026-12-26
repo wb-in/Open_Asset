@@ -1,0 +1,23 @@
+{
+  "id": "mmorpg_health_potion",
+  "name": "mmorpg_health_potion",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "previewStats": {
+    "vertices": 20302,
+    "triangles": 27858,
+    "bytes": 1451248
+  },
+  "models": {
+    "mmorpg_health_potion_sf3d.glb": {
+      "filename": "mmorpg_health_potion_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 1451248,
+      "vertices": 20302,
+      "triangles": 27858
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T07:40:17.653302+00:00"
+}

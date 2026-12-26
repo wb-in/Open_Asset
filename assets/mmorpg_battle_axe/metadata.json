@@ -1,0 +1,23 @@
+{
+  "id": "mmorpg_battle_axe",
+  "name": "mmorpg_battle_axe",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "previewStats": {
+    "vertices": 6408,
+    "triangles": 8400,
+    "bytes": 692104
+  },
+  "models": {
+    "mmorpg_battle_axe_sf3d.glb": {
+      "filename": "mmorpg_battle_axe_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 692104,
+      "vertices": 6408,
+      "triangles": 8400
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T07:40:17.082589+00:00"
+}

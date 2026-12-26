@@ -1,0 +1,23 @@
+{
+  "id": "mmorpg_treasure_chest",
+  "name": "mmorpg_treasure_chest",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "previewStats": {
+    "vertices": 26558,
+    "triangles": 42297,
+    "bytes": 1948128
+  },
+  "models": {
+    "mmorpg_treasure_chest_sf3d.glb": {
+      "filename": "mmorpg_treasure_chest_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 1948128,
+      "vertices": 26558,
+      "triangles": 42297
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T07:40:18.045306+00:00"
+}

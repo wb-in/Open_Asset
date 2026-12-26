@@ -1,0 +1,23 @@
+{
+  "id": "mmorpg_crystal_rock",
+  "name": "mmorpg_crystal_rock",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "previewStats": {
+    "vertices": 21392,
+    "triangles": 32110,
+    "bytes": 1502880
+  },
+  "models": {
+    "mmorpg_crystal_rock_sf3d.glb": {
+      "filename": "mmorpg_crystal_rock_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 1502880,
+      "vertices": 21392,
+      "triangles": 32110
+    }
+  },
+  "lastSyncedUtc": "2026-12-26T07:40:17.383822+00:00"
+}

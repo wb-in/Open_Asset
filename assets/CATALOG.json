@@ -2,8 +2,8 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T07:14:21.897236+00:00",
-  "totalAssets": 2,
+  "updatedAtUtc": "2026-12-26T07:40:18.431628+00:00",
+  "totalAssets": 6,
   "assets": [
     {
       "id": "1000978019",
@@ -11,8 +11,12 @@
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
       "sourceFile": "source.png",
-      "previewFile": null,
-      "previewNote": "Auto-rendered on first HF_3d Vault Sync run after VAULT_TOKEN secret is added.",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 14637,
+        "triangles": 17000,
+        "bytes": 1135220
+      },
       "models": {
         "1000978019_sf3d.glb": {
           "filename": "1000978019_sf3d.glb",
@@ -24,12 +28,102 @@
         "1000978019.glb": {
           "filename": "1000978019.glb",
           "engine": "TripoSR",
-          "sizeBytes": 520404,
-          "vertices": 9977,
-          "triangles": 19975
+          "sizeBytes": 520404
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:14:21.897236+00:00"
+      "lastSyncedUtc": "2026-12-26T07:40:16.983565+00:00"
+    },
+    {
+      "id": "mmorpg_battle_axe",
+      "name": "mmorpg_battle_axe",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 6408,
+        "triangles": 8400,
+        "bytes": 692104
+      },
+      "models": {
+        "mmorpg_battle_axe_sf3d.glb": {
+          "filename": "mmorpg_battle_axe_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 692104,
+          "vertices": 6408,
+          "triangles": 8400
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:40:17.082589+00:00"
+    },
+    {
+      "id": "mmorpg_crystal_rock",
+      "name": "mmorpg_crystal_rock",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 21392,
+        "triangles": 32110,
+        "bytes": 1502880
+      },
+      "models": {
+        "mmorpg_crystal_rock_sf3d.glb": {
+          "filename": "mmorpg_crystal_rock_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1502880,
+          "vertices": 21392,
+          "triangles": 32110
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:40:17.383822+00:00"
+    },
+    {
+      "id": "mmorpg_health_potion",
+      "name": "mmorpg_health_potion",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 20302,
+        "triangles": 27858,
+        "bytes": 1451248
+      },
+      "models": {
+        "mmorpg_health_potion_sf3d.glb": {
+          "filename": "mmorpg_health_potion_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1451248,
+          "vertices": 20302,
+          "triangles": 27858
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:40:17.653302+00:00"
+    },
+    {
+      "id": "mmorpg_treasure_chest",
+      "name": "mmorpg_treasure_chest",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 26558,
+        "triangles": 42297,
+        "bytes": 1948128
+      },
+      "models": {
+        "mmorpg_treasure_chest_sf3d.glb": {
+          "filename": "mmorpg_treasure_chest_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1948128,
+          "vertices": 26558,
+          "triangles": 42297
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T07:40:18.045306+00:00"
     },
     {
       "id": "oak_tree",
@@ -37,8 +131,12 @@
       "owner": "Tamal Mitra",
       "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
       "sourceFile": "source.png",
-      "previewFile": null,
-      "previewNote": "Auto-rendered on first HF_3d Vault Sync run after VAULT_TOKEN secret is added.",
+      "previewFile": "preview.jpg",
+      "previewStats": {
+        "vertices": 41593,
+        "triangles": 41592,
+        "bytes": 2544424
+      },
       "models": {
         "oak_tree_sf3d.glb": {
           "filename": "oak_tree_sf3d.glb",
@@ -48,7 +146,7 @@
           "triangles": 41592
         }
       },
-      "lastSyncedUtc": "2026-12-26T07:14:21.897236+00:00"
+      "lastSyncedUtc": "2026-12-26T07:40:18.430885+00:00"
     }
   ]
 }

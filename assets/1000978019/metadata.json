@@ -4,8 +4,12 @@
   "owner": "Tamal Mitra",
   "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
   "sourceFile": "source.png",
-  "previewFile": null,
-  "previewNote": "Auto-rendered on first HF_3d Vault Sync run after VAULT_TOKEN secret is added.",
+  "previewFile": "preview.jpg",
+  "previewStats": {
+    "vertices": 14637,
+    "triangles": 17000,
+    "bytes": 1135220
+  },
   "models": {
     "1000978019_sf3d.glb": {
       "filename": "1000978019_sf3d.glb",
@@ -17,10 +21,8 @@
     "1000978019.glb": {
       "filename": "1000978019.glb",
       "engine": "TripoSR",
-      "sizeBytes": 520404,
-      "vertices": 9977,
-      "triangles": 19975
+      "sizeBytes": 520404
     }
   },
-  "lastSyncedUtc": "2026-12-26T07:14:21.897236+00:00"
+  "lastSyncedUtc": "2026-12-26T07:40:16.983565+00:00"
 }
