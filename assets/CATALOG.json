@@ -2,8 +2,8 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T09:25:49.455394+00:00",
-  "totalAssets": 7,
+  "updatedAtUtc": "2026-12-26T09:50:02.643417+00:00",
+  "totalAssets": 8,
   "assets": [
     {
       "id": "1000978019",
@@ -42,7 +42,41 @@
           "triangles": 17000
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:24:56.133093+00:00"
+      "lastSyncedUtc": "2026-12-26T09:49:50.833295+00:00"
+    },
+    {
+      "id": "goblin_king",
+      "name": "goblin_king",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "goblin_king_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK",
+      "previewStats": {
+        "vertices": 23300,
+        "triangles": 29250,
+        "bytes": 2314292
+      },
+      "models": {
+        "goblin_king_sf3d.glb": {
+          "filename": "goblin_king_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1610780
+        },
+        "goblin_king_sf3d_hd.glb": {
+          "filename": "goblin_king_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2314292,
+          "mirrorBack": false,
+          "texSize": 1024,
+          "vertices": 23300,
+          "triangles": 29250
+        }
+      },
+      "lastSyncedUtc": "2026-12-26T09:50:02.641736+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
@@ -76,7 +110,7 @@
           "triangles": 8400
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:00.510289+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.642036+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
@@ -110,7 +144,7 @@
           "triangles": 32110
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:08.503311+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.642276+00:00"
     },
     {
       "id": "mmorpg_health_potion",
@@ -144,7 +178,7 @@
           "triangles": 27858
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:17.107394+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.642461+00:00"
     },
     {
       "id": "mmorpg_runic_hammer",
@@ -178,7 +212,7 @@
           "triangles": 8788
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:21.101806+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.642643+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
@@ -212,7 +246,7 @@
           "triangles": 42297
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:35.670740+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.642827+00:00"
     },
     {
       "id": "oak_tree",
@@ -246,7 +280,7 @@
           "triangles": 41592
         }
       },
-      "lastSyncedUtc": "2026-12-26T09:25:49.454589+00:00"
+      "lastSyncedUtc": "2026-12-26T09:50:02.643002+00:00"
     }
   ]
 }
