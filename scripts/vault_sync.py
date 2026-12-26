@@ -95,7 +95,7 @@ def _ensure_blender() -> tuple[str | None, str]:
         print("  [Blender] Installing headless Blender via apt-get...", flush=True)
         subprocess.check_call(prefix + ["apt-get", "update", "-qq"], env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         subprocess.check_call(
-            prefix + ["apt-get", "install", "-y", "-qq", "--no-install-recommends", "blender"],
+            prefix + ["apt-get", "install", "-y", "-qq", "--no-install-recommends", "blender", "python3-numpy"],
             env=env,
             stdout=subprocess.DEVNULL,
         )
