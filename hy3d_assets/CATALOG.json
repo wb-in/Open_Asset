@@ -4,7 +4,7 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-27T09:32:46.694810+00:00",
+  "updatedAtUtc": "2026-12-27T09:40:54.299507+00:00",
   "totalAssets": 3,
   "assets": [
     {
@@ -29,12 +29,10 @@
           "filename": "dragon_single_demo_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4735756,
-          "vertices": 131521,
-          "triangles": 263060
+          "sizeBytes": 4735756
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:32:46.693454+00:00"
+      "lastSyncedUtc": "2026-12-27T09:40:54.298606+00:00"
     },
     {
       "id": "scout_mech_mv_sheet",
@@ -61,7 +59,7 @@
           "sizeBytes": 6719876
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:32:46.693893+00:00"
+      "lastSyncedUtc": "2026-12-27T09:40:54.298927+00:00"
     },
     {
       "id": "treasure_chest_mv_sheet",
@@ -88,7 +86,7 @@
           "sizeBytes": 10200104
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:32:46.694348+00:00"
+      "lastSyncedUtc": "2026-12-27T09:40:54.299187+00:00"
     }
   ]
 }
