@@ -1,0 +1,29 @@
+{
+  "id": "150_heavy_railgun_cannon",
+  "name": "150_heavy_railgun_cannon",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/150_heavy_railgun_cannon",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "150_heavy_railgun_cannon_hunyuan.glb",
+  "previewStats": {
+    "vertices": 58978,
+    "triangles": 117964,
+    "bytes": 2124088
+  },
+  "models": {
+    "150_heavy_railgun_cannon_hunyuan.glb": {
+      "filename": "150_heavy_railgun_cannon_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2124088,
+      "vertices": 58978,
+      "triangles": 117964
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.663506+00:00"
+}

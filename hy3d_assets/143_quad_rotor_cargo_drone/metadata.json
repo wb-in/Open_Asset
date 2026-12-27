@@ -1,0 +1,29 @@
+{
+  "id": "143_quad_rotor_cargo_drone",
+  "name": "143_quad_rotor_cargo_drone",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/143_quad_rotor_cargo_drone",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "143_quad_rotor_cargo_drone_hunyuan.glb",
+  "previewStats": {
+    "vertices": 158068,
+    "triangles": 316208,
+    "bytes": 5692096
+  },
+  "models": {
+    "143_quad_rotor_cargo_drone_hunyuan.glb": {
+      "filename": "143_quad_rotor_cargo_drone_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5692096,
+      "vertices": 158068,
+      "triangles": 316208
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.662576+00:00"
+}

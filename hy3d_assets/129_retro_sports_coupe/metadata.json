@@ -1,0 +1,29 @@
+{
+  "id": "129_retro_sports_coupe",
+  "name": "129_retro_sports_coupe",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/129_retro_sports_coupe",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "129_retro_sports_coupe_hunyuan.glb",
+  "previewStats": {
+    "vertices": 106176,
+    "triangles": 212440,
+    "bytes": 3824180
+  },
+  "models": {
+    "129_retro_sports_coupe_hunyuan.glb": {
+      "filename": "129_retro_sports_coupe_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3824180,
+      "vertices": 106176,
+      "triangles": 212440
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.660226+00:00"
+}

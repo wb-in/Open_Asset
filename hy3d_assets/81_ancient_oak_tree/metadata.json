@@ -1,0 +1,29 @@
+{
+  "id": "81_ancient_oak_tree",
+  "name": "81_ancient_oak_tree",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/81_ancient_oak_tree",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "81_ancient_oak_tree_hunyuan.glb",
+  "previewStats": {
+    "vertices": 729336,
+    "triangles": 1463819,
+    "bytes": 26318648
+  },
+  "models": {
+    "81_ancient_oak_tree_hunyuan.glb": {
+      "filename": "81_ancient_oak_tree_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 26318648,
+      "vertices": 729336,
+      "triangles": 1463819
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903611+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "80_steel_spiked_bracer",
+  "name": "80_steel_spiked_bracer",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/80_steel_spiked_bracer",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "80_steel_spiked_bracer_hunyuan.glb",
+  "previewStats": {
+    "vertices": 350777,
+    "triangles": 701582,
+    "bytes": 12629096
+  },
+  "models": {
+    "80_steel_spiked_bracer_hunyuan.glb": {
+      "filename": "80_steel_spiked_bracer_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12629096,
+      "vertices": 350777,
+      "triangles": 701582
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903533+00:00"
+}

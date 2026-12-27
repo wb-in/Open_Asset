@@ -1,0 +1,29 @@
+{
+  "id": "137_white_service_android",
+  "name": "137_white_service_android",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/137_white_service_android",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "137_white_service_android_hunyuan.glb",
+  "previewStats": {
+    "vertices": 80330,
+    "triangles": 160656,
+    "bytes": 2892620
+  },
+  "models": {
+    "137_white_service_android_hunyuan.glb": {
+      "filename": "137_white_service_android_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2892620,
+      "vertices": 80330,
+      "triangles": 160656
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.661064+00:00"
+}

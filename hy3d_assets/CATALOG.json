@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-27T17:31:14.087270+00:00",
-  "totalAssets": 53,
+  "updatedAtUtc": "2026-12-27T19:16:12.914218+00:00",
+  "totalAssets": 161,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -32,7 +32,7 @@
           "sizeBytes": 6224288
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.541632+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.654475+00:00"
     },
     {
       "id": "02_mossy_stone_troll",
@@ -59,7 +59,7 @@
           "sizeBytes": 8553392
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.542497+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.656402+00:00"
     },
     {
       "id": "03_oak_treant",
@@ -86,7 +86,7 @@
           "sizeBytes": 8071088
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.542720+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.656529+00:00"
     },
     {
       "id": "04_crimson_imp",
@@ -113,7 +113,7 @@
           "sizeBytes": 5643856
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.542943+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.656740+00:00"
     },
     {
       "id": "05_skeleton_soldier",
@@ -140,7 +140,7 @@
           "sizeBytes": 6784460
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.543178+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.656847+00:00"
     },
     {
       "id": "06_lich_mage",
@@ -167,7 +167,7 @@
           "sizeBytes": 12596600
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.543410+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.656962+00:00"
     },
     {
       "id": "07_stone_gargoyle",
@@ -194,7 +194,7 @@
           "sizeBytes": 8435432
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.543590+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.657101+00:00"
     },
     {
       "id": "08_death_knight",
@@ -221,7 +221,7 @@
           "sizeBytes": 6892112
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.543790+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.657210+00:00"
     },
     {
       "id": "09_magma_golem",
@@ -248,7 +248,297 @@
           "sizeBytes": 8341748
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.544029+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.657324+00:00"
+    },
+    {
+      "id": "100_werewolf_alpha",
+      "name": "100_werewolf_alpha",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/100_werewolf_alpha",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "100_werewolf_alpha_hunyuan.glb",
+      "previewStats": {
+        "vertices": 231123,
+        "triangles": 462582,
+        "bytes": 8325248
+      },
+      "models": {
+        "100_werewolf_alpha_hunyuan.glb": {
+          "filename": "100_werewolf_alpha_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8325248,
+          "vertices": 231123,
+          "triangles": 462582
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657431+00:00"
+    },
+    {
+      "id": "101_forest_unicorn",
+      "name": "101_forest_unicorn",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/101_forest_unicorn",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "101_forest_unicorn_hunyuan.glb",
+      "previewStats": {
+        "vertices": 127021,
+        "triangles": 254046,
+        "bytes": 4573592
+      },
+      "models": {
+        "101_forest_unicorn_hunyuan.glb": {
+          "filename": "101_forest_unicorn_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4573592,
+          "vertices": 127021,
+          "triangles": 254046
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657527+00:00"
+    },
+    {
+      "id": "102_ice_wyrm_drake",
+      "name": "102_ice_wyrm_drake",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/102_ice_wyrm_drake",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "102_ice_wyrm_drake_hunyuan.glb",
+      "previewStats": {
+        "vertices": 208761,
+        "triangles": 417558,
+        "bytes": 7516616
+      },
+      "models": {
+        "102_ice_wyrm_drake_hunyuan.glb": {
+          "filename": "102_ice_wyrm_drake_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7516616,
+          "vertices": 208761,
+          "triangles": 417558
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657617+00:00"
+    },
+    {
+      "id": "103_coral_reef_turtle",
+      "name": "103_coral_reef_turtle",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/103_coral_reef_turtle",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "103_coral_reef_turtle_hunyuan.glb",
+      "previewStats": {
+        "vertices": 190414,
+        "triangles": 380832,
+        "bytes": 6855740
+      },
+      "models": {
+        "103_coral_reef_turtle_hunyuan.glb": {
+          "filename": "103_coral_reef_turtle_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6855740,
+          "vertices": 190414,
+          "triangles": 380832
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657740+00:00"
+    },
+    {
+      "id": "104_shadow_panther",
+      "name": "104_shadow_panther",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/104_shadow_panther",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "104_shadow_panther_hunyuan.glb",
+      "previewStats": {
+        "vertices": 105294,
+        "triangles": 210584,
+        "bytes": 3791324
+      },
+      "models": {
+        "104_shadow_panther_hunyuan.glb": {
+          "filename": "104_shadow_panther_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3791324,
+          "vertices": 105294,
+          "triangles": 210584
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657823+00:00"
+    },
+    {
+      "id": "105_horned_fire_demon",
+      "name": "105_horned_fire_demon",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/105_horned_fire_demon",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "105_horned_fire_demon_hunyuan.glb",
+      "previewStats": {
+        "vertices": 211640,
+        "triangles": 423280,
+        "bytes": 7619828
+      },
+      "models": {
+        "105_horned_fire_demon_hunyuan.glb": {
+          "filename": "105_horned_fire_demon_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7619828,
+          "vertices": 211640,
+          "triangles": 423280
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657908+00:00"
+    },
+    {
+      "id": "106_pit_fiend_colossus",
+      "name": "106_pit_fiend_colossus",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/106_pit_fiend_colossus",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "106_pit_fiend_colossus_hunyuan.glb",
+      "previewStats": {
+        "vertices": 219031,
+        "triangles": 438066,
+        "bytes": 7885952
+      },
+      "models": {
+        "106_pit_fiend_colossus_hunyuan.glb": {
+          "filename": "106_pit_fiend_colossus_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7885952,
+          "vertices": 219031,
+          "triangles": 438066
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.657991+00:00"
+    },
+    {
+      "id": "107_hellhound_beast",
+      "name": "107_hellhound_beast",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/107_hellhound_beast",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "107_hellhound_beast_hunyuan.glb",
+      "previewStats": {
+        "vertices": 183656,
+        "triangles": 367364,
+        "bytes": 6613024
+      },
+      "models": {
+        "107_hellhound_beast_hunyuan.glb": {
+          "filename": "107_hellhound_beast_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6613024,
+          "vertices": 183656,
+          "triangles": 367364
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658076+00:00"
+    },
+    {
+      "id": "108_void_demon_wraith",
+      "name": "108_void_demon_wraith",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/108_void_demon_wraith",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "108_void_demon_wraith_hunyuan.glb",
+      "previewStats": {
+        "vertices": 124429,
+        "triangles": 248866,
+        "bytes": 4480328
+      },
+      "models": {
+        "108_void_demon_wraith_hunyuan.glb": {
+          "filename": "108_void_demon_wraith_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4480328,
+          "vertices": 124429,
+          "triangles": 248866
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658155+00:00"
+    },
+    {
+      "id": "109_mummy_guardian",
+      "name": "109_mummy_guardian",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/109_mummy_guardian",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "109_mummy_guardian_hunyuan.glb",
+      "previewStats": {
+        "vertices": 106200,
+        "triangles": 212392,
+        "bytes": 3823888
+      },
+      "models": {
+        "109_mummy_guardian_hunyuan.glb": {
+          "filename": "109_mummy_guardian_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3823888,
+          "vertices": 106200,
+          "triangles": 212392
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658247+00:00"
     },
     {
       "id": "10_frost_yeti",
@@ -275,7 +565,297 @@
           "sizeBytes": 9849868
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.544240+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.658338+00:00"
+    },
+    {
+      "id": "110_plague_zombie_brute",
+      "name": "110_plague_zombie_brute",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/110_plague_zombie_brute",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "110_plague_zombie_brute_hunyuan.glb",
+      "previewStats": {
+        "vertices": 214712,
+        "triangles": 429484,
+        "bytes": 7731140
+      },
+      "models": {
+        "110_plague_zombie_brute_hunyuan.glb": {
+          "filename": "110_plague_zombie_brute_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7731140,
+          "vertices": 214712,
+          "triangles": 429484
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658447+00:00"
+    },
+    {
+      "id": "111_bone_behemoth",
+      "name": "111_bone_behemoth",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/111_bone_behemoth",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "111_bone_behemoth_hunyuan.glb",
+      "previewStats": {
+        "vertices": 241634,
+        "triangles": 483571,
+        "bytes": 8703248
+      },
+      "models": {
+        "111_bone_behemoth_hunyuan.glb": {
+          "filename": "111_bone_behemoth_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8703248,
+          "vertices": 241634,
+          "triangles": 483571
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658540+00:00"
+    },
+    {
+      "id": "112_mimic_chest_monster",
+      "name": "112_mimic_chest_monster",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/112_mimic_chest_monster",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "112_mimic_chest_monster_hunyuan.glb",
+      "previewStats": {
+        "vertices": 432353,
+        "triangles": 864770,
+        "bytes": 15566268
+      },
+      "models": {
+        "112_mimic_chest_monster_hunyuan.glb": {
+          "filename": "112_mimic_chest_monster_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 15566268,
+          "vertices": 432353,
+          "triangles": 864770
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658629+00:00"
+    },
+    {
+      "id": "113_high_elf_archer",
+      "name": "113_high_elf_archer",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/113_high_elf_archer",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "113_high_elf_archer_hunyuan.glb",
+      "previewStats": {
+        "vertices": 114464,
+        "triangles": 228928,
+        "bytes": 4121492
+      },
+      "models": {
+        "113_high_elf_archer_hunyuan.glb": {
+          "filename": "113_high_elf_archer_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4121492,
+          "vertices": 114464,
+          "triangles": 228928
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658756+00:00"
+    },
+    {
+      "id": "114_dwarf_smith_warrior",
+      "name": "114_dwarf_smith_warrior",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/114_dwarf_smith_warrior",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "114_dwarf_smith_warrior_hunyuan.glb",
+      "previewStats": {
+        "vertices": 193282,
+        "triangles": 386576,
+        "bytes": 6959084
+      },
+      "models": {
+        "114_dwarf_smith_warrior_hunyuan.glb": {
+          "filename": "114_dwarf_smith_warrior_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6959084,
+          "vertices": 193282,
+          "triangles": 386576
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658901+00:00"
+    },
+    {
+      "id": "115_orc_berserker",
+      "name": "115_orc_berserker",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/115_orc_berserker",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "115_orc_berserker_hunyuan.glb",
+      "previewStats": {
+        "vertices": 203736,
+        "triangles": 407476,
+        "bytes": 7335332
+      },
+      "models": {
+        "115_orc_berserker_hunyuan.glb": {
+          "filename": "115_orc_berserker_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7335332,
+          "vertices": 203736,
+          "triangles": 407476
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.658983+00:00"
+    },
+    {
+      "id": "116_gnome_tinkerer",
+      "name": "116_gnome_tinkerer",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/116_gnome_tinkerer",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "116_gnome_tinkerer_hunyuan.glb",
+      "previewStats": {
+        "vertices": 161016,
+        "triangles": 322036,
+        "bytes": 5797408
+      },
+      "models": {
+        "116_gnome_tinkerer_hunyuan.glb": {
+          "filename": "116_gnome_tinkerer_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5797408,
+          "vertices": 161016,
+          "triangles": 322036
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659062+00:00"
+    },
+    {
+      "id": "117_minotaur_champion",
+      "name": "117_minotaur_champion",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/117_minotaur_champion",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "117_minotaur_champion_hunyuan.glb",
+      "previewStats": {
+        "vertices": 201145,
+        "triangles": 402306,
+        "bytes": 7242200
+      },
+      "models": {
+        "117_minotaur_champion_hunyuan.glb": {
+          "filename": "117_minotaur_champion_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7242200,
+          "vertices": 201145,
+          "triangles": 402306
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659141+00:00"
+    },
+    {
+      "id": "118_lizardfolk_shaman",
+      "name": "118_lizardfolk_shaman",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/118_lizardfolk_shaman",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "118_lizardfolk_shaman_hunyuan.glb",
+      "previewStats": {
+        "vertices": 133174,
+        "triangles": 266356,
+        "bytes": 4795144
+      },
+      "models": {
+        "118_lizardfolk_shaman_hunyuan.glb": {
+          "filename": "118_lizardfolk_shaman_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4795144,
+          "vertices": 133174,
+          "triangles": 266356
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659221+00:00"
+    },
+    {
+      "id": "119_catfolk_rogue",
+      "name": "119_catfolk_rogue",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/119_catfolk_rogue",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "119_catfolk_rogue_hunyuan.glb",
+      "previewStats": {
+        "vertices": 141837,
+        "triangles": 283750,
+        "bytes": 5107832
+      },
+      "models": {
+        "119_catfolk_rogue_hunyuan.glb": {
+          "filename": "119_catfolk_rogue_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5107832,
+          "vertices": 141837,
+          "triangles": 283750
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659297+00:00"
     },
     {
       "id": "11_obsidian_demon_lord",
@@ -302,7 +882,297 @@
           "sizeBytes": 6427892
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.544433+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.659375+00:00"
+    },
+    {
+      "id": "120_bearfolk_paladin",
+      "name": "120_bearfolk_paladin",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/120_bearfolk_paladin",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "120_bearfolk_paladin_hunyuan.glb",
+      "previewStats": {
+        "vertices": 168136,
+        "triangles": 336288,
+        "bytes": 6053876
+      },
+      "models": {
+        "120_bearfolk_paladin_hunyuan.glb": {
+          "filename": "120_bearfolk_paladin_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6053876,
+          "vertices": 168136,
+          "triangles": 336288
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659480+00:00"
+    },
+    {
+      "id": "121_grey_alien_trooper",
+      "name": "121_grey_alien_trooper",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/121_grey_alien_trooper",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "121_grey_alien_trooper_hunyuan.glb",
+      "previewStats": {
+        "vertices": 76432,
+        "triangles": 152860,
+        "bytes": 2752288
+      },
+      "models": {
+        "121_grey_alien_trooper_hunyuan.glb": {
+          "filename": "121_grey_alien_trooper_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2752288,
+          "vertices": 76432,
+          "triangles": 152860
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659568+00:00"
+    },
+    {
+      "id": "122_insectoid_mantis_warrior",
+      "name": "122_insectoid_mantis_warrior",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/122_insectoid_mantis_warrior",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "122_insectoid_mantis_warrior_hunyuan.glb",
+      "previewStats": {
+        "vertices": 135072,
+        "triangles": 270144,
+        "bytes": 4863380
+      },
+      "models": {
+        "122_insectoid_mantis_warrior_hunyuan.glb": {
+          "filename": "122_insectoid_mantis_warrior_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4863380,
+          "vertices": 135072,
+          "triangles": 270144
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659667+00:00"
+    },
+    {
+      "id": "123_crystalline_golem_folk",
+      "name": "123_crystalline_golem_folk",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/123_crystalline_golem_folk",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "123_crystalline_golem_folk_hunyuan.glb",
+      "previewStats": {
+        "vertices": 112637,
+        "triangles": 225270,
+        "bytes": 4055672
+      },
+      "models": {
+        "123_crystalline_golem_folk_hunyuan.glb": {
+          "filename": "123_crystalline_golem_folk_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4055672,
+          "vertices": 112637,
+          "triangles": 225270
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659751+00:00"
+    },
+    {
+      "id": "124_cyborg_mercenary",
+      "name": "124_cyborg_mercenary",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/124_cyborg_mercenary",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "124_cyborg_mercenary_hunyuan.glb",
+      "previewStats": {
+        "vertices": 102048,
+        "triangles": 204096,
+        "bytes": 3674516
+      },
+      "models": {
+        "124_cyborg_mercenary_hunyuan.glb": {
+          "filename": "124_cyborg_mercenary_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3674516,
+          "vertices": 102048,
+          "triangles": 204096
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659831+00:00"
+    },
+    {
+      "id": "125_angel_sentinel",
+      "name": "125_angel_sentinel",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/125_angel_sentinel",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "125_angel_sentinel_hunyuan.glb",
+      "previewStats": {
+        "vertices": 206030,
+        "triangles": 412104,
+        "bytes": 7418396
+      },
+      "models": {
+        "125_angel_sentinel_hunyuan.glb": {
+          "filename": "125_angel_sentinel_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7418396,
+          "vertices": 206030,
+          "triangles": 412104
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659908+00:00"
+    },
+    {
+      "id": "126_dark_elf_assassin",
+      "name": "126_dark_elf_assassin",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/126_dark_elf_assassin",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "126_dark_elf_assassin_hunyuan.glb",
+      "previewStats": {
+        "vertices": 141352,
+        "triangles": 282704,
+        "bytes": 5089460
+      },
+      "models": {
+        "126_dark_elf_assassin_hunyuan.glb": {
+          "filename": "126_dark_elf_assassin_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5089460,
+          "vertices": 141352,
+          "triangles": 282704
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.659985+00:00"
+    },
+    {
+      "id": "127_frogfolk_monk",
+      "name": "127_frogfolk_monk",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/127_frogfolk_monk",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "127_frogfolk_monk_hunyuan.glb",
+      "previewStats": {
+        "vertices": 138477,
+        "triangles": 276978,
+        "bytes": 4986248
+      },
+      "models": {
+        "127_frogfolk_monk_hunyuan.glb": {
+          "filename": "127_frogfolk_monk_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4986248,
+          "vertices": 138477,
+          "triangles": 276978
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660061+00:00"
+    },
+    {
+      "id": "128_djinn_genie_lord",
+      "name": "128_djinn_genie_lord",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/128_djinn_genie_lord",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "128_djinn_genie_lord_hunyuan.glb",
+      "previewStats": {
+        "vertices": 107766,
+        "triangles": 215624,
+        "bytes": 3881468
+      },
+      "models": {
+        "128_djinn_genie_lord_hunyuan.glb": {
+          "filename": "128_djinn_genie_lord_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3881468,
+          "vertices": 107766,
+          "triangles": 215624
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660148+00:00"
+    },
+    {
+      "id": "129_retro_sports_coupe",
+      "name": "129_retro_sports_coupe",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/129_retro_sports_coupe",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "129_retro_sports_coupe_hunyuan.glb",
+      "previewStats": {
+        "vertices": 106176,
+        "triangles": 212440,
+        "bytes": 3824180
+      },
+      "models": {
+        "129_retro_sports_coupe_hunyuan.glb": {
+          "filename": "129_retro_sports_coupe_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3824180,
+          "vertices": 106176,
+          "triangles": 212440
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660226+00:00"
     },
     {
       "id": "12_spider_queen",
@@ -329,7 +1199,297 @@
           "sizeBytes": 7715600
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.544627+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.660304+00:00"
+    },
+    {
+      "id": "130_offroad_utility_jeep",
+      "name": "130_offroad_utility_jeep",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/130_offroad_utility_jeep",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "130_offroad_utility_jeep_hunyuan.glb",
+      "previewStats": {
+        "vertices": 250043,
+        "triangles": 500334,
+        "bytes": 9005308
+      },
+      "models": {
+        "130_offroad_utility_jeep_hunyuan.glb": {
+          "filename": "130_offroad_utility_jeep_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9005308,
+          "vertices": 250043,
+          "triangles": 500334
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660401+00:00"
+    },
+    {
+      "id": "131_armored_cyber_sedan",
+      "name": "131_armored_cyber_sedan",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/131_armored_cyber_sedan",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "131_armored_cyber_sedan_hunyuan.glb",
+      "previewStats": {
+        "vertices": 113787,
+        "triangles": 227674,
+        "bytes": 4098320
+      },
+      "models": {
+        "131_armored_cyber_sedan_hunyuan.glb": {
+          "filename": "131_armored_cyber_sedan_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4098320,
+          "vertices": 113787,
+          "triangles": 227674
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660489+00:00"
+    },
+    {
+      "id": "132_heavy_cargo_pickup",
+      "name": "132_heavy_cargo_pickup",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/132_heavy_cargo_pickup",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "132_heavy_cargo_pickup_hunyuan.glb",
+      "previewStats": {
+        "vertices": 214820,
+        "triangles": 429664,
+        "bytes": 7734596
+      },
+      "models": {
+        "132_heavy_cargo_pickup_hunyuan.glb": {
+          "filename": "132_heavy_cargo_pickup_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7734596,
+          "vertices": 214820,
+          "triangles": 429664
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660573+00:00"
+    },
+    {
+      "id": "133_armored_battle_tank",
+      "name": "133_armored_battle_tank",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/133_armored_battle_tank",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "133_armored_battle_tank_hunyuan.glb",
+      "previewStats": {
+        "vertices": 316195,
+        "triangles": 632870,
+        "bytes": 11389568
+      },
+      "models": {
+        "133_armored_battle_tank_hunyuan.glb": {
+          "filename": "133_armored_battle_tank_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 11389568,
+          "vertices": 316195,
+          "triangles": 632870
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660673+00:00"
+    },
+    {
+      "id": "134_sci_fi_hover_bike",
+      "name": "134_sci_fi_hover_bike",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/134_sci_fi_hover_bike",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "134_sci_fi_hover_bike_hunyuan.glb",
+      "previewStats": {
+        "vertices": 157157,
+        "triangles": 314386,
+        "bytes": 5659300
+      },
+      "models": {
+        "134_sci_fi_hover_bike_hunyuan.glb": {
+          "filename": "134_sci_fi_hover_bike_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5659300,
+          "vertices": 157157,
+          "triangles": 314386
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660824+00:00"
+    },
+    {
+      "id": "135_tactical_humvee_apc",
+      "name": "135_tactical_humvee_apc",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/135_tactical_humvee_apc",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "135_tactical_humvee_apc_hunyuan.glb",
+      "previewStats": {
+        "vertices": 279919,
+        "triangles": 559942,
+        "bytes": 10079120
+      },
+      "models": {
+        "135_tactical_humvee_apc_hunyuan.glb": {
+          "filename": "135_tactical_humvee_apc_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10079120,
+          "vertices": 279919,
+          "triangles": 559942
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660903+00:00"
+    },
+    {
+      "id": "136_heavy_combat_helicopter",
+      "name": "136_heavy_combat_helicopter",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/136_heavy_combat_helicopter",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "136_heavy_combat_helicopter_hunyuan.glb",
+      "previewStats": {
+        "vertices": 226743,
+        "triangles": 453522,
+        "bytes": 8163968
+      },
+      "models": {
+        "136_heavy_combat_helicopter_hunyuan.glb": {
+          "filename": "136_heavy_combat_helicopter_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8163968,
+          "vertices": 226743,
+          "triangles": 453522
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.660981+00:00"
+    },
+    {
+      "id": "137_white_service_android",
+      "name": "137_white_service_android",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/137_white_service_android",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "137_white_service_android_hunyuan.glb",
+      "previewStats": {
+        "vertices": 80330,
+        "triangles": 160656,
+        "bytes": 2892620
+      },
+      "models": {
+        "137_white_service_android_hunyuan.glb": {
+          "filename": "137_white_service_android_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2892620,
+          "vertices": 80330,
+          "triangles": 160656
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.661064+00:00"
+    },
+    {
+      "id": "138_industrial_loader_mech",
+      "name": "138_industrial_loader_mech",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/138_industrial_loader_mech",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "138_industrial_loader_mech_hunyuan.glb",
+      "previewStats": {
+        "vertices": 260543,
+        "triangles": 521142,
+        "bytes": 9381008
+      },
+      "models": {
+        "138_industrial_loader_mech_hunyuan.glb": {
+          "filename": "138_industrial_loader_mech_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9381008,
+          "vertices": 260543,
+          "triangles": 521142
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.661140+00:00"
+    },
+    {
+      "id": "139_rusty_scrap_automaton",
+      "name": "139_rusty_scrap_automaton",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/139_rusty_scrap_automaton",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "139_rusty_scrap_automaton_hunyuan.glb",
+      "previewStats": {
+        "vertices": 149818,
+        "triangles": 299700,
+        "bytes": 5395004
+      },
+      "models": {
+        "139_rusty_scrap_automaton_hunyuan.glb": {
+          "filename": "139_rusty_scrap_automaton_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5395004,
+          "vertices": 149818,
+          "triangles": 299700
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.661219+00:00"
     },
     {
       "id": "13_dire_wolf",
@@ -356,7 +1516,297 @@
           "sizeBytes": 7659440
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.544822+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.661297+00:00"
+    },
+    {
+      "id": "140_stealth_combat_bot",
+      "name": "140_stealth_combat_bot",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/140_stealth_combat_bot",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "140_stealth_combat_bot_hunyuan.glb",
+      "previewStats": {
+        "vertices": 142474,
+        "triangles": 284964,
+        "bytes": 5130040
+      },
+      "models": {
+        "140_stealth_combat_bot_hunyuan.glb": {
+          "filename": "140_stealth_combat_bot_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5130040,
+          "vertices": 142474,
+          "triangles": 284964
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662318+00:00"
+    },
+    {
+      "id": "141_spider_sentry_tank",
+      "name": "141_spider_sentry_tank",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/141_spider_sentry_tank",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "141_spider_sentry_tank_hunyuan.glb",
+      "previewStats": {
+        "vertices": 255362,
+        "triangles": 510746,
+        "bytes": 9194084
+      },
+      "models": {
+        "141_spider_sentry_tank_hunyuan.glb": {
+          "filename": "141_spider_sentry_tank_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9194084,
+          "vertices": 255362,
+          "triangles": 510746
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662414+00:00"
+    },
+    {
+      "id": "142_floating_sphere_drone",
+      "name": "142_floating_sphere_drone",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/142_floating_sphere_drone",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "142_floating_sphere_drone_hunyuan.glb",
+      "previewStats": {
+        "vertices": 188560,
+        "triangles": 377116,
+        "bytes": 6788900
+      },
+      "models": {
+        "142_floating_sphere_drone_hunyuan.glb": {
+          "filename": "142_floating_sphere_drone_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6788900,
+          "vertices": 188560,
+          "triangles": 377116
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662497+00:00"
+    },
+    {
+      "id": "143_quad_rotor_cargo_drone",
+      "name": "143_quad_rotor_cargo_drone",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/143_quad_rotor_cargo_drone",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "143_quad_rotor_cargo_drone_hunyuan.glb",
+      "previewStats": {
+        "vertices": 158068,
+        "triangles": 316208,
+        "bytes": 5692096
+      },
+      "models": {
+        "143_quad_rotor_cargo_drone_hunyuan.glb": {
+          "filename": "143_quad_rotor_cargo_drone_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5692096,
+          "vertices": 158068,
+          "triangles": 316208
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662576+00:00"
+    },
+    {
+      "id": "144_robotic_guard_dog",
+      "name": "144_robotic_guard_dog",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/144_robotic_guard_dog",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "144_robotic_guard_dog_hunyuan.glb",
+      "previewStats": {
+        "vertices": 215803,
+        "triangles": 431634,
+        "bytes": 7770032
+      },
+      "models": {
+        "144_robotic_guard_dog_hunyuan.glb": {
+          "filename": "144_robotic_guard_dog_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7770032,
+          "vertices": 215803,
+          "triangles": 431634
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662678+00:00"
+    },
+    {
+      "id": "145_tactical_assault_rifle",
+      "name": "145_tactical_assault_rifle",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/145_tactical_assault_rifle",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "145_tactical_assault_rifle_hunyuan.glb",
+      "previewStats": {
+        "vertices": 58815,
+        "triangles": 117646,
+        "bytes": 2118316
+      },
+      "models": {
+        "145_tactical_assault_rifle_hunyuan.glb": {
+          "filename": "145_tactical_assault_rifle_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2118316,
+          "vertices": 58815,
+          "triangles": 117646
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662771+00:00"
+    },
+    {
+      "id": "146_heavy_pump_shotgun",
+      "name": "146_heavy_pump_shotgun",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/146_heavy_pump_shotgun",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "146_heavy_pump_shotgun_hunyuan.glb",
+      "previewStats": {
+        "vertices": 38118,
+        "triangles": 76244,
+        "bytes": 1373124
+      },
+      "models": {
+        "146_heavy_pump_shotgun_hunyuan.glb": {
+          "filename": "146_heavy_pump_shotgun_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1373124,
+          "vertices": 38118,
+          "triangles": 76244
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662851+00:00"
+    },
+    {
+      "id": "147_chrome_revolver_pistol",
+      "name": "147_chrome_revolver_pistol",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/147_chrome_revolver_pistol",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "147_chrome_revolver_pistol_hunyuan.glb",
+      "previewStats": {
+        "vertices": 79037,
+        "triangles": 158080,
+        "bytes": 2846188
+      },
+      "models": {
+        "147_chrome_revolver_pistol_hunyuan.glb": {
+          "filename": "147_chrome_revolver_pistol_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2846188,
+          "vertices": 79037,
+          "triangles": 158080
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.662928+00:00"
+    },
+    {
+      "id": "148_compact_submachine_gun",
+      "name": "148_compact_submachine_gun",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/148_compact_submachine_gun",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "148_compact_submachine_gun_hunyuan.glb",
+      "previewStats": {
+        "vertices": 52581,
+        "triangles": 105178,
+        "bytes": 1893892
+      },
+      "models": {
+        "148_compact_submachine_gun_hunyuan.glb": {
+          "filename": "148_compact_submachine_gun_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1893892,
+          "vertices": 52581,
+          "triangles": 105178
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663012+00:00"
+    },
+    {
+      "id": "149_plasma_pulse_rifle",
+      "name": "149_plasma_pulse_rifle",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/149_plasma_pulse_rifle",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "149_plasma_pulse_rifle_hunyuan.glb",
+      "previewStats": {
+        "vertices": 61968,
+        "triangles": 123940,
+        "bytes": 2231684
+      },
+      "models": {
+        "149_plasma_pulse_rifle_hunyuan.glb": {
+          "filename": "149_plasma_pulse_rifle_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2231684,
+          "vertices": 61968,
+          "triangles": 123940
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663089+00:00"
     },
     {
       "id": "14_wild_boar",
@@ -383,7 +1833,297 @@
           "sizeBytes": 8272868
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545029+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.663175+00:00"
+    },
+    {
+      "id": "150_heavy_railgun_cannon",
+      "name": "150_heavy_railgun_cannon",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/150_heavy_railgun_cannon",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "150_heavy_railgun_cannon_hunyuan.glb",
+      "previewStats": {
+        "vertices": 58978,
+        "triangles": 117964,
+        "bytes": 2124088
+      },
+      "models": {
+        "150_heavy_railgun_cannon_hunyuan.glb": {
+          "filename": "150_heavy_railgun_cannon_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2124088,
+          "vertices": 58978,
+          "triangles": 117964
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663506+00:00"
+    },
+    {
+      "id": "151_retro_ray_blaster",
+      "name": "151_retro_ray_blaster",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/151_retro_ray_blaster",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "151_retro_ray_blaster_hunyuan.glb",
+      "previewStats": {
+        "vertices": 102864,
+        "triangles": 205728,
+        "bytes": 3703892
+      },
+      "models": {
+        "151_retro_ray_blaster_hunyuan.glb": {
+          "filename": "151_retro_ray_blaster_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3703892,
+          "vertices": 102864,
+          "triangles": 205728
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663599+00:00"
+    },
+    {
+      "id": "152_triple_barrel_minigun",
+      "name": "152_triple_barrel_minigun",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/152_triple_barrel_minigun",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "152_triple_barrel_minigun_hunyuan.glb",
+      "previewStats": {
+        "vertices": 116827,
+        "triangles": 233657,
+        "bytes": 4206596
+      },
+      "models": {
+        "152_triple_barrel_minigun_hunyuan.glb": {
+          "filename": "152_triple_barrel_minigun_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4206596,
+          "vertices": 116827,
+          "triangles": 233657
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663696+00:00"
+    },
+    {
+      "id": "153_frag_hand_grenade",
+      "name": "153_frag_hand_grenade",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/153_frag_hand_grenade",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "153_frag_hand_grenade_hunyuan.glb",
+      "previewStats": {
+        "vertices": 181426,
+        "triangles": 362856,
+        "bytes": 6532172
+      },
+      "models": {
+        "153_frag_hand_grenade_hunyuan.glb": {
+          "filename": "153_frag_hand_grenade_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6532172,
+          "vertices": 181426,
+          "triangles": 362856
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663777+00:00"
+    },
+    {
+      "id": "154_round_iron_bomb",
+      "name": "154_round_iron_bomb",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/154_round_iron_bomb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "154_round_iron_bomb_hunyuan.glb",
+      "previewStats": {
+        "vertices": 198658,
+        "triangles": 397311,
+        "bytes": 7152416
+      },
+      "models": {
+        "154_round_iron_bomb_hunyuan.glb": {
+          "filename": "154_round_iron_bomb_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7152416,
+          "vertices": 198658,
+          "triangles": 397311
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.663860+00:00"
+    },
+    {
+      "id": "155_scifi_plasma_grenade",
+      "name": "155_scifi_plasma_grenade",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/155_scifi_plasma_grenade",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "155_scifi_plasma_grenade_hunyuan.glb",
+      "previewStats": {
+        "vertices": 214381,
+        "triangles": 428762,
+        "bytes": 7718504
+      },
+      "models": {
+        "155_scifi_plasma_grenade_hunyuan.glb": {
+          "filename": "155_scifi_plasma_grenade_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7718504,
+          "vertices": 214381,
+          "triangles": 428762
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.664013+00:00"
+    },
+    {
+      "id": "156_dynamite_bundle",
+      "name": "156_dynamite_bundle",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/156_dynamite_bundle",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "156_dynamite_bundle_hunyuan.glb",
+      "previewStats": {
+        "vertices": 211686,
+        "triangles": 423500,
+        "bytes": 7623020
+      },
+      "models": {
+        "156_dynamite_bundle_hunyuan.glb": {
+          "filename": "156_dynamite_bundle_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7623020,
+          "vertices": 211686,
+          "triangles": 423500
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.664092+00:00"
+    },
+    {
+      "id": "157_naval_spiked_mine",
+      "name": "157_naval_spiked_mine",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/157_naval_spiked_mine",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "157_naval_spiked_mine_hunyuan.glb",
+      "previewStats": {
+        "vertices": 190984,
+        "triangles": 381964,
+        "bytes": 6876160
+      },
+      "models": {
+        "157_naval_spiked_mine_hunyuan.glb": {
+          "filename": "157_naval_spiked_mine_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6876160,
+          "vertices": 190984,
+          "triangles": 381964
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.664171+00:00"
+    },
+    {
+      "id": "158_c4_satchel_charge",
+      "name": "158_c4_satchel_charge",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/158_c4_satchel_charge",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "158_c4_satchel_charge_hunyuan.glb",
+      "previewStats": {
+        "vertices": 123461,
+        "triangles": 246930,
+        "bytes": 4445476
+      },
+      "models": {
+        "158_c4_satchel_charge_hunyuan.glb": {
+          "filename": "158_c4_satchel_charge_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4445476,
+          "vertices": 123461,
+          "triangles": 246930
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.664255+00:00"
+    },
+    {
+      "id": "159_rpg_rocket_missile",
+      "name": "159_rpg_rocket_missile",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/159_rpg_rocket_missile",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "159_rpg_rocket_missile_hunyuan.glb",
+      "previewStats": {
+        "vertices": 96752,
+        "triangles": 193500,
+        "bytes": 3483812
+      },
+      "models": {
+        "159_rpg_rocket_missile_hunyuan.glb": {
+          "filename": "159_rpg_rocket_missile_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3483812,
+          "vertices": 96752,
+          "triangles": 193500
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.664337+00:00"
     },
     {
       "id": "15_royal_stag",
@@ -410,7 +2150,94 @@
           "sizeBytes": 3348000
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545231+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.664419+00:00"
+    },
+    {
+      "id": "160_land_mine_disc",
+      "name": "160_land_mine_disc",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/160_land_mine_disc",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "160_land_mine_disc_hunyuan.glb",
+      "previewStats": {
+        "vertices": 159676,
+        "triangles": 319348,
+        "bytes": 5749076
+      },
+      "models": {
+        "160_land_mine_disc_hunyuan.glb": {
+          "filename": "160_land_mine_disc_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5749076,
+          "vertices": 159676,
+          "triangles": 319348
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.707493+00:00"
+    },
+    {
+      "id": "164_general_merchant_house",
+      "name": "164_general_merchant_house",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/164_general_merchant_house",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "164_general_merchant_house_hunyuan.glb",
+      "previewStats": {
+        "vertices": 251552,
+        "triangles": 503122,
+        "bytes": 9056876
+      },
+      "models": {
+        "164_general_merchant_house_hunyuan.glb": {
+          "filename": "164_general_merchant_house_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9056876,
+          "vertices": 251552,
+          "triangles": 503122
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.707591+00:00"
+    },
+    {
+      "id": "168_wooden_supply_crate",
+      "name": "168_wooden_supply_crate",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/168_wooden_supply_crate",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "168_wooden_supply_crate_hunyuan.glb",
+      "previewStats": {
+        "vertices": 354861,
+        "triangles": 709682,
+        "bytes": 12775304
+      },
+      "models": {
+        "168_wooden_supply_crate_hunyuan.glb": {
+          "filename": "168_wooden_supply_crate_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12775304,
+          "vertices": 354861,
+          "triangles": 709682
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.707701+00:00"
     },
     {
       "id": "16_grizzly_bear",
@@ -437,7 +2264,65 @@
           "sizeBytes": 10933148
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545422+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.707787+00:00"
+    },
+    {
+      "id": "172_village_banner_teal",
+      "name": "172_village_banner_teal",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/172_village_banner_teal",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "172_village_banner_teal_hunyuan.glb",
+      "previewStats": {
+        "vertices": 24824,
+        "triangles": 49213,
+        "bytes": 889228
+      },
+      "models": {
+        "172_village_banner_teal_hunyuan.glb": {
+          "filename": "172_village_banner_teal_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 889228,
+          "vertices": 24824,
+          "triangles": 49213
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.707885+00:00"
+    },
+    {
+      "id": "176_tavern_wooden_mug",
+      "name": "176_tavern_wooden_mug",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/176_tavern_wooden_mug",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "176_tavern_wooden_mug_hunyuan.glb",
+      "previewStats": {
+        "vertices": 384574,
+        "triangles": 769147,
+        "bytes": 13845440
+      },
+      "models": {
+        "176_tavern_wooden_mug_hunyuan.glb": {
+          "filename": "176_tavern_wooden_mug_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 13845440,
+          "vertices": 384574,
+          "triangles": 769147
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.707971+00:00"
     },
     {
       "id": "17_armored_warhorse",
@@ -464,7 +2349,65 @@
           "sizeBytes": 6692792
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545591+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708050+00:00"
+    },
+    {
+      "id": "180_ruin_fallen_column_steps",
+      "name": "180_ruin_fallen_column_steps",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/180_ruin_fallen_column_steps",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "180_ruin_fallen_column_steps_hunyuan.glb",
+      "previewStats": {
+        "vertices": 158168,
+        "triangles": 316332,
+        "bytes": 5694788
+      },
+      "models": {
+        "180_ruin_fallen_column_steps_hunyuan.glb": {
+          "filename": "180_ruin_fallen_column_steps_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5694788,
+          "vertices": 158168,
+          "triangles": 316332
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.708144+00:00"
+    },
+    {
+      "id": "184_healing_waypoint_pillar",
+      "name": "184_healing_waypoint_pillar",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/184_healing_waypoint_pillar",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "184_healing_waypoint_pillar_hunyuan.glb",
+      "previewStats": {
+        "vertices": 195448,
+        "triangles": 390903,
+        "bytes": 7037000
+      },
+      "models": {
+        "184_healing_waypoint_pillar_hunyuan.glb": {
+          "filename": "184_healing_waypoint_pillar_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7037000,
+          "vertices": 195448,
+          "triangles": 390903
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.708233+00:00"
     },
     {
       "id": "18_desert_camel",
@@ -491,7 +2434,7 @@
           "sizeBytes": 6377576
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545799+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708318+00:00"
     },
     {
       "id": "19_armored_war_rhino",
@@ -518,7 +2461,7 @@
           "sizeBytes": 6869464
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.545969+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708413+00:00"
     },
     {
       "id": "20_golden_griffin",
@@ -545,7 +2488,7 @@
           "sizeBytes": 8357576
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.546258+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708511+00:00"
     },
     {
       "id": "21_crystal_slime",
@@ -572,7 +2515,7 @@
           "sizeBytes": 8796044
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.546449+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708870+00:00"
     },
     {
       "id": "22_mushroom_sprite",
@@ -599,7 +2542,7 @@
           "sizeBytes": 8927552
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.546638+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.708976+00:00"
     },
     {
       "id": "23_baby_red_wyvern",
@@ -626,7 +2569,7 @@
           "sizeBytes": 5614600
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.546834+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.751584+00:00"
     },
     {
       "id": "24_golden_phoenix_owl",
@@ -653,7 +2596,7 @@
           "sizeBytes": 3526156
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.547041+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.752989+00:00"
     },
     {
       "id": "25_double_battle_axe",
@@ -680,7 +2623,7 @@
           "sizeBytes": 1206376
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.547239+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753174+00:00"
     },
     {
       "id": "26_spiked_warhammer",
@@ -707,7 +2650,7 @@
           "sizeBytes": 1575880
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.547423+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753272+00:00"
     },
     {
       "id": "27_golden_scimitar",
@@ -734,7 +2677,7 @@
           "sizeBytes": 899152
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.547608+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753373+00:00"
     },
     {
       "id": "28_steel_halberd",
@@ -761,7 +2704,7 @@
           "sizeBytes": 817716
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:44.547791+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753469+00:00"
     },
     {
       "id": "29_elven_recurve_bow",
@@ -785,12 +2728,10 @@
           "filename": "29_elven_recurve_bow_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 999784,
-          "vertices": 27750,
-          "triangles": 55500
+          "sizeBytes": 999784
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:16:52.286368+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753565+00:00"
     },
     {
       "id": "30_leather_arrow_quiver",
@@ -814,12 +2755,10 @@
           "filename": "30_leather_arrow_quiver_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4394816,
-          "vertices": 121927,
-          "triangles": 244242
+          "sizeBytes": 4394816
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:17:24.793542+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753676+00:00"
     },
     {
       "id": "31_rune_spellbook",
@@ -843,12 +2782,10 @@
           "filename": "31_rune_spellbook_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5775140,
-          "vertices": 160400,
-          "triangles": 320796
+          "sizeBytes": 5775140
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:18:04.751884+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.753774+00:00"
     },
     {
       "id": "32_tavern_lantern",
@@ -872,12 +2809,10 @@
           "filename": "32_tavern_lantern_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5940380,
-          "vertices": 164922,
-          "triangles": 330044
+          "sizeBytes": 5940380
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:18:46.846810+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.754105+00:00"
     },
     {
       "id": "33_health_potion",
@@ -901,12 +2836,10 @@
           "filename": "33_health_potion_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7237820,
-          "vertices": 200918,
-          "triangles": 402168
+          "sizeBytes": 7237820
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:19:39.660594+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.754674+00:00"
     },
     {
       "id": "34_blue_mana_flask",
@@ -930,12 +2863,10 @@
           "filename": "34_blue_mana_flask_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4707412,
-          "vertices": 130741,
-          "triangles": 261478
+          "sizeBytes": 4707412
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:20:14.186317+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.798916+00:00"
     },
     {
       "id": "35_royal_gold_crown",
@@ -959,12 +2890,10 @@
           "filename": "35_royal_gold_crown_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7812980,
-          "vertices": 216900,
-          "triangles": 434116
+          "sizeBytes": 7812980
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:21:12.613430+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.800758+00:00"
     },
     {
       "id": "36_gold_coin_sack",
@@ -988,12 +2917,10 @@
           "filename": "36_gold_coin_sack_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10577624,
-          "vertices": 293767,
-          "triangles": 587636
+          "sizeBytes": 10577624
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:22:26.550010+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.800890+00:00"
     },
     {
       "id": "37_wooden_ale_barrel",
@@ -1017,12 +2944,10 @@
           "filename": "37_wooden_ale_barrel_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9308780,
-          "vertices": 258559,
-          "triangles": 517107
+          "sizeBytes": 9308780
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:23:34.219924+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801002+00:00"
     },
     {
       "id": "38_healing_shrine_statue",
@@ -1046,12 +2971,10 @@
           "filename": "38_healing_shrine_statue_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9343160,
-          "vertices": 259312,
-          "triangles": 519219
+          "sizeBytes": 9343160
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:24:38.759459+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801102+00:00"
     },
     {
       "id": "39_medieval_camp_tent",
@@ -1075,12 +2998,10 @@
           "filename": "39_medieval_camp_tent_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7602212,
-          "vertices": 211103,
-          "triangles": 422349
+          "sizeBytes": 7602212
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:25:32.373718+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801236+00:00"
     },
     {
       "id": "40_iron_fire_brazier",
@@ -1104,12 +3025,39 @@
           "filename": "40_iron_fire_brazier_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6970040,
-          "vertices": 193569,
-          "triangles": 387202
+          "sizeBytes": 6970040
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:26:20.412548+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801339+00:00"
+    },
+    {
+      "id": "41_frost_dagger",
+      "name": "41_frost_dagger",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/41_frost_dagger",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "41_frost_dagger_hunyuan.glb",
+      "previewStats": {
+        "vertices": 30660,
+        "triangles": 61316,
+        "bytes": 1104496
+      },
+      "models": {
+        "41_frost_dagger_hunyuan.glb": {
+          "filename": "41_frost_dagger_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1104496,
+          "vertices": 30660,
+          "triangles": 61316
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.801438+00:00"
     },
     {
       "id": "42_dwarven_crossbow",
@@ -1133,12 +3081,97 @@
           "filename": "42_dwarven_crossbow_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3430108,
-          "vertices": 95255,
-          "triangles": 190522
+          "sizeBytes": 3430108
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:26:45.591733+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801527+00:00"
+    },
+    {
+      "id": "43_flanged_mace",
+      "name": "43_flanged_mace",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/43_flanged_mace",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "43_flanged_mace_hunyuan.glb",
+      "previewStats": {
+        "vertices": 43304,
+        "triangles": 86604,
+        "bytes": 1559680
+      },
+      "models": {
+        "43_flanged_mace_hunyuan.glb": {
+          "filename": "43_flanged_mace_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1559680,
+          "vertices": 43304,
+          "triangles": 86604
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.801622+00:00"
+    },
+    {
+      "id": "44_druid_scythe",
+      "name": "44_druid_scythe",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/44_druid_scythe",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "44_druid_scythe_hunyuan.glb",
+      "previewStats": {
+        "vertices": 34060,
+        "triangles": 68116,
+        "bytes": 1226896
+      },
+      "models": {
+        "44_druid_scythe_hunyuan.glb": {
+          "filename": "44_druid_scythe_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1226896,
+          "vertices": 34060,
+          "triangles": 68116
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.801752+00:00"
+    },
+    {
+      "id": "45_dragonscale_chestplate",
+      "name": "45_dragonscale_chestplate",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/45_dragonscale_chestplate",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "45_dragonscale_chestplate_hunyuan.glb",
+      "previewStats": {
+        "vertices": 240004,
+        "triangles": 480016,
+        "bytes": 8641028
+      },
+      "models": {
+        "45_dragonscale_chestplate_hunyuan.glb": {
+          "filename": "45_dragonscale_chestplate_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8641028,
+          "vertices": 240004,
+          "triangles": 480016
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.801839+00:00"
     },
     {
       "id": "46_ranger_leather_brigandine",
@@ -1162,12 +3195,97 @@
           "filename": "46_ranger_leather_brigandine_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10342220,
-          "vertices": 287260,
-          "triangles": 574526
+          "sizeBytes": 10342220
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:28:03.822816+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.801920+00:00"
+    },
+    {
+      "id": "47_paladin_plate_cuirass",
+      "name": "47_paladin_plate_cuirass",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/47_paladin_plate_cuirass",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "47_paladin_plate_cuirass_hunyuan.glb",
+      "previewStats": {
+        "vertices": 239964,
+        "triangles": 479936,
+        "bytes": 8639588
+      },
+      "models": {
+        "47_paladin_plate_cuirass_hunyuan.glb": {
+          "filename": "47_paladin_plate_cuirass_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8639588,
+          "vertices": 239964,
+          "triangles": 479936
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802020+00:00"
+    },
+    {
+      "id": "48_bone_necromancer_cuirass",
+      "name": "48_bone_necromancer_cuirass",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/48_bone_necromancer_cuirass",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "48_bone_necromancer_cuirass_hunyuan.glb",
+      "previewStats": {
+        "vertices": 335116,
+        "triangles": 670252,
+        "bytes": 12065204
+      },
+      "models": {
+        "48_bone_necromancer_cuirass_hunyuan.glb": {
+          "filename": "48_bone_necromancer_cuirass_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12065204,
+          "vertices": 335116,
+          "triangles": 670252
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802175+00:00"
+    },
+    {
+      "id": "49_archmage_velvet_robe",
+      "name": "49_archmage_velvet_robe",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/49_archmage_velvet_robe",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "49_archmage_velvet_robe_hunyuan.glb",
+      "previewStats": {
+        "vertices": 299375,
+        "triangles": 598786,
+        "bytes": 10778724
+      },
+      "models": {
+        "49_archmage_velvet_robe_hunyuan.glb": {
+          "filename": "49_archmage_velvet_robe_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10778724,
+          "vertices": 299375,
+          "triangles": 598786
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802254+00:00"
     },
     {
       "id": "50_elven_forest_tunic",
@@ -1191,12 +3309,97 @@
           "filename": "50_elven_forest_tunic_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6874448,
-          "vertices": 190935,
-          "triangles": 381870
+          "sizeBytes": 6874448
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:28:52.691699+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.802334+00:00"
+    },
+    {
+      "id": "51_noble_royal_doublet",
+      "name": "51_noble_royal_doublet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/51_noble_royal_doublet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "51_noble_royal_doublet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 308803,
+        "triangles": 617582,
+        "bytes": 11117408
+      },
+      "models": {
+        "51_noble_royal_doublet_hunyuan.glb": {
+          "filename": "51_noble_royal_doublet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 11117408,
+          "vertices": 308803,
+          "triangles": 617582
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802437+00:00"
+    },
+    {
+      "id": "52_shadow_assassin_coat",
+      "name": "52_shadow_assassin_coat",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/52_shadow_assassin_coat",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "52_shadow_assassin_coat_hunyuan.glb",
+      "previewStats": {
+        "vertices": 197610,
+        "triangles": 395240,
+        "bytes": 7114988
+      },
+      "models": {
+        "52_shadow_assassin_coat_hunyuan.glb": {
+          "filename": "52_shadow_assassin_coat_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7114988,
+          "vertices": 197610,
+          "triangles": 395240
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802524+00:00"
+    },
+    {
+      "id": "53_steel_plate_gauntlet",
+      "name": "53_steel_plate_gauntlet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/53_steel_plate_gauntlet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "53_steel_plate_gauntlet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 132497,
+        "triangles": 265010,
+        "bytes": 4770872
+      },
+      "models": {
+        "53_steel_plate_gauntlet_hunyuan.glb": {
+          "filename": "53_steel_plate_gauntlet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4770872,
+          "vertices": 132497,
+          "triangles": 265010
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802607+00:00"
     },
     {
       "id": "54_assassin_leather_glove",
@@ -1220,12 +3423,97 @@
           "filename": "54_assassin_leather_glove_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5000540,
-          "vertices": 138882,
-          "triangles": 277764
+          "sizeBytes": 5000540
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:29:29.640679+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.802706+00:00"
+    },
+    {
+      "id": "55_frost_mage_mitt",
+      "name": "55_frost_mage_mitt",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/55_frost_mage_mitt",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "55_frost_mage_mitt_hunyuan.glb",
+      "previewStats": {
+        "vertices": 134610,
+        "triangles": 269240,
+        "bytes": 4846988
+      },
+      "models": {
+        "55_frost_mage_mitt_hunyuan.glb": {
+          "filename": "55_frost_mage_mitt_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4846988,
+          "vertices": 134610,
+          "triangles": 269240
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802811+00:00"
+    },
+    {
+      "id": "56_obsidian_claw_gauntlet",
+      "name": "56_obsidian_claw_gauntlet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/56_obsidian_claw_gauntlet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "56_obsidian_claw_gauntlet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 135673,
+        "triangles": 271346,
+        "bytes": 4885016
+      },
+      "models": {
+        "56_obsidian_claw_gauntlet_hunyuan.glb": {
+          "filename": "56_obsidian_claw_gauntlet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4885016,
+          "vertices": 135673,
+          "triangles": 271346
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802897+00:00"
+    },
+    {
+      "id": "57_knight_plate_greave_boot",
+      "name": "57_knight_plate_greave_boot",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/57_knight_plate_greave_boot",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "57_knight_plate_greave_boot_hunyuan.glb",
+      "previewStats": {
+        "vertices": 172488,
+        "triangles": 344972,
+        "bytes": 6210308
+      },
+      "models": {
+        "57_knight_plate_greave_boot_hunyuan.glb": {
+          "filename": "57_knight_plate_greave_boot_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6210308,
+          "vertices": 172488,
+          "triangles": 344972
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.802982+00:00"
     },
     {
       "id": "58_ranger_cuffed_leather_boot",
@@ -1249,12 +3537,97 @@
           "filename": "58_ranger_cuffed_leather_boot_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7194260,
-          "vertices": 199820,
-          "triangles": 399636
+          "sizeBytes": 7194260
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:30:20.478150+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.803060+00:00"
+    },
+    {
+      "id": "59_arcane_silk_slipper",
+      "name": "59_arcane_silk_slipper",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/59_arcane_silk_slipper",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "59_arcane_silk_slipper_hunyuan.glb",
+      "previewStats": {
+        "vertices": 240026,
+        "triangles": 480048,
+        "bytes": 8641676
+      },
+      "models": {
+        "59_arcane_silk_slipper_hunyuan.glb": {
+          "filename": "59_arcane_silk_slipper_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8641676,
+          "vertices": 240026,
+          "triangles": 480048
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.847093+00:00"
+    },
+    {
+      "id": "60_fur_lined_nordic_boot",
+      "name": "60_fur_lined_nordic_boot",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/60_fur_lined_nordic_boot",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "60_fur_lined_nordic_boot_hunyuan.glb",
+      "previewStats": {
+        "vertices": 260250,
+        "triangles": 520520,
+        "bytes": 9370028
+      },
+      "models": {
+        "60_fur_lined_nordic_boot_hunyuan.glb": {
+          "filename": "60_fur_lined_nordic_boot_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9370028,
+          "vertices": 260250,
+          "triangles": 520520
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.847222+00:00"
+    },
+    {
+      "id": "61_winged_valkyrie_helm",
+      "name": "61_winged_valkyrie_helm",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/61_winged_valkyrie_helm",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "61_winged_valkyrie_helm_hunyuan.glb",
+      "previewStats": {
+        "vertices": 240969,
+        "triangles": 481915,
+        "bytes": 8675396
+      },
+      "models": {
+        "61_winged_valkyrie_helm_hunyuan.glb": {
+          "filename": "61_winged_valkyrie_helm_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8675396,
+          "vertices": 240969,
+          "triangles": 481915
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.847322+00:00"
     },
     {
       "id": "62_wizard_pointed_hat",
@@ -1278,12 +3651,735 @@
           "filename": "62_wizard_pointed_hat_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7661252,
-          "vertices": 212792,
-          "triangles": 425580
+          "sizeBytes": 7661252
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.082532+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.847421+00:00"
+    },
+    {
+      "id": "63_viking_horned_helmet",
+      "name": "63_viking_horned_helmet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/63_viking_horned_helmet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "63_viking_horned_helmet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 223506,
+        "triangles": 447016,
+        "bytes": 8047052
+      },
+      "models": {
+        "63_viking_horned_helmet_hunyuan.glb": {
+          "filename": "63_viking_horned_helmet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8047052,
+          "vertices": 223506,
+          "triangles": 447016
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.901741+00:00"
+    },
+    {
+      "id": "64_plague_doctor_mask_hat",
+      "name": "64_plague_doctor_mask_hat",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/64_plague_doctor_mask_hat",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "64_plague_doctor_mask_hat_hunyuan.glb",
+      "previewStats": {
+        "vertices": 219945,
+        "triangles": 439761,
+        "bytes": 7917260
+      },
+      "models": {
+        "64_plague_doctor_mask_hat_hunyuan.glb": {
+          "filename": "64_plague_doctor_mask_hat_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7917260,
+          "vertices": 219945,
+          "triangles": 439761
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.901936+00:00"
+    },
+    {
+      "id": "65_champion_gold_belt",
+      "name": "65_champion_gold_belt",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/65_champion_gold_belt",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "65_champion_gold_belt_hunyuan.glb",
+      "previewStats": {
+        "vertices": 160054,
+        "triangles": 320108,
+        "bytes": 5762732
+      },
+      "models": {
+        "65_champion_gold_belt_hunyuan.glb": {
+          "filename": "65_champion_gold_belt_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5762732,
+          "vertices": 160054,
+          "triangles": 320108
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902048+00:00"
+    },
+    {
+      "id": "66_alchemist_potion_belt",
+      "name": "66_alchemist_potion_belt",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/66_alchemist_potion_belt",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "66_alchemist_potion_belt_hunyuan.glb",
+      "previewStats": {
+        "vertices": 224305,
+        "triangles": 448782,
+        "bytes": 8077832
+      },
+      "models": {
+        "66_alchemist_potion_belt_hunyuan.glb": {
+          "filename": "66_alchemist_potion_belt_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8077832,
+          "vertices": 224305,
+          "triangles": 448782
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902154+00:00"
+    },
+    {
+      "id": "67_iron_chain_war_belt",
+      "name": "67_iron_chain_war_belt",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/67_iron_chain_war_belt",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "67_iron_chain_war_belt_hunyuan.glb",
+      "previewStats": {
+        "vertices": 207637,
+        "triangles": 415315,
+        "bytes": 7476212
+      },
+      "models": {
+        "67_iron_chain_war_belt_hunyuan.glb": {
+          "filename": "67_iron_chain_war_belt_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7476212,
+          "vertices": 207637,
+          "triangles": 415315
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902265+00:00"
+    },
+    {
+      "id": "68_ranger_leather_sash_belt",
+      "name": "68_ranger_leather_sash_belt",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/68_ranger_leather_sash_belt",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "68_ranger_leather_sash_belt_hunyuan.glb",
+      "previewStats": {
+        "vertices": 170138,
+        "triangles": 340408,
+        "bytes": 6127340
+      },
+      "models": {
+        "68_ranger_leather_sash_belt_hunyuan.glb": {
+          "filename": "68_ranger_leather_sash_belt_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6127340,
+          "vertices": 170138,
+          "triangles": 340408
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902366+00:00"
+    },
+    {
+      "id": "69_steel_knight_cuisses",
+      "name": "69_steel_knight_cuisses",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/69_steel_knight_cuisses",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "69_steel_knight_cuisses_hunyuan.glb",
+      "previewStats": {
+        "vertices": 109440,
+        "triangles": 218876,
+        "bytes": 3940580
+      },
+      "models": {
+        "69_steel_knight_cuisses_hunyuan.glb": {
+          "filename": "69_steel_knight_cuisses_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3940580,
+          "vertices": 109440,
+          "triangles": 218876
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902472+00:00"
+    },
+    {
+      "id": "70_studded_leather_trousers",
+      "name": "70_studded_leather_trousers",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/70_studded_leather_trousers",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "70_studded_leather_trousers_hunyuan.glb",
+      "previewStats": {
+        "vertices": 104864,
+        "triangles": 209724,
+        "bytes": 3775844
+      },
+      "models": {
+        "70_studded_leather_trousers_hunyuan.glb": {
+          "filename": "70_studded_leather_trousers_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3775844,
+          "vertices": 104864,
+          "triangles": 209724
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902555+00:00"
+    },
+    {
+      "id": "71_royal_embroidered_leggings",
+      "name": "71_royal_embroidered_leggings",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/71_royal_embroidered_leggings",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "71_royal_embroidered_leggings_hunyuan.glb",
+      "previewStats": {
+        "vertices": 104529,
+        "triangles": 209054,
+        "bytes": 3763784
+      },
+      "models": {
+        "71_royal_embroidered_leggings_hunyuan.glb": {
+          "filename": "71_royal_embroidered_leggings_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3763784,
+          "vertices": 104529,
+          "triangles": 209054
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902779+00:00"
+    },
+    {
+      "id": "72_barbarian_fur_kilt_pants",
+      "name": "72_barbarian_fur_kilt_pants",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/72_barbarian_fur_kilt_pants",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "72_barbarian_fur_kilt_pants_hunyuan.glb",
+      "previewStats": {
+        "vertices": 147838,
+        "triangles": 295755,
+        "bytes": 5323904
+      },
+      "models": {
+        "72_barbarian_fur_kilt_pants_hunyuan.glb": {
+          "filename": "72_barbarian_fur_kilt_pants_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5323904,
+          "vertices": 147838,
+          "triangles": 295755
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902872+00:00"
+    },
+    {
+      "id": "73_crimson_royal_cape",
+      "name": "73_crimson_royal_cape",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/73_crimson_royal_cape",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "73_crimson_royal_cape_hunyuan.glb",
+      "previewStats": {
+        "vertices": 431551,
+        "triangles": 864226,
+        "bytes": 15550112
+      },
+      "models": {
+        "73_crimson_royal_cape_hunyuan.glb": {
+          "filename": "73_crimson_royal_cape_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 15550112,
+          "vertices": 431551,
+          "triangles": 864226
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.902959+00:00"
+    },
+    {
+      "id": "74_adventurer_leather_backpack",
+      "name": "74_adventurer_leather_backpack",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/74_adventurer_leather_backpack",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "74_adventurer_leather_backpack_hunyuan.glb",
+      "previewStats": {
+        "vertices": 257470,
+        "triangles": 514940,
+        "bytes": 9269708
+      },
+      "models": {
+        "74_adventurer_leather_backpack_hunyuan.glb": {
+          "filename": "74_adventurer_leather_backpack_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9269708,
+          "vertices": 257470,
+          "triangles": 514940
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903043+00:00"
+    },
+    {
+      "id": "75_golden_seraph_wings",
+      "name": "75_golden_seraph_wings",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/75_golden_seraph_wings",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "75_golden_seraph_wings_hunyuan.glb",
+      "previewStats": {
+        "vertices": 94698,
+        "triangles": 189396,
+        "bytes": 3409916
+      },
+      "models": {
+        "75_golden_seraph_wings_hunyuan.glb": {
+          "filename": "75_golden_seraph_wings_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3409916,
+          "vertices": 94698,
+          "triangles": 189396
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903125+00:00"
+    },
+    {
+      "id": "76_alchemist_boiler_pack",
+      "name": "76_alchemist_boiler_pack",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/76_alchemist_boiler_pack",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "76_alchemist_boiler_pack_hunyuan.glb",
+      "previewStats": {
+        "vertices": 277363,
+        "triangles": 554742,
+        "bytes": 9986048
+      },
+      "models": {
+        "76_alchemist_boiler_pack_hunyuan.glb": {
+          "filename": "76_alchemist_boiler_pack_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9986048,
+          "vertices": 277363,
+          "triangles": 554742
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903206+00:00"
+    },
+    {
+      "id": "77_ruby_signet_ring",
+      "name": "77_ruby_signet_ring",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/77_ruby_signet_ring",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "77_ruby_signet_ring_hunyuan.glb",
+      "previewStats": {
+        "vertices": 228332,
+        "triangles": 456664,
+        "bytes": 8220736
+      },
+      "models": {
+        "77_ruby_signet_ring_hunyuan.glb": {
+          "filename": "77_ruby_signet_ring_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8220736,
+          "vertices": 228332,
+          "triangles": 456664
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903293+00:00"
+    },
+    {
+      "id": "78_emerald_dragon_amulet",
+      "name": "78_emerald_dragon_amulet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/78_emerald_dragon_amulet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "78_emerald_dragon_amulet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 145576,
+        "triangles": 291168,
+        "bytes": 5241716
+      },
+      "models": {
+        "78_emerald_dragon_amulet_hunyuan.glb": {
+          "filename": "78_emerald_dragon_amulet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5241716,
+          "vertices": 145576,
+          "triangles": 291168
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903372+00:00"
+    },
+    {
+      "id": "79_lion_plate_pauldron",
+      "name": "79_lion_plate_pauldron",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/79_lion_plate_pauldron",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "79_lion_plate_pauldron_hunyuan.glb",
+      "previewStats": {
+        "vertices": 226345,
+        "triangles": 452710,
+        "bytes": 8149444
+      },
+      "models": {
+        "79_lion_plate_pauldron_hunyuan.glb": {
+          "filename": "79_lion_plate_pauldron_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8149444,
+          "vertices": 226345,
+          "triangles": 452710
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903454+00:00"
+    },
+    {
+      "id": "80_steel_spiked_bracer",
+      "name": "80_steel_spiked_bracer",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/80_steel_spiked_bracer",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "80_steel_spiked_bracer_hunyuan.glb",
+      "previewStats": {
+        "vertices": 350777,
+        "triangles": 701582,
+        "bytes": 12629096
+      },
+      "models": {
+        "80_steel_spiked_bracer_hunyuan.glb": {
+          "filename": "80_steel_spiked_bracer_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12629096,
+          "vertices": 350777,
+          "triangles": 701582
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903533+00:00"
+    },
+    {
+      "id": "81_ancient_oak_tree",
+      "name": "81_ancient_oak_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/81_ancient_oak_tree",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "81_ancient_oak_tree_hunyuan.glb",
+      "previewStats": {
+        "vertices": 729336,
+        "triangles": 1463819,
+        "bytes": 26318648
+      },
+      "models": {
+        "81_ancient_oak_tree_hunyuan.glb": {
+          "filename": "81_ancient_oak_tree_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 26318648,
+          "vertices": 729336,
+          "triangles": 1463819
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903611+00:00"
+    },
+    {
+      "id": "82_desert_cactus_rock",
+      "name": "82_desert_cactus_rock",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/82_desert_cactus_rock",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "82_desert_cactus_rock_hunyuan.glb",
+      "previewStats": {
+        "vertices": 126460,
+        "triangles": 252916,
+        "bytes": 4553296
+      },
+      "models": {
+        "82_desert_cactus_rock_hunyuan.glb": {
+          "filename": "82_desert_cactus_rock_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4553296,
+          "vertices": 126460,
+          "triangles": 252916
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903726+00:00"
+    },
+    {
+      "id": "83_glowing_crystal_cluster",
+      "name": "83_glowing_crystal_cluster",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/83_glowing_crystal_cluster",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "83_glowing_crystal_cluster_hunyuan.glb",
+      "previewStats": {
+        "vertices": 233441,
+        "triangles": 466878,
+        "bytes": 8404616
+      },
+      "models": {
+        "83_glowing_crystal_cluster_hunyuan.glb": {
+          "filename": "83_glowing_crystal_cluster_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8404616,
+          "vertices": 233441,
+          "triangles": 466878
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903808+00:00"
+    },
+    {
+      "id": "84_mossy_ruin_pillar",
+      "name": "84_mossy_ruin_pillar",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/84_mossy_ruin_pillar",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "84_mossy_ruin_pillar_hunyuan.glb",
+      "previewStats": {
+        "vertices": 143275,
+        "triangles": 286570,
+        "bytes": 5158928
+      },
+      "models": {
+        "84_mossy_ruin_pillar_hunyuan.glb": {
+          "filename": "84_mossy_ruin_pillar_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5158928,
+          "vertices": 143275,
+          "triangles": 286570
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903885+00:00"
+    },
+    {
+      "id": "85_medieval_stone_cottage",
+      "name": "85_medieval_stone_cottage",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/85_medieval_stone_cottage",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "85_medieval_stone_cottage_hunyuan.glb",
+      "previewStats": {
+        "vertices": 278974,
+        "triangles": 557944,
+        "bytes": 10043804
+      },
+      "models": {
+        "85_medieval_stone_cottage_hunyuan.glb": {
+          "filename": "85_medieval_stone_cottage_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10043804,
+          "vertices": 278974,
+          "triangles": 557944
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.903971+00:00"
+    },
+    {
+      "id": "86_stone_watchtower",
+      "name": "86_stone_watchtower",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/86_stone_watchtower",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "86_stone_watchtower_hunyuan.glb",
+      "previewStats": {
+        "vertices": 270737,
+        "triangles": 541470,
+        "bytes": 9747272
+      },
+      "models": {
+        "86_stone_watchtower_hunyuan.glb": {
+          "filename": "86_stone_watchtower_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9747272,
+          "vertices": 270737,
+          "triangles": 541470
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.904049+00:00"
+    },
+    {
+      "id": "87_desert_adobe_house",
+      "name": "87_desert_adobe_house",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/87_desert_adobe_house",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "87_desert_adobe_house_hunyuan.glb",
+      "previewStats": {
+        "vertices": 266329,
+        "triangles": 532665,
+        "bytes": 9588716
+      },
+      "models": {
+        "87_desert_adobe_house_hunyuan.glb": {
+          "filename": "87_desert_adobe_house_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9588716,
+          "vertices": 266329,
+          "triangles": 532665
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T19:16:12.904131+00:00"
     },
     {
       "id": "dragon_single_demo",
@@ -1310,7 +4406,7 @@
           "sizeBytes": 4735756
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.082824+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904222+00:00"
     },
     {
       "id": "mmorpg_arcane_staff",
@@ -1337,7 +4433,7 @@
           "sizeBytes": 1495252
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.083271+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904336+00:00"
     },
     {
       "id": "mmorpg_greatsword",
@@ -1364,7 +4460,7 @@
           "sizeBytes": 890728
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.083625+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904443+00:00"
     },
     {
       "id": "mmorpg_knight_armor",
@@ -1391,7 +4487,7 @@
           "sizeBytes": 8562380
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.084075+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904551+00:00"
     },
     {
       "id": "mmorpg_royal_shield",
@@ -1418,7 +4514,7 @@
           "sizeBytes": 3902480
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.084385+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904671+00:00"
     },
     {
       "id": "scout_mech_mv_sheet",
@@ -1445,7 +4541,7 @@
           "sizeBytes": 6719876
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.084723+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.904800+00:00"
     },
     {
       "id": "treasure_chest_mv_sheet",
@@ -1472,7 +4568,7 @@
           "sizeBytes": 10200104
         }
       },
-      "lastSyncedUtc": "2026-12-27T17:31:14.085056+00:00"
+      "lastSyncedUtc": "2026-12-27T19:16:12.905358+00:00"
     }
   ]
 }

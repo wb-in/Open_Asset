@@ -1,0 +1,29 @@
+{
+  "id": "76_alchemist_boiler_pack",
+  "name": "76_alchemist_boiler_pack",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/76_alchemist_boiler_pack",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "76_alchemist_boiler_pack_hunyuan.glb",
+  "previewStats": {
+    "vertices": 277363,
+    "triangles": 554742,
+    "bytes": 9986048
+  },
+  "models": {
+    "76_alchemist_boiler_pack_hunyuan.glb": {
+      "filename": "76_alchemist_boiler_pack_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9986048,
+      "vertices": 277363,
+      "triangles": 554742
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903206+00:00"
+}

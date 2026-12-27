@@ -1,0 +1,29 @@
+{
+  "id": "135_tactical_humvee_apc",
+  "name": "135_tactical_humvee_apc",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/135_tactical_humvee_apc",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "135_tactical_humvee_apc_hunyuan.glb",
+  "previewStats": {
+    "vertices": 279919,
+    "triangles": 559942,
+    "bytes": 10079120
+  },
+  "models": {
+    "135_tactical_humvee_apc_hunyuan.glb": {
+      "filename": "135_tactical_humvee_apc_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10079120,
+      "vertices": 279919,
+      "triangles": 559942
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.660903+00:00"
+}

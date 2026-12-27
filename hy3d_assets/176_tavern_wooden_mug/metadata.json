@@ -1,0 +1,29 @@
+{
+  "id": "176_tavern_wooden_mug",
+  "name": "176_tavern_wooden_mug",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/176_tavern_wooden_mug",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "176_tavern_wooden_mug_hunyuan.glb",
+  "previewStats": {
+    "vertices": 384574,
+    "triangles": 769147,
+    "bytes": 13845440
+  },
+  "models": {
+    "176_tavern_wooden_mug_hunyuan.glb": {
+      "filename": "176_tavern_wooden_mug_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 13845440,
+      "vertices": 384574,
+      "triangles": 769147
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.707971+00:00"
+}

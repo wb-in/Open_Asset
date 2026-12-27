@@ -1,0 +1,29 @@
+{
+  "id": "157_naval_spiked_mine",
+  "name": "157_naval_spiked_mine",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/157_naval_spiked_mine",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "157_naval_spiked_mine_hunyuan.glb",
+  "previewStats": {
+    "vertices": 190984,
+    "triangles": 381964,
+    "bytes": 6876160
+  },
+  "models": {
+    "157_naval_spiked_mine_hunyuan.glb": {
+      "filename": "157_naval_spiked_mine_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6876160,
+      "vertices": 190984,
+      "triangles": 381964
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.664171+00:00"
+}

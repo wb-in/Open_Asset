@@ -1,0 +1,29 @@
+{
+  "id": "119_catfolk_rogue",
+  "name": "119_catfolk_rogue",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/119_catfolk_rogue",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "119_catfolk_rogue_hunyuan.glb",
+  "previewStats": {
+    "vertices": 141837,
+    "triangles": 283750,
+    "bytes": 5107832
+  },
+  "models": {
+    "119_catfolk_rogue_hunyuan.glb": {
+      "filename": "119_catfolk_rogue_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5107832,
+      "vertices": 141837,
+      "triangles": 283750
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.659297+00:00"
+}

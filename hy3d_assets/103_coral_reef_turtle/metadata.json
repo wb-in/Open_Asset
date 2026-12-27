@@ -1,0 +1,29 @@
+{
+  "id": "103_coral_reef_turtle",
+  "name": "103_coral_reef_turtle",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/103_coral_reef_turtle",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "103_coral_reef_turtle_hunyuan.glb",
+  "previewStats": {
+    "vertices": 190414,
+    "triangles": 380832,
+    "bytes": 6855740
+  },
+  "models": {
+    "103_coral_reef_turtle_hunyuan.glb": {
+      "filename": "103_coral_reef_turtle_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6855740,
+      "vertices": 190414,
+      "triangles": 380832
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.657740+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "130_offroad_utility_jeep",
+  "name": "130_offroad_utility_jeep",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/130_offroad_utility_jeep",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "130_offroad_utility_jeep_hunyuan.glb",
+  "previewStats": {
+    "vertices": 250043,
+    "triangles": 500334,
+    "bytes": 9005308
+  },
+  "models": {
+    "130_offroad_utility_jeep_hunyuan.glb": {
+      "filename": "130_offroad_utility_jeep_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9005308,
+      "vertices": 250043,
+      "triangles": 500334
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.660401+00:00"
+}

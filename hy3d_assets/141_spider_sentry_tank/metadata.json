@@ -1,0 +1,29 @@
+{
+  "id": "141_spider_sentry_tank",
+  "name": "141_spider_sentry_tank",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/141_spider_sentry_tank",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "141_spider_sentry_tank_hunyuan.glb",
+  "previewStats": {
+    "vertices": 255362,
+    "triangles": 510746,
+    "bytes": 9194084
+  },
+  "models": {
+    "141_spider_sentry_tank_hunyuan.glb": {
+      "filename": "141_spider_sentry_tank_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9194084,
+      "vertices": 255362,
+      "triangles": 510746
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.662414+00:00"
+}

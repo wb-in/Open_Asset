@@ -1,0 +1,29 @@
+{
+  "id": "48_bone_necromancer_cuirass",
+  "name": "48_bone_necromancer_cuirass",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/48_bone_necromancer_cuirass",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "48_bone_necromancer_cuirass_hunyuan.glb",
+  "previewStats": {
+    "vertices": 335116,
+    "triangles": 670252,
+    "bytes": 12065204
+  },
+  "models": {
+    "48_bone_necromancer_cuirass_hunyuan.glb": {
+      "filename": "48_bone_necromancer_cuirass_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12065204,
+      "vertices": 335116,
+      "triangles": 670252
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.802175+00:00"
+}

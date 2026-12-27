@@ -1,0 +1,29 @@
+{
+  "id": "85_medieval_stone_cottage",
+  "name": "85_medieval_stone_cottage",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/85_medieval_stone_cottage",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "85_medieval_stone_cottage_hunyuan.glb",
+  "previewStats": {
+    "vertices": 278974,
+    "triangles": 557944,
+    "bytes": 10043804
+  },
+  "models": {
+    "85_medieval_stone_cottage_hunyuan.glb": {
+      "filename": "85_medieval_stone_cottage_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10043804,
+      "vertices": 278974,
+      "triangles": 557944
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903971+00:00"
+}

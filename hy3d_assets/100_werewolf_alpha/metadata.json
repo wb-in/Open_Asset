@@ -1,0 +1,29 @@
+{
+  "id": "100_werewolf_alpha",
+  "name": "100_werewolf_alpha",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/100_werewolf_alpha",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "100_werewolf_alpha_hunyuan.glb",
+  "previewStats": {
+    "vertices": 231123,
+    "triangles": 462582,
+    "bytes": 8325248
+  },
+  "models": {
+    "100_werewolf_alpha_hunyuan.glb": {
+      "filename": "100_werewolf_alpha_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8325248,
+      "vertices": 231123,
+      "triangles": 462582
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.657431+00:00"
+}

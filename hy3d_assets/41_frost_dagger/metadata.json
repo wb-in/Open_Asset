@@ -1,0 +1,29 @@
+{
+  "id": "41_frost_dagger",
+  "name": "41_frost_dagger",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/41_frost_dagger",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "41_frost_dagger_hunyuan.glb",
+  "previewStats": {
+    "vertices": 30660,
+    "triangles": 61316,
+    "bytes": 1104496
+  },
+  "models": {
+    "41_frost_dagger_hunyuan.glb": {
+      "filename": "41_frost_dagger_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1104496,
+      "vertices": 30660,
+      "triangles": 61316
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.801438+00:00"
+}

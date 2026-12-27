@@ -1,0 +1,29 @@
+{
+  "id": "104_shadow_panther",
+  "name": "104_shadow_panther",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/104_shadow_panther",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "104_shadow_panther_hunyuan.glb",
+  "previewStats": {
+    "vertices": 105294,
+    "triangles": 210584,
+    "bytes": 3791324
+  },
+  "models": {
+    "104_shadow_panther_hunyuan.glb": {
+      "filename": "104_shadow_panther_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3791324,
+      "vertices": 105294,
+      "triangles": 210584
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.657823+00:00"
+}

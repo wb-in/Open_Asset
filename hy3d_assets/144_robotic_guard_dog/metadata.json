@@ -1,0 +1,29 @@
+{
+  "id": "144_robotic_guard_dog",
+  "name": "144_robotic_guard_dog",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/144_robotic_guard_dog",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "144_robotic_guard_dog_hunyuan.glb",
+  "previewStats": {
+    "vertices": 215803,
+    "triangles": 431634,
+    "bytes": 7770032
+  },
+  "models": {
+    "144_robotic_guard_dog_hunyuan.glb": {
+      "filename": "144_robotic_guard_dog_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7770032,
+      "vertices": 215803,
+      "triangles": 431634
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.662678+00:00"
+}

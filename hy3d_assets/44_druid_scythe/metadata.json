@@ -1,0 +1,29 @@
+{
+  "id": "44_druid_scythe",
+  "name": "44_druid_scythe",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/44_druid_scythe",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "44_druid_scythe_hunyuan.glb",
+  "previewStats": {
+    "vertices": 34060,
+    "triangles": 68116,
+    "bytes": 1226896
+  },
+  "models": {
+    "44_druid_scythe_hunyuan.glb": {
+      "filename": "44_druid_scythe_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1226896,
+      "vertices": 34060,
+      "triangles": 68116
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.801752+00:00"
+}

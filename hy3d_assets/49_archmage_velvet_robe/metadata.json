@@ -1,0 +1,29 @@
+{
+  "id": "49_archmage_velvet_robe",
+  "name": "49_archmage_velvet_robe",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/49_archmage_velvet_robe",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "49_archmage_velvet_robe_hunyuan.glb",
+  "previewStats": {
+    "vertices": 299375,
+    "triangles": 598786,
+    "bytes": 10778724
+  },
+  "models": {
+    "49_archmage_velvet_robe_hunyuan.glb": {
+      "filename": "49_archmage_velvet_robe_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10778724,
+      "vertices": 299375,
+      "triangles": 598786
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.802254+00:00"
+}

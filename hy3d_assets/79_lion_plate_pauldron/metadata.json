@@ -1,0 +1,29 @@
+{
+  "id": "79_lion_plate_pauldron",
+  "name": "79_lion_plate_pauldron",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/79_lion_plate_pauldron",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "79_lion_plate_pauldron_hunyuan.glb",
+  "previewStats": {
+    "vertices": 226345,
+    "triangles": 452710,
+    "bytes": 8149444
+  },
+  "models": {
+    "79_lion_plate_pauldron_hunyuan.glb": {
+      "filename": "79_lion_plate_pauldron_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8149444,
+      "vertices": 226345,
+      "triangles": 452710
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903454+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "156_dynamite_bundle",
+  "name": "156_dynamite_bundle",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/156_dynamite_bundle",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "156_dynamite_bundle_hunyuan.glb",
+  "previewStats": {
+    "vertices": 211686,
+    "triangles": 423500,
+    "bytes": 7623020
+  },
+  "models": {
+    "156_dynamite_bundle_hunyuan.glb": {
+      "filename": "156_dynamite_bundle_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7623020,
+      "vertices": 211686,
+      "triangles": 423500
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.664092+00:00"
+}

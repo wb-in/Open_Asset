@@ -1,0 +1,29 @@
+{
+  "id": "86_stone_watchtower",
+  "name": "86_stone_watchtower",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/86_stone_watchtower",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "86_stone_watchtower_hunyuan.glb",
+  "previewStats": {
+    "vertices": 270737,
+    "triangles": 541470,
+    "bytes": 9747272
+  },
+  "models": {
+    "86_stone_watchtower_hunyuan.glb": {
+      "filename": "86_stone_watchtower_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9747272,
+      "vertices": 270737,
+      "triangles": 541470
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.904049+00:00"
+}

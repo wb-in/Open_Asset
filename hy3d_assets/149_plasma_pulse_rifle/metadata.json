@@ -1,0 +1,29 @@
+{
+  "id": "149_plasma_pulse_rifle",
+  "name": "149_plasma_pulse_rifle",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/149_plasma_pulse_rifle",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "149_plasma_pulse_rifle_hunyuan.glb",
+  "previewStats": {
+    "vertices": 61968,
+    "triangles": 123940,
+    "bytes": 2231684
+  },
+  "models": {
+    "149_plasma_pulse_rifle_hunyuan.glb": {
+      "filename": "149_plasma_pulse_rifle_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2231684,
+      "vertices": 61968,
+      "triangles": 123940
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.663089+00:00"
+}

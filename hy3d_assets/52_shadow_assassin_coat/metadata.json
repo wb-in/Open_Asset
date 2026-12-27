@@ -1,0 +1,29 @@
+{
+  "id": "52_shadow_assassin_coat",
+  "name": "52_shadow_assassin_coat",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/52_shadow_assassin_coat",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "52_shadow_assassin_coat_hunyuan.glb",
+  "previewStats": {
+    "vertices": 197610,
+    "triangles": 395240,
+    "bytes": 7114988
+  },
+  "models": {
+    "52_shadow_assassin_coat_hunyuan.glb": {
+      "filename": "52_shadow_assassin_coat_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7114988,
+      "vertices": 197610,
+      "triangles": 395240
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.802524+00:00"
+}

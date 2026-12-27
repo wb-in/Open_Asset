@@ -1,0 +1,29 @@
+{
+  "id": "102_ice_wyrm_drake",
+  "name": "102_ice_wyrm_drake",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/102_ice_wyrm_drake",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "102_ice_wyrm_drake_hunyuan.glb",
+  "previewStats": {
+    "vertices": 208761,
+    "triangles": 417558,
+    "bytes": 7516616
+  },
+  "models": {
+    "102_ice_wyrm_drake_hunyuan.glb": {
+      "filename": "102_ice_wyrm_drake_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7516616,
+      "vertices": 208761,
+      "triangles": 417558
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.657617+00:00"
+}

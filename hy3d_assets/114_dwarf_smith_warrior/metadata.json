@@ -1,0 +1,29 @@
+{
+  "id": "114_dwarf_smith_warrior",
+  "name": "114_dwarf_smith_warrior",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/114_dwarf_smith_warrior",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "114_dwarf_smith_warrior_hunyuan.glb",
+  "previewStats": {
+    "vertices": 193282,
+    "triangles": 386576,
+    "bytes": 6959084
+  },
+  "models": {
+    "114_dwarf_smith_warrior_hunyuan.glb": {
+      "filename": "114_dwarf_smith_warrior_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6959084,
+      "vertices": 193282,
+      "triangles": 386576
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.658901+00:00"
+}

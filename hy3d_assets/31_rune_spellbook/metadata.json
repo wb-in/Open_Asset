@@ -20,10 +20,8 @@
       "filename": "31_rune_spellbook_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 5775140,
-      "vertices": 160400,
-      "triangles": 320796
+      "sizeBytes": 5775140
     }
   },
-  "lastSyncedUtc": "2026-12-27T17:18:04.751884+00:00"
+  "lastSyncedUtc": "2026-12-27T19:16:12.753774+00:00"
 }

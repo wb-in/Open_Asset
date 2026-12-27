@@ -1,0 +1,29 @@
+{
+  "id": "122_insectoid_mantis_warrior",
+  "name": "122_insectoid_mantis_warrior",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/122_insectoid_mantis_warrior",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "122_insectoid_mantis_warrior_hunyuan.glb",
+  "previewStats": {
+    "vertices": 135072,
+    "triangles": 270144,
+    "bytes": 4863380
+  },
+  "models": {
+    "122_insectoid_mantis_warrior_hunyuan.glb": {
+      "filename": "122_insectoid_mantis_warrior_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4863380,
+      "vertices": 135072,
+      "triangles": 270144
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.659667+00:00"
+}

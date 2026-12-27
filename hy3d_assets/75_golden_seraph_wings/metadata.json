@@ -1,0 +1,29 @@
+{
+  "id": "75_golden_seraph_wings",
+  "name": "75_golden_seraph_wings",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/75_golden_seraph_wings",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "75_golden_seraph_wings_hunyuan.glb",
+  "previewStats": {
+    "vertices": 94698,
+    "triangles": 189396,
+    "bytes": 3409916
+  },
+  "models": {
+    "75_golden_seraph_wings_hunyuan.glb": {
+      "filename": "75_golden_seraph_wings_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3409916,
+      "vertices": 94698,
+      "triangles": 189396
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903125+00:00"
+}

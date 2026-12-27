@@ -1,0 +1,29 @@
+{
+  "id": "108_void_demon_wraith",
+  "name": "108_void_demon_wraith",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/108_void_demon_wraith",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "108_void_demon_wraith_hunyuan.glb",
+  "previewStats": {
+    "vertices": 124429,
+    "triangles": 248866,
+    "bytes": 4480328
+  },
+  "models": {
+    "108_void_demon_wraith_hunyuan.glb": {
+      "filename": "108_void_demon_wraith_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4480328,
+      "vertices": 124429,
+      "triangles": 248866
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.658155+00:00"
+}

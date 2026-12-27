@@ -1,0 +1,29 @@
+{
+  "id": "118_lizardfolk_shaman",
+  "name": "118_lizardfolk_shaman",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/118_lizardfolk_shaman",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "118_lizardfolk_shaman_hunyuan.glb",
+  "previewStats": {
+    "vertices": 133174,
+    "triangles": 266356,
+    "bytes": 4795144
+  },
+  "models": {
+    "118_lizardfolk_shaman_hunyuan.glb": {
+      "filename": "118_lizardfolk_shaman_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4795144,
+      "vertices": 133174,
+      "triangles": 266356
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.659221+00:00"
+}

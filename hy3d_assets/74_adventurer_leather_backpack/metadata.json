@@ -1,0 +1,29 @@
+{
+  "id": "74_adventurer_leather_backpack",
+  "name": "74_adventurer_leather_backpack",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/74_adventurer_leather_backpack",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "74_adventurer_leather_backpack_hunyuan.glb",
+  "previewStats": {
+    "vertices": 257470,
+    "triangles": 514940,
+    "bytes": 9269708
+  },
+  "models": {
+    "74_adventurer_leather_backpack_hunyuan.glb": {
+      "filename": "74_adventurer_leather_backpack_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9269708,
+      "vertices": 257470,
+      "triangles": 514940
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903043+00:00"
+}

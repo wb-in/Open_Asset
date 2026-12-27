@@ -1,0 +1,29 @@
+{
+  "id": "82_desert_cactus_rock",
+  "name": "82_desert_cactus_rock",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/82_desert_cactus_rock",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "82_desert_cactus_rock_hunyuan.glb",
+  "previewStats": {
+    "vertices": 126460,
+    "triangles": 252916,
+    "bytes": 4553296
+  },
+  "models": {
+    "82_desert_cactus_rock_hunyuan.glb": {
+      "filename": "82_desert_cactus_rock_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4553296,
+      "vertices": 126460,
+      "triangles": 252916
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903726+00:00"
+}

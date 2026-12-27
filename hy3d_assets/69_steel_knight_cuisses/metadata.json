@@ -1,0 +1,29 @@
+{
+  "id": "69_steel_knight_cuisses",
+  "name": "69_steel_knight_cuisses",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/69_steel_knight_cuisses",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "69_steel_knight_cuisses_hunyuan.glb",
+  "previewStats": {
+    "vertices": 109440,
+    "triangles": 218876,
+    "bytes": 3940580
+  },
+  "models": {
+    "69_steel_knight_cuisses_hunyuan.glb": {
+      "filename": "69_steel_knight_cuisses_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3940580,
+      "vertices": 109440,
+      "triangles": 218876
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.902472+00:00"
+}

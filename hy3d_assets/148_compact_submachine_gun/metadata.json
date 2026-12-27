@@ -1,0 +1,29 @@
+{
+  "id": "148_compact_submachine_gun",
+  "name": "148_compact_submachine_gun",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/148_compact_submachine_gun",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "148_compact_submachine_gun_hunyuan.glb",
+  "previewStats": {
+    "vertices": 52581,
+    "triangles": 105178,
+    "bytes": 1893892
+  },
+  "models": {
+    "148_compact_submachine_gun_hunyuan.glb": {
+      "filename": "148_compact_submachine_gun_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1893892,
+      "vertices": 52581,
+      "triangles": 105178
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.663012+00:00"
+}

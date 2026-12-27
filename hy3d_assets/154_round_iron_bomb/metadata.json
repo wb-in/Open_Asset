@@ -1,0 +1,29 @@
+{
+  "id": "154_round_iron_bomb",
+  "name": "154_round_iron_bomb",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/154_round_iron_bomb",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "154_round_iron_bomb_hunyuan.glb",
+  "previewStats": {
+    "vertices": 198658,
+    "triangles": 397311,
+    "bytes": 7152416
+  },
+  "models": {
+    "154_round_iron_bomb_hunyuan.glb": {
+      "filename": "154_round_iron_bomb_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7152416,
+      "vertices": 198658,
+      "triangles": 397311
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.663860+00:00"
+}

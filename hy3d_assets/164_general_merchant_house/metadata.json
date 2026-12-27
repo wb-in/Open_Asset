@@ -1,0 +1,29 @@
+{
+  "id": "164_general_merchant_house",
+  "name": "164_general_merchant_house",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/164_general_merchant_house",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "164_general_merchant_house_hunyuan.glb",
+  "previewStats": {
+    "vertices": 251552,
+    "triangles": 503122,
+    "bytes": 9056876
+  },
+  "models": {
+    "164_general_merchant_house_hunyuan.glb": {
+      "filename": "164_general_merchant_house_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9056876,
+      "vertices": 251552,
+      "triangles": 503122
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.707591+00:00"
+}

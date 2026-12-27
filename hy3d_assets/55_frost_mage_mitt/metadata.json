@@ -1,0 +1,29 @@
+{
+  "id": "55_frost_mage_mitt",
+  "name": "55_frost_mage_mitt",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/55_frost_mage_mitt",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "55_frost_mage_mitt_hunyuan.glb",
+  "previewStats": {
+    "vertices": 134610,
+    "triangles": 269240,
+    "bytes": 4846988
+  },
+  "models": {
+    "55_frost_mage_mitt_hunyuan.glb": {
+      "filename": "55_frost_mage_mitt_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4846988,
+      "vertices": 134610,
+      "triangles": 269240
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.802811+00:00"
+}

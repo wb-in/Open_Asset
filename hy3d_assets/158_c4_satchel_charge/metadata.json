@@ -1,0 +1,29 @@
+{
+  "id": "158_c4_satchel_charge",
+  "name": "158_c4_satchel_charge",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/158_c4_satchel_charge",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "158_c4_satchel_charge_hunyuan.glb",
+  "previewStats": {
+    "vertices": 123461,
+    "triangles": 246930,
+    "bytes": 4445476
+  },
+  "models": {
+    "158_c4_satchel_charge_hunyuan.glb": {
+      "filename": "158_c4_satchel_charge_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4445476,
+      "vertices": 123461,
+      "triangles": 246930
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.664255+00:00"
+}

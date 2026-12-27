@@ -1,0 +1,29 @@
+{
+  "id": "60_fur_lined_nordic_boot",
+  "name": "60_fur_lined_nordic_boot",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/60_fur_lined_nordic_boot",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "60_fur_lined_nordic_boot_hunyuan.glb",
+  "previewStats": {
+    "vertices": 260250,
+    "triangles": 520520,
+    "bytes": 9370028
+  },
+  "models": {
+    "60_fur_lined_nordic_boot_hunyuan.glb": {
+      "filename": "60_fur_lined_nordic_boot_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9370028,
+      "vertices": 260250,
+      "triangles": 520520
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.847222+00:00"
+}

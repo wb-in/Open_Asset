@@ -1,0 +1,29 @@
+{
+  "id": "59_arcane_silk_slipper",
+  "name": "59_arcane_silk_slipper",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/59_arcane_silk_slipper",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "59_arcane_silk_slipper_hunyuan.glb",
+  "previewStats": {
+    "vertices": 240026,
+    "triangles": 480048,
+    "bytes": 8641676
+  },
+  "models": {
+    "59_arcane_silk_slipper_hunyuan.glb": {
+      "filename": "59_arcane_silk_slipper_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8641676,
+      "vertices": 240026,
+      "triangles": 480048
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.847093+00:00"
+}

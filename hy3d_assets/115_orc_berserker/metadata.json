@@ -1,0 +1,29 @@
+{
+  "id": "115_orc_berserker",
+  "name": "115_orc_berserker",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/115_orc_berserker",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "115_orc_berserker_hunyuan.glb",
+  "previewStats": {
+    "vertices": 203736,
+    "triangles": 407476,
+    "bytes": 7335332
+  },
+  "models": {
+    "115_orc_berserker_hunyuan.glb": {
+      "filename": "115_orc_berserker_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7335332,
+      "vertices": 203736,
+      "triangles": 407476
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.658983+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "78_emerald_dragon_amulet",
+  "name": "78_emerald_dragon_amulet",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/78_emerald_dragon_amulet",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "78_emerald_dragon_amulet_hunyuan.glb",
+  "previewStats": {
+    "vertices": 145576,
+    "triangles": 291168,
+    "bytes": 5241716
+  },
+  "models": {
+    "78_emerald_dragon_amulet_hunyuan.glb": {
+      "filename": "78_emerald_dragon_amulet_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5241716,
+      "vertices": 145576,
+      "triangles": 291168
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.903372+00:00"
+}

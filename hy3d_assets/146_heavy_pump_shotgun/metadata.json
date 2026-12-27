@@ -1,0 +1,29 @@
+{
+  "id": "146_heavy_pump_shotgun",
+  "name": "146_heavy_pump_shotgun",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/146_heavy_pump_shotgun",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "146_heavy_pump_shotgun_hunyuan.glb",
+  "previewStats": {
+    "vertices": 38118,
+    "triangles": 76244,
+    "bytes": 1373124
+  },
+  "models": {
+    "146_heavy_pump_shotgun_hunyuan.glb": {
+      "filename": "146_heavy_pump_shotgun_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1373124,
+      "vertices": 38118,
+      "triangles": 76244
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.662851+00:00"
+}

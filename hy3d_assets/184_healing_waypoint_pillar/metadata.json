@@ -1,0 +1,29 @@
+{
+  "id": "184_healing_waypoint_pillar",
+  "name": "184_healing_waypoint_pillar",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/184_healing_waypoint_pillar",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "184_healing_waypoint_pillar_hunyuan.glb",
+  "previewStats": {
+    "vertices": 195448,
+    "triangles": 390903,
+    "bytes": 7037000
+  },
+  "models": {
+    "184_healing_waypoint_pillar_hunyuan.glb": {
+      "filename": "184_healing_waypoint_pillar_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7037000,
+      "vertices": 195448,
+      "triangles": 390903
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.708233+00:00"
+}

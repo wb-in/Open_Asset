@@ -1,0 +1,29 @@
+{
+  "id": "140_stealth_combat_bot",
+  "name": "140_stealth_combat_bot",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/140_stealth_combat_bot",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "140_stealth_combat_bot_hunyuan.glb",
+  "previewStats": {
+    "vertices": 142474,
+    "triangles": 284964,
+    "bytes": 5130040
+  },
+  "models": {
+    "140_stealth_combat_bot_hunyuan.glb": {
+      "filename": "140_stealth_combat_bot_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5130040,
+      "vertices": 142474,
+      "triangles": 284964
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.662318+00:00"
+}

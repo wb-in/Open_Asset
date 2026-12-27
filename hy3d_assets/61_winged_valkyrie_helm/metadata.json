@@ -1,0 +1,29 @@
+{
+  "id": "61_winged_valkyrie_helm",
+  "name": "61_winged_valkyrie_helm",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/61_winged_valkyrie_helm",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "61_winged_valkyrie_helm_hunyuan.glb",
+  "previewStats": {
+    "vertices": 240969,
+    "triangles": 481915,
+    "bytes": 8675396
+  },
+  "models": {
+    "61_winged_valkyrie_helm_hunyuan.glb": {
+      "filename": "61_winged_valkyrie_helm_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8675396,
+      "vertices": 240969,
+      "triangles": 481915
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.847322+00:00"
+}

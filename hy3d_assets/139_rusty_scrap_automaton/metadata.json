@@ -1,0 +1,29 @@
+{
+  "id": "139_rusty_scrap_automaton",
+  "name": "139_rusty_scrap_automaton",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/139_rusty_scrap_automaton",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "139_rusty_scrap_automaton_hunyuan.glb",
+  "previewStats": {
+    "vertices": 149818,
+    "triangles": 299700,
+    "bytes": 5395004
+  },
+  "models": {
+    "139_rusty_scrap_automaton_hunyuan.glb": {
+      "filename": "139_rusty_scrap_automaton_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5395004,
+      "vertices": 149818,
+      "triangles": 299700
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.661219+00:00"
+}

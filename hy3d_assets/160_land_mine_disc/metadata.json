@@ -1,0 +1,29 @@
+{
+  "id": "160_land_mine_disc",
+  "name": "160_land_mine_disc",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/160_land_mine_disc",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "160_land_mine_disc_hunyuan.glb",
+  "previewStats": {
+    "vertices": 159676,
+    "triangles": 319348,
+    "bytes": 5749076
+  },
+  "models": {
+    "160_land_mine_disc_hunyuan.glb": {
+      "filename": "160_land_mine_disc_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5749076,
+      "vertices": 159676,
+      "triangles": 319348
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T19:16:12.707493+00:00"
+}
