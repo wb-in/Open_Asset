@@ -1,0 +1,28 @@
+{
+  "asset": "dragon_single_demo",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 47.5,
+  "raw": {
+    "vertices": 131521,
+    "triangles": 263060,
+    "size_bytes": 4735756
+  },
+  "finished": {
+    "file": "dragon_single_demo_finished.glb",
+    "vertices": 7488,
+    "triangles": 15000,
+    "triangle_reduction_pct": 94.3,
+    "size_bytes": 3330552,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.8692,
+      "side_1": 0.8713,
+      "side_2": 0.8829,
+      "back": 0.814
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

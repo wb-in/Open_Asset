@@ -1,0 +1,28 @@
+{
+  "asset": "22_mushroom_sprite",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 59.9,
+  "raw": {
+    "vertices": 247967,
+    "triangles": 495930,
+    "size_bytes": 8927552
+  },
+  "finished": {
+    "file": "22_mushroom_sprite_finished.glb",
+    "vertices": 6002,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.6,
+    "size_bytes": 2679704,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9829,
+      "side_1": 0.9881,
+      "side_2": 0.9898,
+      "back": 0.9819
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

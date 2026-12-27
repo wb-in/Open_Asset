@@ -1,0 +1,28 @@
+{
+  "asset": "23_baby_red_wyvern",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 47.8,
+  "raw": {
+    "vertices": 155934,
+    "triangles": 311884,
+    "size_bytes": 5614600
+  },
+  "finished": {
+    "file": "23_baby_red_wyvern_finished.glb",
+    "vertices": 5989,
+    "triangles": 11999,
+    "triangle_reduction_pct": 96.2,
+    "size_bytes": 3330848,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9521,
+      "side_1": 0.9087,
+      "side_2": 0.9003,
+      "back": 0.9489
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

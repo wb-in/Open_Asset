@@ -1,0 +1,28 @@
+{
+  "asset": "21_crystal_slime",
+  "mode": "mv4",
+  "style": "crystal",
+  "elapsed_seconds": 66.1,
+  "raw": {
+    "vertices": 244314,
+    "triangles": 488624,
+    "size_bytes": 8796044
+  },
+  "finished": {
+    "file": "21_crystal_slime_finished.glb",
+    "vertices": 6002,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.5,
+    "size_bytes": 3120264,
+    "texture_resolution": "1024x1024",
+    "has_emissive": true,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9862,
+      "side_1": 0.9883,
+      "side_2": 0.9871,
+      "back": 0.9856
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "asset": "19_armored_war_rhino",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 52.0,
+  "raw": {
+    "vertices": 190798,
+    "triangles": 381592,
+    "size_bytes": 6869464
+  },
+  "finished": {
+    "file": "19_armored_war_rhino_finished.glb",
+    "vertices": 6002,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.9,
+    "size_bytes": 3360244,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9619,
+      "side_1": 0.9803,
+      "side_2": 0.9791,
+      "back": 0.9644
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

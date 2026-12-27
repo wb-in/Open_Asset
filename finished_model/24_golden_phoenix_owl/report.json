@@ -1,0 +1,28 @@
+{
+  "asset": "24_golden_phoenix_owl",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 43.5,
+  "raw": {
+    "vertices": 97847,
+    "triangles": 195934,
+    "size_bytes": 3526156
+  },
+  "finished": {
+    "file": "24_golden_phoenix_owl_finished.glb",
+    "vertices": 5880,
+    "triangles": 12000,
+    "triangle_reduction_pct": 93.9,
+    "size_bytes": 3619876,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9192,
+      "side_1": 0.8693,
+      "side_2": 0.8292,
+      "back": 0.918
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "asset": "20_golden_griffin",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 56.1,
+  "raw": {
+    "vertices": 232095,
+    "triangles": 464304,
+    "size_bytes": 8357576
+  },
+  "finished": {
+    "file": "20_golden_griffin_finished.glb",
+    "vertices": 5938,
+    "triangles": 11999,
+    "triangle_reduction_pct": 97.4,
+    "size_bytes": 3632236,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9323,
+      "side_1": 0.947,
+      "side_2": 0.9439,
+      "back": 0.9424
+    },
+    "direct_coverage_pct": 100.0
+  }
+}
