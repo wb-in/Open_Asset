@@ -11,6 +11,7 @@ import datetime as dt
 import json
 import re
 import shutil
+import sys
 import subprocess
 import time
 from pathlib import Path
@@ -70,6 +71,7 @@ def rebuild_catalog(vault_dir: Path) -> int:
 
 
 
+SCRIPT_DIR = Path(__file__).resolve().parent
 BLENDER_SCRIPT = Path(__file__).resolve().parent / "blender_polish.py"
 PRIORITY_POLISH = (
     "goblin_king",
@@ -241,6 +243,43 @@ def _ensure_hd_deps() -> tuple[bool, str]:
         return False, f"pip install failed: {exc}"
 
 
+
+def _try_multiview_hd(
+    sf3d_glb: Path,
+    src_path: Path,
+    views_dir: Path,
+    views_debug: Path,
+    out_glb: Path,
+    compare_jpg: Path,
+    tex_size: int = 1024,
+) -> tuple[bool, bool, str, dict | None]:
+    """If src_path is a 4x2 orthographic turnaround sheet, split & project all 6 views.
+
+    Returns: (is_sheet, ok, status_msg, multiview_stats)
+    """
+    ok_deps, dep_msg = _ensure_hd_deps()
+    if not ok_deps:
+        return False, False, f"HD deps missing ({dep_msg})", None
+    try:
+        sys.path.insert(0, str(SCRIPT_DIR))
+        import split_turnaround as st
+        split_res = st.detect_and_split(src_path, views_dir, out_size=768, debug_out=views_debug)
+        if not split_res.get("isSheet"):
+            return False, False, split_res.get("reason", "not a turnaround sheet"), None
+        import project_multiview as pm
+        mv_res = pm.process_multiview(
+            sf3d_glb,
+            views_dir,
+            out_glb,
+            tex_size=tex_size,
+            compare_out=compare_jpg,
+        )
+        mv_res["splitViews"] = sorted(split_res.get("views", {}).keys())
+        return True, bool(mv_res.get("ok")), str(mv_res.get("status", "multiview done")), mv_res
+    except Exception as exc:
+        return False, False, f"multiview error: {exc}", None
+
+
 def _try_project_hd(raw_sf3d: Path, source_file: Path, hd_out: Path, compare_out: Path, mirror: bool, tex_size: int) -> tuple[bool, str]:
     ok_deps, dep_msg = _ensure_hd_deps()
     if not ok_deps:
@@ -350,6 +389,10 @@ def backup_from_factory(
         hd_compare_path = folder / "hd_compare.jpg"
         src_path = (folder / saved_src) if saved_src else None
 
+        views_dir = folder / "views"
+        views_debug_path = folder / "views_split.jpg"
+        is_turnaround = bool(meta.get("isTurnaroundSheet"))
+        mv_stats = meta.get("multiViewStats")
         if (
             project_hd
             and sf3d_glb is not None
@@ -358,18 +401,27 @@ def backup_from_factory(
             and hd_glb_path is not None
             and (sf3d_updated or src_copied or not hd_glb_path.exists())
         ):
-            print(f"  [HD] Projecting {base} (mirror={mirror_back}, tex={hd_tex_size})...", flush=True)
-            ok, msg = _try_project_hd(sf3d_glb, src_path, hd_glb_path, hd_compare_path, mirror_back, hd_tex_size)
+            is_sheet, mv_ok, mv_msg, mv_info = _try_multiview_hd(
+                sf3d_glb, src_path, views_dir, views_debug_path, hd_glb_path, hd_compare_path, hd_tex_size
+            )
+            if is_sheet:
+                is_turnaround = True
+                mv_stats = mv_info
+                ok, msg = mv_ok, mv_msg
+                print(f"  [MultiView HD] {base}: {msg}", flush=True)
+            else:
+                print(f"  [HD] Projecting {base} (mirror={mirror_back}, tex={hd_tex_size})...", flush=True)
+                ok, msg = _try_project_hd(sf3d_glb, src_path, hd_glb_path, hd_compare_path, mirror_back, hd_tex_size)
+                print(f"  [HD] {base}: {msg}", flush=True)
             hd_status = msg
-            print(f"  [HD] {base}: {msg}", flush=True)
             if ok:
                 hd_file_name = hd_glb_path.name
                 hd_compare_name = hd_compare_path.name if hd_compare_path.exists() else None
                 models_meta[hd_glb_path.name] = {
                     "filename": hd_glb_path.name,
-                    "engine": "SF3D_HD",
+                    "engine": "SF3D_MULTIVIEW_HD" if is_sheet else "SF3D_HD",
                     "sizeBytes": hd_glb_path.stat().st_size,
-                    "mirrorBack": mirror_back,
+                    "mirrorBack": False if is_sheet else mirror_back,
                     "texSize": hd_tex_size,
                 }
                 needs_preview = True
@@ -462,6 +514,9 @@ def backup_from_factory(
             "hdModel": hd_file_name if (hd_glb_path is not None and hd_glb_path.exists()) else None,
             "hdCompareFile": hd_compare_name if hd_compare_path.exists() else None,
             "hdStatus": hd_status,
+            "isTurnaroundSheet": is_turnaround,
+            "viewsSplitFile": views_debug_path.name if views_debug_path.exists() else None,
+            "multiViewStats": mv_stats,
             "gameModel": game_file_name if (game_glb_path is not None and game_glb_path.exists()) else None,
             "blenderStatus": blender_status,
             "blenderStats": blender_stats,

@@ -5,47 +5,52 @@
 > This repository is **NOT open source**. See [`LICENSE`](./LICENSE) and [`COPYRIGHT.md`](./COPYRIGHT.md).
 
 ## Purpose
-`Open_Asset` is the permanent private archive for 3D models, source artwork,
-rendered multi-angle previews, and proprietary pipeline engineering created by
-**Tamal Mitra**.
 
-Each generated asset lives in its own dedicated folder so nothing is ever lost
-when the working generator repo (`wb-in/HF_3d`) clears old outputs every 24
-hours.
+`Open_Asset` is the permanent private archive for 3D models, source artwork, multi-view turnaround splits, studio previews, and proprietary optimization scripts created by **Tamal Mitra**.
+
+Every asset generated in `wb-in/HF_3d` (SF3D) automatically triggers `Vault Sync & 24h Cleanup`, running the full chain into `assets/<name>/`:
+
+`SF3D raw GLB → HD texture (1-view or 6-view!) → Blender 5.0.1 + soft AO → gltfpack mobile (~6× smaller) → smooth preview.jpg`
 
 ## Folder Structure
+
 ```text
 Open_Asset/
 ├── LICENSE                 # Proprietary All Rights Reserved license
 ├── COPYRIGHT.md            # Ownership, attribution & enforcement rules
-├── NOTICE                  # Attribution header
-├── CONTRIBUTING.md         # Closed-source policy
-├── SECURITY.md             # Secret-handling & leak reporting policy
+├── docs/
+│   └── turnaround_demo.png # Reference 4x2 orthographic sheet layout for Option A
 ├── assets/
 │   ├── CATALOG.json        # Machine-readable archive index
 │   └── <asset_name>/
-│       ├── source.png      # Original input artwork (reusable in future projects!)
-│       ├── <name>_sf3d.glb # SF3D UV-textured PBR mesh (when generated)
-│       ├── <name>.glb      # TripoSR vertex-color mesh (when generated)
-│       ├── preview.jpg     # Auto-rendered 4-angle studio preview contact sheet
-│       └── metadata.json   # Timestamps, triangle/vertex counts, file sizes & credit
-├── scripts/                # Proprietary preview renderer & vault sync/cleanup logic
+│       ├── source.png      # Original uploaded image or 4x2 turnaround sheet
+│       ├── views/          # Extracted front/left/right/back/top/bottom PNGs (turnaround sheets)
+│       ├── views_split.jpg # Verification sheet showing extracted views
+│       ├── <name>_sf3d.glb        # Raw SF3D UV-textured mesh
+│       ├── <name>_sf3d_hd.glb     # HD texture projection (single-view or 6-view fusion)
+│       ├── <name>_sf3d_game.glb   # Blender-polished + soft AO (universal GLB, ≤15k tris)
+│       ├── <name>_sf3d_mobile.glb # gltfpack-compressed GLB (~5–6× smaller, Meshopt + WebP)
+│       ├── hd_compare.jpg  # Before/after multi-angle texture comparison
+│       ├── preview.jpg     # Smooth 4-angle studio preview contact sheet
+│       └── metadata.json   # Timestamps, tri/vert counts, per-view IoU, AO & compression stats
+├── scripts/                # Proprietary splitter, HD/multiview projector, Blender AO, preview & sync
 └── .internal/              # Private project memory, specs, changelog & roadmap
 ```
 
-## Automated Workflow
-1. Add a repository secret named **`VAULT_TOKEN`** in **`wb-in/HF_3d`**
-   (`Settings -> Secrets and variables -> Actions`) using a fine-grained token
-   scoped only to `wb-in/Open_Asset` (`Contents: Read and write`).
-2. After every **TripoSR** or **SF3D** generation finishes in `wb-in/HF_3d`
-   (and once daily at `04:00 UTC`), `HF_3d` runs the private scripts stored here
-   to back up each asset folder, render a 4-angle `preview.jpg`, and update
-   `assets/CATALOG.json`.
-3. Old files in `wb-in/HF_3d` are cleared automatically **only after 24 hours
-   AND only after byte-size verification confirms the backup exists here**.
+## Best Input Format: 6-View Orthographic Turnaround Sheet (Option A)
+
+Drop a clean 4×2 landscape turnaround sheet (like the demo below) into `wb-in/HF_3d/input/` named `*_sheet.png`. Avoid dark scenes or angled mirror-room photos.
+
+![Good 6-View Turnaround Sheet Demo](docs/turnaround_demo.png)
+
+- **Top row:** `FRONT VIEW | LEFT PROFILE | RIGHT PROFILE | BACK VIEW`
+- **Bottom row:** `TOP (DORSAL) | BOTTOM (VENTRAL) | 3/4 (ignored) | Callouts (ignored)`
+- Each accepted view (`IoU ≥ 0.45`, auto-orientation checked so left/right labels cannot invert) is fused into the model's `1024×1024` texture before Blender AO & `gltfpack` compression.
 
 ---
+
 **Owner & Author:** Tamal Mitra (`tamalmitra1@gmail.com`)
 
 ## Authorized AI Agents
+
 Before modifying this repository or generating 3D assets, authorized agents should read `.internal/AGENTS.md` and `.internal/PROJECT_MEMORY.md` to preserve copyright, architecture, and quality standards.
