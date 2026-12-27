@@ -1,0 +1,91 @@
+{
+  "id": "omega_round_shield",
+  "name": "omega_round_shield",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "mirrorBack": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "hdModel": "omega_round_shield_sf3d_hd.glb",
+  "hdCompareFile": "hd_compare.jpg",
+  "hdStatus": "yaw=188 pitch=-7 IoU=0.97 match=0.40 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
+  "gameModel": "omega_round_shield_sf3d_game.glb",
+  "blenderStatus": "Blender 5.0.1 OK (v3): 24,404->14,999 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.37, str=0.35, 512px)",
+  "blenderStats": {
+    "polishVersion": 3,
+    "blenderVersion": "5.0.1",
+    "vertsBefore": 13847,
+    "trisBefore": 24404,
+    "vertsAfter": 9142,
+    "trisAfter": 14999,
+    "weldedVerts": 0,
+    "shellsBefore": 1,
+    "removedIslands": 0,
+    "droppedTris": 0,
+    "decimated": true,
+    "uvSafe": true,
+    "aoBaked": true,
+    "aoMean": 0.3655,
+    "aoStrength": 0.35,
+    "aoStatus": "AO OK (mean=0.37, str=0.35, 512px)",
+    "maxTris": 15000,
+    "bboxMinBlenderZUp": [
+      -0.4172,
+      -0.1681,
+      0.0
+    ],
+    "bboxMaxBlenderZUp": [
+      0.4172,
+      0.1681,
+      0.9002
+    ],
+    "bytes": 1450684
+  },
+  "mobileModel": "omega_round_shield_sf3d_mobile.glb",
+  "gltfpackStatus": "gltfpack OK: 1416KB -> 223KB (6.3x smaller)",
+  "gltfpackStats": {
+    "version": "1.3",
+    "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+    "inputBytes": 1450684,
+    "bytes": 229124,
+    "ratio": 6.33
+  },
+  "previewStats": {
+    "vertices": 9147,
+    "triangles": 14999,
+    "bytes": 1450684
+  },
+  "models": {
+    "omega_round_shield_sf3d.glb": {
+      "filename": "omega_round_shield_sf3d.glb",
+      "engine": "SF3D",
+      "sizeBytes": 1112628
+    },
+    "omega_round_shield_sf3d_hd.glb": {
+      "filename": "omega_round_shield_sf3d_hd.glb",
+      "engine": "SF3D_HD",
+      "sizeBytes": 1562620,
+      "mirrorBack": false,
+      "texSize": 1024
+    },
+    "omega_round_shield_sf3d_game.glb": {
+      "filename": "omega_round_shield_sf3d_game.glb",
+      "engine": "SF3D_GAME",
+      "sizeBytes": 1450684,
+      "vertices": 9147,
+      "triangles": 14999
+    },
+    "omega_round_shield_sf3d_mobile.glb": {
+      "filename": "omega_round_shield_sf3d_mobile.glb",
+      "engine": "SF3D_MOBILE",
+      "sizeBytes": 229124,
+      "vertices": 9142,
+      "triangles": 14999,
+      "ratio": 6.33
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T07:30:22.091508+00:00"
+}
