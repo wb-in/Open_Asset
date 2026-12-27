@@ -1,0 +1,29 @@
+{
+  "id": "18_desert_camel",
+  "name": "18_desert_camel",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/18_desert_camel",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "18_desert_camel_hunyuan.glb",
+  "previewStats": {
+    "vertices": 177113,
+    "triangles": 354286,
+    "bytes": 6377576
+  },
+  "models": {
+    "18_desert_camel_hunyuan.glb": {
+      "filename": "18_desert_camel_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6377576,
+      "vertices": 177113,
+      "triangles": 354286
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T14:01:04.016463+00:00"
+}

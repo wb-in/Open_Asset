@@ -1,0 +1,29 @@
+{
+  "id": "08_death_knight",
+  "name": "08_death_knight",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/08_death_knight",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "08_death_knight_hunyuan.glb",
+  "previewStats": {
+    "vertices": 191407,
+    "triangles": 382870,
+    "bytes": 6892112
+  },
+  "models": {
+    "08_death_knight_hunyuan.glb": {
+      "filename": "08_death_knight_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6892112,
+      "vertices": 191407,
+      "triangles": 382870
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:46:14.596025+00:00"
+}

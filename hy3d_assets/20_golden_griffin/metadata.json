@@ -1,0 +1,29 @@
+{
+  "id": "20_golden_griffin",
+  "name": "20_golden_griffin",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/20_golden_griffin",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "20_golden_griffin_hunyuan.glb",
+  "previewStats": {
+    "vertices": 232095,
+    "triangles": 464304,
+    "bytes": 8357576
+  },
+  "models": {
+    "20_golden_griffin_hunyuan.glb": {
+      "filename": "20_golden_griffin_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8357576,
+      "vertices": 232095,
+      "triangles": 464304
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T14:04:02.913077+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "15_royal_stag",
+  "name": "15_royal_stag",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/15_royal_stag",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "15_royal_stag_hunyuan.glb",
+  "previewStats": {
+    "vertices": 92977,
+    "triangles": 185958,
+    "bytes": 3348000
+  },
+  "models": {
+    "15_royal_stag_hunyuan.glb": {
+      "filename": "15_royal_stag_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3348000,
+      "vertices": 92977,
+      "triangles": 185958
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:56:20.053043+00:00"
+}

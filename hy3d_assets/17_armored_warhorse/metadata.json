@@ -1,0 +1,29 @@
+{
+  "id": "17_armored_warhorse",
+  "name": "17_armored_warhorse",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/17_armored_warhorse",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "17_armored_warhorse_hunyuan.glb",
+  "previewStats": {
+    "vertices": 185789,
+    "triangles": 371878,
+    "bytes": 6692792
+  },
+  "models": {
+    "17_armored_warhorse_hunyuan.glb": {
+      "filename": "17_armored_warhorse_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6692792,
+      "vertices": 185789,
+      "triangles": 371878
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:59:48.553651+00:00"
+}

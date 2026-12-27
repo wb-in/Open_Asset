@@ -1,0 +1,29 @@
+{
+  "id": "10_frost_yeti",
+  "name": "10_frost_yeti",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/10_frost_yeti",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "10_frost_yeti_hunyuan.glb",
+  "previewStats": {
+    "vertices": 273543,
+    "triangles": 547214,
+    "bytes": 9849868
+  },
+  "models": {
+    "10_frost_yeti_hunyuan.glb": {
+      "filename": "10_frost_yeti_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9849868,
+      "vertices": 273543,
+      "triangles": 547214
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:49:47.416174+00:00"
+}

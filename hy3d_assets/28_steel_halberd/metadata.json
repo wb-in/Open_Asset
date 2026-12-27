@@ -1,0 +1,29 @@
+{
+  "id": "28_steel_halberd",
+  "name": "28_steel_halberd",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/28_steel_halberd",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "28_steel_halberd_hunyuan.glb",
+  "previewStats": {
+    "vertices": 22694,
+    "triangles": 45384,
+    "bytes": 817716
+  },
+  "models": {
+    "28_steel_halberd_hunyuan.glb": {
+      "filename": "28_steel_halberd_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 817716,
+      "vertices": 22694,
+      "triangles": 45384
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T14:10:23.522474+00:00"
+}

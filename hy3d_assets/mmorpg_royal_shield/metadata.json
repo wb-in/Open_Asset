@@ -20,10 +20,8 @@
       "filename": "mmorpg_royal_shield_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 3902480,
-      "vertices": 108382,
-      "triangles": 216759
+      "sizeBytes": 3902480
     }
   },
-  "lastSyncedUtc": "2026-12-27T10:33:55.101752+00:00"
+  "lastSyncedUtc": "2026-12-27T14:10:23.524538+00:00"
 }

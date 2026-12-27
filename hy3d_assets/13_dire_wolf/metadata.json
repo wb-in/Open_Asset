@@ -1,0 +1,29 @@
+{
+  "id": "13_dire_wolf",
+  "name": "13_dire_wolf",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/13_dire_wolf",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "13_dire_wolf_hunyuan.glb",
+  "previewStats": {
+    "vertices": 212315,
+    "triangles": 425906,
+    "bytes": 7659440
+  },
+  "models": {
+    "13_dire_wolf_hunyuan.glb": {
+      "filename": "13_dire_wolf_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7659440,
+      "vertices": 212315,
+      "triangles": 425906
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:54:02.643464+00:00"
+}

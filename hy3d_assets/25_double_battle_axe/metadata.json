@@ -1,0 +1,29 @@
+{
+  "id": "25_double_battle_axe",
+  "name": "25_double_battle_axe",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/25_double_battle_axe",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "25_double_battle_axe_hunyuan.glb",
+  "previewStats": {
+    "vertices": 33490,
+    "triangles": 66976,
+    "bytes": 1206376
+  },
+  "models": {
+    "25_double_battle_axe_hunyuan.glb": {
+      "filename": "25_double_battle_axe_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1206376,
+      "vertices": 33490,
+      "triangles": 66976
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T14:09:41.156968+00:00"
+}

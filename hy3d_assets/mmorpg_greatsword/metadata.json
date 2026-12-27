@@ -20,10 +20,8 @@
       "filename": "mmorpg_greatsword_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 890728,
-      "vertices": 24722,
-      "triangles": 49440
+      "sizeBytes": 890728
     }
   },
-  "lastSyncedUtc": "2026-12-27T10:31:18.742077+00:00"
+  "lastSyncedUtc": "2026-12-27T14:10:23.523656+00:00"
 }

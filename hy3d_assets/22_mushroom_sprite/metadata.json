@@ -1,0 +1,29 @@
+{
+  "id": "22_mushroom_sprite",
+  "name": "22_mushroom_sprite",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/22_mushroom_sprite",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "22_mushroom_sprite_hunyuan.glb",
+  "previewStats": {
+    "vertices": 247967,
+    "triangles": 495930,
+    "bytes": 8927552
+  },
+  "models": {
+    "22_mushroom_sprite_hunyuan.glb": {
+      "filename": "22_mushroom_sprite_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8927552,
+      "vertices": 247967,
+      "triangles": 495930
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T14:07:37.224728+00:00"
+}

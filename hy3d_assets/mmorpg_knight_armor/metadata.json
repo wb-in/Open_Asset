@@ -20,10 +20,8 @@
       "filename": "mmorpg_knight_armor_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 8562380,
-      "vertices": 237754,
-      "triangles": 475712
+      "sizeBytes": 8562380
     }
   },
-  "lastSyncedUtc": "2026-12-27T10:33:00.835345+00:00"
+  "lastSyncedUtc": "2026-12-27T14:10:23.524026+00:00"
 }

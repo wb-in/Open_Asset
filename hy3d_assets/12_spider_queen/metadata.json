@@ -1,0 +1,29 @@
+{
+  "id": "12_spider_queen",
+  "name": "12_spider_queen",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/12_spider_queen",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "12_spider_queen_hunyuan.glb",
+  "previewStats": {
+    "vertices": 214302,
+    "triangles": 428599,
+    "bytes": 7715600
+  },
+  "models": {
+    "12_spider_queen_hunyuan.glb": {
+      "filename": "12_spider_queen_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7715600,
+      "vertices": 214302,
+      "triangles": 428599
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:52:33.173183+00:00"
+}

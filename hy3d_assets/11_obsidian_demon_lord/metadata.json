@@ -1,0 +1,29 @@
+{
+  "id": "11_obsidian_demon_lord",
+  "name": "11_obsidian_demon_lord",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/11_obsidian_demon_lord",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "11_obsidian_demon_lord_hunyuan.glb",
+  "previewStats": {
+    "vertices": 178528,
+    "triangles": 357064,
+    "bytes": 6427892
+  },
+  "models": {
+    "11_obsidian_demon_lord_hunyuan.glb": {
+      "filename": "11_obsidian_demon_lord_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6427892,
+      "vertices": 178528,
+      "triangles": 357064
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:51:03.372408+00:00"
+}

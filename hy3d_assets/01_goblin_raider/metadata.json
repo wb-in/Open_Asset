@@ -1,0 +1,29 @@
+{
+  "id": "01_goblin_raider",
+  "name": "01_goblin_raider",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/01_goblin_raider",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "01_goblin_raider_hunyuan.glb",
+  "previewStats": {
+    "vertices": 172874,
+    "triangles": 345751,
+    "bytes": 6224288
+  },
+  "models": {
+    "01_goblin_raider_hunyuan.glb": {
+      "filename": "01_goblin_raider_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6224288,
+      "vertices": 172874,
+      "triangles": 345751
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:35:18.552355+00:00"
+}

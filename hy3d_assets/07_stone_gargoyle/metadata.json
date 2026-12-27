@@ -1,0 +1,29 @@
+{
+  "id": "07_stone_gargoyle",
+  "name": "07_stone_gargoyle",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/07_stone_gargoyle",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "07_stone_gargoyle_hunyuan.glb",
+  "previewStats": {
+    "vertices": 234289,
+    "triangles": 468598,
+    "bytes": 8435432
+  },
+  "models": {
+    "07_stone_gargoyle_hunyuan.glb": {
+      "filename": "07_stone_gargoyle_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8435432,
+      "vertices": 234289,
+      "triangles": 468598
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T13:44:54.705749+00:00"
+}
