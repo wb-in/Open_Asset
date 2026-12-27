@@ -1,0 +1,980 @@
+{
+  "totalCompleted": 34,
+  "totalSourceAssets": 35,
+  "skipped": [
+    {
+      "id": "03_oak_treant",
+      "reason": "Raw Hunyuan3D mesh has blobby/melted crown foliage and thin fused twig legs unsuitable for clean automated UV/texture projection."
+    }
+  ],
+  "imageApiCallsUsed": 9,
+  "imageApiSavingsNote": "Packed 3 assets x 4 exact orthographic views (12 views) per generate_image call for 24 creatures, 1 sheet for dragon, and 0 calls for 2 existing MV sheets + 7 symmetrical weapons/shield.",
+  "totals": {
+    "rawTriangles": 11880322,
+    "finishedTriangles": 368993,
+    "triangleReductionPct": 96.9,
+    "rawGlbMB": 203.9,
+    "finishedGlbMB": 112.2
+  },
+  "assets": [
+    {
+      "asset": "01_goblin_raider",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 54.1,
+      "raw": {
+        "vertices": 172874,
+        "triangles": 345751,
+        "size_bytes": 6224288
+      },
+      "finished": {
+        "file": "01_goblin_raider_finished.glb",
+        "vertices": 5998,
+        "triangles": 11999,
+        "triangle_reduction_pct": 96.5,
+        "size_bytes": 3246896,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9476,
+          "side_1": 0.9696,
+          "side_2": 0.9711,
+          "back": 0.9666
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "02_mossy_stone_troll",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 58.7,
+      "raw": {
+        "vertices": 237571,
+        "triangles": 475146,
+        "size_bytes": 8553392
+      },
+      "finished": {
+        "file": "02_mossy_stone_troll_finished.glb",
+        "vertices": 5998,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.5,
+        "size_bytes": 3482576,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9737,
+          "side_1": 0.9633,
+          "side_2": 0.9722,
+          "back": 0.9731
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "04_crimson_imp",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 47.5,
+      "raw": {
+        "vertices": 156752,
+        "triangles": 313504,
+        "size_bytes": 5643856
+      },
+      "finished": {
+        "file": "04_crimson_imp_finished.glb",
+        "vertices": 6000,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.2,
+        "size_bytes": 2901256,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9381,
+          "side_1": 0.9336,
+          "side_2": 0.9331,
+          "back": 0.9412
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "05_skeleton_soldier",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 50.1,
+      "raw": {
+        "vertices": 188350,
+        "triangles": 376956,
+        "size_bytes": 6784460
+      },
+      "finished": {
+        "file": "05_skeleton_soldier_finished.glb",
+        "vertices": 5864,
+        "triangles": 11999,
+        "triangle_reduction_pct": 96.8,
+        "size_bytes": 3637756,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.7337,
+          "side_1": 0.8683,
+          "side_2": 0.8828,
+          "back": 0.7446
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "06_lich_mage",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 67.6,
+      "raw": {
+        "vertices": 349705,
+        "triangles": 699946,
+        "size_bytes": 12596600
+      },
+      "finished": {
+        "file": "06_lich_mage_finished.glb",
+        "vertices": 5731,
+        "triangles": 11998,
+        "triangle_reduction_pct": 98.3,
+        "size_bytes": 3347664,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.914,
+          "side_1": 0.9664,
+          "side_2": 0.9616,
+          "back": 0.9207
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "07_stone_gargoyle",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 56.8,
+      "raw": {
+        "vertices": 234289,
+        "triangles": 468598,
+        "size_bytes": 8435432
+      },
+      "finished": {
+        "file": "07_stone_gargoyle_finished.glb",
+        "vertices": 5990,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.4,
+        "size_bytes": 3580152,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9267,
+          "side_1": 0.9687,
+          "side_2": 0.97,
+          "back": 0.9328
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "08_death_knight",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 52.3,
+      "raw": {
+        "vertices": 191407,
+        "triangles": 382870,
+        "size_bytes": 6892112
+      },
+      "finished": {
+        "file": "08_death_knight_finished.glb",
+        "vertices": 5972,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.9,
+        "size_bytes": 3504484,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.8692,
+          "side_1": 0.9312,
+          "side_2": 0.9341,
+          "back": 0.8718
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "09_magma_golem",
+      "mode": "mv4",
+      "style": "lava",
+      "elapsed_seconds": 63.5,
+      "raw": {
+        "vertices": 231696,
+        "triangles": 463384,
+        "size_bytes": 8341748
+      },
+      "finished": {
+        "file": "09_magma_golem_finished.glb",
+        "vertices": 6004,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.4,
+        "size_bytes": 3733944,
+        "texture_resolution": "1024x1024",
+        "has_emissive": true,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9725,
+          "side_1": 0.9846,
+          "side_2": 0.9835,
+          "back": 0.9772
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "10_frost_yeti",
+      "mode": "mv4",
+      "style": "crystal",
+      "elapsed_seconds": 71.7,
+      "raw": {
+        "vertices": 273543,
+        "triangles": 547214,
+        "size_bytes": 9849868
+      },
+      "finished": {
+        "file": "10_frost_yeti_finished.glb",
+        "vertices": 5936,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.8,
+        "size_bytes": 4030088,
+        "texture_resolution": "1024x1024",
+        "has_emissive": true,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9488,
+          "side_1": 0.9706,
+          "side_2": 0.9717,
+          "back": 0.9626
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "11_obsidian_demon_lord",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 51.1,
+      "raw": {
+        "vertices": 178528,
+        "triangles": 357064,
+        "size_bytes": 6427892
+      },
+      "finished": {
+        "file": "11_obsidian_demon_lord_finished.glb",
+        "vertices": 5996,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.6,
+        "size_bytes": 3401916,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.957,
+          "side_1": 0.4429,
+          "side_2": 0.4647,
+          "back": 0.9464
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "12_spider_queen",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 54.7,
+      "raw": {
+        "vertices": 214302,
+        "triangles": 428599,
+        "size_bytes": 7715600
+      },
+      "finished": {
+        "file": "12_spider_queen_finished.glb",
+        "vertices": 5995,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.2,
+        "size_bytes": 3396764,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9539,
+          "side_1": 0.9623,
+          "side_2": 0.9701,
+          "back": 0.9644
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "13_dire_wolf",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 53.5,
+      "raw": {
+        "vertices": 212315,
+        "triangles": 425906,
+        "size_bytes": 7659440
+      },
+      "finished": {
+        "file": "13_dire_wolf_finished.glb",
+        "vertices": 5362,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.2,
+        "size_bytes": 3488748,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.919,
+          "side_1": 0.954,
+          "side_2": 0.9552,
+          "back": 0.9268
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "14_wild_boar",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 55.5,
+      "raw": {
+        "vertices": 229553,
+        "triangles": 459787,
+        "size_bytes": 8272868
+      },
+      "finished": {
+        "file": "14_wild_boar_finished.glb",
+        "vertices": 5657,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.4,
+        "size_bytes": 3344552,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9683,
+          "side_1": 0.9506,
+          "side_2": 0.935,
+          "back": 0.9669
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "15_royal_stag",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 40.4,
+      "raw": {
+        "vertices": 92977,
+        "triangles": 185958,
+        "size_bytes": 3348000
+      },
+      "finished": {
+        "file": "15_royal_stag_finished.glb",
+        "vertices": 5998,
+        "triangles": 12000,
+        "triangle_reduction_pct": 93.5,
+        "size_bytes": 3032488,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9252,
+          "side_1": 0.9274,
+          "side_2": 0.9244,
+          "back": 0.925
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "16_grizzly_bear",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 64.7,
+      "raw": {
+        "vertices": 303506,
+        "triangles": 607524,
+        "size_bytes": 10933148
+      },
+      "finished": {
+        "file": "16_grizzly_bear_finished.glb",
+        "vertices": 5744,
+        "triangles": 12000,
+        "triangle_reduction_pct": 98.0,
+        "size_bytes": 3245100,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9872,
+          "side_1": 0.9833,
+          "side_2": 0.9848,
+          "back": 0.9868
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "17_armored_warhorse",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 51.5,
+      "raw": {
+        "vertices": 185789,
+        "triangles": 371878,
+        "size_bytes": 6692792
+      },
+      "finished": {
+        "file": "17_armored_warhorse_finished.glb",
+        "vertices": 5841,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.8,
+        "size_bytes": 3464932,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9703,
+          "side_1": 0.9675,
+          "side_2": 0.9685,
+          "back": 0.9681
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "18_desert_camel",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 51.5,
+      "raw": {
+        "vertices": 177113,
+        "triangles": 354286,
+        "size_bytes": 6377576
+      },
+      "finished": {
+        "file": "18_desert_camel_finished.glb",
+        "vertices": 5970,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.6,
+        "size_bytes": 3296128,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9329,
+          "side_1": 0.9394,
+          "side_2": 0.9355,
+          "back": 0.928
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "19_armored_war_rhino",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 52.0,
+      "raw": {
+        "vertices": 190798,
+        "triangles": 381592,
+        "size_bytes": 6869464
+      },
+      "finished": {
+        "file": "19_armored_war_rhino_finished.glb",
+        "vertices": 6002,
+        "triangles": 12000,
+        "triangle_reduction_pct": 96.9,
+        "size_bytes": 3360244,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9619,
+          "side_1": 0.9803,
+          "side_2": 0.9791,
+          "back": 0.9644
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "20_golden_griffin",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 56.1,
+      "raw": {
+        "vertices": 232095,
+        "triangles": 464304,
+        "size_bytes": 8357576
+      },
+      "finished": {
+        "file": "20_golden_griffin_finished.glb",
+        "vertices": 5938,
+        "triangles": 11999,
+        "triangle_reduction_pct": 97.4,
+        "size_bytes": 3632236,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9323,
+          "side_1": 0.947,
+          "side_2": 0.9439,
+          "back": 0.9424
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "21_crystal_slime",
+      "mode": "mv4",
+      "style": "crystal",
+      "elapsed_seconds": 66.1,
+      "raw": {
+        "vertices": 244314,
+        "triangles": 488624,
+        "size_bytes": 8796044
+      },
+      "finished": {
+        "file": "21_crystal_slime_finished.glb",
+        "vertices": 6002,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.5,
+        "size_bytes": 3120264,
+        "texture_resolution": "1024x1024",
+        "has_emissive": true,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9862,
+          "side_1": 0.9883,
+          "side_2": 0.9871,
+          "back": 0.9856
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "22_mushroom_sprite",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 59.9,
+      "raw": {
+        "vertices": 247967,
+        "triangles": 495930,
+        "size_bytes": 8927552
+      },
+      "finished": {
+        "file": "22_mushroom_sprite_finished.glb",
+        "vertices": 6002,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.6,
+        "size_bytes": 2679704,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9829,
+          "side_1": 0.9881,
+          "side_2": 0.9898,
+          "back": 0.9819
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "23_baby_red_wyvern",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 47.8,
+      "raw": {
+        "vertices": 155934,
+        "triangles": 311884,
+        "size_bytes": 5614600
+      },
+      "finished": {
+        "file": "23_baby_red_wyvern_finished.glb",
+        "vertices": 5989,
+        "triangles": 11999,
+        "triangle_reduction_pct": 96.2,
+        "size_bytes": 3330848,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9521,
+          "side_1": 0.9087,
+          "side_2": 0.9003,
+          "back": 0.9489
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "24_golden_phoenix_owl",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 43.5,
+      "raw": {
+        "vertices": 97847,
+        "triangles": 195934,
+        "size_bytes": 3526156
+      },
+      "finished": {
+        "file": "24_golden_phoenix_owl_finished.glb",
+        "vertices": 5880,
+        "triangles": 12000,
+        "triangle_reduction_pct": 93.9,
+        "size_bytes": 3619876,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9192,
+          "side_1": 0.8693,
+          "side_2": 0.8292,
+          "back": 0.918
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "25_double_battle_axe",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 33.5,
+      "raw": {
+        "vertices": 33490,
+        "triangles": 66976,
+        "size_bytes": 1206376
+      },
+      "finished": {
+        "file": "25_double_battle_axe_finished.glb",
+        "vertices": 2502,
+        "triangles": 5000,
+        "triangle_reduction_pct": 92.5,
+        "size_bytes": 2627660,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.809,
+          "back": 0.7996
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "26_spiked_warhammer",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 35.8,
+      "raw": {
+        "vertices": 43754,
+        "triangles": 87504,
+        "size_bytes": 1575880
+      },
+      "finished": {
+        "file": "26_spiked_warhammer_finished.glb",
+        "vertices": 2502,
+        "triangles": 5000,
+        "triangle_reduction_pct": 94.3,
+        "size_bytes": 3223204,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.7969,
+          "back": 0.7827
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "27_golden_scimitar",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 28.3,
+      "raw": {
+        "vertices": 24956,
+        "triangles": 49908,
+        "size_bytes": 899152
+      },
+      "finished": {
+        "file": "27_golden_scimitar_finished.glb",
+        "vertices": 2502,
+        "triangles": 5000,
+        "triangle_reduction_pct": 90.0,
+        "size_bytes": 1439744,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.7656,
+          "back": 0.7759
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "28_steel_halberd",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 28.2,
+      "raw": {
+        "vertices": 22694,
+        "triangles": 45384,
+        "size_bytes": 817716
+      },
+      "finished": {
+        "file": "28_steel_halberd_finished.glb",
+        "vertices": 2502,
+        "triangles": 5000,
+        "triangle_reduction_pct": 89.0,
+        "size_bytes": 1211652,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.6826,
+          "back": 0.7087
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "dragon_single_demo",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 47.5,
+      "raw": {
+        "vertices": 131521,
+        "triangles": 263060,
+        "size_bytes": 4735756
+      },
+      "finished": {
+        "file": "dragon_single_demo_finished.glb",
+        "vertices": 7488,
+        "triangles": 15000,
+        "triangle_reduction_pct": 94.3,
+        "size_bytes": 3330552,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.8692,
+          "side_1": 0.8713,
+          "side_2": 0.8829,
+          "back": 0.814
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "mmorpg_arcane_staff",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 35.8,
+      "raw": {
+        "vertices": 41513,
+        "triangles": 83026,
+        "size_bytes": 1495252
+      },
+      "finished": {
+        "file": "mmorpg_arcane_staff_finished.glb",
+        "vertices": 2500,
+        "triangles": 5000,
+        "triangle_reduction_pct": 94.0,
+        "size_bytes": 3672844,
+        "texture_resolution": "1024x1024",
+        "has_emissive": true,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.8233,
+          "back": 0.8221
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "mmorpg_greatsword",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 32.7,
+      "raw": {
+        "vertices": 24722,
+        "triangles": 49440,
+        "size_bytes": 890728
+      },
+      "finished": {
+        "file": "mmorpg_greatsword_finished.glb",
+        "vertices": 2502,
+        "triangles": 5000,
+        "triangle_reduction_pct": 89.9,
+        "size_bytes": 2016860,
+        "texture_resolution": "1024x1024",
+        "has_emissive": true,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.8923,
+          "back": 0.8909
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "mmorpg_knight_armor",
+      "mode": "mv4",
+      "style": "default",
+      "elapsed_seconds": 58.4,
+      "raw": {
+        "vertices": 237754,
+        "triangles": 475712,
+        "size_bytes": 8562380
+      },
+      "finished": {
+        "file": "mmorpg_knight_armor_finished.glb",
+        "vertices": 5898,
+        "triangles": 12000,
+        "triangle_reduction_pct": 97.5,
+        "size_bytes": 3850180,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9685,
+          "side_1": 0.9575,
+          "side_2": 0.9536,
+          "back": 0.9683
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "mmorpg_royal_shield",
+      "mode": "sym",
+      "style": "weapon",
+      "elapsed_seconds": 43.1,
+      "raw": {
+        "vertices": 108382,
+        "triangles": 216759,
+        "size_bytes": 3902480
+      },
+      "finished": {
+        "file": "mmorpg_royal_shield_finished.glb",
+        "vertices": 4002,
+        "triangles": 7999,
+        "triangle_reduction_pct": 96.3,
+        "size_bytes": 2756660,
+        "texture_resolution": "1024x1024",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9525,
+          "back": 0.9476
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "scout_mech_mv_sheet",
+      "mode": "mv6",
+      "style": "mech",
+      "elapsed_seconds": 78.3,
+      "raw": {
+        "vertices": 186640,
+        "triangles": 373284,
+        "size_bytes": 6719876
+      },
+      "finished": {
+        "file": "scout_mech_mv_sheet_finished.glb",
+        "vertices": 6998,
+        "triangles": 14000,
+        "triangle_reduction_pct": 96.2,
+        "size_bytes": 6161380,
+        "texture_resolution": "1536x1536",
+        "has_emissive": false,
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.905,
+          "back": 0.9068,
+          "side_1": 0.9048,
+          "side_2": 0.9,
+          "top": 0.7642,
+          "bottom": 0.7736
+        },
+        "direct_coverage_pct": 100.0
+      }
+    },
+    {
+      "asset": "treasure_chest_mv_sheet",
+      "pipeline": "Blender 4.2.23 LTS (headless Cycles CPU) + 6-view orthographic projection + smart PBR material synthesis",
+      "elapsed_seconds": 212.1,
+      "raw": {
+        "file": "hy3d_assets/treasure_chest_mv_sheet/treasure_chest_mv_sheet_hunyuan.glb",
+        "vertices": 283313,
+        "triangles": 566630,
+        "size_bytes": 10200104,
+        "textured": false,
+        "has_uv": false,
+        "has_normals": false
+      },
+      "finished": {
+        "file": "finished_model/treasure_chest_mv_sheet/treasure_chest_finished.glb",
+        "vertices": 6998,
+        "triangles": 14000,
+        "triangle_reduction_pct": 97.5,
+        "size_bytes": 9525248,
+        "textured": true,
+        "texture_resolution": "2048x2048",
+        "maps": [
+          "albedo.png",
+          "normal.png",
+          "ao.png",
+          "roughness.png",
+          "metallic.png",
+          "orm.png"
+        ],
+        "shells_removed": 0,
+        "view_alignment_iou": {
+          "front": 0.9763,
+          "back": 0.9717,
+          "side_1": 0.9694,
+          "side_2": 0.9693,
+          "top": 0.9401,
+          "bottom": 0.9251
+        },
+        "direct_6view_coverage_pct": 100.0,
+        "bounds_meters": {
+          "width_x": 1.0,
+          "depth_y": 0.766,
+          "height_z": 0.837,
+          "pivot": "bottom-center (0, 0, 0), front=-Y"
+        }
+      }
+    }
+  ]
+}
