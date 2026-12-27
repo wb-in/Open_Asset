@@ -137,9 +137,10 @@ def _try_blender_polish(
             report_path.unlink()
         if stats:
             status = (
-                f"Blender {stats['blenderVersion'].split()[0]} OK: "
+                f"Blender {stats['blenderVersion'].split()[0]} OK (v{stats.get('polishVersion', 2)}): "
                 f"{stats['trisBefore']:,}->{stats['trisAfter']:,} tris, "
-                f"welded={stats['weldedVerts']}, dropped_islands={stats['removedIslands']}"
+                f"shells={stats.get('shellsBefore', '?')}, "
+                f"dropped_islands={stats['removedIslands']} ({stats.get('droppedTris', 0)} tris)"
             )
         else:
             status = "Blender OK"
@@ -311,7 +312,13 @@ def backup_from_factory(
             and blender_src is not None
             and blender_src.exists()
             and game_glb_path is not None
-            and (sf3d_updated or src_copied or not game_glb_path.exists() or not (blender_stats or {}).get('uvSafe'))
+            and (
+                sf3d_updated
+                or src_copied
+                or not game_glb_path.exists()
+                or not (blender_stats or {}).get('uvSafe')
+                or int((blender_stats or {}).get('polishVersion') or 0) < 2
+            )
         )
         if blender_needed and (blender_limit <= 0 or blender_runs < blender_limit or sf3d_updated):
             print(f"  [Blender] Polishing {base} (max_tris={blender_max_tris})...", flush=True)
