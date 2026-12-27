@@ -125,3 +125,15 @@
   - `mmorpg_battle_axe_sf3d_game.glb`: `8,400 -> 8,400 tris`, `shells=1`, `0` dropped, `1,302,536 B`. **Visual: EXCELLENT.**
   - `mmorpg_crystal_rock_sf3d_game.glb`: `32,110 -> 14,999 tris`, `shells=1`, `0` dropped, `1,590,292 B`. **Visual: EXCELLENT.**
 - Note: remaining 15 older vault assets will auto-polish in batches of `6` on future `vault-sync.yml` runs (daily cron or manual dispatch).
+
+### Blender AO Baking (v3) & `gltfpack` v1.3 Mobile Compression (`b1e138e` + `52049634710` -> `52984a9`)
+- Added gentle **Cycles CPU Ambient Occlusion baking** (`ShaderNodeAmbientOcclusion` -> `EMIT`, `str=0.35`, `512px`, `margin=6`, safe fallback) directly inside `scripts/blender_polish.py` (`polishVersion=3`).
+- Added official **Meshoptimizer `gltfpack` v1.3** (`-cc -tw -tq color 8 -tq normal 10 -kn -km`) inside `scripts/vault_sync.py`, saving a **separate** `*_sf3d_mobile.glb` next to universal `*_sf3d_game.glb` (simple viewers keep using `*_sf3d_game.glb`, Unity/Godot/Unreal/Three.js can use `*_sf3d_mobile.glb`).
+- **Live verified (`52049634710`, `completed/success`, commit `52984a9`)** across all 6 priority assets (`0` dropped pieces, all 6 previews visually verified clean & richer depth):
+  - `goblin_king`: `2,100 KB -> 347 KB` (**6.1× smaller**), `AO mean=0.37` (atlas gutter included)
+  - `mmorpg_treasure_chest`: `2,218 KB -> 377 KB` (**5.9× smaller**), `AO mean=0.50`
+  - `oak_tree`: `2,700 KB -> 484 KB` (**5.6× smaller**), `AO mean=0.39`
+  - `mmorpg_runic_hammer`: `1,399 KB -> 216 KB` (**6.5× smaller**), `AO mean=0.31`
+  - `mmorpg_battle_axe`: `1,572 KB -> 247 KB` (**6.3× smaller**), `AO mean=0.32`
+  - `mmorpg_crystal_rock`: `1,907 KB -> 317 KB` (**6.0× smaller**), `AO mean=0.36`
+- Note: `aoMean` averages over the whole UV image including empty `0.0` gutter pixels; visible surface islands have natural gentle crevice shading with zero black seams.

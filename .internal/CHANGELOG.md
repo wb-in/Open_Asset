@@ -1,3 +1,8 @@
+## 2026-12-26 — Blender AO Baking (v3) & `gltfpack` v1.3 Mobile Compression
+- Upgraded `scripts/blender_polish.py` (v3, `b1e138e`) with gentle Cycles CPU Ambient Occlusion baking (`ShaderNodeAmbientOcclusion -> EMIT`, `str=0.35`, `512px`, safe fallback).
+- Upgraded `scripts/vault_sync.py` with official `gltfpack` v1.3 producing separate compressed `*_sf3d_mobile.glb` files (`5.6×–6.5×` smaller with quality-8 color WebP + quality-10 normal WebP) alongside universal `*_sf3d_game.glb`.
+- Verified live (`52049634710` -> `52984a9`): all 6 priority assets passed with `0` dropped pieces, clean crevice depth, and verified mobile GLBs (`216–484 KB`).
+
 ## 2026-12-26 — Blender Auto-Polish v2 (Zero Holes) & Smooth Textured Previews
 - Fixed `scripts/blender_polish.py` (v2, `6582fc2`): replaced UV-index island pruning with quantized 3D position shell detection (`bm.verts/faces.index_update()`), `min_island_ratio=0.002`, and `5%` max-drop safety cap so real surface chunks are never deleted.
 - Upgraded `scripts/render_preview.py` to a pure NumPy smooth UV-textured z-buffer rasterizer (eliminated flat-shaded low-poly mosaic artifacts).
