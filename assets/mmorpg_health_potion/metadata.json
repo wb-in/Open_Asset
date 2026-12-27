@@ -9,16 +9,51 @@
   "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
-  "gameModel": null,
-  "blenderStatus": null,
-  "blenderStats": null,
-  "mobileModel": null,
-  "gltfpackStatus": null,
-  "gltfpackStats": null,
+  "gameModel": "mmorpg_health_potion_sf3d_game.glb",
+  "blenderStatus": "Blender 5.0.1 OK (v3): 27,858->14,999 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.41, str=0.35, 512px)",
+  "blenderStats": {
+    "polishVersion": 3,
+    "blenderVersion": "5.0.1",
+    "vertsBefore": 19328,
+    "trisBefore": 27858,
+    "vertsAfter": 12882,
+    "trisAfter": 14999,
+    "weldedVerts": 0,
+    "shellsBefore": 1,
+    "removedIslands": 0,
+    "droppedTris": 0,
+    "decimated": true,
+    "uvSafe": true,
+    "aoBaked": true,
+    "aoMean": 0.4118,
+    "aoStrength": 0.35,
+    "aoStatus": "AO OK (mean=0.41, str=0.35, 512px)",
+    "maxTris": 15000,
+    "bboxMinBlenderZUp": [
+      -0.3249,
+      -0.3337,
+      0.0
+    ],
+    "bboxMaxBlenderZUp": [
+      0.3249,
+      0.3337,
+      0.9202
+    ],
+    "bytes": 2073924
+  },
+  "mobileModel": "mmorpg_health_potion_sf3d_mobile.glb",
+  "gltfpackStatus": "gltfpack OK: 2025KB -> 313KB (6.5x smaller)",
+  "gltfpackStats": {
+    "version": "1.3",
+    "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+    "inputBytes": 2073924,
+    "bytes": 320940,
+    "ratio": 6.46
+  },
   "previewStats": {
-    "vertices": 20302,
-    "triangles": 27858,
-    "bytes": 2152604
+    "vertices": 12888,
+    "triangles": 14999,
+    "bytes": 2073924
   },
   "models": {
     "mmorpg_health_potion_sf3d.glb": {
@@ -34,7 +69,22 @@
       "texSize": 1024,
       "vertices": 20302,
       "triangles": 27858
+    },
+    "mmorpg_health_potion_sf3d_game.glb": {
+      "filename": "mmorpg_health_potion_sf3d_game.glb",
+      "engine": "SF3D_GAME",
+      "sizeBytes": 2073924,
+      "vertices": 12888,
+      "triangles": 14999
+    },
+    "mmorpg_health_potion_sf3d_mobile.glb": {
+      "filename": "mmorpg_health_potion_sf3d_mobile.glb",
+      "engine": "SF3D_MOBILE",
+      "sizeBytes": 320940,
+      "vertices": 12882,
+      "triangles": 14999,
+      "ratio": 6.46
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:19:51.019276+00:00"
+  "lastSyncedUtc": "2026-12-27T03:45:10.730523+00:00"
 }

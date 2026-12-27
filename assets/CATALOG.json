@@ -2,8 +2,8 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-27T03:19:59.630933+00:00",
-  "totalAssets": 21,
+  "updatedAtUtc": "2026-12-27T03:45:23.866060+00:00",
+  "totalAssets": 22,
   "assets": [
     {
       "id": "1000978019",
@@ -16,16 +16,51 @@
       "hdModel": "1000978019_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=160 pitch=-8 IoU=0.78 match=0.39 mirror=False OK",
-      "gameModel": null,
-      "blenderStatus": null,
-      "blenderStats": null,
-      "mobileModel": null,
-      "gltfpackStatus": null,
-      "gltfpackStats": null,
+      "gameModel": "1000978019_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 17,000->14,999 tris, shells=2, dropped=0 (0 tris), AO OK (mean=0.29, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 13814,
+        "trisBefore": 17000,
+        "vertsAfter": 12804,
+        "trisAfter": 14999,
+        "weldedVerts": 0,
+        "shellsBefore": 2,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": true,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.2914,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.29, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.2726,
+          -0.2021,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.2726,
+          0.2021,
+          0.8974
+        ],
+        "bytes": 1917512
+      },
+      "mobileModel": "1000978019_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 1872KB -> 317KB (5.9x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 1917512,
+        "bytes": 325328,
+        "ratio": 5.89
+      },
       "previewStats": {
-        "vertices": 14637,
-        "triangles": 17000,
-        "bytes": 1790924
+        "vertices": 12803,
+        "triangles": 14999,
+        "bytes": 1917512
       },
       "models": {
         "1000978019_sf3d.glb": {
@@ -46,9 +81,112 @@
           "texSize": 1024,
           "vertices": 14637,
           "triangles": 17000
+        },
+        "1000978019_sf3d_game.glb": {
+          "filename": "1000978019_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 1917512,
+          "vertices": 12803,
+          "triangles": 14999
+        },
+        "1000978019_sf3d_mobile.glb": {
+          "filename": "1000978019_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 325328,
+          "vertices": 12804,
+          "triangles": 14999,
+          "ratio": 5.89
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.019075+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:46.441844+00:00"
+    },
+    {
+      "id": "fantasy_dragon",
+      "name": "fantasy_dragon",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "mirrorBack": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "hdModel": "fantasy_dragon_sf3d_hd.glb",
+      "hdCompareFile": "hd_compare.jpg",
+      "hdStatus": "yaw=180 pitch=-8 IoU=0.80 match=0.37 mirror=False OK",
+      "gameModel": "fantasy_dragon_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 26,614->14,998 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.31, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 19082,
+        "trisBefore": 26614,
+        "vertsAfter": 13210,
+        "trisAfter": 14998,
+        "weldedVerts": 0,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": true,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.3138,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.31, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.4403,
+          -0.2317,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.4403,
+          0.2317,
+          0.8805
+        ],
+        "bytes": 2008852
+      },
+      "mobileModel": "fantasy_dragon_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 1961KB -> 324KB (6.0x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 2008852,
+        "bytes": 332144,
+        "ratio": 6.05
+      },
+      "previewStats": {
+        "vertices": 13205,
+        "triangles": 14998,
+        "bytes": 2008852
+      },
+      "models": {
+        "fantasy_dragon_sf3d.glb": {
+          "filename": "fantasy_dragon_sf3d.glb",
+          "engine": "SF3D",
+          "sizeBytes": 1414304
+        },
+        "fantasy_dragon_sf3d_hd.glb": {
+          "filename": "fantasy_dragon_sf3d_hd.glb",
+          "engine": "SF3D_HD",
+          "sizeBytes": 2085812,
+          "mirrorBack": false,
+          "texSize": 1024
+        },
+        "fantasy_dragon_sf3d_game.glb": {
+          "filename": "fantasy_dragon_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 2008852,
+          "vertices": 13205,
+          "triangles": 14998
+        },
+        "fantasy_dragon_sf3d_mobile.glb": {
+          "filename": "fantasy_dragon_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 332144,
+          "vertices": 13210,
+          "triangles": 14998,
+          "ratio": 6.05
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T03:45:04.899588+00:00"
     },
     {
       "id": "goblin_king",
@@ -138,7 +276,7 @@
           "ratio": 6.05
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:29.434902+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.790293+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
@@ -228,7 +366,7 @@
           "ratio": 6.35
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:45.997240+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.792695+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
@@ -318,7 +456,7 @@
           "ratio": 6.0
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.018611+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.793036+00:00"
     },
     {
       "id": "mmorpg_health_potion",
@@ -331,16 +469,51 @@
       "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
-      "gameModel": null,
-      "blenderStatus": null,
-      "blenderStats": null,
-      "mobileModel": null,
-      "gltfpackStatus": null,
-      "gltfpackStats": null,
+      "gameModel": "mmorpg_health_potion_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 27,858->14,999 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.41, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 19328,
+        "trisBefore": 27858,
+        "vertsAfter": 12882,
+        "trisAfter": 14999,
+        "weldedVerts": 0,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": true,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.4118,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.41, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.3249,
+          -0.3337,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.3249,
+          0.3337,
+          0.9202
+        ],
+        "bytes": 2073924
+      },
+      "mobileModel": "mmorpg_health_potion_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 2025KB -> 313KB (6.5x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 2073924,
+        "bytes": 320940,
+        "ratio": 6.46
+      },
       "previewStats": {
-        "vertices": 20302,
-        "triangles": 27858,
-        "bytes": 2152604
+        "vertices": 12888,
+        "triangles": 14999,
+        "bytes": 2073924
       },
       "models": {
         "mmorpg_health_potion_sf3d.glb": {
@@ -356,9 +529,24 @@
           "texSize": 1024,
           "vertices": 20302,
           "triangles": 27858
+        },
+        "mmorpg_health_potion_sf3d_game.glb": {
+          "filename": "mmorpg_health_potion_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 2073924,
+          "vertices": 12888,
+          "triangles": 14999
+        },
+        "mmorpg_health_potion_sf3d_mobile.glb": {
+          "filename": "mmorpg_health_potion_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 320940,
+          "vertices": 12882,
+          "triangles": 14999,
+          "ratio": 6.46
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.019276+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:10.730523+00:00"
     },
     {
       "id": "mmorpg_runic_hammer",
@@ -448,7 +636,7 @@
           "ratio": 6.47
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:43.024493+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.791457+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
@@ -538,7 +726,7 @@
           "ratio": 5.87
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:34.872428+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.790764+00:00"
     },
     {
       "id": "oak_tree",
@@ -628,7 +816,7 @@
           "ratio": 5.58
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:40.011455+00:00"
+      "lastSyncedUtc": "2026-12-27T03:44:02.791104+00:00"
     },
     {
       "id": "zth_blacksmith_anvil",
@@ -641,16 +829,51 @@
       "hdModel": "zth_blacksmith_anvil_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-8 IoU=0.90 match=0.40 mirror=False OK",
-      "gameModel": null,
-      "blenderStatus": null,
-      "blenderStats": null,
-      "mobileModel": null,
-      "gltfpackStatus": null,
-      "gltfpackStats": null,
+      "gameModel": "zth_blacksmith_anvil_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 36,168->15,000 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.35, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 21468,
+        "trisBefore": 36168,
+        "vertsAfter": 10868,
+        "trisAfter": 15000,
+        "weldedVerts": 0,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": true,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.3478,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.35, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.4338,
+          -0.3616,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.4338,
+          0.3616,
+          0.8107
+        ],
+        "bytes": 1721968
+      },
+      "mobileModel": "zth_blacksmith_anvil_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 1681KB -> 282KB (5.9x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 1721968,
+        "bytes": 289672,
+        "ratio": 5.94
+      },
       "previewStats": {
-        "vertices": 22178,
-        "triangles": 36168,
-        "bytes": 2139852
+        "vertices": 10878,
+        "triangles": 15000,
+        "bytes": 1721968
       },
       "models": {
         "zth_blacksmith_anvil_sf3d.glb": {
@@ -666,9 +889,24 @@
           "texSize": 1024,
           "vertices": 22178,
           "triangles": 36168
+        },
+        "zth_blacksmith_anvil_sf3d_game.glb": {
+          "filename": "zth_blacksmith_anvil_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 1721968,
+          "vertices": 10878,
+          "triangles": 15000
+        },
+        "zth_blacksmith_anvil_sf3d_mobile.glb": {
+          "filename": "zth_blacksmith_anvil_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 289672,
+          "vertices": 10868,
+          "triangles": 15000,
+          "ratio": 5.94
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.019448+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:16.671355+00:00"
     },
     {
       "id": "zth_guild_banner",
@@ -681,16 +919,51 @@
       "hdModel": "zth_guild_banner_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=184 pitch=-8 IoU=0.97 match=0.55 mirror=False OK",
-      "gameModel": null,
-      "blenderStatus": null,
-      "blenderStats": null,
-      "mobileModel": null,
-      "gltfpackStatus": null,
-      "gltfpackStats": null,
+      "gameModel": "zth_guild_banner_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 7,400->7,400 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.28, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 4867,
+        "trisBefore": 7400,
+        "vertsAfter": 4867,
+        "trisAfter": 7400,
+        "weldedVerts": 0,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": false,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.2838,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.28, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.178,
+          -0.0561,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.178,
+          0.0561,
+          0.9491
+        ],
+        "bytes": 1172004
+      },
+      "mobileModel": "zth_guild_banner_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 1144KB -> 175KB (6.5x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 1172004,
+        "bytes": 180156,
+        "ratio": 6.51
+      },
       "previewStats": {
-        "vertices": 5004,
+        "vertices": 4898,
         "triangles": 7400,
-        "bytes": 953160
+        "bytes": 1172004
       },
       "models": {
         "zth_guild_banner_sf3d.glb": {
@@ -706,9 +979,24 @@
           "texSize": 1024,
           "vertices": 5004,
           "triangles": 7400
+        },
+        "zth_guild_banner_sf3d_game.glb": {
+          "filename": "zth_guild_banner_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 1172004,
+          "vertices": 4898,
+          "triangles": 7400
+        },
+        "zth_guild_banner_sf3d_mobile.glb": {
+          "filename": "zth_guild_banner_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 180156,
+          "vertices": 4867,
+          "triangles": 7400,
+          "ratio": 6.51
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.019622+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:19.656647+00:00"
     },
     {
       "id": "zth_guild_greatsword",
@@ -721,16 +1009,51 @@
       "hdModel": "zth_guild_greatsword_sf3d_hd.glb",
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=178 pitch=0 IoU=0.97 match=0.47 mirror=True OK",
-      "gameModel": null,
-      "blenderStatus": null,
-      "blenderStats": null,
-      "mobileModel": null,
-      "gltfpackStatus": null,
-      "gltfpackStats": null,
+      "gameModel": "zth_guild_greatsword_sf3d_game.glb",
+      "blenderStatus": "Blender 5.0.1 OK (v3): 4,168->4,168 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.25, str=0.35, 512px)",
+      "blenderStats": {
+        "polishVersion": 3,
+        "blenderVersion": "5.0.1",
+        "vertsBefore": 2898,
+        "trisBefore": 4168,
+        "vertsAfter": 2898,
+        "trisAfter": 4168,
+        "weldedVerts": 0,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
+        "decimated": false,
+        "uvSafe": true,
+        "aoBaked": true,
+        "aoMean": 0.2467,
+        "aoStrength": 0.35,
+        "aoStatus": "AO OK (mean=0.25, str=0.35, 512px)",
+        "maxTris": 15000,
+        "bboxMinBlenderZUp": [
+          -0.1599,
+          -0.0262,
+          0.0
+        ],
+        "bboxMaxBlenderZUp": [
+          0.1599,
+          0.0262,
+          0.9623
+        ],
+        "bytes": 1007628
+      },
+      "mobileModel": "zth_guild_greatsword_sf3d_mobile.glb",
+      "gltfpackStatus": "gltfpack OK: 984KB -> 157KB (6.2x smaller)",
+      "gltfpackStats": {
+        "version": "1.3",
+        "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+        "inputBytes": 1007628,
+        "bytes": 161320,
+        "ratio": 6.25
+      },
       "previewStats": {
-        "vertices": 2991,
+        "vertices": 2921,
         "triangles": 4168,
-        "bytes": 802264
+        "bytes": 1007628
       },
       "models": {
         "zth_guild_greatsword_sf3d.glb": {
@@ -746,9 +1069,24 @@
           "texSize": 1024,
           "vertices": 2991,
           "triangles": 4168
+        },
+        "zth_guild_greatsword_sf3d_game.glb": {
+          "filename": "zth_guild_greatsword_sf3d_game.glb",
+          "engine": "SF3D_GAME",
+          "sizeBytes": 1007628,
+          "vertices": 2921,
+          "triangles": 4168
+        },
+        "zth_guild_greatsword_sf3d_mobile.glb": {
+          "filename": "zth_guild_greatsword_sf3d_mobile.glb",
+          "engine": "SF3D_MOBILE",
+          "sizeBytes": 161320,
+          "vertices": 2898,
+          "triangles": 4168,
+          "ratio": 6.25
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.019831+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:21.833289+00:00"
     },
     {
       "id": "zth_guild_lantern_post",
@@ -788,7 +1126,7 @@
           "triangles": 8448
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.020008+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:21.833922+00:00"
     },
     {
       "id": "zth_guild_quest_board",
@@ -828,7 +1166,7 @@
           "triangles": 28130
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.020165+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:21.834328+00:00"
     },
     {
       "id": "zth_rift_dagger",
@@ -868,7 +1206,7 @@
           "triangles": 5168
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.020322+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:21.834718+00:00"
     },
     {
       "id": "zth_ruin_obelisk",
@@ -908,7 +1246,7 @@
           "triangles": 15271
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:51.020469+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:21.835220+00:00"
     },
     {
       "id": "zth_runic_katana",
@@ -939,7 +1277,7 @@
           "sizeBytes": 341676
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:58.622613+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:22.965945+00:00"
     },
     {
       "id": "zth_scholar_staff",
@@ -979,7 +1317,7 @@
           "triangles": 4272
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:58.623089+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:22.966596+00:00"
     },
     {
       "id": "zth_warden_shield",
@@ -1019,7 +1357,7 @@
           "triangles": 19974
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:58.623278+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:22.967039+00:00"
     },
     {
       "id": "zth_wayfarer_bow",
@@ -1050,7 +1388,7 @@
           "sizeBytes": 347660
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:59.629567+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:23.863636+00:00"
     },
     {
       "id": "zth_waystone_pillar",
@@ -1090,7 +1428,7 @@
           "triangles": 15800
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:59.630054+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:23.864274+00:00"
     },
     {
       "id": "zth_woldgate_arch",
@@ -1130,7 +1468,7 @@
           "triangles": 23700
         }
       },
-      "lastSyncedUtc": "2026-12-27T03:19:59.630261+00:00"
+      "lastSyncedUtc": "2026-12-27T03:45:23.864692+00:00"
     }
   ]
 }
