@@ -1,0 +1,19 @@
+{
+  "id": "131_armored_cyber_sedan",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 227550,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.7,
+  "rawGlbMB": 3.91,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.981,
+    "right": 0.98,
+    "back": 0.983,
+    "left": 0.979
+  },
+  "elapsedSec": 29.0
+}

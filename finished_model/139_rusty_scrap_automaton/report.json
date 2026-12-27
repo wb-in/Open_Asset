@@ -1,0 +1,19 @@
+{
+  "id": "139_rusty_scrap_automaton",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 299484,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.0,
+  "rawGlbMB": 5.15,
+  "finishedGlbMB": 1.58,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.929,
+    "right": 0.943,
+    "back": 0.938,
+    "left": 0.952
+  },
+  "elapsedSec": 36.0
+}

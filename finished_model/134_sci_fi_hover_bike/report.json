@@ -1,0 +1,19 @@
+{
+  "id": "134_sci_fi_hover_bike",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 314092,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.2,
+  "rawGlbMB": 5.4,
+  "finishedGlbMB": 1.65,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.904,
+    "right": 0.92,
+    "back": 0.917,
+    "left": 0.919
+  },
+  "elapsedSec": 32.3
+}

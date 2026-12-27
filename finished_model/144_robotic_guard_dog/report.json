@@ -1,0 +1,19 @@
+{
+  "id": "144_robotic_guard_dog",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 431218,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 7.41,
+  "finishedGlbMB": 1.83,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.939,
+    "right": 0.932,
+    "back": 0.917,
+    "left": 0.916
+  },
+  "elapsedSec": 43.1
+}

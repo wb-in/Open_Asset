@@ -1,0 +1,19 @@
+{
+  "id": "135_tactical_humvee_apc",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 559367,
+  "finishedTriangles": 11999,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 9.61,
+  "finishedGlbMB": 1.44,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.936,
+    "right": 0.95,
+    "back": 0.937,
+    "left": 0.95
+  },
+  "elapsedSec": 51.8
+}

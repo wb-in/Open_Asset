@@ -1,0 +1,19 @@
+{
+  "id": "156_dynamite_bundle",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 423110,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 7.27,
+  "finishedGlbMB": 1.45,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.975,
+    "right": 0.977,
+    "back": 0.963,
+    "left": 0.981
+  },
+  "elapsedSec": 42.0
+}

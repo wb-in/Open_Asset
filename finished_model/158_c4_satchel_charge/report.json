@@ -1,0 +1,19 @@
+{
+  "id": "158_c4_satchel_charge",
+  "mode": "mv4",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 246766,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 4.24,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.977,
+    "right": 0.974,
+    "back": 0.976,
+    "left": 0.98
+  },
+  "elapsedSec": 31.0
+}

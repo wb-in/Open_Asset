@@ -1,0 +1,19 @@
+{
+  "id": "140_stealth_combat_bot",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 284684,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.8,
+  "rawGlbMB": 4.89,
+  "finishedGlbMB": 1.63,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.955,
+    "right": 0.96,
+    "back": 0.953,
+    "left": 0.958
+  },
+  "elapsedSec": 30.4
+}

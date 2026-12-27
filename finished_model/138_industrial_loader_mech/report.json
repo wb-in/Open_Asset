@@ -1,0 +1,19 @@
+{
+  "id": "138_industrial_loader_mech",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 520704,
+  "finishedTriangles": 14000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 8.95,
+  "finishedGlbMB": 1.28,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.949,
+    "right": 0.96,
+    "back": 0.946,
+    "left": 0.95
+  },
+  "elapsedSec": 53.8
+}

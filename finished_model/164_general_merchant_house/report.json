@@ -1,0 +1,19 @@
+{
+  "id": "164_general_merchant_house",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 502698,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 8.64,
+  "finishedGlbMB": 1.85,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.978,
+    "right": 0.97,
+    "back": 0.979,
+    "left": 0.974
+  },
+  "elapsedSec": 53.0
+}

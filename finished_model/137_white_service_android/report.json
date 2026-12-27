@@ -1,0 +1,19 @@
+{
+  "id": "137_white_service_android",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 160492,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 92.5,
+  "rawGlbMB": 2.76,
+  "finishedGlbMB": 1.98,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.892,
+    "right": 0.895,
+    "back": 0.899,
+    "left": 0.887
+  },
+  "elapsedSec": 24.3
+}

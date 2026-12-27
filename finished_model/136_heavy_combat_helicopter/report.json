@@ -1,0 +1,19 @@
+{
+  "id": "136_heavy_combat_helicopter",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 453110,
+  "finishedTriangles": 14998,
+  "triangleReductionPct": 96.7,
+  "rawGlbMB": 7.79,
+  "finishedGlbMB": 1.73,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.94,
+    "right": 0.938,
+    "back": 0.942,
+    "left": 0.945
+  },
+  "elapsedSec": 43.2
+}

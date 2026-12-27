@@ -1,0 +1,19 @@
+{
+  "id": "142_floating_sphere_drone",
+  "mode": "mv4",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 376752,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 6.47,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.904,
+    "right": 0.901,
+    "back": 0.849,
+    "left": 0.906
+  },
+  "elapsedSec": 36.5
+}

@@ -1,0 +1,19 @@
+{
+  "id": "128_djinn_genie_lord",
+  "mode": "mv4",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 215410,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.4,
+  "rawGlbMB": 3.7,
+  "finishedGlbMB": 1.83,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.94,
+    "right": 0.463,
+    "back": 0.931,
+    "left": 0.526
+  },
+  "elapsedSec": 28.5
+}

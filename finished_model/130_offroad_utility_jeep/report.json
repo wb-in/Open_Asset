@@ -1,0 +1,19 @@
+{
+  "id": "130_offroad_utility_jeep",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 499934,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 8.59,
+  "finishedGlbMB": 1.45,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.973,
+    "right": 0.982,
+    "back": 0.978,
+    "left": 0.982
+  },
+  "elapsedSec": 45.2
+}

@@ -1,0 +1,19 @@
+{
+  "id": "129_retro_sports_coupe",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 212332,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.3,
+  "rawGlbMB": 3.65,
+  "finishedGlbMB": 1.81,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.976,
+    "right": 0.985,
+    "back": 0.978,
+    "left": 0.985
+  },
+  "elapsedSec": 26.1
+}

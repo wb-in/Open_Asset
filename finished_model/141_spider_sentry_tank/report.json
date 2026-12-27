@@ -1,0 +1,19 @@
+{
+  "id": "141_spider_sentry_tank",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 510246,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 8.77,
+  "finishedGlbMB": 1.46,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.969,
+    "right": 0.959,
+    "back": 0.97,
+    "left": 0.955
+  },
+  "elapsedSec": 46.6
+}

@@ -1,0 +1,19 @@
+{
+  "id": "159_rpg_rocket_missile",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 193320,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 96.9,
+  "rawGlbMB": 3.32,
+  "finishedGlbMB": 1.73,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.965,
+    "right": 0.976,
+    "back": 0.965,
+    "left": 0.977
+  },
+  "elapsedSec": 22.6
+}

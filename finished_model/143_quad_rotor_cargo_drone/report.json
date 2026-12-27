@@ -1,0 +1,19 @@
+{
+  "id": "143_quad_rotor_cargo_drone",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 315974,
+  "finishedTriangles": 14000,
+  "triangleReductionPct": 95.6,
+  "rawGlbMB": 5.43,
+  "finishedGlbMB": 1.62,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.917,
+    "right": 0.941,
+    "back": 0.906,
+    "left": 0.939
+  },
+  "elapsedSec": 32.0
+}

@@ -1,0 +1,19 @@
+{
+  "id": "133_armored_battle_tank",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 632385,
+  "finishedTriangles": 13999,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 10.86,
+  "finishedGlbMB": 1.23,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.981,
+    "right": 0.97,
+    "back": 0.979,
+    "left": 0.971
+  },
+  "elapsedSec": 53.8
+}

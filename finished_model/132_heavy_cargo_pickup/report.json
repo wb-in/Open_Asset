@@ -1,0 +1,19 @@
+{
+  "id": "132_heavy_cargo_pickup",
+  "mode": "mv4",
+  "style": "vehicle",
+  "textureRes": 1024,
+  "rawTriangles": 429354,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 7.38,
+  "finishedGlbMB": 1.31,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.979,
+    "right": 0.976,
+    "back": 0.982,
+    "left": 0.975
+  },
+  "elapsedSec": 33.9
+}
