@@ -1,0 +1,19 @@
+{
+  "id": "115_orc_berserker",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 407058,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.1,
+  "rawGlbMB": 7.0,
+  "finishedGlbMB": 1.4,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.946,
+    "right": 0.954,
+    "back": 0.961,
+    "left": 0.965
+  },
+  "elapsedSec": 48.9
+}

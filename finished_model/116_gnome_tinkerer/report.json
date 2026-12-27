@@ -1,0 +1,19 @@
+{
+  "id": "116_gnome_tinkerer",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 321688,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.3,
+  "rawGlbMB": 5.53,
+  "finishedGlbMB": 1.59,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.921,
+    "right": 0.974,
+    "back": 0.956,
+    "left": 0.974
+  },
+  "elapsedSec": 35.0
+}

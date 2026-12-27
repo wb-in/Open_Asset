@@ -1,0 +1,19 @@
+{
+  "id": "107_hellhound_beast",
+  "mode": "mv4",
+  "style": "lava",
+  "textureRes": 1024,
+  "rawTriangles": 366976,
+  "finishedTriangles": 11999,
+  "triangleReductionPct": 96.7,
+  "rawGlbMB": 6.31,
+  "finishedGlbMB": 1.7,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.943,
+    "right": 0.949,
+    "back": 0.947,
+    "left": 0.95
+  },
+  "elapsedSec": 50.1
+}

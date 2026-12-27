@@ -1,0 +1,19 @@
+{
+  "id": "124_cyborg_mercenary",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 203922,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.1,
+  "rawGlbMB": 3.5,
+  "finishedGlbMB": 1.75,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.94,
+    "right": 0.96,
+    "back": 0.948,
+    "left": 0.957
+  },
+  "elapsedSec": 29.1
+}

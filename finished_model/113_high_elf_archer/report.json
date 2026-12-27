@@ -1,0 +1,19 @@
+{
+  "id": "113_high_elf_archer",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 228688,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.8,
+  "rawGlbMB": 3.93,
+  "finishedGlbMB": 1.55,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.952,
+    "right": 0.938,
+    "back": 0.946,
+    "left": 0.939
+  },
+  "elapsedSec": 27.7
+}

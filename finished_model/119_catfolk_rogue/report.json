@@ -1,0 +1,19 @@
+{
+  "id": "119_catfolk_rogue",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 283530,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.8,
+  "rawGlbMB": 4.87,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.957,
+    "right": 0.913,
+    "back": 0.895,
+    "left": 0.912
+  },
+  "elapsedSec": 30.6
+}

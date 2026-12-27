@@ -1,0 +1,19 @@
+{
+  "id": "120_bearfolk_paladin",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 336018,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.4,
+  "rawGlbMB": 5.77,
+  "finishedGlbMB": 1.53,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.961,
+    "right": 0.959,
+    "back": 0.964,
+    "left": 0.958
+  },
+  "elapsedSec": 37.8
+}

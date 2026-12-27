@@ -1,0 +1,19 @@
+{
+  "id": "121_grey_alien_trooper",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 152762,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 93.5,
+  "rawGlbMB": 2.62,
+  "finishedGlbMB": 1.87,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.945,
+    "right": 0.949,
+    "back": 0.939,
+    "left": 0.947
+  },
+  "elapsedSec": 24.0
+}

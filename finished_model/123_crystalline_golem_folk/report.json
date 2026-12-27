@@ -1,0 +1,19 @@
+{
+  "id": "123_crystalline_golem_folk",
+  "mode": "mv4",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 225054,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 94.7,
+  "rawGlbMB": 3.87,
+  "finishedGlbMB": 2.01,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.942,
+    "right": 0.965,
+    "back": 0.939,
+    "left": 0.962
+  },
+  "elapsedSec": 32.7
+}

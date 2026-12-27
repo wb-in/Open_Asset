@@ -1,0 +1,19 @@
+{
+  "id": "111_bone_behemoth",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 483077,
+  "finishedTriangles": 11999,
+  "triangleReductionPct": 97.5,
+  "rawGlbMB": 8.3,
+  "finishedGlbMB": 1.28,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.928,
+    "right": 0.934,
+    "back": 0.936,
+    "left": 0.941
+  },
+  "elapsedSec": 51.9
+}

@@ -1,0 +1,19 @@
+{
+  "id": "126_dark_elf_assassin",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 282476,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.8,
+  "rawGlbMB": 4.85,
+  "finishedGlbMB": 1.69,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.969,
+    "right": 0.955,
+    "back": 0.968,
+    "left": 0.952
+  },
+  "elapsedSec": 32.6
+}

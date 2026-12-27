@@ -1,0 +1,19 @@
+{
+  "id": "117_minotaur_champion",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 401924,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.0,
+  "rawGlbMB": 6.91,
+  "finishedGlbMB": 1.51,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.942,
+    "right": 0.913,
+    "back": 0.944,
+    "left": 0.906
+  },
+  "elapsedSec": 42.7
+}

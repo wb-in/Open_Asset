@@ -1,0 +1,19 @@
+{
+  "id": "109_mummy_guardian",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 212182,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 95.3,
+  "rawGlbMB": 3.65,
+  "finishedGlbMB": 1.66,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.927,
+    "right": 0.943,
+    "back": 0.939,
+    "left": 0.948
+  },
+  "elapsedSec": 33.8
+}

@@ -1,0 +1,19 @@
+{
+  "id": "112_mimic_chest_monster",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 864028,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 14.85,
+  "finishedGlbMB": 1.28,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.988,
+    "right": 0.987,
+    "back": 0.988,
+    "left": 0.987
+  },
+  "elapsedSec": 86.4
+}

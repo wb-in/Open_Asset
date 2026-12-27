@@ -1,0 +1,19 @@
+{
+  "id": "127_frogfolk_monk",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 276736,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.7,
+  "rawGlbMB": 4.76,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.934,
+    "right": 0.967,
+    "back": 0.943,
+    "left": 0.965
+  },
+  "elapsedSec": 30.2
+}

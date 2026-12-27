@@ -1,0 +1,19 @@
+{
+  "id": "108_void_demon_wraith",
+  "mode": "mv4",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 248614,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.2,
+  "rawGlbMB": 4.27,
+  "finishedGlbMB": 1.63,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.9,
+    "right": 0.944,
+    "back": 0.905,
+    "left": 0.957
+  },
+  "elapsedSec": 39.0
+}

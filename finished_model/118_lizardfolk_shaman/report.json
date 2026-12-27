@@ -1,0 +1,19 @@
+{
+  "id": "118_lizardfolk_shaman",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 266068,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.5,
+  "rawGlbMB": 4.57,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.917,
+    "right": 0.956,
+    "back": 0.924,
+    "left": 0.953
+  },
+  "elapsedSec": 30.3
+}

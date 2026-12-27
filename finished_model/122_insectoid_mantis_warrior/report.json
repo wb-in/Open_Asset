@@ -1,0 +1,19 @@
+{
+  "id": "122_insectoid_mantis_warrior",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 269830,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.6,
+  "rawGlbMB": 4.64,
+  "finishedGlbMB": 1.64,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.916,
+    "right": 0.941,
+    "back": 0.933,
+    "left": 0.937
+  },
+  "elapsedSec": 25.9
+}

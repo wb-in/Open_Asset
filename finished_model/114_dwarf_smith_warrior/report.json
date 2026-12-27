@@ -1,0 +1,19 @@
+{
+  "id": "114_dwarf_smith_warrior",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 386182,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.9,
+  "rawGlbMB": 6.64,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.946,
+    "right": 0.976,
+    "back": 0.971,
+    "left": 0.978
+  },
+  "elapsedSec": 47.6
+}
