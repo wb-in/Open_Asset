@@ -1,0 +1,17 @@
+{
+  "id": "152_triple_barrel_minigun",
+  "mode": "sym",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 233468,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 96.6,
+  "rawGlbMB": 4.01,
+  "finishedGlbMB": 1.73,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.65,
+    "back": 0.65
+  },
+  "elapsedSec": 27.1
+}

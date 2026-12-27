@@ -1,0 +1,17 @@
+{
+  "id": "29_elven_recurve_bow",
+  "mode": "sym",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 55454,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 91.0,
+  "rawGlbMB": 0.95,
+  "finishedGlbMB": 1.48,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.478,
+    "back": 0.477
+  },
+  "elapsedSec": 11.5
+}

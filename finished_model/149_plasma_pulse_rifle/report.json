@@ -1,0 +1,17 @@
+{
+  "id": "149_plasma_pulse_rifle",
+  "mode": "sym",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 123860,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 95.2,
+  "rawGlbMB": 2.13,
+  "finishedGlbMB": 1.81,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.661,
+    "back": 0.661
+  },
+  "elapsedSec": 21.5
+}

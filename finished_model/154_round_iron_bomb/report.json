@@ -1,0 +1,19 @@
+{
+  "id": "154_round_iron_bomb",
+  "mode": "radial",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 396921,
+  "finishedTriangles": 4999,
+  "triangleReductionPct": 98.7,
+  "rawGlbMB": 6.82,
+  "finishedGlbMB": 1.43,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.964,
+    "back": 0.964,
+    "right": 0.901,
+    "left": 0.901
+  },
+  "elapsedSec": 45.6
+}

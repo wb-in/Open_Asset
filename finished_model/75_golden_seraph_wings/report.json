@@ -1,0 +1,17 @@
+{
+  "id": "75_golden_seraph_wings",
+  "mode": "sym",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 189306,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 96.3,
+  "rawGlbMB": 3.25,
+  "finishedGlbMB": 1.29,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.948,
+    "back": 0.948
+  },
+  "elapsedSec": 24.1
+}

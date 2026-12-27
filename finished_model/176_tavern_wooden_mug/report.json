@@ -1,0 +1,17 @@
+{
+  "id": "176_tavern_wooden_mug",
+  "mode": "sym",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 768582,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 99.2,
+  "rawGlbMB": 13.2,
+  "finishedGlbMB": 1.42,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.825,
+    "back": 0.825
+  },
+  "elapsedSec": 70.0
+}

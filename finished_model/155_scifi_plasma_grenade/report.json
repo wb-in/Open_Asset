@@ -1,0 +1,19 @@
+{
+  "id": "155_scifi_plasma_grenade",
+  "mode": "radial",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 428372,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 7.36,
+  "finishedGlbMB": 1.85,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.927,
+    "back": 0.927,
+    "right": 0.817,
+    "left": 0.816
+  },
+  "elapsedSec": 52.3
+}

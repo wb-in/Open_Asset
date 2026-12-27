@@ -1,0 +1,17 @@
+{
+  "id": "172_village_banner_teal",
+  "mode": "sym",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 49193,
+  "finishedTriangles": 4999,
+  "triangleReductionPct": 89.8,
+  "rawGlbMB": 0.85,
+  "finishedGlbMB": 1.0,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.809,
+    "back": 0.809
+  },
+  "elapsedSec": 11.5
+}

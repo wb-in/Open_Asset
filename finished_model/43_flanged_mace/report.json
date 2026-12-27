@@ -1,0 +1,17 @@
+{
+  "id": "43_flanged_mace",
+  "mode": "sym",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 86516,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 94.2,
+  "rawGlbMB": 1.49,
+  "finishedGlbMB": 1.41,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.862,
+    "back": 0.853
+  },
+  "elapsedSec": 16.0
+}

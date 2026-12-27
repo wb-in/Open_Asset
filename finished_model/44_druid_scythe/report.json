@@ -1,0 +1,17 @@
+{
+  "id": "44_druid_scythe",
+  "mode": "sym",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 68040,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 92.7,
+  "rawGlbMB": 1.17,
+  "finishedGlbMB": 0.99,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.859,
+    "back": 0.858
+  },
+  "elapsedSec": 13.3
+}

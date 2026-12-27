@@ -1,0 +1,17 @@
+{
+  "id": "41_frost_dagger",
+  "mode": "sym",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 61270,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 91.8,
+  "rawGlbMB": 1.05,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.874,
+    "back": 0.873
+  },
+  "elapsedSec": 12.0
+}

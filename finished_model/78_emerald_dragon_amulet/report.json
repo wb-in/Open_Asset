@@ -1,0 +1,17 @@
+{
+  "id": "78_emerald_dragon_amulet",
+  "mode": "sym",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 290920,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 5.0,
+  "finishedGlbMB": 1.19,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.978,
+    "back": 0.978
+  },
+  "elapsedSec": 24.4
+}

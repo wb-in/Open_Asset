@@ -1,0 +1,17 @@
+{
+  "id": "151_retro_ray_blaster",
+  "mode": "sym",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 205530,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.1,
+  "rawGlbMB": 3.53,
+  "finishedGlbMB": 1.53,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.79,
+    "back": 0.791
+  },
+  "elapsedSec": 25.0
+}

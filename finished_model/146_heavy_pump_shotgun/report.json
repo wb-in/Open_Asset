@@ -1,0 +1,17 @@
+{
+  "id": "146_heavy_pump_shotgun",
+  "mode": "sym",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 76192,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 92.1,
+  "rawGlbMB": 1.31,
+  "finishedGlbMB": 1.46,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.744,
+    "back": 0.744
+  },
+  "elapsedSec": 14.8
+}

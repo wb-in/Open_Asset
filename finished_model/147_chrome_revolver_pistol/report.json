@@ -1,0 +1,17 @@
+{
+  "id": "147_chrome_revolver_pistol",
+  "mode": "sym",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 158002,
+  "finishedTriangles": 5998,
+  "triangleReductionPct": 96.2,
+  "rawGlbMB": 2.71,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.797,
+    "back": 0.797
+  },
+  "elapsedSec": 24.1
+}

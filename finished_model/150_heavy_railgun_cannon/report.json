@@ -1,0 +1,17 @@
+{
+  "id": "150_heavy_railgun_cannon",
+  "mode": "sym",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 117874,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 94.9,
+  "rawGlbMB": 2.03,
+  "finishedGlbMB": 1.55,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.668,
+    "back": 0.668
+  },
+  "elapsedSec": 20.3
+}

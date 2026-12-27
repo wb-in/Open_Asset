@@ -1,0 +1,19 @@
+{
+  "id": "153_frag_hand_grenade",
+  "mode": "radial",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 362502,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 6.23,
+  "finishedGlbMB": 1.4,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.837,
+    "back": 0.837,
+    "right": 0.766,
+    "left": 0.766
+  },
+  "elapsedSec": 41.1
+}

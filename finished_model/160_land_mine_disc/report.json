@@ -1,0 +1,19 @@
+{
+  "id": "160_land_mine_disc",
+  "mode": "radial",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 319210,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 5.48,
+  "finishedGlbMB": 1.36,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.815,
+    "back": 0.816,
+    "right": 0.816,
+    "left": 0.816
+  },
+  "elapsedSec": 35.6
+}
