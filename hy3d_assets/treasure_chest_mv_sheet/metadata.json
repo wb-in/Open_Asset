@@ -20,10 +20,8 @@
       "filename": "treasure_chest_mv_sheet_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 10200104,
-      "vertices": 283313,
-      "triangles": 566630
+      "sizeBytes": 10200104
     }
   },
-  "lastSyncedUtc": "2026-12-27T09:04:50.252853+00:00"
+  "lastSyncedUtc": "2026-12-27T09:31:25.309538+00:00"
 }

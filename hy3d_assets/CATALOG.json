@@ -4,7 +4,7 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-27T09:04:50.253341+00:00",
+  "updatedAtUtc": "2026-12-27T09:31:25.309756+00:00",
   "totalAssets": 2,
   "assets": [
     {
@@ -29,12 +29,10 @@
           "filename": "scout_mech_mv_sheet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6719876,
-          "vertices": 186640,
-          "triangles": 373284
+          "sizeBytes": 6719876
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:03:56.560730+00:00"
+      "lastSyncedUtc": "2026-12-27T09:31:25.309274+00:00"
     },
     {
       "id": "treasure_chest_mv_sheet",
@@ -58,12 +56,10 @@
           "filename": "treasure_chest_mv_sheet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10200104,
-          "vertices": 283313,
-          "triangles": 566630
+          "sizeBytes": 10200104
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:04:50.252853+00:00"
+      "lastSyncedUtc": "2026-12-27T09:31:25.309538+00:00"
     }
   ]
 }
