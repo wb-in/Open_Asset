@@ -1,0 +1,19 @@
+{
+  "id": "73_crimson_royal_cape",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 863528,
+  "finishedTriangles": 8999,
+  "triangleReductionPct": 99.0,
+  "rawGlbMB": 14.83,
+  "finishedGlbMB": 0.83,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.978,
+    "right": 0.984,
+    "back": 0.98,
+    "left": 0.98
+  },
+  "elapsedSec": 76.1
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80_steel_spiked_bracer",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 700836,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 99.0,
+  "rawGlbMB": 12.04,
+  "finishedGlbMB": 1.21,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.983,
+    "right": 0.979,
+    "back": 0.983,
+    "left": 0.979
+  },
+  "elapsedSec": 60.9
+}

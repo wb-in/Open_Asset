@@ -1,0 +1,19 @@
+{
+  "id": "71_royal_embroidered_leggings",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 208886,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 96.2,
+  "rawGlbMB": 3.59,
+  "finishedGlbMB": 1.58,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.971,
+    "right": 0.975,
+    "back": 0.976,
+    "left": 0.974
+  },
+  "elapsedSec": 30.5
+}

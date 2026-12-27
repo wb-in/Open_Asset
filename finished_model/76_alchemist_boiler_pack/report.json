@@ -1,0 +1,19 @@
+{
+  "id": "76_alchemist_boiler_pack",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 554282,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 9.52,
+  "finishedGlbMB": 1.6,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.978,
+    "right": 0.963,
+    "back": 0.975,
+    "left": 0.956
+  },
+  "elapsedSec": 61.6
+}

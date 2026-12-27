@@ -1,0 +1,19 @@
+{
+  "id": "70_studded_leather_trousers",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 209538,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 96.2,
+  "rawGlbMB": 3.6,
+  "finishedGlbMB": 1.67,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.967,
+    "right": 0.977,
+    "back": 0.972,
+    "left": 0.973
+  },
+  "elapsedSec": 30.9
+}

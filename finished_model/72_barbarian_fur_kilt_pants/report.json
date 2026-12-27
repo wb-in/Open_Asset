@@ -1,0 +1,19 @@
+{
+  "id": "72_barbarian_fur_kilt_pants",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 295532,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 5.08,
+  "finishedGlbMB": 1.53,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.944,
+    "right": 0.98,
+    "back": 0.969,
+    "left": 0.979
+  },
+  "elapsedSec": 31.9
+}

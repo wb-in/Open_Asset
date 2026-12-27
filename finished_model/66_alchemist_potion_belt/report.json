@@ -1,0 +1,19 @@
+{
+  "id": "66_alchemist_potion_belt",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 448367,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.7,
+  "finishedGlbMB": 1.35,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.969,
+    "right": 0.965,
+    "back": 0.969,
+    "left": 0.961
+  },
+  "elapsedSec": 43.4
+}

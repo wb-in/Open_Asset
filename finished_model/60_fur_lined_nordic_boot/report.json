@@ -1,0 +1,19 @@
+{
+  "id": "60_fur_lined_nordic_boot",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 520018,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 98.7,
+  "rawGlbMB": 8.94,
+  "finishedGlbMB": 1.26,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.974,
+    "right": 0.985,
+    "back": 0.972,
+    "left": 0.986
+  },
+  "elapsedSec": 42.4
+}

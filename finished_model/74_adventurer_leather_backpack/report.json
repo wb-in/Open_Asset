@@ -1,0 +1,19 @@
+{
+  "id": "74_adventurer_leather_backpack",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 514546,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 8.84,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.976,
+    "right": 0.974,
+    "back": 0.978,
+    "left": 0.971
+  },
+  "elapsedSec": 55.4
+}

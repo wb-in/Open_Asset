@@ -1,0 +1,19 @@
+{
+  "id": "63_viking_horned_helmet",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 446612,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.67,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.969,
+    "right": 0.95,
+    "back": 0.971,
+    "left": 0.954
+  },
+  "elapsedSec": 45.0
+}

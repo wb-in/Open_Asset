@@ -1,0 +1,19 @@
+{
+  "id": "69_steel_knight_cuisses",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 218660,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 96.3,
+  "rawGlbMB": 3.76,
+  "finishedGlbMB": 1.9,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.949,
+    "right": 0.956,
+    "back": 0.952,
+    "left": 0.956
+  },
+  "elapsedSec": 23.8
+}

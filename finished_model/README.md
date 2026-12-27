@@ -1,56 +1,188 @@
-# Finished Models — Upgraded Game-Ready PBR Collection (`34 / 35`)
+# Finished Production-Ready 3D Assets (`finished_model/`)
 
-![Master PBR Gallery](GALLERY.jpg)
+Upgraded **160 / 161** raw untextured Hunyuan3D assets from `hy3d_assets/` into game-ready PBR `.glb` models with baked normal maps, ambient occlusion, metallic/roughness (ORM) maps, emissive maps where applicable, and studio turnaround screenshots.
 
-## Collection Summary
-- **Completed & Verified:** `34 / 35` assets (with embedded PBR textures, baked high→low normals & AO, clean UVs, centered bottom pivots, GLB verified)
-- **Total Triangles:** `11,880,322` → **`368,993`** (**-96.9%** reduction)
-- **Total GLB Size:** `203.9 MB` raw clay → **`112.2 MB`** textured PBR
-- **Multi-View Image Efficiency:** Only **`9` image-generation calls total** for all 25 creatures (packed `3×4` exact grey-clay orthographic grids = 12 pixel-aligned views per call!), plus **`0` image calls** for `treasure_chest_mv_sheet`, `scout_mech_mv_sheet`, and all 7 weapons/shields.
-- **Skipped Honestly (`1`):** `03_oak_treant` — raw Hunyuan3D mesh had blobby/melted crown foliage and thin fused twig legs unsuitable for clean automated texturing.
+![Batch 2 Gallery (126 New Assets)](GALLERY_BATCH2.jpg)
 
-## Asset Table
+*(Full 160-asset stacked gallery available in [`GALLERY.jpg`](GALLERY.jpg).)*
 
-| Asset | Mode | Raw Tris | Finished Tris | GLB Size | Tex Res | Emissive | Preview |
-| --- | --- | ---: | ---: | ---: | --- | --- | --- |
-| [`01_goblin_raider`](01_goblin_raider/) | `mv4` | 345,751 | **11,999** (-96.5%) | 3.10 MB | 1024x1024 | No | [Before/After](01_goblin_raider/screenshots/01_before_after.png) |
-| [`02_mossy_stone_troll`](02_mossy_stone_troll/) | `mv4` | 475,146 | **12,000** (-97.5%) | 3.32 MB | 1024x1024 | No | [Before/After](02_mossy_stone_troll/screenshots/01_before_after.png) |
-| [`04_crimson_imp`](04_crimson_imp/) | `mv4` | 313,504 | **12,000** (-96.2%) | 2.77 MB | 1024x1024 | No | [Before/After](04_crimson_imp/screenshots/01_before_after.png) |
-| [`05_skeleton_soldier`](05_skeleton_soldier/) | `mv4` | 376,956 | **11,999** (-96.8%) | 3.47 MB | 1024x1024 | No | [Before/After](05_skeleton_soldier/screenshots/01_before_after.png) |
-| [`06_lich_mage`](06_lich_mage/) | `mv4` | 699,946 | **11,998** (-98.3%) | 3.19 MB | 1024x1024 | No | [Before/After](06_lich_mage/screenshots/01_before_after.png) |
-| [`07_stone_gargoyle`](07_stone_gargoyle/) | `mv4` | 468,598 | **12,000** (-97.4%) | 3.41 MB | 1024x1024 | No | [Before/After](07_stone_gargoyle/screenshots/01_before_after.png) |
-| [`08_death_knight`](08_death_knight/) | `mv4` | 382,870 | **12,000** (-96.9%) | 3.34 MB | 1024x1024 | No | [Before/After](08_death_knight/screenshots/01_before_after.png) |
-| [`09_magma_golem`](09_magma_golem/) | `mv4` | 463,384 | **12,000** (-97.4%) | 3.56 MB | 1024x1024 | Yes | [Before/After](09_magma_golem/screenshots/01_before_after.png) |
-| [`10_frost_yeti`](10_frost_yeti/) | `mv4` | 547,214 | **12,000** (-97.8%) | 3.84 MB | 1024x1024 | Yes | [Before/After](10_frost_yeti/screenshots/01_before_after.png) |
-| [`11_obsidian_demon_lord`](11_obsidian_demon_lord/) | `mv4` | 357,064 | **12,000** (-96.6%) | 3.24 MB | 1024x1024 | No | [Before/After](11_obsidian_demon_lord/screenshots/01_before_after.png) |
-| [`12_spider_queen`](12_spider_queen/) | `mv4` | 428,599 | **12,000** (-97.2%) | 3.24 MB | 1024x1024 | No | [Before/After](12_spider_queen/screenshots/01_before_after.png) |
-| [`13_dire_wolf`](13_dire_wolf/) | `mv4` | 425,906 | **12,000** (-97.2%) | 3.33 MB | 1024x1024 | No | [Before/After](13_dire_wolf/screenshots/01_before_after.png) |
-| [`14_wild_boar`](14_wild_boar/) | `mv4` | 459,787 | **12,000** (-97.4%) | 3.19 MB | 1024x1024 | No | [Before/After](14_wild_boar/screenshots/01_before_after.png) |
-| [`15_royal_stag`](15_royal_stag/) | `mv4` | 185,958 | **12,000** (-93.5%) | 2.89 MB | 1024x1024 | No | [Before/After](15_royal_stag/screenshots/01_before_after.png) |
-| [`16_grizzly_bear`](16_grizzly_bear/) | `mv4` | 607,524 | **12,000** (-98.0%) | 3.09 MB | 1024x1024 | No | [Before/After](16_grizzly_bear/screenshots/01_before_after.png) |
-| [`17_armored_warhorse`](17_armored_warhorse/) | `mv4` | 371,878 | **12,000** (-96.8%) | 3.30 MB | 1024x1024 | No | [Before/After](17_armored_warhorse/screenshots/01_before_after.png) |
-| [`18_desert_camel`](18_desert_camel/) | `mv4` | 354,286 | **12,000** (-96.6%) | 3.14 MB | 1024x1024 | No | [Before/After](18_desert_camel/screenshots/01_before_after.png) |
-| [`19_armored_war_rhino`](19_armored_war_rhino/) | `mv4` | 381,592 | **12,000** (-96.9%) | 3.20 MB | 1024x1024 | No | [Before/After](19_armored_war_rhino/screenshots/01_before_after.png) |
-| [`20_golden_griffin`](20_golden_griffin/) | `mv4` | 464,304 | **11,999** (-97.4%) | 3.46 MB | 1024x1024 | No | [Before/After](20_golden_griffin/screenshots/01_before_after.png) |
-| [`21_crystal_slime`](21_crystal_slime/) | `mv4` | 488,624 | **12,000** (-97.5%) | 2.98 MB | 1024x1024 | Yes | [Before/After](21_crystal_slime/screenshots/01_before_after.png) |
-| [`22_mushroom_sprite`](22_mushroom_sprite/) | `mv4` | 495,930 | **12,000** (-97.6%) | 2.56 MB | 1024x1024 | No | [Before/After](22_mushroom_sprite/screenshots/01_before_after.png) |
-| [`23_baby_red_wyvern`](23_baby_red_wyvern/) | `mv4` | 311,884 | **11,999** (-96.2%) | 3.18 MB | 1024x1024 | No | [Before/After](23_baby_red_wyvern/screenshots/01_before_after.png) |
-| [`24_golden_phoenix_owl`](24_golden_phoenix_owl/) | `mv4` | 195,934 | **12,000** (-93.9%) | 3.45 MB | 1024x1024 | No | [Before/After](24_golden_phoenix_owl/screenshots/01_before_after.png) |
-| [`25_double_battle_axe`](25_double_battle_axe/) | `sym` | 66,976 | **5,000** (-92.5%) | 2.51 MB | 1024x1024 | No | [Before/After](25_double_battle_axe/screenshots/01_before_after.png) |
-| [`26_spiked_warhammer`](26_spiked_warhammer/) | `sym` | 87,504 | **5,000** (-94.3%) | 3.07 MB | 1024x1024 | No | [Before/After](26_spiked_warhammer/screenshots/01_before_after.png) |
-| [`27_golden_scimitar`](27_golden_scimitar/) | `sym` | 49,908 | **5,000** (-90.0%) | 1.37 MB | 1024x1024 | No | [Before/After](27_golden_scimitar/screenshots/01_before_after.png) |
-| [`28_steel_halberd`](28_steel_halberd/) | `sym` | 45,384 | **5,000** (-89.0%) | 1.16 MB | 1024x1024 | No | [Before/After](28_steel_halberd/screenshots/01_before_after.png) |
-| [`dragon_single_demo`](dragon_single_demo/) | `mv4` | 263,060 | **15,000** (-94.3%) | 3.18 MB | 1024x1024 | No | [Before/After](dragon_single_demo/screenshots/01_before_after.png) |
-| [`mmorpg_arcane_staff`](mmorpg_arcane_staff/) | `sym` | 83,026 | **5,000** (-94.0%) | 3.50 MB | 1024x1024 | Yes | [Before/After](mmorpg_arcane_staff/screenshots/01_before_after.png) |
-| [`mmorpg_greatsword`](mmorpg_greatsword/) | `sym` | 49,440 | **5,000** (-89.9%) | 1.92 MB | 1024x1024 | Yes | [Before/After](mmorpg_greatsword/screenshots/01_before_after.png) |
-| [`mmorpg_knight_armor`](mmorpg_knight_armor/) | `mv4` | 475,712 | **12,000** (-97.5%) | 3.67 MB | 1024x1024 | No | [Before/After](mmorpg_knight_armor/screenshots/01_before_after.png) |
-| [`mmorpg_royal_shield`](mmorpg_royal_shield/) | `sym` | 216,759 | **7,999** (-96.3%) | 2.63 MB | 1024x1024 | No | [Before/After](mmorpg_royal_shield/screenshots/01_before_after.png) |
-| [`scout_mech_mv_sheet`](scout_mech_mv_sheet/) | `mv6` | 373,284 | **14,000** (-96.2%) | 5.88 MB | 1536x1536 | No | [Before/After](scout_mech_mv_sheet/screenshots/01_before_after.png) |
-| [`treasure_chest_mv_sheet`](treasure_chest_mv_sheet/) | `mv6` | 566,630 | **14,000** (-97.5%) | 9.08 MB | 2048x2048 | No | [Before/After](treasure_chest_mv_sheet/screenshots/01_before_after.png) |
+## Summary Totals (All 160 Completed Assets)
 
-## Honest Notes & Limitations
-- Static/prop **decimated triangle topology** (excellent for props, weapons, statues, and LODs; not deformable quad retopology for complex facial/joint rigging).
-- `05_skeleton_soldier` retains a thin crescent ground-shadow flake attached to its right boot from the original raw Hunyuan3D mesh.
-- `06_lich_mage`, `07_stone_gargoyle`, and `08_death_knight` retain their sculpted circular tabletop bases from the raw meshes.
-- `13_dire_wolf` has slightly soft muzzle detail on the straight-on front view due to its angled 3/4 head pose.
-- `03_oak_treant` was intentionally skipped due to deformed/blobby raw mesh geometry.
+- **Completed assets:** 160 / 161 (Batch 1: 34, Batch 2: 126)
+- **Skipped:** `03_oak_treant` (raw mesh had melted crown foliage and thin fused twig legs unsuitable for automated projection)
+- **Total triangles:** 58,865,024 -> **1,495,957** (**-97.5%**)
+- **Total GLB size:** 1011.2 MB -> **302.0 MB**
+- **Image API efficiency:** 33 packed clay-guided multi-view sheet calls total across all 160 models (zero API calls for 42 symmetrical weapons, firearms, shields, turnaround sheets, and radial props)
+
+## Folder Contents (per asset)
+
+- `<asset_id>_finished.glb` — Game-ready glTF 2.0 binary with embedded PBR textures (`baseColor`, `metallicRoughness` ORM, `normal`, `occlusion`, plus `emissive` on glowing models)
+- `textures/` — Individual PNG maps (`albedo.png`, `normal.png`, `ao.png`, `roughness.png`, `metallic.png`, `orm.png`, optional `emissive.png`)
+- `screenshots/01_before_after.png` — Side-by-side raw clay vs finished PBR render
+- `screenshots/02_turntable_4view.png` — 4-view PBR turntable (`FRONT`, `RIGHT`, `BACK`, `LEFT`)
+- `report.json` — Exact triangle count, file size, mode, style, and view silhouette IoU metrics
+
+## Complete Asset Index
+
+| Asset ID | Batch | Mode | Style | Raw Tris | Finished Tris | Reduction | Raw MB | Finished MB | Emissive |
+| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: |
+| [`01_goblin_raider`](01_goblin_raider/) | 1 | `mv4` | `default` | 345,751 | 11,999 | -96.5% | 5.94 | 3.10 | No |
+| [`02_mossy_stone_troll`](02_mossy_stone_troll/) | 1 | `mv4` | `default` | 475,146 | 12,000 | -97.5% | 8.16 | 3.32 | No |
+| [`04_crimson_imp`](04_crimson_imp/) | 1 | `mv4` | `default` | 313,504 | 12,000 | -96.2% | 5.38 | 2.77 | No |
+| [`05_skeleton_soldier`](05_skeleton_soldier/) | 1 | `mv4` | `default` | 376,956 | 11,999 | -96.8% | 6.47 | 3.47 | No |
+| [`06_lich_mage`](06_lich_mage/) | 1 | `mv4` | `default` | 699,946 | 11,998 | -98.3% | 12.01 | 3.19 | No |
+| [`07_stone_gargoyle`](07_stone_gargoyle/) | 1 | `mv4` | `default` | 468,598 | 12,000 | -97.4% | 8.04 | 3.41 | No |
+| [`08_death_knight`](08_death_knight/) | 1 | `mv4` | `default` | 382,870 | 12,000 | -96.9% | 6.57 | 3.34 | No |
+| [`09_magma_golem`](09_magma_golem/) | 1 | `mv4` | `lava` | 463,384 | 12,000 | -97.4% | 7.96 | 3.56 | Yes |
+| [`10_frost_yeti`](10_frost_yeti/) | 1 | `mv4` | `crystal` | 547,214 | 12,000 | -97.8% | 9.39 | 3.84 | Yes |
+| [`11_obsidian_demon_lord`](11_obsidian_demon_lord/) | 1 | `mv4` | `default` | 357,064 | 12,000 | -96.6% | 6.13 | 3.24 | No |
+| [`12_spider_queen`](12_spider_queen/) | 1 | `mv4` | `default` | 428,599 | 12,000 | -97.2% | 7.36 | 3.24 | No |
+| [`13_dire_wolf`](13_dire_wolf/) | 1 | `mv4` | `default` | 425,906 | 12,000 | -97.2% | 7.30 | 3.33 | No |
+| [`14_wild_boar`](14_wild_boar/) | 1 | `mv4` | `default` | 459,787 | 12,000 | -97.4% | 7.89 | 3.19 | No |
+| [`15_royal_stag`](15_royal_stag/) | 1 | `mv4` | `default` | 185,958 | 12,000 | -93.5% | 3.19 | 2.89 | No |
+| [`16_grizzly_bear`](16_grizzly_bear/) | 1 | `mv4` | `default` | 607,524 | 12,000 | -98.0% | 10.43 | 3.09 | No |
+| [`17_armored_warhorse`](17_armored_warhorse/) | 1 | `mv4` | `default` | 371,878 | 12,000 | -96.8% | 6.38 | 3.30 | No |
+| [`18_desert_camel`](18_desert_camel/) | 1 | `mv4` | `default` | 354,286 | 12,000 | -96.6% | 6.08 | 3.14 | No |
+| [`19_armored_war_rhino`](19_armored_war_rhino/) | 1 | `mv4` | `default` | 381,592 | 12,000 | -96.9% | 6.55 | 3.20 | No |
+| [`20_golden_griffin`](20_golden_griffin/) | 1 | `mv4` | `default` | 464,304 | 11,999 | -97.4% | 7.97 | 3.46 | No |
+| [`21_crystal_slime`](21_crystal_slime/) | 1 | `mv4` | `crystal` | 488,624 | 12,000 | -97.5% | 8.39 | 2.98 | Yes |
+| [`22_mushroom_sprite`](22_mushroom_sprite/) | 1 | `mv4` | `default` | 495,930 | 12,000 | -97.6% | 8.51 | 2.56 | No |
+| [`23_baby_red_wyvern`](23_baby_red_wyvern/) | 1 | `mv4` | `default` | 311,884 | 11,999 | -96.2% | 5.35 | 3.18 | No |
+| [`24_golden_phoenix_owl`](24_golden_phoenix_owl/) | 1 | `mv4` | `default` | 195,934 | 12,000 | -93.9% | 3.36 | 3.45 | No |
+| [`25_double_battle_axe`](25_double_battle_axe/) | 1 | `sym` | `weapon` | 66,976 | 5,000 | -92.5% | 1.15 | 2.51 | No |
+| [`26_spiked_warhammer`](26_spiked_warhammer/) | 1 | `sym` | `weapon` | 87,504 | 5,000 | -94.3% | 1.50 | 3.07 | No |
+| [`27_golden_scimitar`](27_golden_scimitar/) | 1 | `sym` | `weapon` | 49,908 | 5,000 | -90.0% | 0.86 | 1.37 | No |
+| [`28_steel_halberd`](28_steel_halberd/) | 1 | `sym` | `weapon` | 45,384 | 5,000 | -89.0% | 0.78 | 1.16 | No |
+| [`dragon_single_demo`](dragon_single_demo/) | 1 | `mv4` | `default` | 263,060 | 15,000 | -94.3% | 4.52 | 3.18 | No |
+| [`mmorpg_arcane_staff`](mmorpg_arcane_staff/) | 1 | `sym` | `weapon` | 83,026 | 5,000 | -94.0% | 1.43 | 3.50 | Yes |
+| [`mmorpg_greatsword`](mmorpg_greatsword/) | 1 | `sym` | `weapon` | 49,440 | 5,000 | -89.9% | 0.85 | 1.92 | Yes |
+| [`mmorpg_knight_armor`](mmorpg_knight_armor/) | 1 | `mv4` | `default` | 475,712 | 12,000 | -97.5% | 8.17 | 3.67 | No |
+| [`mmorpg_royal_shield`](mmorpg_royal_shield/) | 1 | `sym` | `weapon` | 216,759 | 7,999 | -96.3% | 3.72 | 2.63 | No |
+| [`scout_mech_mv_sheet`](scout_mech_mv_sheet/) | 1 | `mv6` | `mech` | 373,284 | 14,000 | -96.2% | 6.41 | 5.88 | No |
+| [`treasure_chest_mv_sheet`](treasure_chest_mv_sheet/) | 1 | `` | `standard` | 566,630 | 14,000 | -97.5% | 9.73 | 9.08 | No |
+| [`145_tactical_assault_rifle`](145_tactical_assault_rifle/) | 2 | `sym` | `weapon` | 117,570 | 6,000 | -94.9% | 2.02 | 1.42 | No |
+| [`146_heavy_pump_shotgun`](146_heavy_pump_shotgun/) | 2 | `sym` | `weapon` | 76,192 | 6,000 | -92.1% | 1.31 | 1.46 | No |
+| [`147_chrome_revolver_pistol`](147_chrome_revolver_pistol/) | 2 | `sym` | `metal` | 158,002 | 5,998 | -96.2% | 2.71 | 1.61 | No |
+| [`148_compact_submachine_gun`](148_compact_submachine_gun/) | 2 | `sym` | `weapon` | 105,102 | 6,000 | -94.3% | 1.81 | 1.53 | No |
+| [`149_plasma_pulse_rifle`](149_plasma_pulse_rifle/) | 2 | `sym` | `plasma` | 123,860 | 6,000 | -95.2% | 2.13 | 1.81 | Yes |
+| [`150_heavy_railgun_cannon`](150_heavy_railgun_cannon/) | 2 | `sym` | `plasma` | 117,874 | 6,000 | -94.9% | 2.03 | 1.55 | No |
+| [`151_retro_ray_blaster`](151_retro_ray_blaster/) | 2 | `sym` | `plasma` | 205,530 | 6,000 | -97.1% | 3.53 | 1.53 | No |
+| [`152_triple_barrel_minigun`](152_triple_barrel_minigun/) | 2 | `sym` | `metal` | 233,468 | 8,000 | -96.6% | 4.01 | 1.73 | No |
+| [`172_village_banner_teal`](172_village_banner_teal/) | 2 | `sym` | `standard` | 49,193 | 4,999 | -89.8% | 0.85 | 1.00 | No |
+| [`176_tavern_wooden_mug`](176_tavern_wooden_mug/) | 2 | `sym` | `standard` | 768,582 | 6,000 | -99.2% | 13.20 | 1.42 | No |
+| [`29_elven_recurve_bow`](29_elven_recurve_bow/) | 2 | `sym` | `gold` | 55,454 | 5,000 | -91.0% | 0.95 | 1.48 | No |
+| [`41_frost_dagger`](41_frost_dagger/) | 2 | `sym` | `crystal` | 61,270 | 5,000 | -91.8% | 1.05 | 1.50 | Yes |
+| [`43_flanged_mace`](43_flanged_mace/) | 2 | `sym` | `weapon` | 86,516 | 5,000 | -94.2% | 1.49 | 1.41 | No |
+| [`44_druid_scythe`](44_druid_scythe/) | 2 | `sym` | `organic` | 68,040 | 5,000 | -92.7% | 1.17 | 0.99 | No |
+| [`75_golden_seraph_wings`](75_golden_seraph_wings/) | 2 | `sym` | `gold` | 189,306 | 7,000 | -96.3% | 3.25 | 1.29 | No |
+| [`78_emerald_dragon_amulet`](78_emerald_dragon_amulet/) | 2 | `sym` | `gold` | 290,920 | 6,000 | -97.9% | 5.00 | 1.19 | No |
+| [`153_frag_hand_grenade`](153_frag_hand_grenade/) | 2 | `radial` | `weapon` | 362,502 | 5,000 | -98.6% | 6.23 | 1.40 | No |
+| [`154_round_iron_bomb`](154_round_iron_bomb/) | 2 | `radial` | `metal` | 396,921 | 4,999 | -98.7% | 6.82 | 1.43 | No |
+| [`155_scifi_plasma_grenade`](155_scifi_plasma_grenade/) | 2 | `radial` | `plasma` | 428,372 | 6,000 | -98.6% | 7.36 | 1.85 | Yes |
+| [`157_naval_spiked_mine`](157_naval_spiked_mine/) | 2 | `radial` | `metal` | 381,598 | 6,000 | -98.4% | 6.56 | 1.56 | No |
+| [`160_land_mine_disc`](160_land_mine_disc/) | 2 | `radial` | `weapon` | 319,210 | 5,000 | -98.4% | 5.48 | 1.36 | No |
+| [`168_wooden_supply_crate`](168_wooden_supply_crate/) | 2 | `radial` | `standard` | 709,226 | 5,999 | -99.2% | 12.18 | 1.59 | No |
+| [`184_healing_waypoint_pillar`](184_healing_waypoint_pillar/) | 2 | `radial` | `crystal` | 390,585 | 7,999 | -98.0% | 6.71 | 1.74 | Yes |
+| [`32_tavern_lantern`](32_tavern_lantern/) | 2 | `radial` | `lava` | 329,838 | 7,000 | -97.9% | 5.67 | 1.25 | Yes |
+| [`33_health_potion`](33_health_potion/) | 2 | `radial` | `glass` | 401,774 | 6,000 | -98.5% | 6.90 | 1.52 | Yes |
+| [`34_blue_mana_flask`](34_blue_mana_flask/) | 2 | `radial` | `glass` | 261,212 | 6,000 | -97.7% | 4.49 | 1.77 | Yes |
+| [`35_royal_gold_crown`](35_royal_gold_crown/) | 2 | `radial` | `gold` | 433,734 | 8,000 | -98.2% | 7.45 | 1.45 | No |
+| [`36_gold_coin_sack`](36_gold_coin_sack/) | 2 | `radial` | `standard` | 587,022 | 6,999 | -98.8% | 10.09 | 1.23 | No |
+| [`39_medieval_camp_tent`](39_medieval_camp_tent/) | 2 | `radial` | `standard` | 421,960 | 7,998 | -98.1% | 7.25 | 1.19 | No |
+| [`40_iron_fire_brazier`](40_iron_fire_brazier/) | 2 | `radial` | `metal` | 386,844 | 6,998 | -98.2% | 6.65 | 1.48 | No |
+| [`81_ancient_oak_tree`](81_ancient_oak_tree/) | 2 | `radial` | `organic` | 1,462,395 | 14,999 | -99.0% | 25.10 | 1.05 | No |
+| [`82_desert_cactus_rock`](82_desert_cactus_rock/) | 2 | `radial` | `organic` | 252,738 | 7,000 | -97.2% | 4.34 | 1.72 | No |
+| [`83_glowing_crystal_cluster`](83_glowing_crystal_cluster/) | 2 | `radial` | `crystal` | 466,494 | 8,000 | -98.3% | 8.02 | 1.37 | Yes |
+| [`84_mossy_ruin_pillar`](84_mossy_ruin_pillar/) | 2 | `radial` | `standard` | 286,326 | 7,000 | -97.6% | 4.92 | 1.49 | No |
+| [`86_stone_watchtower`](86_stone_watchtower/) | 2 | `radial` | `standard` | 541,108 | 10,000 | -98.2% | 9.30 | 1.61 | No |
+| [`100_werewolf_alpha`](100_werewolf_alpha/) | 2 | `mv4` | `organic` | 462,056 | 12,000 | -97.4% | 7.94 | 1.22 | No |
+| [`101_forest_unicorn`](101_forest_unicorn/) | 2 | `mv4` | `organic` | 253,828 | 12,000 | -95.3% | 4.36 | 1.74 | No |
+| [`102_ice_wyrm_drake`](102_ice_wyrm_drake/) | 2 | `mv4` | `crystal` | 417,140 | 12,000 | -97.1% | 7.17 | 1.80 | Yes |
+| [`103_coral_reef_turtle`](103_coral_reef_turtle/) | 2 | `mv4` | `organic` | 380,442 | 12,000 | -96.8% | 6.54 | 1.55 | No |
+| [`104_shadow_panther`](104_shadow_panther/) | 2 | `mv4` | `organic` | 210,408 | 10,000 | -95.2% | 3.62 | 1.53 | No |
+| [`105_horned_fire_demon`](105_horned_fire_demon/) | 2 | `mv4` | `lava` | 422,876 | 12,000 | -97.2% | 7.27 | 1.49 | Yes |
+| [`106_pit_fiend_colossus`](106_pit_fiend_colossus/) | 2 | `mv4` | `lava` | 437,678 | 12,000 | -97.3% | 7.52 | 1.48 | Yes |
+| [`107_hellhound_beast`](107_hellhound_beast/) | 2 | `mv4` | `lava` | 366,976 | 11,999 | -96.7% | 6.31 | 1.70 | Yes |
+| [`108_void_demon_wraith`](108_void_demon_wraith/) | 2 | `mv4` | `plasma` | 248,614 | 12,000 | -95.2% | 4.27 | 1.63 | Yes |
+| [`109_mummy_guardian`](109_mummy_guardian/) | 2 | `mv4` | `standard` | 212,182 | 10,000 | -95.3% | 3.65 | 1.66 | No |
+| [`110_plague_zombie_brute`](110_plague_zombie_brute/) | 2 | `mv4` | `organic` | 429,056 | 12,000 | -97.2% | 7.37 | 1.40 | No |
+| [`111_bone_behemoth`](111_bone_behemoth/) | 2 | `mv4` | `standard` | 483,077 | 11,999 | -97.5% | 8.30 | 1.28 | No |
+| [`112_mimic_chest_monster`](112_mimic_chest_monster/) | 2 | `mv4` | `standard` | 864,028 | 12,000 | -98.6% | 14.85 | 1.28 | No |
+| [`113_high_elf_archer`](113_high_elf_archer/) | 2 | `mv4` | `standard` | 228,688 | 12,000 | -94.8% | 3.93 | 1.55 | No |
+| [`114_dwarf_smith_warrior`](114_dwarf_smith_warrior/) | 2 | `mv4` | `standard` | 386,182 | 12,000 | -96.9% | 6.64 | 1.49 | No |
+| [`115_orc_berserker`](115_orc_berserker/) | 2 | `mv4` | `standard` | 407,058 | 12,000 | -97.1% | 7.00 | 1.40 | No |
+| [`116_gnome_tinkerer`](116_gnome_tinkerer/) | 2 | `mv4` | `standard` | 321,688 | 12,000 | -96.3% | 5.53 | 1.59 | No |
+| [`117_minotaur_champion`](117_minotaur_champion/) | 2 | `mv4` | `standard` | 401,924 | 12,000 | -97.0% | 6.91 | 1.51 | No |
+| [`118_lizardfolk_shaman`](118_lizardfolk_shaman/) | 2 | `mv4` | `organic` | 266,068 | 12,000 | -95.5% | 4.57 | 1.74 | No |
+| [`119_catfolk_rogue`](119_catfolk_rogue/) | 2 | `mv4` | `standard` | 283,530 | 12,000 | -95.8% | 4.87 | 1.50 | No |
+| [`120_bearfolk_paladin`](120_bearfolk_paladin/) | 2 | `mv4` | `metal` | 336,018 | 12,000 | -96.4% | 5.77 | 1.53 | No |
+| [`121_grey_alien_trooper`](121_grey_alien_trooper/) | 2 | `mv4` | `metal` | 152,762 | 10,000 | -93.5% | 2.62 | 1.87 | No |
+| [`122_insectoid_mantis_warrior`](122_insectoid_mantis_warrior/) | 2 | `mv4` | `organic` | 269,830 | 12,000 | -95.6% | 4.64 | 1.64 | No |
+| [`123_crystalline_golem_folk`](123_crystalline_golem_folk/) | 2 | `mv4` | `crystal` | 225,054 | 12,000 | -94.7% | 3.87 | 2.01 | Yes |
+| [`124_cyborg_mercenary`](124_cyborg_mercenary/) | 2 | `mv4` | `metal` | 203,922 | 12,000 | -94.1% | 3.50 | 1.75 | No |
+| [`125_angel_sentinel`](125_angel_sentinel/) | 2 | `mv4` | `gold` | 411,764 | 12,000 | -97.1% | 7.07 | 1.43 | No |
+| [`126_dark_elf_assassin`](126_dark_elf_assassin/) | 2 | `mv4` | `standard` | 282,476 | 12,000 | -95.8% | 4.85 | 1.69 | No |
+| [`127_frogfolk_monk`](127_frogfolk_monk/) | 2 | `mv4` | `organic` | 276,736 | 12,000 | -95.7% | 4.76 | 1.61 | No |
+| [`128_djinn_genie_lord`](128_djinn_genie_lord/) | 2 | `mv4` | `plasma` | 215,410 | 12,000 | -94.4% | 3.70 | 1.83 | Yes |
+| [`129_retro_sports_coupe`](129_retro_sports_coupe/) | 2 | `mv4` | `vehicle` | 212,332 | 12,000 | -94.3% | 3.65 | 1.81 | No |
+| [`130_offroad_utility_jeep`](130_offroad_utility_jeep/) | 2 | `mv4` | `vehicle` | 499,934 | 12,000 | -97.6% | 8.59 | 1.45 | No |
+| [`131_armored_cyber_sedan`](131_armored_cyber_sedan/) | 2 | `mv4` | `vehicle` | 227,550 | 12,000 | -94.7% | 3.91 | 1.74 | No |
+| [`132_heavy_cargo_pickup`](132_heavy_cargo_pickup/) | 2 | `mv4` | `vehicle` | 429,354 | 12,000 | -97.2% | 7.38 | 1.31 | No |
+| [`133_armored_battle_tank`](133_armored_battle_tank/) | 2 | `mv4` | `metal` | 632,385 | 13,999 | -97.8% | 10.86 | 1.23 | No |
+| [`134_sci_fi_hover_bike`](134_sci_fi_hover_bike/) | 2 | `mv4` | `vehicle` | 314,092 | 12,000 | -96.2% | 5.40 | 1.65 | No |
+| [`135_tactical_humvee_apc`](135_tactical_humvee_apc/) | 2 | `mv4` | `vehicle` | 559,367 | 11,999 | -97.9% | 9.61 | 1.44 | No |
+| [`136_heavy_combat_helicopter`](136_heavy_combat_helicopter/) | 2 | `mv4` | `metal` | 453,110 | 14,998 | -96.7% | 7.79 | 1.73 | No |
+| [`137_white_service_android`](137_white_service_android/) | 2 | `mv4` | `metal` | 160,492 | 12,000 | -92.5% | 2.76 | 1.98 | No |
+| [`138_industrial_loader_mech`](138_industrial_loader_mech/) | 2 | `mv4` | `metal` | 520,704 | 14,000 | -97.3% | 8.95 | 1.28 | No |
+| [`139_rusty_scrap_automaton`](139_rusty_scrap_automaton/) | 2 | `mv4` | `metal` | 299,484 | 12,000 | -96.0% | 5.15 | 1.58 | No |
+| [`140_stealth_combat_bot`](140_stealth_combat_bot/) | 2 | `mv4` | `metal` | 284,684 | 12,000 | -95.8% | 4.89 | 1.63 | No |
+| [`141_spider_sentry_tank`](141_spider_sentry_tank/) | 2 | `mv4` | `metal` | 510,246 | 12,000 | -97.6% | 8.77 | 1.46 | No |
+| [`142_floating_sphere_drone`](142_floating_sphere_drone/) | 2 | `mv4` | `plasma` | 376,752 | 7,998 | -97.9% | 6.47 | 1.50 | Yes |
+| [`143_quad_rotor_cargo_drone`](143_quad_rotor_cargo_drone/) | 2 | `mv4` | `metal` | 315,974 | 14,000 | -95.6% | 5.43 | 1.62 | No |
+| [`144_robotic_guard_dog`](144_robotic_guard_dog/) | 2 | `mv4` | `metal` | 431,218 | 12,000 | -97.2% | 7.41 | 1.83 | No |
+| [`156_dynamite_bundle`](156_dynamite_bundle/) | 2 | `mv4` | `standard` | 423,110 | 6,000 | -98.6% | 7.27 | 1.45 | No |
+| [`158_c4_satchel_charge`](158_c4_satchel_charge/) | 2 | `mv4` | `weapon` | 246,766 | 6,000 | -97.6% | 4.24 | 1.74 | No |
+| [`159_rpg_rocket_missile`](159_rpg_rocket_missile/) | 2 | `mv4` | `metal` | 193,320 | 6,000 | -96.9% | 3.32 | 1.73 | No |
+| [`164_general_merchant_house`](164_general_merchant_house/) | 2 | `mv4` | `standard` | 502,698 | 12,000 | -97.6% | 8.64 | 1.85 | No |
+| [`180_ruin_fallen_column_steps`](180_ruin_fallen_column_steps/) | 2 | `mv4` | `standard` | 316,110 | 7,000 | -97.8% | 5.43 | 1.70 | No |
+| [`30_leather_arrow_quiver`](30_leather_arrow_quiver/) | 2 | `mv4` | `standard` | 243,966 | 7,000 | -97.1% | 4.19 | 1.50 | No |
+| [`31_rune_spellbook`](31_rune_spellbook/) | 2 | `mv4` | `gold` | 320,458 | 7,000 | -97.8% | 5.51 | 1.69 | No |
+| [`37_wooden_ale_barrel`](37_wooden_ale_barrel/) | 2 | `mv4` | `standard` | 516,630 | 7,000 | -98.6% | 8.88 | 1.49 | No |
+| [`38_healing_shrine_statue`](38_healing_shrine_statue/) | 2 | `mv4` | `standard` | 518,881 | 9,999 | -98.1% | 8.91 | 1.20 | No |
+| [`42_dwarven_crossbow`](42_dwarven_crossbow/) | 2 | `mv4` | `weapon` | 190,364 | 7,000 | -96.3% | 3.27 | 1.81 | No |
+| [`85_medieval_stone_cottage`](85_medieval_stone_cottage/) | 2 | `mv4` | `organic` | 557,364 | 12,000 | -97.8% | 9.58 | 1.61 | No |
+| [`87_desert_adobe_house`](87_desert_adobe_house/) | 2 | `mv4` | `standard` | 532,226 | 12,000 | -97.7% | 9.14 | 1.73 | No |
+| [`45_dragonscale_chestplate`](45_dragonscale_chestplate/) | 2 | `mv4` | `gold` | 479,620 | 8,000 | -98.3% | 8.24 | 1.34 | No |
+| [`46_ranger_leather_brigandine`](46_ranger_leather_brigandine/) | 2 | `mv4` | `standard` | 574,068 | 8,000 | -98.6% | 9.86 | 1.14 | No |
+| [`47_paladin_plate_cuirass`](47_paladin_plate_cuirass/) | 2 | `mv4` | `gold` | 479,578 | 8,000 | -98.3% | 8.24 | 1.11 | No |
+| [`48_bone_necromancer_cuirass`](48_bone_necromancer_cuirass/) | 2 | `mv4` | `standard` | 669,684 | 8,000 | -98.8% | 11.51 | 1.05 | No |
+| [`49_archmage_velvet_robe`](49_archmage_velvet_robe/) | 2 | `mv4` | `gold` | 598,272 | 8,000 | -98.7% | 10.28 | 1.27 | No |
+| [`50_elven_forest_tunic`](50_elven_forest_tunic/) | 2 | `mv4` | `standard` | 381,514 | 7,998 | -97.9% | 6.56 | 1.39 | No |
+| [`51_noble_royal_doublet`](51_noble_royal_doublet/) | 2 | `mv4` | `gold` | 617,052 | 7,999 | -98.7% | 10.60 | 1.15 | No |
+| [`52_shadow_assassin_coat`](52_shadow_assassin_coat/) | 2 | `mv4` | `standard` | 394,886 | 8,000 | -98.0% | 6.79 | 1.21 | No |
+| [`53_steel_plate_gauntlet`](53_steel_plate_gauntlet/) | 2 | `mv4` | `metal` | 264,748 | 7,000 | -97.4% | 4.55 | 1.84 | No |
+| [`54_assassin_leather_glove`](54_assassin_leather_glove/) | 2 | `mv4` | `standard` | 277,524 | 7,000 | -97.5% | 4.77 | 1.42 | No |
+| [`55_frost_mage_mitt`](55_frost_mage_mitt/) | 2 | `mv4` | `crystal` | 268,978 | 7,000 | -97.4% | 4.62 | 1.72 | Yes |
+| [`56_obsidian_claw_gauntlet`](56_obsidian_claw_gauntlet/) | 2 | `mv4` | `lava` | 271,052 | 7,000 | -97.4% | 4.66 | 1.66 | Yes |
+| [`57_knight_plate_greave_boot`](57_knight_plate_greave_boot/) | 2 | `mv4` | `metal` | 344,658 | 7,000 | -98.0% | 5.92 | 1.61 | No |
+| [`58_ranger_cuffed_leather_boot`](58_ranger_cuffed_leather_boot/) | 2 | `mv4` | `standard` | 399,286 | 6,998 | -98.2% | 6.86 | 1.49 | No |
+| [`59_arcane_silk_slipper`](59_arcane_silk_slipper/) | 2 | `mv4` | `gold` | 479,618 | 7,000 | -98.5% | 8.24 | 1.51 | No |
+| [`60_fur_lined_nordic_boot`](60_fur_lined_nordic_boot/) | 2 | `mv4` | `standard` | 520,018 | 7,000 | -98.7% | 8.94 | 1.26 | No |
+| [`61_winged_valkyrie_helm`](61_winged_valkyrie_helm/) | 2 | `mv4` | `gold` | 481,419 | 7,999 | -98.3% | 8.27 | 1.35 | No |
+| [`62_wizard_pointed_hat`](62_wizard_pointed_hat/) | 2 | `mv4` | `standard` | 425,162 | 6,998 | -98.4% | 7.31 | 1.32 | No |
+| [`63_viking_horned_helmet`](63_viking_horned_helmet/) | 2 | `mv4` | `metal` | 446,612 | 7,998 | -98.2% | 7.67 | 1.49 | No |
+| [`64_plague_doctor_mask_hat`](64_plague_doctor_mask_hat/) | 2 | `mv4` | `standard` | 439,509 | 8,000 | -98.2% | 7.55 | 1.54 | No |
+| [`65_champion_gold_belt`](65_champion_gold_belt/) | 2 | `mv4` | `gold` | 319,852 | 7,000 | -97.8% | 5.50 | 1.34 | No |
+| [`66_alchemist_potion_belt`](66_alchemist_potion_belt/) | 2 | `mv4` | `standard` | 448,367 | 7,999 | -98.2% | 7.70 | 1.35 | No |
+| [`67_iron_chain_war_belt`](67_iron_chain_war_belt/) | 2 | `mv4` | `metal` | 415,001 | 6,999 | -98.3% | 7.13 | 1.40 | No |
+| [`68_ranger_leather_sash_belt`](68_ranger_leather_sash_belt/) | 2 | `mv4` | `standard` | 340,130 | 7,000 | -97.9% | 5.84 | 1.40 | No |
+| [`69_steel_knight_cuisses`](69_steel_knight_cuisses/) | 2 | `mv4` | `metal` | 218,660 | 8,000 | -96.3% | 3.76 | 1.90 | No |
+| [`70_studded_leather_trousers`](70_studded_leather_trousers/) | 2 | `mv4` | `standard` | 209,538 | 8,000 | -96.2% | 3.60 | 1.67 | No |
+| [`71_royal_embroidered_leggings`](71_royal_embroidered_leggings/) | 2 | `mv4` | `gold` | 208,886 | 8,000 | -96.2% | 3.59 | 1.58 | No |
+| [`72_barbarian_fur_kilt_pants`](72_barbarian_fur_kilt_pants/) | 2 | `mv4` | `standard` | 295,532 | 8,000 | -97.3% | 5.08 | 1.53 | No |
+| [`73_crimson_royal_cape`](73_crimson_royal_cape/) | 2 | `mv4` | `organic` | 863,528 | 8,999 | -99.0% | 14.83 | 0.83 | No |
+| [`74_adventurer_leather_backpack`](74_adventurer_leather_backpack/) | 2 | `mv4` | `standard` | 514,546 | 8,000 | -98.4% | 8.84 | 1.50 | No |
+| [`76_alchemist_boiler_pack`](76_alchemist_boiler_pack/) | 2 | `mv4` | `metal` | 554,282 | 8,000 | -98.6% | 9.52 | 1.60 | No |
+| [`77_ruby_signet_ring`](77_ruby_signet_ring/) | 2 | `mv4` | `gold` | 456,254 | 6,000 | -98.7% | 7.84 | 1.37 | No |
+| [`79_lion_plate_pauldron`](79_lion_plate_pauldron/) | 2 | `mv4` | `metal` | 452,252 | 7,998 | -98.2% | 7.77 | 1.59 | No |
+| [`80_steel_spiked_bracer`](80_steel_spiked_bracer/) | 2 | `mv4` | `metal` | 700,836 | 7,000 | -99.0% | 12.04 | 1.21 | No |

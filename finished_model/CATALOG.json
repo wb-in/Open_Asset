@@ -1,980 +1,3115 @@
 {
-  "totalCompleted": 34,
-  "totalSourceAssets": 35,
+  "totalCompleted": 160,
+  "totalSourceAssets": 161,
   "skipped": [
     {
       "id": "03_oak_treant",
       "reason": "Raw Hunyuan3D mesh has blobby/melted crown foliage and thin fused twig legs unsuitable for clean automated UV/texture projection."
     }
   ],
-  "imageApiCallsUsed": 9,
-  "imageApiSavingsNote": "Packed 3 assets x 4 exact orthographic views (12 views) per generate_image call for 24 creatures, 1 sheet for dragon, and 0 calls for 2 existing MV sheets + 7 symmetrical weapons/shield.",
+  "imageApiCallsUsed": {
+    "batch1_34_assets": 9,
+    "batch2_126_assets": 24,
+    "total": 33
+  },
+  "imageApiSavingsNote": "Packed clay-guided 4x4 orthographic grids (4 assets x 4 views = 16 views per image call) + zero-API sym/radial projection for 42 weapons/firearms/shields/props cut total image API calls by >93% vs single-view generation.",
   "totals": {
-    "rawTriangles": 11880322,
-    "finishedTriangles": 368993,
-    "triangleReductionPct": 96.9,
-    "rawGlbMB": 203.9,
-    "finishedGlbMB": 112.2
+    "rawTriangles": 58865024,
+    "finishedTriangles": 1495957,
+    "triangleReductionPct": 97.5,
+    "rawGlbMB": 1011.2,
+    "finishedGlbMB": 302.0
   },
   "assets": [
     {
-      "asset": "01_goblin_raider",
+      "id": "01_goblin_raider",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 54.1,
-      "raw": {
-        "vertices": 172874,
-        "triangles": 345751,
-        "size_bytes": 6224288
-      },
-      "finished": {
-        "file": "01_goblin_raider_finished.glb",
-        "vertices": 5998,
-        "triangles": 11999,
-        "triangle_reduction_pct": 96.5,
-        "size_bytes": 3246896,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9476,
-          "side_1": 0.9696,
-          "side_2": 0.9711,
-          "back": 0.9666
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 345751,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 96.5,
+      "rawGlbMB": 5.94,
+      "finishedGlbMB": 3.1,
+      "hasEmissive": false,
+      "path": "finished_model/01_goblin_raider/01_goblin_raider_finished.glb"
     },
     {
-      "asset": "02_mossy_stone_troll",
+      "id": "02_mossy_stone_troll",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 58.7,
-      "raw": {
-        "vertices": 237571,
-        "triangles": 475146,
-        "size_bytes": 8553392
-      },
-      "finished": {
-        "file": "02_mossy_stone_troll_finished.glb",
-        "vertices": 5998,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.5,
-        "size_bytes": 3482576,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9737,
-          "side_1": 0.9633,
-          "side_2": 0.9722,
-          "back": 0.9731
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 475146,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 8.16,
+      "finishedGlbMB": 3.32,
+      "hasEmissive": false,
+      "path": "finished_model/02_mossy_stone_troll/02_mossy_stone_troll_finished.glb"
     },
     {
-      "asset": "04_crimson_imp",
+      "id": "04_crimson_imp",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 47.5,
-      "raw": {
-        "vertices": 156752,
-        "triangles": 313504,
-        "size_bytes": 5643856
-      },
-      "finished": {
-        "file": "04_crimson_imp_finished.glb",
-        "vertices": 6000,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.2,
-        "size_bytes": 2901256,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9381,
-          "side_1": 0.9336,
-          "side_2": 0.9331,
-          "back": 0.9412
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 313504,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 5.38,
+      "finishedGlbMB": 2.77,
+      "hasEmissive": false,
+      "path": "finished_model/04_crimson_imp/04_crimson_imp_finished.glb"
     },
     {
-      "asset": "05_skeleton_soldier",
+      "id": "05_skeleton_soldier",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 50.1,
-      "raw": {
-        "vertices": 188350,
-        "triangles": 376956,
-        "size_bytes": 6784460
-      },
-      "finished": {
-        "file": "05_skeleton_soldier_finished.glb",
-        "vertices": 5864,
-        "triangles": 11999,
-        "triangle_reduction_pct": 96.8,
-        "size_bytes": 3637756,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.7337,
-          "side_1": 0.8683,
-          "side_2": 0.8828,
-          "back": 0.7446
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 376956,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 96.8,
+      "rawGlbMB": 6.47,
+      "finishedGlbMB": 3.47,
+      "hasEmissive": false,
+      "path": "finished_model/05_skeleton_soldier/05_skeleton_soldier_finished.glb"
     },
     {
-      "asset": "06_lich_mage",
+      "id": "06_lich_mage",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 67.6,
-      "raw": {
-        "vertices": 349705,
-        "triangles": 699946,
-        "size_bytes": 12596600
-      },
-      "finished": {
-        "file": "06_lich_mage_finished.glb",
-        "vertices": 5731,
-        "triangles": 11998,
-        "triangle_reduction_pct": 98.3,
-        "size_bytes": 3347664,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.914,
-          "side_1": 0.9664,
-          "side_2": 0.9616,
-          "back": 0.9207
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 699946,
+      "finishedTriangles": 11998,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 12.01,
+      "finishedGlbMB": 3.19,
+      "hasEmissive": false,
+      "path": "finished_model/06_lich_mage/06_lich_mage_finished.glb"
     },
     {
-      "asset": "07_stone_gargoyle",
+      "id": "07_stone_gargoyle",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 56.8,
-      "raw": {
-        "vertices": 234289,
-        "triangles": 468598,
-        "size_bytes": 8435432
-      },
-      "finished": {
-        "file": "07_stone_gargoyle_finished.glb",
-        "vertices": 5990,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.4,
-        "size_bytes": 3580152,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9267,
-          "side_1": 0.9687,
-          "side_2": 0.97,
-          "back": 0.9328
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 468598,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 8.04,
+      "finishedGlbMB": 3.41,
+      "hasEmissive": false,
+      "path": "finished_model/07_stone_gargoyle/07_stone_gargoyle_finished.glb"
     },
     {
-      "asset": "08_death_knight",
+      "id": "08_death_knight",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 52.3,
-      "raw": {
-        "vertices": 191407,
-        "triangles": 382870,
-        "size_bytes": 6892112
-      },
-      "finished": {
-        "file": "08_death_knight_finished.glb",
-        "vertices": 5972,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.9,
-        "size_bytes": 3504484,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.8692,
-          "side_1": 0.9312,
-          "side_2": 0.9341,
-          "back": 0.8718
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 382870,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.9,
+      "rawGlbMB": 6.57,
+      "finishedGlbMB": 3.34,
+      "hasEmissive": false,
+      "path": "finished_model/08_death_knight/08_death_knight_finished.glb"
     },
     {
-      "asset": "09_magma_golem",
+      "id": "09_magma_golem",
+      "batch": 1,
       "mode": "mv4",
       "style": "lava",
-      "elapsed_seconds": 63.5,
-      "raw": {
-        "vertices": 231696,
-        "triangles": 463384,
-        "size_bytes": 8341748
-      },
-      "finished": {
-        "file": "09_magma_golem_finished.glb",
-        "vertices": 6004,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.4,
-        "size_bytes": 3733944,
-        "texture_resolution": "1024x1024",
-        "has_emissive": true,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9725,
-          "side_1": 0.9846,
-          "side_2": 0.9835,
-          "back": 0.9772
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 463384,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 7.96,
+      "finishedGlbMB": 3.56,
+      "hasEmissive": true,
+      "path": "finished_model/09_magma_golem/09_magma_golem_finished.glb"
     },
     {
-      "asset": "10_frost_yeti",
+      "id": "10_frost_yeti",
+      "batch": 1,
       "mode": "mv4",
       "style": "crystal",
-      "elapsed_seconds": 71.7,
-      "raw": {
-        "vertices": 273543,
-        "triangles": 547214,
-        "size_bytes": 9849868
-      },
-      "finished": {
-        "file": "10_frost_yeti_finished.glb",
-        "vertices": 5936,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.8,
-        "size_bytes": 4030088,
-        "texture_resolution": "1024x1024",
-        "has_emissive": true,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9488,
-          "side_1": 0.9706,
-          "side_2": 0.9717,
-          "back": 0.9626
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 547214,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 9.39,
+      "finishedGlbMB": 3.84,
+      "hasEmissive": true,
+      "path": "finished_model/10_frost_yeti/10_frost_yeti_finished.glb"
     },
     {
-      "asset": "11_obsidian_demon_lord",
+      "id": "11_obsidian_demon_lord",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 51.1,
-      "raw": {
-        "vertices": 178528,
-        "triangles": 357064,
-        "size_bytes": 6427892
-      },
-      "finished": {
-        "file": "11_obsidian_demon_lord_finished.glb",
-        "vertices": 5996,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.6,
-        "size_bytes": 3401916,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.957,
-          "side_1": 0.4429,
-          "side_2": 0.4647,
-          "back": 0.9464
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 357064,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.6,
+      "rawGlbMB": 6.13,
+      "finishedGlbMB": 3.24,
+      "hasEmissive": false,
+      "path": "finished_model/11_obsidian_demon_lord/11_obsidian_demon_lord_finished.glb"
     },
     {
-      "asset": "12_spider_queen",
+      "id": "12_spider_queen",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 54.7,
-      "raw": {
-        "vertices": 214302,
-        "triangles": 428599,
-        "size_bytes": 7715600
-      },
-      "finished": {
-        "file": "12_spider_queen_finished.glb",
-        "vertices": 5995,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.2,
-        "size_bytes": 3396764,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9539,
-          "side_1": 0.9623,
-          "side_2": 0.9701,
-          "back": 0.9644
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 428599,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.36,
+      "finishedGlbMB": 3.24,
+      "hasEmissive": false,
+      "path": "finished_model/12_spider_queen/12_spider_queen_finished.glb"
     },
     {
-      "asset": "13_dire_wolf",
+      "id": "13_dire_wolf",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 53.5,
-      "raw": {
-        "vertices": 212315,
-        "triangles": 425906,
-        "size_bytes": 7659440
-      },
-      "finished": {
-        "file": "13_dire_wolf_finished.glb",
-        "vertices": 5362,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.2,
-        "size_bytes": 3488748,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.919,
-          "side_1": 0.954,
-          "side_2": 0.9552,
-          "back": 0.9268
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 425906,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.3,
+      "finishedGlbMB": 3.33,
+      "hasEmissive": false,
+      "path": "finished_model/13_dire_wolf/13_dire_wolf_finished.glb"
     },
     {
-      "asset": "14_wild_boar",
+      "id": "14_wild_boar",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 55.5,
-      "raw": {
-        "vertices": 229553,
-        "triangles": 459787,
-        "size_bytes": 8272868
-      },
-      "finished": {
-        "file": "14_wild_boar_finished.glb",
-        "vertices": 5657,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.4,
-        "size_bytes": 3344552,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9683,
-          "side_1": 0.9506,
-          "side_2": 0.935,
-          "back": 0.9669
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 459787,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 7.89,
+      "finishedGlbMB": 3.19,
+      "hasEmissive": false,
+      "path": "finished_model/14_wild_boar/14_wild_boar_finished.glb"
     },
     {
-      "asset": "15_royal_stag",
+      "id": "15_royal_stag",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 40.4,
-      "raw": {
-        "vertices": 92977,
-        "triangles": 185958,
-        "size_bytes": 3348000
-      },
-      "finished": {
-        "file": "15_royal_stag_finished.glb",
-        "vertices": 5998,
-        "triangles": 12000,
-        "triangle_reduction_pct": 93.5,
-        "size_bytes": 3032488,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9252,
-          "side_1": 0.9274,
-          "side_2": 0.9244,
-          "back": 0.925
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 185958,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 93.5,
+      "rawGlbMB": 3.19,
+      "finishedGlbMB": 2.89,
+      "hasEmissive": false,
+      "path": "finished_model/15_royal_stag/15_royal_stag_finished.glb"
     },
     {
-      "asset": "16_grizzly_bear",
+      "id": "16_grizzly_bear",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 64.7,
-      "raw": {
-        "vertices": 303506,
-        "triangles": 607524,
-        "size_bytes": 10933148
-      },
-      "finished": {
-        "file": "16_grizzly_bear_finished.glb",
-        "vertices": 5744,
-        "triangles": 12000,
-        "triangle_reduction_pct": 98.0,
-        "size_bytes": 3245100,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9872,
-          "side_1": 0.9833,
-          "side_2": 0.9848,
-          "back": 0.9868
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 607524,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 10.43,
+      "finishedGlbMB": 3.09,
+      "hasEmissive": false,
+      "path": "finished_model/16_grizzly_bear/16_grizzly_bear_finished.glb"
     },
     {
-      "asset": "17_armored_warhorse",
+      "id": "17_armored_warhorse",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 51.5,
-      "raw": {
-        "vertices": 185789,
-        "triangles": 371878,
-        "size_bytes": 6692792
-      },
-      "finished": {
-        "file": "17_armored_warhorse_finished.glb",
-        "vertices": 5841,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.8,
-        "size_bytes": 3464932,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9703,
-          "side_1": 0.9675,
-          "side_2": 0.9685,
-          "back": 0.9681
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 371878,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.8,
+      "rawGlbMB": 6.38,
+      "finishedGlbMB": 3.3,
+      "hasEmissive": false,
+      "path": "finished_model/17_armored_warhorse/17_armored_warhorse_finished.glb"
     },
     {
-      "asset": "18_desert_camel",
+      "id": "18_desert_camel",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 51.5,
-      "raw": {
-        "vertices": 177113,
-        "triangles": 354286,
-        "size_bytes": 6377576
-      },
-      "finished": {
-        "file": "18_desert_camel_finished.glb",
-        "vertices": 5970,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.6,
-        "size_bytes": 3296128,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9329,
-          "side_1": 0.9394,
-          "side_2": 0.9355,
-          "back": 0.928
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 354286,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.6,
+      "rawGlbMB": 6.08,
+      "finishedGlbMB": 3.14,
+      "hasEmissive": false,
+      "path": "finished_model/18_desert_camel/18_desert_camel_finished.glb"
     },
     {
-      "asset": "19_armored_war_rhino",
+      "id": "19_armored_war_rhino",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 52.0,
-      "raw": {
-        "vertices": 190798,
-        "triangles": 381592,
-        "size_bytes": 6869464
-      },
-      "finished": {
-        "file": "19_armored_war_rhino_finished.glb",
-        "vertices": 6002,
-        "triangles": 12000,
-        "triangle_reduction_pct": 96.9,
-        "size_bytes": 3360244,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9619,
-          "side_1": 0.9803,
-          "side_2": 0.9791,
-          "back": 0.9644
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 381592,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.9,
+      "rawGlbMB": 6.55,
+      "finishedGlbMB": 3.2,
+      "hasEmissive": false,
+      "path": "finished_model/19_armored_war_rhino/19_armored_war_rhino_finished.glb"
     },
     {
-      "asset": "20_golden_griffin",
+      "id": "20_golden_griffin",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 56.1,
-      "raw": {
-        "vertices": 232095,
-        "triangles": 464304,
-        "size_bytes": 8357576
-      },
-      "finished": {
-        "file": "20_golden_griffin_finished.glb",
-        "vertices": 5938,
-        "triangles": 11999,
-        "triangle_reduction_pct": 97.4,
-        "size_bytes": 3632236,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9323,
-          "side_1": 0.947,
-          "side_2": 0.9439,
-          "back": 0.9424
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 464304,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 7.97,
+      "finishedGlbMB": 3.46,
+      "hasEmissive": false,
+      "path": "finished_model/20_golden_griffin/20_golden_griffin_finished.glb"
     },
     {
-      "asset": "21_crystal_slime",
+      "id": "21_crystal_slime",
+      "batch": 1,
       "mode": "mv4",
       "style": "crystal",
-      "elapsed_seconds": 66.1,
-      "raw": {
-        "vertices": 244314,
-        "triangles": 488624,
-        "size_bytes": 8796044
-      },
-      "finished": {
-        "file": "21_crystal_slime_finished.glb",
-        "vertices": 6002,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.5,
-        "size_bytes": 3120264,
-        "texture_resolution": "1024x1024",
-        "has_emissive": true,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9862,
-          "side_1": 0.9883,
-          "side_2": 0.9871,
-          "back": 0.9856
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 488624,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 8.39,
+      "finishedGlbMB": 2.98,
+      "hasEmissive": true,
+      "path": "finished_model/21_crystal_slime/21_crystal_slime_finished.glb"
     },
     {
-      "asset": "22_mushroom_sprite",
+      "id": "22_mushroom_sprite",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 59.9,
-      "raw": {
-        "vertices": 247967,
-        "triangles": 495930,
-        "size_bytes": 8927552
-      },
-      "finished": {
-        "file": "22_mushroom_sprite_finished.glb",
-        "vertices": 6002,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.6,
-        "size_bytes": 2679704,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9829,
-          "side_1": 0.9881,
-          "side_2": 0.9898,
-          "back": 0.9819
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 495930,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 8.51,
+      "finishedGlbMB": 2.56,
+      "hasEmissive": false,
+      "path": "finished_model/22_mushroom_sprite/22_mushroom_sprite_finished.glb"
     },
     {
-      "asset": "23_baby_red_wyvern",
+      "id": "23_baby_red_wyvern",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 47.8,
-      "raw": {
-        "vertices": 155934,
-        "triangles": 311884,
-        "size_bytes": 5614600
-      },
-      "finished": {
-        "file": "23_baby_red_wyvern_finished.glb",
-        "vertices": 5989,
-        "triangles": 11999,
-        "triangle_reduction_pct": 96.2,
-        "size_bytes": 3330848,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9521,
-          "side_1": 0.9087,
-          "side_2": 0.9003,
-          "back": 0.9489
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 311884,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 5.35,
+      "finishedGlbMB": 3.18,
+      "hasEmissive": false,
+      "path": "finished_model/23_baby_red_wyvern/23_baby_red_wyvern_finished.glb"
     },
     {
-      "asset": "24_golden_phoenix_owl",
+      "id": "24_golden_phoenix_owl",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 43.5,
-      "raw": {
-        "vertices": 97847,
-        "triangles": 195934,
-        "size_bytes": 3526156
-      },
-      "finished": {
-        "file": "24_golden_phoenix_owl_finished.glb",
-        "vertices": 5880,
-        "triangles": 12000,
-        "triangle_reduction_pct": 93.9,
-        "size_bytes": 3619876,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9192,
-          "side_1": 0.8693,
-          "side_2": 0.8292,
-          "back": 0.918
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 195934,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 93.9,
+      "rawGlbMB": 3.36,
+      "finishedGlbMB": 3.45,
+      "hasEmissive": false,
+      "path": "finished_model/24_golden_phoenix_owl/24_golden_phoenix_owl_finished.glb"
     },
     {
-      "asset": "25_double_battle_axe",
+      "id": "25_double_battle_axe",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 33.5,
-      "raw": {
-        "vertices": 33490,
-        "triangles": 66976,
-        "size_bytes": 1206376
-      },
-      "finished": {
-        "file": "25_double_battle_axe_finished.glb",
-        "vertices": 2502,
-        "triangles": 5000,
-        "triangle_reduction_pct": 92.5,
-        "size_bytes": 2627660,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.809,
-          "back": 0.7996
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 66976,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 92.5,
+      "rawGlbMB": 1.15,
+      "finishedGlbMB": 2.51,
+      "hasEmissive": false,
+      "path": "finished_model/25_double_battle_axe/25_double_battle_axe_finished.glb"
     },
     {
-      "asset": "26_spiked_warhammer",
+      "id": "26_spiked_warhammer",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 35.8,
-      "raw": {
-        "vertices": 43754,
-        "triangles": 87504,
-        "size_bytes": 1575880
-      },
-      "finished": {
-        "file": "26_spiked_warhammer_finished.glb",
-        "vertices": 2502,
-        "triangles": 5000,
-        "triangle_reduction_pct": 94.3,
-        "size_bytes": 3223204,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.7969,
-          "back": 0.7827
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 87504,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 94.3,
+      "rawGlbMB": 1.5,
+      "finishedGlbMB": 3.07,
+      "hasEmissive": false,
+      "path": "finished_model/26_spiked_warhammer/26_spiked_warhammer_finished.glb"
     },
     {
-      "asset": "27_golden_scimitar",
+      "id": "27_golden_scimitar",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 28.3,
-      "raw": {
-        "vertices": 24956,
-        "triangles": 49908,
-        "size_bytes": 899152
-      },
-      "finished": {
-        "file": "27_golden_scimitar_finished.glb",
-        "vertices": 2502,
-        "triangles": 5000,
-        "triangle_reduction_pct": 90.0,
-        "size_bytes": 1439744,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.7656,
-          "back": 0.7759
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 49908,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 90.0,
+      "rawGlbMB": 0.86,
+      "finishedGlbMB": 1.37,
+      "hasEmissive": false,
+      "path": "finished_model/27_golden_scimitar/27_golden_scimitar_finished.glb"
     },
     {
-      "asset": "28_steel_halberd",
+      "id": "28_steel_halberd",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 28.2,
-      "raw": {
-        "vertices": 22694,
-        "triangles": 45384,
-        "size_bytes": 817716
-      },
-      "finished": {
-        "file": "28_steel_halberd_finished.glb",
-        "vertices": 2502,
-        "triangles": 5000,
-        "triangle_reduction_pct": 89.0,
-        "size_bytes": 1211652,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.6826,
-          "back": 0.7087
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 45384,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 89.0,
+      "rawGlbMB": 0.78,
+      "finishedGlbMB": 1.16,
+      "hasEmissive": false,
+      "path": "finished_model/28_steel_halberd/28_steel_halberd_finished.glb"
     },
     {
-      "asset": "dragon_single_demo",
+      "id": "dragon_single_demo",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 47.5,
-      "raw": {
-        "vertices": 131521,
-        "triangles": 263060,
-        "size_bytes": 4735756
-      },
-      "finished": {
-        "file": "dragon_single_demo_finished.glb",
-        "vertices": 7488,
-        "triangles": 15000,
-        "triangle_reduction_pct": 94.3,
-        "size_bytes": 3330552,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.8692,
-          "side_1": 0.8713,
-          "side_2": 0.8829,
-          "back": 0.814
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 263060,
+      "finishedTriangles": 15000,
+      "triangleReductionPct": 94.3,
+      "rawGlbMB": 4.52,
+      "finishedGlbMB": 3.18,
+      "hasEmissive": false,
+      "path": "finished_model/dragon_single_demo/dragon_single_demo_finished.glb"
     },
     {
-      "asset": "mmorpg_arcane_staff",
+      "id": "mmorpg_arcane_staff",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 35.8,
-      "raw": {
-        "vertices": 41513,
-        "triangles": 83026,
-        "size_bytes": 1495252
-      },
-      "finished": {
-        "file": "mmorpg_arcane_staff_finished.glb",
-        "vertices": 2500,
-        "triangles": 5000,
-        "triangle_reduction_pct": 94.0,
-        "size_bytes": 3672844,
-        "texture_resolution": "1024x1024",
-        "has_emissive": true,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.8233,
-          "back": 0.8221
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 83026,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 94.0,
+      "rawGlbMB": 1.43,
+      "finishedGlbMB": 3.5,
+      "hasEmissive": true,
+      "path": "finished_model/mmorpg_arcane_staff/mmorpg_arcane_staff_finished.glb"
     },
     {
-      "asset": "mmorpg_greatsword",
+      "id": "mmorpg_greatsword",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 32.7,
-      "raw": {
-        "vertices": 24722,
-        "triangles": 49440,
-        "size_bytes": 890728
-      },
-      "finished": {
-        "file": "mmorpg_greatsword_finished.glb",
-        "vertices": 2502,
-        "triangles": 5000,
-        "triangle_reduction_pct": 89.9,
-        "size_bytes": 2016860,
-        "texture_resolution": "1024x1024",
-        "has_emissive": true,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.8923,
-          "back": 0.8909
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 49440,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 89.9,
+      "rawGlbMB": 0.85,
+      "finishedGlbMB": 1.92,
+      "hasEmissive": true,
+      "path": "finished_model/mmorpg_greatsword/mmorpg_greatsword_finished.glb"
     },
     {
-      "asset": "mmorpg_knight_armor",
+      "id": "mmorpg_knight_armor",
+      "batch": 1,
       "mode": "mv4",
       "style": "default",
-      "elapsed_seconds": 58.4,
-      "raw": {
-        "vertices": 237754,
-        "triangles": 475712,
-        "size_bytes": 8562380
-      },
-      "finished": {
-        "file": "mmorpg_knight_armor_finished.glb",
-        "vertices": 5898,
-        "triangles": 12000,
-        "triangle_reduction_pct": 97.5,
-        "size_bytes": 3850180,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9685,
-          "side_1": 0.9575,
-          "side_2": 0.9536,
-          "back": 0.9683
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 475712,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 8.17,
+      "finishedGlbMB": 3.67,
+      "hasEmissive": false,
+      "path": "finished_model/mmorpg_knight_armor/mmorpg_knight_armor_finished.glb"
     },
     {
-      "asset": "mmorpg_royal_shield",
+      "id": "mmorpg_royal_shield",
+      "batch": 1,
       "mode": "sym",
       "style": "weapon",
-      "elapsed_seconds": 43.1,
-      "raw": {
-        "vertices": 108382,
-        "triangles": 216759,
-        "size_bytes": 3902480
-      },
-      "finished": {
-        "file": "mmorpg_royal_shield_finished.glb",
-        "vertices": 4002,
-        "triangles": 7999,
-        "triangle_reduction_pct": 96.3,
-        "size_bytes": 2756660,
-        "texture_resolution": "1024x1024",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9525,
-          "back": 0.9476
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1024x1024",
+      "rawTriangles": 216759,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 96.3,
+      "rawGlbMB": 3.72,
+      "finishedGlbMB": 2.63,
+      "hasEmissive": false,
+      "path": "finished_model/mmorpg_royal_shield/mmorpg_royal_shield_finished.glb"
     },
     {
-      "asset": "scout_mech_mv_sheet",
+      "id": "scout_mech_mv_sheet",
+      "batch": 1,
       "mode": "mv6",
       "style": "mech",
-      "elapsed_seconds": 78.3,
-      "raw": {
-        "vertices": 186640,
-        "triangles": 373284,
-        "size_bytes": 6719876
-      },
-      "finished": {
-        "file": "scout_mech_mv_sheet_finished.glb",
-        "vertices": 6998,
-        "triangles": 14000,
-        "triangle_reduction_pct": 96.2,
-        "size_bytes": 6161380,
-        "texture_resolution": "1536x1536",
-        "has_emissive": false,
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.905,
-          "back": 0.9068,
-          "side_1": 0.9048,
-          "side_2": 0.9,
-          "top": 0.7642,
-          "bottom": 0.7736
-        },
-        "direct_coverage_pct": 100.0
-      }
+      "textureRes": "1536x1536",
+      "rawTriangles": 373284,
+      "finishedTriangles": 14000,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 6.41,
+      "finishedGlbMB": 5.88,
+      "hasEmissive": false,
+      "path": "finished_model/scout_mech_mv_sheet/scout_mech_mv_sheet_finished.glb"
     },
     {
-      "asset": "treasure_chest_mv_sheet",
-      "pipeline": "Blender 4.2.23 LTS (headless Cycles CPU) + 6-view orthographic projection + smart PBR material synthesis",
-      "elapsed_seconds": 212.1,
-      "raw": {
-        "file": "hy3d_assets/treasure_chest_mv_sheet/treasure_chest_mv_sheet_hunyuan.glb",
-        "vertices": 283313,
-        "triangles": 566630,
-        "size_bytes": 10200104,
-        "textured": false,
-        "has_uv": false,
-        "has_normals": false
+      "id": "treasure_chest_mv_sheet",
+      "batch": 1,
+      "mode": "",
+      "style": "standard",
+      "textureRes": "2048x2048",
+      "rawTriangles": 566630,
+      "finishedTriangles": 14000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 9.73,
+      "finishedGlbMB": 9.08,
+      "hasEmissive": false,
+      "path": "finished_model/treasure_chest_mv_sheet/treasure_chest_mv_sheet_finished.glb"
+    },
+    {
+      "id": "145_tactical_assault_rifle",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 117570,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 94.9,
+      "rawGlbMB": 2.02,
+      "finishedGlbMB": 1.42,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.756,
+        "back": 0.756
       },
-      "finished": {
-        "file": "finished_model/treasure_chest_mv_sheet/treasure_chest_finished.glb",
-        "vertices": 6998,
-        "triangles": 14000,
-        "triangle_reduction_pct": 97.5,
-        "size_bytes": 9525248,
-        "textured": true,
-        "texture_resolution": "2048x2048",
-        "maps": [
-          "albedo.png",
-          "normal.png",
-          "ao.png",
-          "roughness.png",
-          "metallic.png",
-          "orm.png"
-        ],
-        "shells_removed": 0,
-        "view_alignment_iou": {
-          "front": 0.9763,
-          "back": 0.9717,
-          "side_1": 0.9694,
-          "side_2": 0.9693,
-          "top": 0.9401,
-          "bottom": 0.9251
-        },
-        "direct_6view_coverage_pct": 100.0,
-        "bounds_meters": {
-          "width_x": 1.0,
-          "depth_y": 0.766,
-          "height_z": 0.837,
-          "pivot": "bottom-center (0, 0, 0), front=-Y"
-        }
-      }
+      "path": "finished_model/145_tactical_assault_rifle/145_tactical_assault_rifle_finished.glb"
+    },
+    {
+      "id": "146_heavy_pump_shotgun",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 76192,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 92.1,
+      "rawGlbMB": 1.31,
+      "finishedGlbMB": 1.46,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.744,
+        "back": 0.744
+      },
+      "path": "finished_model/146_heavy_pump_shotgun/146_heavy_pump_shotgun_finished.glb"
+    },
+    {
+      "id": "147_chrome_revolver_pistol",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 158002,
+      "finishedTriangles": 5998,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 2.71,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.797,
+        "back": 0.797
+      },
+      "path": "finished_model/147_chrome_revolver_pistol/147_chrome_revolver_pistol_finished.glb"
+    },
+    {
+      "id": "148_compact_submachine_gun",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 105102,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 94.3,
+      "rawGlbMB": 1.81,
+      "finishedGlbMB": 1.53,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.692,
+        "back": 0.692
+      },
+      "path": "finished_model/148_compact_submachine_gun/148_compact_submachine_gun_finished.glb"
+    },
+    {
+      "id": "149_plasma_pulse_rifle",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 123860,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 95.2,
+      "rawGlbMB": 2.13,
+      "finishedGlbMB": 1.81,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.661,
+        "back": 0.661
+      },
+      "path": "finished_model/149_plasma_pulse_rifle/149_plasma_pulse_rifle_finished.glb"
+    },
+    {
+      "id": "150_heavy_railgun_cannon",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 117874,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 94.9,
+      "rawGlbMB": 2.03,
+      "finishedGlbMB": 1.55,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.668,
+        "back": 0.668
+      },
+      "path": "finished_model/150_heavy_railgun_cannon/150_heavy_railgun_cannon_finished.glb"
+    },
+    {
+      "id": "151_retro_ray_blaster",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 205530,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 3.53,
+      "finishedGlbMB": 1.53,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.79,
+        "back": 0.791
+      },
+      "path": "finished_model/151_retro_ray_blaster/151_retro_ray_blaster_finished.glb"
+    },
+    {
+      "id": "152_triple_barrel_minigun",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 233468,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 96.6,
+      "rawGlbMB": 4.01,
+      "finishedGlbMB": 1.73,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.65,
+        "back": 0.65
+      },
+      "path": "finished_model/152_triple_barrel_minigun/152_triple_barrel_minigun_finished.glb"
+    },
+    {
+      "id": "172_village_banner_teal",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 49193,
+      "finishedTriangles": 4999,
+      "triangleReductionPct": 89.8,
+      "rawGlbMB": 0.85,
+      "finishedGlbMB": 1.0,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.809,
+        "back": 0.809
+      },
+      "path": "finished_model/172_village_banner_teal/172_village_banner_teal_finished.glb"
+    },
+    {
+      "id": "176_tavern_wooden_mug",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 768582,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 99.2,
+      "rawGlbMB": 13.2,
+      "finishedGlbMB": 1.42,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.825,
+        "back": 0.825
+      },
+      "path": "finished_model/176_tavern_wooden_mug/176_tavern_wooden_mug_finished.glb"
+    },
+    {
+      "id": "29_elven_recurve_bow",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 55454,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 91.0,
+      "rawGlbMB": 0.95,
+      "finishedGlbMB": 1.48,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.478,
+        "back": 0.477
+      },
+      "path": "finished_model/29_elven_recurve_bow/29_elven_recurve_bow_finished.glb"
+    },
+    {
+      "id": "41_frost_dagger",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 61270,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 91.8,
+      "rawGlbMB": 1.05,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.874,
+        "back": 0.873
+      },
+      "path": "finished_model/41_frost_dagger/41_frost_dagger_finished.glb"
+    },
+    {
+      "id": "43_flanged_mace",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 86516,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 94.2,
+      "rawGlbMB": 1.49,
+      "finishedGlbMB": 1.41,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.862,
+        "back": 0.853
+      },
+      "path": "finished_model/43_flanged_mace/43_flanged_mace_finished.glb"
+    },
+    {
+      "id": "44_druid_scythe",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 68040,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 92.7,
+      "rawGlbMB": 1.17,
+      "finishedGlbMB": 0.99,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.859,
+        "back": 0.858
+      },
+      "path": "finished_model/44_druid_scythe/44_druid_scythe_finished.glb"
+    },
+    {
+      "id": "75_golden_seraph_wings",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 189306,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 96.3,
+      "rawGlbMB": 3.25,
+      "finishedGlbMB": 1.29,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.948,
+        "back": 0.948
+      },
+      "path": "finished_model/75_golden_seraph_wings/75_golden_seraph_wings_finished.glb"
+    },
+    {
+      "id": "78_emerald_dragon_amulet",
+      "batch": 2,
+      "group": "zero_api_weapons",
+      "mode": "sym",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 290920,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 5.0,
+      "finishedGlbMB": 1.19,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.978,
+        "back": 0.978
+      },
+      "path": "finished_model/78_emerald_dragon_amulet/78_emerald_dragon_amulet_finished.glb"
+    },
+    {
+      "id": "153_frag_hand_grenade",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 362502,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 6.23,
+      "finishedGlbMB": 1.4,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.837,
+        "back": 0.837,
+        "right": 0.766,
+        "left": 0.766
+      },
+      "path": "finished_model/153_frag_hand_grenade/153_frag_hand_grenade_finished.glb"
+    },
+    {
+      "id": "154_round_iron_bomb",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 396921,
+      "finishedTriangles": 4999,
+      "triangleReductionPct": 98.7,
+      "rawGlbMB": 6.82,
+      "finishedGlbMB": 1.43,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.964,
+        "back": 0.964,
+        "right": 0.901,
+        "left": 0.901
+      },
+      "path": "finished_model/154_round_iron_bomb/154_round_iron_bomb_finished.glb"
+    },
+    {
+      "id": "155_scifi_plasma_grenade",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 428372,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 7.36,
+      "finishedGlbMB": 1.85,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.927,
+        "back": 0.927,
+        "right": 0.817,
+        "left": 0.816
+      },
+      "path": "finished_model/155_scifi_plasma_grenade/155_scifi_plasma_grenade_finished.glb"
+    },
+    {
+      "id": "157_naval_spiked_mine",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 381598,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 6.56,
+      "finishedGlbMB": 1.56,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.904,
+        "back": 0.904,
+        "right": 0.858,
+        "left": 0.858
+      },
+      "path": "finished_model/157_naval_spiked_mine/157_naval_spiked_mine_finished.glb"
+    },
+    {
+      "id": "160_land_mine_disc",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 319210,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 5.48,
+      "finishedGlbMB": 1.36,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.815,
+        "back": 0.816,
+        "right": 0.816,
+        "left": 0.816
+      },
+      "path": "finished_model/160_land_mine_disc/160_land_mine_disc_finished.glb"
+    },
+    {
+      "id": "168_wooden_supply_crate",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 709226,
+      "finishedTriangles": 5999,
+      "triangleReductionPct": 99.2,
+      "rawGlbMB": 12.18,
+      "finishedGlbMB": 1.59,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.851,
+        "back": 0.851,
+        "right": 0.847,
+        "left": 0.847
+      },
+      "path": "finished_model/168_wooden_supply_crate/168_wooden_supply_crate_finished.glb"
+    },
+    {
+      "id": "184_healing_waypoint_pillar",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 390585,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 6.71,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.728,
+        "back": 0.729,
+        "right": 0.691,
+        "left": 0.691
+      },
+      "path": "finished_model/184_healing_waypoint_pillar/184_healing_waypoint_pillar_finished.glb"
+    },
+    {
+      "id": "32_tavern_lantern",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "lava",
+      "textureRes": "1024x1024",
+      "rawTriangles": 329838,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 5.67,
+      "finishedGlbMB": 1.25,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.589,
+        "back": 0.589,
+        "right": 0.582,
+        "left": 0.582
+      },
+      "path": "finished_model/32_tavern_lantern/32_tavern_lantern_finished.glb"
+    },
+    {
+      "id": "33_health_potion",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "glass",
+      "textureRes": "1024x1024",
+      "rawTriangles": 401774,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.5,
+      "rawGlbMB": 6.9,
+      "finishedGlbMB": 1.52,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.945,
+        "back": 0.945,
+        "right": 0.906,
+        "left": 0.905
+      },
+      "path": "finished_model/33_health_potion/33_health_potion_finished.glb"
+    },
+    {
+      "id": "34_blue_mana_flask",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "glass",
+      "textureRes": "1024x1024",
+      "rawTriangles": 261212,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 97.7,
+      "rawGlbMB": 4.49,
+      "finishedGlbMB": 1.77,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.918,
+        "back": 0.918,
+        "right": 0.922,
+        "left": 0.922
+      },
+      "path": "finished_model/34_blue_mana_flask/34_blue_mana_flask_finished.glb"
+    },
+    {
+      "id": "35_royal_gold_crown",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 433734,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.45,
+      "finishedGlbMB": 1.45,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.817,
+        "back": 0.817,
+        "right": 0.728,
+        "left": 0.728
+      },
+      "path": "finished_model/35_royal_gold_crown/35_royal_gold_crown_finished.glb"
+    },
+    {
+      "id": "36_gold_coin_sack",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 587022,
+      "finishedTriangles": 6999,
+      "triangleReductionPct": 98.8,
+      "rawGlbMB": 10.09,
+      "finishedGlbMB": 1.23,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.846,
+        "back": 0.846,
+        "right": 0.846,
+        "left": 0.846
+      },
+      "path": "finished_model/36_gold_coin_sack/36_gold_coin_sack_finished.glb"
+    },
+    {
+      "id": "39_medieval_camp_tent",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 421960,
+      "finishedTriangles": 7998,
+      "triangleReductionPct": 98.1,
+      "rawGlbMB": 7.25,
+      "finishedGlbMB": 1.19,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.767,
+        "back": 0.767,
+        "right": 0.743,
+        "left": 0.743
+      },
+      "path": "finished_model/39_medieval_camp_tent/39_medieval_camp_tent_finished.glb"
+    },
+    {
+      "id": "40_iron_fire_brazier",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 386844,
+      "finishedTriangles": 6998,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 6.65,
+      "finishedGlbMB": 1.48,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.505,
+        "back": 0.505,
+        "right": 0.494,
+        "left": 0.494
+      },
+      "path": "finished_model/40_iron_fire_brazier/40_iron_fire_brazier_finished.glb"
+    },
+    {
+      "id": "81_ancient_oak_tree",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 1462395,
+      "finishedTriangles": 14999,
+      "triangleReductionPct": 99.0,
+      "rawGlbMB": 25.1,
+      "finishedGlbMB": 1.05,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.822,
+        "back": 0.822,
+        "right": 0.772,
+        "left": 0.769
+      },
+      "path": "finished_model/81_ancient_oak_tree/81_ancient_oak_tree_finished.glb"
+    },
+    {
+      "id": "82_desert_cactus_rock",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 252738,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 4.34,
+      "finishedGlbMB": 1.72,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.849,
+        "back": 0.849,
+        "right": 0.651,
+        "left": 0.651
+      },
+      "path": "finished_model/82_desert_cactus_rock/82_desert_cactus_rock_finished.glb"
+    },
+    {
+      "id": "83_glowing_crystal_cluster",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 466494,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 8.02,
+      "finishedGlbMB": 1.37,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.815,
+        "back": 0.815,
+        "right": 0.782,
+        "left": 0.782
+      },
+      "path": "finished_model/83_glowing_crystal_cluster/83_glowing_crystal_cluster_finished.glb"
+    },
+    {
+      "id": "84_mossy_ruin_pillar",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 286326,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 4.92,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.902,
+        "back": 0.902,
+        "right": 0.889,
+        "left": 0.888
+      },
+      "path": "finished_model/84_mossy_ruin_pillar/84_mossy_ruin_pillar_finished.glb"
+    },
+    {
+      "id": "86_stone_watchtower",
+      "batch": 2,
+      "group": "zero_api_props",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 541108,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 9.3,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.914,
+        "back": 0.914,
+        "right": 0.917,
+        "left": 0.917
+      },
+      "path": "finished_model/86_stone_watchtower/86_stone_watchtower_finished.glb"
+    },
+    {
+      "id": "100_werewolf_alpha",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 462056,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 7.94,
+      "finishedGlbMB": 1.22,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.952,
+        "right": 0.948,
+        "back": 0.942,
+        "left": 0.943
+      },
+      "path": "finished_model/100_werewolf_alpha/100_werewolf_alpha_finished.glb"
+    },
+    {
+      "id": "101_forest_unicorn",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 253828,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.3,
+      "rawGlbMB": 4.36,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.916,
+        "right": 0.932,
+        "back": 0.926,
+        "left": 0.924
+      },
+      "path": "finished_model/101_forest_unicorn/101_forest_unicorn_finished.glb"
+    },
+    {
+      "id": "102_ice_wyrm_drake",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 417140,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 7.17,
+      "finishedGlbMB": 1.8,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.933,
+        "right": 0.966,
+        "back": 0.935,
+        "left": 0.961
+      },
+      "path": "finished_model/102_ice_wyrm_drake/102_ice_wyrm_drake_finished.glb"
+    },
+    {
+      "id": "103_coral_reef_turtle",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 380442,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.8,
+      "rawGlbMB": 6.54,
+      "finishedGlbMB": 1.55,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.955,
+        "right": 0.956,
+        "back": 0.952,
+        "left": 0.954
+      },
+      "path": "finished_model/103_coral_reef_turtle/103_coral_reef_turtle_finished.glb"
+    },
+    {
+      "id": "104_shadow_panther",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 210408,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 95.2,
+      "rawGlbMB": 3.62,
+      "finishedGlbMB": 1.53,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.965,
+        "right": 0.968,
+        "back": 0.963,
+        "left": 0.97
+      },
+      "path": "finished_model/104_shadow_panther/104_shadow_panther_finished.glb"
+    },
+    {
+      "id": "105_horned_fire_demon",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "lava",
+      "textureRes": "1024x1024",
+      "rawTriangles": 422876,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.27,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.947,
+        "right": 0.927,
+        "back": 0.947,
+        "left": 0.926
+      },
+      "path": "finished_model/105_horned_fire_demon/105_horned_fire_demon_finished.glb"
+    },
+    {
+      "id": "106_pit_fiend_colossus",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "lava",
+      "textureRes": "1024x1024",
+      "rawTriangles": 437678,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 7.52,
+      "finishedGlbMB": 1.48,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.961,
+        "right": 0.977,
+        "back": 0.961,
+        "left": 0.975
+      },
+      "path": "finished_model/106_pit_fiend_colossus/106_pit_fiend_colossus_finished.glb"
+    },
+    {
+      "id": "107_hellhound_beast",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "lava",
+      "textureRes": "1024x1024",
+      "rawTriangles": 366976,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 96.7,
+      "rawGlbMB": 6.31,
+      "finishedGlbMB": 1.7,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.943,
+        "right": 0.949,
+        "back": 0.947,
+        "left": 0.95
+      },
+      "path": "finished_model/107_hellhound_beast/107_hellhound_beast_finished.glb"
+    },
+    {
+      "id": "108_void_demon_wraith",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 248614,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.2,
+      "rawGlbMB": 4.27,
+      "finishedGlbMB": 1.63,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.9,
+        "right": 0.944,
+        "back": 0.905,
+        "left": 0.957
+      },
+      "path": "finished_model/108_void_demon_wraith/108_void_demon_wraith_finished.glb"
+    },
+    {
+      "id": "109_mummy_guardian",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 212182,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 95.3,
+      "rawGlbMB": 3.65,
+      "finishedGlbMB": 1.66,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.927,
+        "right": 0.943,
+        "back": 0.939,
+        "left": 0.948
+      },
+      "path": "finished_model/109_mummy_guardian/109_mummy_guardian_finished.glb"
+    },
+    {
+      "id": "110_plague_zombie_brute",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 429056,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.37,
+      "finishedGlbMB": 1.4,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.949,
+        "right": 0.963,
+        "back": 0.955,
+        "left": 0.972
+      },
+      "path": "finished_model/110_plague_zombie_brute/110_plague_zombie_brute_finished.glb"
+    },
+    {
+      "id": "111_bone_behemoth",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 483077,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 8.3,
+      "finishedGlbMB": 1.28,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.928,
+        "right": 0.934,
+        "back": 0.936,
+        "left": 0.941
+      },
+      "path": "finished_model/111_bone_behemoth/111_bone_behemoth_finished.glb"
+    },
+    {
+      "id": "112_mimic_chest_monster",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 864028,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 14.85,
+      "finishedGlbMB": 1.28,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.988,
+        "right": 0.987,
+        "back": 0.988,
+        "left": 0.987
+      },
+      "path": "finished_model/112_mimic_chest_monster/112_mimic_chest_monster_finished.glb"
+    },
+    {
+      "id": "113_high_elf_archer",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 228688,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.8,
+      "rawGlbMB": 3.93,
+      "finishedGlbMB": 1.55,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.952,
+        "right": 0.938,
+        "back": 0.946,
+        "left": 0.939
+      },
+      "path": "finished_model/113_high_elf_archer/113_high_elf_archer_finished.glb"
+    },
+    {
+      "id": "114_dwarf_smith_warrior",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 386182,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.9,
+      "rawGlbMB": 6.64,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.946,
+        "right": 0.976,
+        "back": 0.971,
+        "left": 0.978
+      },
+      "path": "finished_model/114_dwarf_smith_warrior/114_dwarf_smith_warrior_finished.glb"
+    },
+    {
+      "id": "115_orc_berserker",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 407058,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 7.0,
+      "finishedGlbMB": 1.4,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.946,
+        "right": 0.954,
+        "back": 0.961,
+        "left": 0.965
+      },
+      "path": "finished_model/115_orc_berserker/115_orc_berserker_finished.glb"
+    },
+    {
+      "id": "116_gnome_tinkerer",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 321688,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.3,
+      "rawGlbMB": 5.53,
+      "finishedGlbMB": 1.59,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.921,
+        "right": 0.974,
+        "back": 0.956,
+        "left": 0.974
+      },
+      "path": "finished_model/116_gnome_tinkerer/116_gnome_tinkerer_finished.glb"
+    },
+    {
+      "id": "117_minotaur_champion",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 401924,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.0,
+      "rawGlbMB": 6.91,
+      "finishedGlbMB": 1.51,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.942,
+        "right": 0.913,
+        "back": 0.944,
+        "left": 0.906
+      },
+      "path": "finished_model/117_minotaur_champion/117_minotaur_champion_finished.glb"
+    },
+    {
+      "id": "118_lizardfolk_shaman",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 266068,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.5,
+      "rawGlbMB": 4.57,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.917,
+        "right": 0.956,
+        "back": 0.924,
+        "left": 0.953
+      },
+      "path": "finished_model/118_lizardfolk_shaman/118_lizardfolk_shaman_finished.glb"
+    },
+    {
+      "id": "119_catfolk_rogue",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 283530,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.8,
+      "rawGlbMB": 4.87,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.957,
+        "right": 0.913,
+        "back": 0.895,
+        "left": 0.912
+      },
+      "path": "finished_model/119_catfolk_rogue/119_catfolk_rogue_finished.glb"
+    },
+    {
+      "id": "120_bearfolk_paladin",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 336018,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.4,
+      "rawGlbMB": 5.77,
+      "finishedGlbMB": 1.53,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.961,
+        "right": 0.959,
+        "back": 0.964,
+        "left": 0.958
+      },
+      "path": "finished_model/120_bearfolk_paladin/120_bearfolk_paladin_finished.glb"
+    },
+    {
+      "id": "121_grey_alien_trooper",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 152762,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 93.5,
+      "rawGlbMB": 2.62,
+      "finishedGlbMB": 1.87,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.945,
+        "right": 0.949,
+        "back": 0.939,
+        "left": 0.947
+      },
+      "path": "finished_model/121_grey_alien_trooper/121_grey_alien_trooper_finished.glb"
+    },
+    {
+      "id": "122_insectoid_mantis_warrior",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 269830,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.6,
+      "rawGlbMB": 4.64,
+      "finishedGlbMB": 1.64,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.916,
+        "right": 0.941,
+        "back": 0.933,
+        "left": 0.937
+      },
+      "path": "finished_model/122_insectoid_mantis_warrior/122_insectoid_mantis_warrior_finished.glb"
+    },
+    {
+      "id": "123_crystalline_golem_folk",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 225054,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.7,
+      "rawGlbMB": 3.87,
+      "finishedGlbMB": 2.01,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.942,
+        "right": 0.965,
+        "back": 0.939,
+        "left": 0.962
+      },
+      "path": "finished_model/123_crystalline_golem_folk/123_crystalline_golem_folk_finished.glb"
+    },
+    {
+      "id": "124_cyborg_mercenary",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 203922,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.1,
+      "rawGlbMB": 3.5,
+      "finishedGlbMB": 1.75,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.94,
+        "right": 0.96,
+        "back": 0.948,
+        "left": 0.957
+      },
+      "path": "finished_model/124_cyborg_mercenary/124_cyborg_mercenary_finished.glb"
+    },
+    {
+      "id": "125_angel_sentinel",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 411764,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 7.07,
+      "finishedGlbMB": 1.43,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.955,
+        "right": 0.905,
+        "back": 0.919,
+        "left": 0.926
+      },
+      "path": "finished_model/125_angel_sentinel/125_angel_sentinel_finished.glb"
+    },
+    {
+      "id": "126_dark_elf_assassin",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 282476,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.8,
+      "rawGlbMB": 4.85,
+      "finishedGlbMB": 1.69,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.969,
+        "right": 0.955,
+        "back": 0.968,
+        "left": 0.952
+      },
+      "path": "finished_model/126_dark_elf_assassin/126_dark_elf_assassin_finished.glb"
+    },
+    {
+      "id": "127_frogfolk_monk",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 276736,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.7,
+      "rawGlbMB": 4.76,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.934,
+        "right": 0.967,
+        "back": 0.943,
+        "left": 0.965
+      },
+      "path": "finished_model/127_frogfolk_monk/127_frogfolk_monk_finished.glb"
+    },
+    {
+      "id": "128_djinn_genie_lord",
+      "batch": 2,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 215410,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.4,
+      "rawGlbMB": 3.7,
+      "finishedGlbMB": 1.83,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.94,
+        "right": 0.463,
+        "back": 0.931,
+        "left": 0.526
+      },
+      "path": "finished_model/128_djinn_genie_lord/128_djinn_genie_lord_finished.glb"
+    },
+    {
+      "id": "129_retro_sports_coupe",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 212332,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.3,
+      "rawGlbMB": 3.65,
+      "finishedGlbMB": 1.81,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.976,
+        "right": 0.985,
+        "back": 0.978,
+        "left": 0.985
+      },
+      "path": "finished_model/129_retro_sports_coupe/129_retro_sports_coupe_finished.glb"
+    },
+    {
+      "id": "130_offroad_utility_jeep",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 499934,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 8.59,
+      "finishedGlbMB": 1.45,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.973,
+        "right": 0.982,
+        "back": 0.978,
+        "left": 0.982
+      },
+      "path": "finished_model/130_offroad_utility_jeep/130_offroad_utility_jeep_finished.glb"
+    },
+    {
+      "id": "131_armored_cyber_sedan",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 227550,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 94.7,
+      "rawGlbMB": 3.91,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.981,
+        "right": 0.98,
+        "back": 0.983,
+        "left": 0.979
+      },
+      "path": "finished_model/131_armored_cyber_sedan/131_armored_cyber_sedan_finished.glb"
+    },
+    {
+      "id": "132_heavy_cargo_pickup",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 429354,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.38,
+      "finishedGlbMB": 1.31,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.979,
+        "right": 0.976,
+        "back": 0.982,
+        "left": 0.975
+      },
+      "path": "finished_model/132_heavy_cargo_pickup/132_heavy_cargo_pickup_finished.glb"
+    },
+    {
+      "id": "133_armored_battle_tank",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 632385,
+      "finishedTriangles": 13999,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 10.86,
+      "finishedGlbMB": 1.23,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.981,
+        "right": 0.97,
+        "back": 0.979,
+        "left": 0.971
+      },
+      "path": "finished_model/133_armored_battle_tank/133_armored_battle_tank_finished.glb"
+    },
+    {
+      "id": "134_sci_fi_hover_bike",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 314092,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 5.4,
+      "finishedGlbMB": 1.65,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.904,
+        "right": 0.92,
+        "back": 0.917,
+        "left": 0.919
+      },
+      "path": "finished_model/134_sci_fi_hover_bike/134_sci_fi_hover_bike_finished.glb"
+    },
+    {
+      "id": "135_tactical_humvee_apc",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "vehicle",
+      "textureRes": "1024x1024",
+      "rawTriangles": 559367,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 9.61,
+      "finishedGlbMB": 1.44,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.936,
+        "right": 0.95,
+        "back": 0.937,
+        "left": 0.95
+      },
+      "path": "finished_model/135_tactical_humvee_apc/135_tactical_humvee_apc_finished.glb"
+    },
+    {
+      "id": "136_heavy_combat_helicopter",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 453110,
+      "finishedTriangles": 14998,
+      "triangleReductionPct": 96.7,
+      "rawGlbMB": 7.79,
+      "finishedGlbMB": 1.73,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.94,
+        "right": 0.938,
+        "back": 0.942,
+        "left": 0.945
+      },
+      "path": "finished_model/136_heavy_combat_helicopter/136_heavy_combat_helicopter_finished.glb"
+    },
+    {
+      "id": "137_white_service_android",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 160492,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 92.5,
+      "rawGlbMB": 2.76,
+      "finishedGlbMB": 1.98,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.892,
+        "right": 0.895,
+        "back": 0.899,
+        "left": 0.887
+      },
+      "path": "finished_model/137_white_service_android/137_white_service_android_finished.glb"
+    },
+    {
+      "id": "138_industrial_loader_mech",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 520704,
+      "finishedTriangles": 14000,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 8.95,
+      "finishedGlbMB": 1.28,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.949,
+        "right": 0.96,
+        "back": 0.946,
+        "left": 0.95
+      },
+      "path": "finished_model/138_industrial_loader_mech/138_industrial_loader_mech_finished.glb"
+    },
+    {
+      "id": "139_rusty_scrap_automaton",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 299484,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 96.0,
+      "rawGlbMB": 5.15,
+      "finishedGlbMB": 1.58,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.929,
+        "right": 0.943,
+        "back": 0.938,
+        "left": 0.952
+      },
+      "path": "finished_model/139_rusty_scrap_automaton/139_rusty_scrap_automaton_finished.glb"
+    },
+    {
+      "id": "140_stealth_combat_bot",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 284684,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 95.8,
+      "rawGlbMB": 4.89,
+      "finishedGlbMB": 1.63,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.955,
+        "right": 0.96,
+        "back": 0.953,
+        "left": 0.958
+      },
+      "path": "finished_model/140_stealth_combat_bot/140_stealth_combat_bot_finished.glb"
+    },
+    {
+      "id": "141_spider_sentry_tank",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 510246,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 8.77,
+      "finishedGlbMB": 1.46,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.969,
+        "right": 0.959,
+        "back": 0.97,
+        "left": 0.955
+      },
+      "path": "finished_model/141_spider_sentry_tank/141_spider_sentry_tank_finished.glb"
+    },
+    {
+      "id": "142_floating_sphere_drone",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 376752,
+      "finishedTriangles": 7998,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 6.47,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.904,
+        "right": 0.901,
+        "back": 0.849,
+        "left": 0.906
+      },
+      "path": "finished_model/142_floating_sphere_drone/142_floating_sphere_drone_finished.glb"
+    },
+    {
+      "id": "143_quad_rotor_cargo_drone",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 315974,
+      "finishedTriangles": 14000,
+      "triangleReductionPct": 95.6,
+      "rawGlbMB": 5.43,
+      "finishedGlbMB": 1.62,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.917,
+        "right": 0.941,
+        "back": 0.906,
+        "left": 0.939
+      },
+      "path": "finished_model/143_quad_rotor_cargo_drone/143_quad_rotor_cargo_drone_finished.glb"
+    },
+    {
+      "id": "144_robotic_guard_dog",
+      "batch": 2,
+      "group": "vehicles_robots",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 431218,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 7.41,
+      "finishedGlbMB": 1.83,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.939,
+        "right": 0.932,
+        "back": 0.917,
+        "left": 0.916
+      },
+      "path": "finished_model/144_robotic_guard_dog/144_robotic_guard_dog_finished.glb"
+    },
+    {
+      "id": "156_dynamite_bundle",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 423110,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 7.27,
+      "finishedGlbMB": 1.45,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.975,
+        "right": 0.977,
+        "back": 0.963,
+        "left": 0.981
+      },
+      "path": "finished_model/156_dynamite_bundle/156_dynamite_bundle_finished.glb"
+    },
+    {
+      "id": "158_c4_satchel_charge",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 246766,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 4.24,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.977,
+        "right": 0.974,
+        "back": 0.976,
+        "left": 0.98
+      },
+      "path": "finished_model/158_c4_satchel_charge/158_c4_satchel_charge_finished.glb"
+    },
+    {
+      "id": "159_rpg_rocket_missile",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 193320,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 96.9,
+      "rawGlbMB": 3.32,
+      "finishedGlbMB": 1.73,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.965,
+        "right": 0.976,
+        "back": 0.965,
+        "left": 0.977
+      },
+      "path": "finished_model/159_rpg_rocket_missile/159_rpg_rocket_missile_finished.glb"
+    },
+    {
+      "id": "164_general_merchant_house",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 502698,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 8.64,
+      "finishedGlbMB": 1.85,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.978,
+        "right": 0.97,
+        "back": 0.979,
+        "left": 0.974
+      },
+      "path": "finished_model/164_general_merchant_house/164_general_merchant_house_finished.glb"
+    },
+    {
+      "id": "180_ruin_fallen_column_steps",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 316110,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 5.43,
+      "finishedGlbMB": 1.7,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.974,
+        "right": 0.982,
+        "back": 0.979,
+        "left": 0.978
+      },
+      "path": "finished_model/180_ruin_fallen_column_steps/180_ruin_fallen_column_steps_finished.glb"
+    },
+    {
+      "id": "30_leather_arrow_quiver",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 243966,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 4.19,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.903,
+        "right": 0.97,
+        "back": 0.905,
+        "left": 0.968
+      },
+      "path": "finished_model/30_leather_arrow_quiver/30_leather_arrow_quiver_finished.glb"
+    },
+    {
+      "id": "31_rune_spellbook",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 320458,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 5.51,
+      "finishedGlbMB": 1.69,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.982,
+        "right": 0.979,
+        "back": 0.983,
+        "left": 0.979
+      },
+      "path": "finished_model/31_rune_spellbook/31_rune_spellbook_finished.glb"
+    },
+    {
+      "id": "37_wooden_ale_barrel",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 516630,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 8.88,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.967,
+        "right": 0.968,
+        "back": 0.964,
+        "left": 0.971
+      },
+      "path": "finished_model/37_wooden_ale_barrel/37_wooden_ale_barrel_finished.glb"
+    },
+    {
+      "id": "38_healing_shrine_statue",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 518881,
+      "finishedTriangles": 9999,
+      "triangleReductionPct": 98.1,
+      "rawGlbMB": 8.91,
+      "finishedGlbMB": 1.2,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.924,
+        "right": 0.944,
+        "back": 0.942,
+        "left": 0.926
+      },
+      "path": "finished_model/38_healing_shrine_statue/38_healing_shrine_statue_finished.glb"
+    },
+    {
+      "id": "42_dwarven_crossbow",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "weapon",
+      "textureRes": "1024x1024",
+      "rawTriangles": 190364,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 96.3,
+      "rawGlbMB": 3.27,
+      "finishedGlbMB": 1.81,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.941,
+        "right": 0.939,
+        "back": 0.939,
+        "left": 0.942
+      },
+      "path": "finished_model/42_dwarven_crossbow/42_dwarven_crossbow_finished.glb"
+    },
+    {
+      "id": "85_medieval_stone_cottage",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 557364,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 9.58,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.962,
+        "right": 0.948,
+        "back": 0.962,
+        "left": 0.949
+      },
+      "path": "finished_model/85_medieval_stone_cottage/85_medieval_stone_cottage_finished.glb"
+    },
+    {
+      "id": "87_desert_adobe_house",
+      "batch": 2,
+      "group": "props_buildings",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 532226,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.7,
+      "rawGlbMB": 9.14,
+      "finishedGlbMB": 1.73,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.98,
+        "right": 0.987,
+        "back": 0.984,
+        "left": 0.988
+      },
+      "path": "finished_model/87_desert_adobe_house/87_desert_adobe_house_finished.glb"
+    },
+    {
+      "id": "45_dragonscale_chestplate",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 479620,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 8.24,
+      "finishedGlbMB": 1.34,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.985,
+        "right": 0.963,
+        "back": 0.986,
+        "left": 0.963
+      },
+      "path": "finished_model/45_dragonscale_chestplate/45_dragonscale_chestplate_finished.glb"
+    },
+    {
+      "id": "46_ranger_leather_brigandine",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 574068,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 9.86,
+      "finishedGlbMB": 1.14,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.98,
+        "right": 0.969,
+        "back": 0.98,
+        "left": 0.964
+      },
+      "path": "finished_model/46_ranger_leather_brigandine/46_ranger_leather_brigandine_finished.glb"
+    },
+    {
+      "id": "47_paladin_plate_cuirass",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 479578,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 8.24,
+      "finishedGlbMB": 1.11,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.966,
+        "right": 0.937,
+        "back": 0.965,
+        "left": 0.932
+      },
+      "path": "finished_model/47_paladin_plate_cuirass/47_paladin_plate_cuirass_finished.glb"
+    },
+    {
+      "id": "48_bone_necromancer_cuirass",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 669684,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.8,
+      "rawGlbMB": 11.51,
+      "finishedGlbMB": 1.05,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.981,
+        "right": 0.967,
+        "back": 0.981,
+        "left": 0.967
+      },
+      "path": "finished_model/48_bone_necromancer_cuirass/48_bone_necromancer_cuirass_finished.glb"
+    },
+    {
+      "id": "49_archmage_velvet_robe",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 598272,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.7,
+      "rawGlbMB": 10.28,
+      "finishedGlbMB": 1.27,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.955,
+        "right": 0.982,
+        "back": 0.979,
+        "left": 0.982
+      },
+      "path": "finished_model/49_archmage_velvet_robe/49_archmage_velvet_robe_finished.glb"
+    },
+    {
+      "id": "50_elven_forest_tunic",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 381514,
+      "finishedTriangles": 7998,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 6.56,
+      "finishedGlbMB": 1.39,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.829,
+        "right": 0.97,
+        "back": 0.828,
+        "left": 0.972
+      },
+      "path": "finished_model/50_elven_forest_tunic/50_elven_forest_tunic_finished.glb"
+    },
+    {
+      "id": "51_noble_royal_doublet",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 617052,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 98.7,
+      "rawGlbMB": 10.6,
+      "finishedGlbMB": 1.15,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.975,
+        "right": 0.981,
+        "back": 0.975,
+        "left": 0.98
+      },
+      "path": "finished_model/51_noble_royal_doublet/51_noble_royal_doublet_finished.glb"
+    },
+    {
+      "id": "52_shadow_assassin_coat",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 394886,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 6.79,
+      "finishedGlbMB": 1.21,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.983,
+        "right": 0.976,
+        "back": 0.985,
+        "left": 0.969
+      },
+      "path": "finished_model/52_shadow_assassin_coat/52_shadow_assassin_coat_finished.glb"
+    },
+    {
+      "id": "53_steel_plate_gauntlet",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 264748,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 4.55,
+      "finishedGlbMB": 1.84,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.894,
+        "right": 0.976,
+        "back": 0.892,
+        "left": 0.96
+      },
+      "path": "finished_model/53_steel_plate_gauntlet/53_steel_plate_gauntlet_finished.glb"
+    },
+    {
+      "id": "54_assassin_leather_glove",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 277524,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 4.77,
+      "finishedGlbMB": 1.42,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.929,
+        "right": 0.973,
+        "back": 0.934,
+        "left": 0.975
+      },
+      "path": "finished_model/54_assassin_leather_glove/54_assassin_leather_glove_finished.glb"
+    },
+    {
+      "id": "55_frost_mage_mitt",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 268978,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 4.62,
+      "finishedGlbMB": 1.72,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.912,
+        "right": 0.944,
+        "back": 0.91,
+        "left": 0.943
+      },
+      "path": "finished_model/55_frost_mage_mitt/55_frost_mage_mitt_finished.glb"
+    },
+    {
+      "id": "56_obsidian_claw_gauntlet",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "lava",
+      "textureRes": "1024x1024",
+      "rawTriangles": 271052,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 4.66,
+      "finishedGlbMB": 1.66,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.815,
+        "right": 0.945,
+        "back": 0.815,
+        "left": 0.939
+      },
+      "path": "finished_model/56_obsidian_claw_gauntlet/56_obsidian_claw_gauntlet_finished.glb"
+    },
+    {
+      "id": "57_knight_plate_greave_boot",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 344658,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 5.92,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.952,
+        "right": 0.982,
+        "back": 0.959,
+        "left": 0.981
+      },
+      "path": "finished_model/57_knight_plate_greave_boot/57_knight_plate_greave_boot_finished.glb"
+    },
+    {
+      "id": "58_ranger_cuffed_leather_boot",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 399286,
+      "finishedTriangles": 6998,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 6.86,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.975,
+        "right": 0.985,
+        "back": 0.975,
+        "left": 0.986
+      },
+      "path": "finished_model/58_ranger_cuffed_leather_boot/58_ranger_cuffed_leather_boot_finished.glb"
+    },
+    {
+      "id": "59_arcane_silk_slipper",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 479618,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 98.5,
+      "rawGlbMB": 8.24,
+      "finishedGlbMB": 1.51,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.977,
+        "right": 0.98,
+        "back": 0.978,
+        "left": 0.983
+      },
+      "path": "finished_model/59_arcane_silk_slipper/59_arcane_silk_slipper_finished.glb"
+    },
+    {
+      "id": "60_fur_lined_nordic_boot",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 520018,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 98.7,
+      "rawGlbMB": 8.94,
+      "finishedGlbMB": 1.26,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.974,
+        "right": 0.985,
+        "back": 0.972,
+        "left": 0.986
+      },
+      "path": "finished_model/60_fur_lined_nordic_boot/60_fur_lined_nordic_boot_finished.glb"
+    },
+    {
+      "id": "61_winged_valkyrie_helm",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 481419,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 8.27,
+      "finishedGlbMB": 1.35,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.949,
+        "right": 0.946,
+        "back": 0.95,
+        "left": 0.944
+      },
+      "path": "finished_model/61_winged_valkyrie_helm/61_winged_valkyrie_helm_finished.glb"
+    },
+    {
+      "id": "62_wizard_pointed_hat",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 425162,
+      "finishedTriangles": 6998,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 7.31,
+      "finishedGlbMB": 1.32,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.962,
+        "right": 0.973,
+        "back": 0.968,
+        "left": 0.972
+      },
+      "path": "finished_model/62_wizard_pointed_hat/62_wizard_pointed_hat_finished.glb"
+    },
+    {
+      "id": "63_viking_horned_helmet",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 446612,
+      "finishedTriangles": 7998,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.67,
+      "finishedGlbMB": 1.49,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.969,
+        "right": 0.95,
+        "back": 0.971,
+        "left": 0.954
+      },
+      "path": "finished_model/63_viking_horned_helmet/63_viking_horned_helmet_finished.glb"
+    },
+    {
+      "id": "64_plague_doctor_mask_hat",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 439509,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.55,
+      "finishedGlbMB": 1.54,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.976,
+        "right": 0.974,
+        "back": 0.979,
+        "left": 0.977
+      },
+      "path": "finished_model/64_plague_doctor_mask_hat/64_plague_doctor_mask_hat_finished.glb"
+    },
+    {
+      "id": "65_champion_gold_belt",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 319852,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 5.5,
+      "finishedGlbMB": 1.34,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.979,
+        "right": 0.977,
+        "back": 0.983,
+        "left": 0.977
+      },
+      "path": "finished_model/65_champion_gold_belt/65_champion_gold_belt_finished.glb"
+    },
+    {
+      "id": "66_alchemist_potion_belt",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 448367,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.7,
+      "finishedGlbMB": 1.35,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.969,
+        "right": 0.965,
+        "back": 0.969,
+        "left": 0.961
+      },
+      "path": "finished_model/66_alchemist_potion_belt/66_alchemist_potion_belt_finished.glb"
+    },
+    {
+      "id": "67_iron_chain_war_belt",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 415001,
+      "finishedTriangles": 6999,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 7.13,
+      "finishedGlbMB": 1.4,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.974,
+        "right": 0.978,
+        "back": 0.975,
+        "left": 0.978
+      },
+      "path": "finished_model/67_iron_chain_war_belt/67_iron_chain_war_belt_finished.glb"
+    },
+    {
+      "id": "68_ranger_leather_sash_belt",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 340130,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 5.84,
+      "finishedGlbMB": 1.4,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.96,
+        "right": 0.973,
+        "back": 0.974,
+        "left": 0.983
+      },
+      "path": "finished_model/68_ranger_leather_sash_belt/68_ranger_leather_sash_belt_finished.glb"
+    },
+    {
+      "id": "69_steel_knight_cuisses",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 218660,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 96.3,
+      "rawGlbMB": 3.76,
+      "finishedGlbMB": 1.9,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.949,
+        "right": 0.956,
+        "back": 0.952,
+        "left": 0.956
+      },
+      "path": "finished_model/69_steel_knight_cuisses/69_steel_knight_cuisses_finished.glb"
+    },
+    {
+      "id": "70_studded_leather_trousers",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 209538,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 3.6,
+      "finishedGlbMB": 1.67,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.967,
+        "right": 0.977,
+        "back": 0.972,
+        "left": 0.973
+      },
+      "path": "finished_model/70_studded_leather_trousers/70_studded_leather_trousers_finished.glb"
+    },
+    {
+      "id": "71_royal_embroidered_leggings",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 208886,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 96.2,
+      "rawGlbMB": 3.59,
+      "finishedGlbMB": 1.58,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.971,
+        "right": 0.975,
+        "back": 0.976,
+        "left": 0.974
+      },
+      "path": "finished_model/71_royal_embroidered_leggings/71_royal_embroidered_leggings_finished.glb"
+    },
+    {
+      "id": "72_barbarian_fur_kilt_pants",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 295532,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 5.08,
+      "finishedGlbMB": 1.53,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.944,
+        "right": 0.98,
+        "back": 0.969,
+        "left": 0.979
+      },
+      "path": "finished_model/72_barbarian_fur_kilt_pants/72_barbarian_fur_kilt_pants_finished.glb"
+    },
+    {
+      "id": "73_crimson_royal_cape",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 863528,
+      "finishedTriangles": 8999,
+      "triangleReductionPct": 99.0,
+      "rawGlbMB": 14.83,
+      "finishedGlbMB": 0.83,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.978,
+        "right": 0.984,
+        "back": 0.98,
+        "left": 0.98
+      },
+      "path": "finished_model/73_crimson_royal_cape/73_crimson_royal_cape_finished.glb"
+    },
+    {
+      "id": "74_adventurer_leather_backpack",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 514546,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 8.84,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.976,
+        "right": 0.974,
+        "back": 0.978,
+        "left": 0.971
+      },
+      "path": "finished_model/74_adventurer_leather_backpack/74_adventurer_leather_backpack_finished.glb"
+    },
+    {
+      "id": "76_alchemist_boiler_pack",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 554282,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.6,
+      "rawGlbMB": 9.52,
+      "finishedGlbMB": 1.6,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.978,
+        "right": 0.963,
+        "back": 0.975,
+        "left": 0.956
+      },
+      "path": "finished_model/76_alchemist_boiler_pack/76_alchemist_boiler_pack_finished.glb"
+    },
+    {
+      "id": "77_ruby_signet_ring",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "gold",
+      "textureRes": "1024x1024",
+      "rawTriangles": 456254,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.7,
+      "rawGlbMB": 7.84,
+      "finishedGlbMB": 1.37,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.951,
+        "right": 0.963,
+        "back": 0.946,
+        "left": 0.943
+      },
+      "path": "finished_model/77_ruby_signet_ring/77_ruby_signet_ring_finished.glb"
+    },
+    {
+      "id": "79_lion_plate_pauldron",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 452252,
+      "finishedTriangles": 7998,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.77,
+      "finishedGlbMB": 1.59,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.928,
+        "right": 0.947,
+        "back": 0.93,
+        "left": 0.948
+      },
+      "path": "finished_model/79_lion_plate_pauldron/79_lion_plate_pauldron_finished.glb"
+    },
+    {
+      "id": "80_steel_spiked_bracer",
+      "batch": 2,
+      "group": "armor_gear",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 700836,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 99.0,
+      "rawGlbMB": 12.04,
+      "finishedGlbMB": 1.21,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.983,
+        "right": 0.979,
+        "back": 0.983,
+        "left": 0.979
+      },
+      "path": "finished_model/80_steel_spiked_bracer/80_steel_spiked_bracer_finished.glb"
     }
   ]
 }

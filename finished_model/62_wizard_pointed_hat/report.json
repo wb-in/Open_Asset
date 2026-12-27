@@ -1,0 +1,19 @@
+{
+  "id": "62_wizard_pointed_hat",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 425162,
+  "finishedTriangles": 6998,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 7.31,
+  "finishedGlbMB": 1.32,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.962,
+    "right": 0.973,
+    "back": 0.968,
+    "left": 0.972
+  },
+  "elapsedSec": 46.9
+}

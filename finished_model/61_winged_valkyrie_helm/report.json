@@ -1,0 +1,19 @@
+{
+  "id": "61_winged_valkyrie_helm",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 481419,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 8.27,
+  "finishedGlbMB": 1.35,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.949,
+    "right": 0.946,
+    "back": 0.95,
+    "left": 0.944
+  },
+  "elapsedSec": 49.6
+}

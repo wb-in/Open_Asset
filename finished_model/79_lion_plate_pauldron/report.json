@@ -1,0 +1,19 @@
+{
+  "id": "79_lion_plate_pauldron",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 452252,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.77,
+  "finishedGlbMB": 1.59,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.928,
+    "right": 0.947,
+    "back": 0.93,
+    "left": 0.948
+  },
+  "elapsedSec": 44.8
+}

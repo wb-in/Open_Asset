@@ -1,0 +1,19 @@
+{
+  "id": "58_ranger_cuffed_leather_boot",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 399286,
+  "finishedTriangles": 6998,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 6.86,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.975,
+    "right": 0.985,
+    "back": 0.975,
+    "left": 0.986
+  },
+  "elapsedSec": 41.8
+}

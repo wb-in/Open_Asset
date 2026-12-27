@@ -1,0 +1,19 @@
+{
+  "id": "64_plague_doctor_mask_hat",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 439509,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.55,
+  "finishedGlbMB": 1.54,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.976,
+    "right": 0.974,
+    "back": 0.979,
+    "left": 0.977
+  },
+  "elapsedSec": 47.6
+}

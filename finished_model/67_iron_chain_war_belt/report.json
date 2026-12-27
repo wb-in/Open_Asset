@@ -1,0 +1,19 @@
+{
+  "id": "67_iron_chain_war_belt",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 415001,
+  "finishedTriangles": 6999,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 7.13,
+  "finishedGlbMB": 1.4,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.974,
+    "right": 0.978,
+    "back": 0.975,
+    "left": 0.978
+  },
+  "elapsedSec": 41.1
+}
