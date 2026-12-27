@@ -1,0 +1,19 @@
+{
+  "id": "38_healing_shrine_statue",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 518881,
+  "finishedTriangles": 9999,
+  "triangleReductionPct": 98.1,
+  "rawGlbMB": 8.91,
+  "finishedGlbMB": 1.2,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.924,
+    "right": 0.944,
+    "back": 0.942,
+    "left": 0.926
+  },
+  "elapsedSec": 45.5
+}

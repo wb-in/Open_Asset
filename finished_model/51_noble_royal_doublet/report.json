@@ -1,0 +1,19 @@
+{
+  "id": "51_noble_royal_doublet",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 617052,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.7,
+  "rawGlbMB": 10.6,
+  "finishedGlbMB": 1.15,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.975,
+    "right": 0.981,
+    "back": 0.975,
+    "left": 0.98
+  },
+  "elapsedSec": 55.7
+}

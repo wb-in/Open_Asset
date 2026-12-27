@@ -1,0 +1,19 @@
+{
+  "id": "48_bone_necromancer_cuirass",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 669684,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.8,
+  "rawGlbMB": 11.51,
+  "finishedGlbMB": 1.05,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.981,
+    "right": 0.967,
+    "back": 0.981,
+    "left": 0.967
+  },
+  "elapsedSec": 62.3
+}

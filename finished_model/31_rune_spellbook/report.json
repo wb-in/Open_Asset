@@ -1,0 +1,19 @@
+{
+  "id": "31_rune_spellbook",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 320458,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 5.51,
+  "finishedGlbMB": 1.69,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.982,
+    "right": 0.979,
+    "back": 0.983,
+    "left": 0.979
+  },
+  "elapsedSec": 32.0
+}

@@ -1,0 +1,19 @@
+{
+  "id": "50_elven_forest_tunic",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 381514,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 6.56,
+  "finishedGlbMB": 1.39,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.829,
+    "right": 0.97,
+    "back": 0.828,
+    "left": 0.972
+  },
+  "elapsedSec": 33.5
+}

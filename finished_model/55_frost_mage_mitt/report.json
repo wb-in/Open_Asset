@@ -1,0 +1,19 @@
+{
+  "id": "55_frost_mage_mitt",
+  "mode": "mv4",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 268978,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.4,
+  "rawGlbMB": 4.62,
+  "finishedGlbMB": 1.72,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.912,
+    "right": 0.944,
+    "back": 0.91,
+    "left": 0.943
+  },
+  "elapsedSec": 27.6
+}

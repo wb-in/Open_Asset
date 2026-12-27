@@ -1,0 +1,19 @@
+{
+  "id": "45_dragonscale_chestplate",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 479620,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 8.24,
+  "finishedGlbMB": 1.34,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.985,
+    "right": 0.963,
+    "back": 0.986,
+    "left": 0.963
+  },
+  "elapsedSec": 47.0
+}

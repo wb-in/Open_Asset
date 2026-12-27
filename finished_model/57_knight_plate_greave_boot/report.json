@@ -1,0 +1,19 @@
+{
+  "id": "57_knight_plate_greave_boot",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 344658,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 5.92,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.952,
+    "right": 0.982,
+    "back": 0.959,
+    "left": 0.981
+  },
+  "elapsedSec": 35.1
+}

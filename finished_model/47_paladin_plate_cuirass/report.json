@@ -1,0 +1,19 @@
+{
+  "id": "47_paladin_plate_cuirass",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 479578,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 8.24,
+  "finishedGlbMB": 1.11,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.966,
+    "right": 0.937,
+    "back": 0.965,
+    "left": 0.932
+  },
+  "elapsedSec": 43.2
+}

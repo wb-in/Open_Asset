@@ -1,0 +1,19 @@
+{
+  "id": "46_ranger_leather_brigandine",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 574068,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 9.86,
+  "finishedGlbMB": 1.14,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.98,
+    "right": 0.969,
+    "back": 0.98,
+    "left": 0.964
+  },
+  "elapsedSec": 50.8
+}

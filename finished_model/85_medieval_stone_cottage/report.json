@@ -1,0 +1,19 @@
+{
+  "id": "85_medieval_stone_cottage",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 557364,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 9.58,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.962,
+    "right": 0.948,
+    "back": 0.962,
+    "left": 0.949
+  },
+  "elapsedSec": 56.2
+}

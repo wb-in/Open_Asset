@@ -1,0 +1,19 @@
+{
+  "id": "87_desert_adobe_house",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 532226,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 9.14,
+  "finishedGlbMB": 1.73,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.98,
+    "right": 0.987,
+    "back": 0.984,
+    "left": 0.988
+  },
+  "elapsedSec": 52.9
+}

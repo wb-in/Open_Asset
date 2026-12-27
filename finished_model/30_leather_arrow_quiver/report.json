@@ -1,0 +1,19 @@
+{
+  "id": "30_leather_arrow_quiver",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 243966,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.1,
+  "rawGlbMB": 4.19,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.903,
+    "right": 0.97,
+    "back": 0.905,
+    "left": 0.968
+  },
+  "elapsedSec": 23.8
+}

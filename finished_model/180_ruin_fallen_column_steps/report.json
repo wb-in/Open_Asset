@@ -1,0 +1,19 @@
+{
+  "id": "180_ruin_fallen_column_steps",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 316110,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 5.43,
+  "finishedGlbMB": 1.7,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.974,
+    "right": 0.982,
+    "back": 0.979,
+    "left": 0.978
+  },
+  "elapsedSec": 38.8
+}

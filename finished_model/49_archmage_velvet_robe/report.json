@@ -1,0 +1,19 @@
+{
+  "id": "49_archmage_velvet_robe",
+  "mode": "mv4",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 598272,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.7,
+  "rawGlbMB": 10.28,
+  "finishedGlbMB": 1.27,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.955,
+    "right": 0.982,
+    "back": 0.979,
+    "left": 0.982
+  },
+  "elapsedSec": 57.1
+}

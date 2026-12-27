@@ -1,0 +1,19 @@
+{
+  "id": "42_dwarven_crossbow",
+  "mode": "mv4",
+  "style": "weapon",
+  "textureRes": 1024,
+  "rawTriangles": 190364,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 96.3,
+  "rawGlbMB": 3.27,
+  "finishedGlbMB": 1.81,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.941,
+    "right": 0.939,
+    "back": 0.939,
+    "left": 0.942
+  },
+  "elapsedSec": 22.6
+}

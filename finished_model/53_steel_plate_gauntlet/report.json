@@ -1,0 +1,19 @@
+{
+  "id": "53_steel_plate_gauntlet",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 264748,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.4,
+  "rawGlbMB": 4.55,
+  "finishedGlbMB": 1.84,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.894,
+    "right": 0.976,
+    "back": 0.892,
+    "left": 0.96
+  },
+  "elapsedSec": 31.0
+}

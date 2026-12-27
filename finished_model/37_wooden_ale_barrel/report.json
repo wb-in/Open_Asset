@@ -1,0 +1,19 @@
+{
+  "id": "37_wooden_ale_barrel",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 516630,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 98.6,
+  "rawGlbMB": 8.88,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.967,
+    "right": 0.968,
+    "back": 0.964,
+    "left": 0.971
+  },
+  "elapsedSec": 42.0
+}

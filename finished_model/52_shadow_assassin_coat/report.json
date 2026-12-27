@@ -1,0 +1,19 @@
+{
+  "id": "52_shadow_assassin_coat",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 394886,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 6.79,
+  "finishedGlbMB": 1.21,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.983,
+    "right": 0.976,
+    "back": 0.985,
+    "left": 0.969
+  },
+  "elapsedSec": 37.7
+}
