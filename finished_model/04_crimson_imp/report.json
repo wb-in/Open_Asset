@@ -1,0 +1,28 @@
+{
+  "asset": "04_crimson_imp",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 47.5,
+  "raw": {
+    "vertices": 156752,
+    "triangles": 313504,
+    "size_bytes": 5643856
+  },
+  "finished": {
+    "file": "04_crimson_imp_finished.glb",
+    "vertices": 6000,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.2,
+    "size_bytes": 2901256,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9381,
+      "side_1": 0.9336,
+      "side_2": 0.9331,
+      "back": 0.9412
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

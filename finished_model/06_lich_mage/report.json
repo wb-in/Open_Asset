@@ -1,0 +1,28 @@
+{
+  "asset": "06_lich_mage",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 67.6,
+  "raw": {
+    "vertices": 349705,
+    "triangles": 699946,
+    "size_bytes": 12596600
+  },
+  "finished": {
+    "file": "06_lich_mage_finished.glb",
+    "vertices": 5731,
+    "triangles": 11998,
+    "triangle_reduction_pct": 98.3,
+    "size_bytes": 3347664,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.914,
+      "side_1": 0.9664,
+      "side_2": 0.9616,
+      "back": 0.9207
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

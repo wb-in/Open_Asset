@@ -1,0 +1,28 @@
+{
+  "asset": "02_mossy_stone_troll",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 58.7,
+  "raw": {
+    "vertices": 237571,
+    "triangles": 475146,
+    "size_bytes": 8553392
+  },
+  "finished": {
+    "file": "02_mossy_stone_troll_finished.glb",
+    "vertices": 5998,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.5,
+    "size_bytes": 3482576,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9737,
+      "side_1": 0.9633,
+      "side_2": 0.9722,
+      "back": 0.9731
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

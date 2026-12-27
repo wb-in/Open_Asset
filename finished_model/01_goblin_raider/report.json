@@ -1,0 +1,28 @@
+{
+  "asset": "01_goblin_raider",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 54.1,
+  "raw": {
+    "vertices": 172874,
+    "triangles": 345751,
+    "size_bytes": 6224288
+  },
+  "finished": {
+    "file": "01_goblin_raider_finished.glb",
+    "vertices": 5998,
+    "triangles": 11999,
+    "triangle_reduction_pct": 96.5,
+    "size_bytes": 3246896,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9476,
+      "side_1": 0.9696,
+      "side_2": 0.9711,
+      "back": 0.9666
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

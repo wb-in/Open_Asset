@@ -1,0 +1,28 @@
+{
+  "asset": "07_stone_gargoyle",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 56.8,
+  "raw": {
+    "vertices": 234289,
+    "triangles": 468598,
+    "size_bytes": 8435432
+  },
+  "finished": {
+    "file": "07_stone_gargoyle_finished.glb",
+    "vertices": 5990,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.4,
+    "size_bytes": 3580152,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9267,
+      "side_1": 0.9687,
+      "side_2": 0.97,
+      "back": 0.9328
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

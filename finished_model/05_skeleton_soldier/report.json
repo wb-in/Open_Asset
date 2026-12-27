@@ -1,0 +1,28 @@
+{
+  "asset": "05_skeleton_soldier",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 50.1,
+  "raw": {
+    "vertices": 188350,
+    "triangles": 376956,
+    "size_bytes": 6784460
+  },
+  "finished": {
+    "file": "05_skeleton_soldier_finished.glb",
+    "vertices": 5864,
+    "triangles": 11999,
+    "triangle_reduction_pct": 96.8,
+    "size_bytes": 3637756,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.7337,
+      "side_1": 0.8683,
+      "side_2": 0.8828,
+      "back": 0.7446
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

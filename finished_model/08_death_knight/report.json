@@ -1,0 +1,28 @@
+{
+  "asset": "08_death_knight",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 52.3,
+  "raw": {
+    "vertices": 191407,
+    "triangles": 382870,
+    "size_bytes": 6892112
+  },
+  "finished": {
+    "file": "08_death_knight_finished.glb",
+    "vertices": 5972,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.9,
+    "size_bytes": 3504484,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.8692,
+      "side_1": 0.9312,
+      "side_2": 0.9341,
+      "back": 0.8718
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

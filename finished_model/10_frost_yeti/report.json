@@ -1,0 +1,28 @@
+{
+  "asset": "10_frost_yeti",
+  "mode": "mv4",
+  "style": "crystal",
+  "elapsed_seconds": 71.7,
+  "raw": {
+    "vertices": 273543,
+    "triangles": 547214,
+    "size_bytes": 9849868
+  },
+  "finished": {
+    "file": "10_frost_yeti_finished.glb",
+    "vertices": 5936,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.8,
+    "size_bytes": 4030088,
+    "texture_resolution": "1024x1024",
+    "has_emissive": true,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9488,
+      "side_1": 0.9706,
+      "side_2": 0.9717,
+      "back": 0.9626
+    },
+    "direct_coverage_pct": 100.0
+  }
+}
