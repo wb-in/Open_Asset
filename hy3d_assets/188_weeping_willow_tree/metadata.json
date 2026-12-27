@@ -1,0 +1,29 @@
+{
+  "id": "188_weeping_willow_tree",
+  "name": "188_weeping_willow_tree",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/188_weeping_willow_tree",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "188_weeping_willow_tree_hunyuan.glb",
+  "previewStats": {
+    "vertices": 637469,
+    "triangles": 1278366,
+    "bytes": 22990808
+  },
+  "models": {
+    "188_weeping_willow_tree_hunyuan.glb": {
+      "filename": "188_weeping_willow_tree_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 22990808,
+      "vertices": 637469,
+      "triangles": 1278366
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.921583+00:00"
+}

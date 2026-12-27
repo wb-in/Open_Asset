@@ -1,0 +1,29 @@
+{
+  "id": "195_songbird_finch",
+  "name": "195_songbird_finch",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/195_songbird_finch",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "195_songbird_finch_hunyuan.glb",
+  "previewStats": {
+    "vertices": 217073,
+    "triangles": 434178,
+    "bytes": 7815800
+  },
+  "models": {
+    "195_songbird_finch_hunyuan.glb": {
+      "filename": "195_songbird_finch_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7815800,
+      "vertices": 217073,
+      "triangles": 434178
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.016018+00:00"
+}

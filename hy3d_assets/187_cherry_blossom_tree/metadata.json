@@ -1,0 +1,29 @@
+{
+  "id": "187_cherry_blossom_tree",
+  "name": "187_cherry_blossom_tree",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/187_cherry_blossom_tree",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "187_cherry_blossom_tree_hunyuan.glb",
+  "previewStats": {
+    "vertices": 1190157,
+    "triangles": 2398154,
+    "bytes": 43060524
+  },
+  "models": {
+    "187_cherry_blossom_tree_hunyuan.glb": {
+      "filename": "187_cherry_blossom_tree_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 43060524,
+      "vertices": 1190157,
+      "triangles": 2398154
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.921534+00:00"
+}

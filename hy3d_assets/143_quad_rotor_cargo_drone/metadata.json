@@ -20,10 +20,8 @@
       "filename": "143_quad_rotor_cargo_drone_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 5692096,
-      "vertices": 158068,
-      "triangles": 316208
+      "sizeBytes": 5692096
     }
   },
-  "lastSyncedUtc": "2026-12-27T19:16:12.662576+00:00"
+  "lastSyncedUtc": "2026-12-27T22:09:51.778136+00:00"
 }

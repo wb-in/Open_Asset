@@ -1,0 +1,29 @@
+{
+  "id": "200_white_meadow_crane",
+  "name": "200_white_meadow_crane",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/200_white_meadow_crane",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "200_white_meadow_crane_hunyuan.glb",
+  "previewStats": {
+    "vertices": 110535,
+    "triangles": 221195,
+    "bytes": 3981548
+  },
+  "models": {
+    "200_white_meadow_crane_hunyuan.glb": {
+      "filename": "200_white_meadow_crane_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3981548,
+      "vertices": 110535,
+      "triangles": 221195
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.016513+00:00"
+}

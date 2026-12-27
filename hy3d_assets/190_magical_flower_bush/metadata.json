@@ -1,0 +1,29 @@
+{
+  "id": "190_magical_flower_bush",
+  "name": "190_magical_flower_bush",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/190_magical_flower_bush",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "190_magical_flower_bush_hunyuan.glb",
+  "previewStats": {
+    "vertices": 625582,
+    "triangles": 1254100,
+    "bytes": 22556972
+  },
+  "models": {
+    "190_magical_flower_bush_hunyuan.glb": {
+      "filename": "190_magical_flower_bush_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 22556972,
+      "vertices": 625582,
+      "triangles": 1254100
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.015559+00:00"
+}

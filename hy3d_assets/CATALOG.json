@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-27T19:16:12.914218+00:00",
-  "totalAssets": 161,
+  "updatedAtUtc": "2026-12-27T22:09:52.529977+00:00",
+  "totalAssets": 207,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -32,7 +32,7 @@
           "sizeBytes": 6224288
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.654475+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.399379+00:00"
     },
     {
       "id": "02_mossy_stone_troll",
@@ -59,7 +59,7 @@
           "sizeBytes": 8553392
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.656402+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445239+00:00"
     },
     {
       "id": "03_oak_treant",
@@ -86,7 +86,7 @@
           "sizeBytes": 8071088
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.656529+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445479+00:00"
     },
     {
       "id": "04_crimson_imp",
@@ -113,7 +113,7 @@
           "sizeBytes": 5643856
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.656740+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445599+00:00"
     },
     {
       "id": "05_skeleton_soldier",
@@ -140,7 +140,7 @@
           "sizeBytes": 6784460
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.656847+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445785+00:00"
     },
     {
       "id": "06_lich_mage",
@@ -167,7 +167,7 @@
           "sizeBytes": 12596600
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.656962+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445884+00:00"
     },
     {
       "id": "07_stone_gargoyle",
@@ -194,7 +194,7 @@
           "sizeBytes": 8435432
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657101+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.445972+00:00"
     },
     {
       "id": "08_death_knight",
@@ -221,7 +221,7 @@
           "sizeBytes": 6892112
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657210+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446066+00:00"
     },
     {
       "id": "09_magma_golem",
@@ -248,7 +248,7 @@
           "sizeBytes": 8341748
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657324+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446202+00:00"
     },
     {
       "id": "100_werewolf_alpha",
@@ -272,12 +272,10 @@
           "filename": "100_werewolf_alpha_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8325248,
-          "vertices": 231123,
-          "triangles": 462582
+          "sizeBytes": 8325248
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657431+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446293+00:00"
     },
     {
       "id": "101_forest_unicorn",
@@ -301,12 +299,10 @@
           "filename": "101_forest_unicorn_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4573592,
-          "vertices": 127021,
-          "triangles": 254046
+          "sizeBytes": 4573592
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657527+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446380+00:00"
     },
     {
       "id": "102_ice_wyrm_drake",
@@ -330,12 +326,10 @@
           "filename": "102_ice_wyrm_drake_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7516616,
-          "vertices": 208761,
-          "triangles": 417558
+          "sizeBytes": 7516616
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657617+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446460+00:00"
     },
     {
       "id": "103_coral_reef_turtle",
@@ -359,12 +353,10 @@
           "filename": "103_coral_reef_turtle_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6855740,
-          "vertices": 190414,
-          "triangles": 380832
+          "sizeBytes": 6855740
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657740+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446550+00:00"
     },
     {
       "id": "104_shadow_panther",
@@ -388,12 +380,10 @@
           "filename": "104_shadow_panther_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3791324,
-          "vertices": 105294,
-          "triangles": 210584
+          "sizeBytes": 3791324
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657823+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.446632+00:00"
     },
     {
       "id": "105_horned_fire_demon",
@@ -417,12 +407,10 @@
           "filename": "105_horned_fire_demon_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7619828,
-          "vertices": 211640,
-          "triangles": 423280
+          "sizeBytes": 7619828
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657908+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.505557+00:00"
     },
     {
       "id": "106_pit_fiend_colossus",
@@ -446,12 +434,10 @@
           "filename": "106_pit_fiend_colossus_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7885952,
-          "vertices": 219031,
-          "triangles": 438066
+          "sizeBytes": 7885952
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.657991+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.507522+00:00"
     },
     {
       "id": "107_hellhound_beast",
@@ -475,12 +461,10 @@
           "filename": "107_hellhound_beast_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6613024,
-          "vertices": 183656,
-          "triangles": 367364
+          "sizeBytes": 6613024
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658076+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.513720+00:00"
     },
     {
       "id": "108_void_demon_wraith",
@@ -504,12 +488,10 @@
           "filename": "108_void_demon_wraith_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4480328,
-          "vertices": 124429,
-          "triangles": 248866
+          "sizeBytes": 4480328
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658155+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.513840+00:00"
     },
     {
       "id": "109_mummy_guardian",
@@ -533,12 +515,10 @@
           "filename": "109_mummy_guardian_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3823888,
-          "vertices": 106200,
-          "triangles": 212392
+          "sizeBytes": 3823888
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658247+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.513929+00:00"
     },
     {
       "id": "10_frost_yeti",
@@ -565,7 +545,7 @@
           "sizeBytes": 9849868
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658338+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514014+00:00"
     },
     {
       "id": "110_plague_zombie_brute",
@@ -589,12 +569,10 @@
           "filename": "110_plague_zombie_brute_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7731140,
-          "vertices": 214712,
-          "triangles": 429484
+          "sizeBytes": 7731140
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658447+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514098+00:00"
     },
     {
       "id": "111_bone_behemoth",
@@ -618,12 +596,10 @@
           "filename": "111_bone_behemoth_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8703248,
-          "vertices": 241634,
-          "triangles": 483571
+          "sizeBytes": 8703248
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658540+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514203+00:00"
     },
     {
       "id": "112_mimic_chest_monster",
@@ -647,12 +623,10 @@
           "filename": "112_mimic_chest_monster_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 15566268,
-          "vertices": 432353,
-          "triangles": 864770
+          "sizeBytes": 15566268
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658629+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514292+00:00"
     },
     {
       "id": "113_high_elf_archer",
@@ -676,12 +650,10 @@
           "filename": "113_high_elf_archer_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4121492,
-          "vertices": 114464,
-          "triangles": 228928
+          "sizeBytes": 4121492
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658756+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514369+00:00"
     },
     {
       "id": "114_dwarf_smith_warrior",
@@ -705,12 +677,10 @@
           "filename": "114_dwarf_smith_warrior_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6959084,
-          "vertices": 193282,
-          "triangles": 386576
+          "sizeBytes": 6959084
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658901+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514537+00:00"
     },
     {
       "id": "115_orc_berserker",
@@ -734,12 +704,10 @@
           "filename": "115_orc_berserker_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7335332,
-          "vertices": 203736,
-          "triangles": 407476
+          "sizeBytes": 7335332
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.658983+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514615+00:00"
     },
     {
       "id": "116_gnome_tinkerer",
@@ -763,12 +731,10 @@
           "filename": "116_gnome_tinkerer_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5797408,
-          "vertices": 161016,
-          "triangles": 322036
+          "sizeBytes": 5797408
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659062+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514695+00:00"
     },
     {
       "id": "117_minotaur_champion",
@@ -792,12 +758,10 @@
           "filename": "117_minotaur_champion_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7242200,
-          "vertices": 201145,
-          "triangles": 402306
+          "sizeBytes": 7242200
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659141+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514778+00:00"
     },
     {
       "id": "118_lizardfolk_shaman",
@@ -821,12 +785,10 @@
           "filename": "118_lizardfolk_shaman_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4795144,
-          "vertices": 133174,
-          "triangles": 266356
+          "sizeBytes": 4795144
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659221+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514860+00:00"
     },
     {
       "id": "119_catfolk_rogue",
@@ -850,12 +812,10 @@
           "filename": "119_catfolk_rogue_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5107832,
-          "vertices": 141837,
-          "triangles": 283750
+          "sizeBytes": 5107832
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659297+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.514941+00:00"
     },
     {
       "id": "11_obsidian_demon_lord",
@@ -882,7 +842,7 @@
           "sizeBytes": 6427892
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659375+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.573728+00:00"
     },
     {
       "id": "120_bearfolk_paladin",
@@ -906,12 +866,10 @@
           "filename": "120_bearfolk_paladin_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6053876,
-          "vertices": 168136,
-          "triangles": 336288
+          "sizeBytes": 6053876
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659480+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.573973+00:00"
     },
     {
       "id": "121_grey_alien_trooper",
@@ -935,12 +893,10 @@
           "filename": "121_grey_alien_trooper_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2752288,
-          "vertices": 76432,
-          "triangles": 152860
+          "sizeBytes": 2752288
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659568+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.574080+00:00"
     },
     {
       "id": "122_insectoid_mantis_warrior",
@@ -964,12 +920,10 @@
           "filename": "122_insectoid_mantis_warrior_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4863380,
-          "vertices": 135072,
-          "triangles": 270144
+          "sizeBytes": 4863380
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659667+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.574191+00:00"
     },
     {
       "id": "123_crystalline_golem_folk",
@@ -993,12 +947,10 @@
           "filename": "123_crystalline_golem_folk_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4055672,
-          "vertices": 112637,
-          "triangles": 225270
+          "sizeBytes": 4055672
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659751+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.574279+00:00"
     },
     {
       "id": "124_cyborg_mercenary",
@@ -1022,12 +974,10 @@
           "filename": "124_cyborg_mercenary_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3674516,
-          "vertices": 102048,
-          "triangles": 204096
+          "sizeBytes": 3674516
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659831+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.574364+00:00"
     },
     {
       "id": "125_angel_sentinel",
@@ -1051,12 +1001,10 @@
           "filename": "125_angel_sentinel_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7418396,
-          "vertices": 206030,
-          "triangles": 412104
+          "sizeBytes": 7418396
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659908+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.699694+00:00"
     },
     {
       "id": "126_dark_elf_assassin",
@@ -1080,12 +1028,10 @@
           "filename": "126_dark_elf_assassin_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5089460,
-          "vertices": 141352,
-          "triangles": 282704
+          "sizeBytes": 5089460
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.659985+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.699963+00:00"
     },
     {
       "id": "127_frogfolk_monk",
@@ -1109,12 +1055,10 @@
           "filename": "127_frogfolk_monk_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4986248,
-          "vertices": 138477,
-          "triangles": 276978
+          "sizeBytes": 4986248
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660061+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700061+00:00"
     },
     {
       "id": "128_djinn_genie_lord",
@@ -1138,12 +1082,10 @@
           "filename": "128_djinn_genie_lord_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3881468,
-          "vertices": 107766,
-          "triangles": 215624
+          "sizeBytes": 3881468
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660148+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700168+00:00"
     },
     {
       "id": "129_retro_sports_coupe",
@@ -1167,12 +1109,10 @@
           "filename": "129_retro_sports_coupe_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3824180,
-          "vertices": 106176,
-          "triangles": 212440
+          "sizeBytes": 3824180
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660226+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700257+00:00"
     },
     {
       "id": "12_spider_queen",
@@ -1199,7 +1139,7 @@
           "sizeBytes": 7715600
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660304+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700339+00:00"
     },
     {
       "id": "130_offroad_utility_jeep",
@@ -1223,12 +1163,10 @@
           "filename": "130_offroad_utility_jeep_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9005308,
-          "vertices": 250043,
-          "triangles": 500334
+          "sizeBytes": 9005308
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660401+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700421+00:00"
     },
     {
       "id": "131_armored_cyber_sedan",
@@ -1252,12 +1190,10 @@
           "filename": "131_armored_cyber_sedan_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4098320,
-          "vertices": 113787,
-          "triangles": 227674
+          "sizeBytes": 4098320
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660489+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700509+00:00"
     },
     {
       "id": "132_heavy_cargo_pickup",
@@ -1281,12 +1217,10 @@
           "filename": "132_heavy_cargo_pickup_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7734596,
-          "vertices": 214820,
-          "triangles": 429664
+          "sizeBytes": 7734596
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660573+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700591+00:00"
     },
     {
       "id": "133_armored_battle_tank",
@@ -1310,12 +1244,10 @@
           "filename": "133_armored_battle_tank_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 11389568,
-          "vertices": 316195,
-          "triangles": 632870
+          "sizeBytes": 11389568
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660673+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700669+00:00"
     },
     {
       "id": "134_sci_fi_hover_bike",
@@ -1339,12 +1271,10 @@
           "filename": "134_sci_fi_hover_bike_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5659300,
-          "vertices": 157157,
-          "triangles": 314386
+          "sizeBytes": 5659300
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660824+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700752+00:00"
     },
     {
       "id": "135_tactical_humvee_apc",
@@ -1368,12 +1298,10 @@
           "filename": "135_tactical_humvee_apc_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10079120,
-          "vertices": 279919,
-          "triangles": 559942
+          "sizeBytes": 10079120
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660903+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.700932+00:00"
     },
     {
       "id": "136_heavy_combat_helicopter",
@@ -1397,12 +1325,10 @@
           "filename": "136_heavy_combat_helicopter_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8163968,
-          "vertices": 226743,
-          "triangles": 453522
+          "sizeBytes": 8163968
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.660981+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.701014+00:00"
     },
     {
       "id": "137_white_service_android",
@@ -1426,12 +1352,10 @@
           "filename": "137_white_service_android_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2892620,
-          "vertices": 80330,
-          "triangles": 160656
+          "sizeBytes": 2892620
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.661064+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.701091+00:00"
     },
     {
       "id": "138_industrial_loader_mech",
@@ -1455,12 +1379,10 @@
           "filename": "138_industrial_loader_mech_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9381008,
-          "vertices": 260543,
-          "triangles": 521142
+          "sizeBytes": 9381008
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.661140+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.719595+00:00"
     },
     {
       "id": "139_rusty_scrap_automaton",
@@ -1484,12 +1406,10 @@
           "filename": "139_rusty_scrap_automaton_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5395004,
-          "vertices": 149818,
-          "triangles": 299700
+          "sizeBytes": 5395004
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.661219+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.719755+00:00"
     },
     {
       "id": "13_dire_wolf",
@@ -1516,7 +1436,7 @@
           "sizeBytes": 7659440
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.661297+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.719845+00:00"
     },
     {
       "id": "140_stealth_combat_bot",
@@ -1540,12 +1460,10 @@
           "filename": "140_stealth_combat_bot_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5130040,
-          "vertices": 142474,
-          "triangles": 284964
+          "sizeBytes": 5130040
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662318+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.719940+00:00"
     },
     {
       "id": "141_spider_sentry_tank",
@@ -1569,12 +1487,10 @@
           "filename": "141_spider_sentry_tank_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9194084,
-          "vertices": 255362,
-          "triangles": 510746
+          "sizeBytes": 9194084
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662414+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.721428+00:00"
     },
     {
       "id": "142_floating_sphere_drone",
@@ -1598,12 +1514,10 @@
           "filename": "142_floating_sphere_drone_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6788900,
-          "vertices": 188560,
-          "triangles": 377116
+          "sizeBytes": 6788900
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662497+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.777922+00:00"
     },
     {
       "id": "143_quad_rotor_cargo_drone",
@@ -1627,12 +1541,10 @@
           "filename": "143_quad_rotor_cargo_drone_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5692096,
-          "vertices": 158068,
-          "triangles": 316208
+          "sizeBytes": 5692096
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662576+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.778136+00:00"
     },
     {
       "id": "144_robotic_guard_dog",
@@ -1656,12 +1568,10 @@
           "filename": "144_robotic_guard_dog_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7770032,
-          "vertices": 215803,
-          "triangles": 431634
+          "sizeBytes": 7770032
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662678+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.778234+00:00"
     },
     {
       "id": "145_tactical_assault_rifle",
@@ -1685,12 +1595,10 @@
           "filename": "145_tactical_assault_rifle_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2118316,
-          "vertices": 58815,
-          "triangles": 117646
+          "sizeBytes": 2118316
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662771+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.783431+00:00"
     },
     {
       "id": "146_heavy_pump_shotgun",
@@ -1714,12 +1622,10 @@
           "filename": "146_heavy_pump_shotgun_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 1373124,
-          "vertices": 38118,
-          "triangles": 76244
+          "sizeBytes": 1373124
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662851+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.787419+00:00"
     },
     {
       "id": "147_chrome_revolver_pistol",
@@ -1743,12 +1649,10 @@
           "filename": "147_chrome_revolver_pistol_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2846188,
-          "vertices": 79037,
-          "triangles": 158080
+          "sizeBytes": 2846188
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.662928+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.789471+00:00"
     },
     {
       "id": "148_compact_submachine_gun",
@@ -1772,12 +1676,10 @@
           "filename": "148_compact_submachine_gun_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 1893892,
-          "vertices": 52581,
-          "triangles": 105178
+          "sizeBytes": 1893892
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663012+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.789575+00:00"
     },
     {
       "id": "149_plasma_pulse_rifle",
@@ -1801,12 +1703,10 @@
           "filename": "149_plasma_pulse_rifle_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2231684,
-          "vertices": 61968,
-          "triangles": 123940
+          "sizeBytes": 2231684
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663089+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.789662+00:00"
     },
     {
       "id": "14_wild_boar",
@@ -1833,7 +1733,7 @@
           "sizeBytes": 8272868
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663175+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.789749+00:00"
     },
     {
       "id": "150_heavy_railgun_cannon",
@@ -1857,12 +1757,10 @@
           "filename": "150_heavy_railgun_cannon_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 2124088,
-          "vertices": 58978,
-          "triangles": 117964
+          "sizeBytes": 2124088
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663506+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.789831+00:00"
     },
     {
       "id": "151_retro_ray_blaster",
@@ -1886,12 +1784,10 @@
           "filename": "151_retro_ray_blaster_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3703892,
-          "vertices": 102864,
-          "triangles": 205728
+          "sizeBytes": 3703892
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663599+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.827517+00:00"
     },
     {
       "id": "152_triple_barrel_minigun",
@@ -1915,12 +1811,10 @@
           "filename": "152_triple_barrel_minigun_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4206596,
-          "vertices": 116827,
-          "triangles": 233657
+          "sizeBytes": 4206596
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663696+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.827721+00:00"
     },
     {
       "id": "153_frag_hand_grenade",
@@ -1944,12 +1838,10 @@
           "filename": "153_frag_hand_grenade_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6532172,
-          "vertices": 181426,
-          "triangles": 362856
+          "sizeBytes": 6532172
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663777+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.827797+00:00"
     },
     {
       "id": "154_round_iron_bomb",
@@ -1973,12 +1865,10 @@
           "filename": "154_round_iron_bomb_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7152416,
-          "vertices": 198658,
-          "triangles": 397311
+          "sizeBytes": 7152416
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.663860+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.827864+00:00"
     },
     {
       "id": "155_scifi_plasma_grenade",
@@ -2002,12 +1892,10 @@
           "filename": "155_scifi_plasma_grenade_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7718504,
-          "vertices": 214381,
-          "triangles": 428762
+          "sizeBytes": 7718504
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664013+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828030+00:00"
     },
     {
       "id": "156_dynamite_bundle",
@@ -2031,12 +1919,10 @@
           "filename": "156_dynamite_bundle_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7623020,
-          "vertices": 211686,
-          "triangles": 423500
+          "sizeBytes": 7623020
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664092+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828095+00:00"
     },
     {
       "id": "157_naval_spiked_mine",
@@ -2060,12 +1946,10 @@
           "filename": "157_naval_spiked_mine_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6876160,
-          "vertices": 190984,
-          "triangles": 381964
+          "sizeBytes": 6876160
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664171+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828195+00:00"
     },
     {
       "id": "158_c4_satchel_charge",
@@ -2089,12 +1973,10 @@
           "filename": "158_c4_satchel_charge_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4445476,
-          "vertices": 123461,
-          "triangles": 246930
+          "sizeBytes": 4445476
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664255+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828263+00:00"
     },
     {
       "id": "159_rpg_rocket_missile",
@@ -2118,12 +2000,10 @@
           "filename": "159_rpg_rocket_missile_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3483812,
-          "vertices": 96752,
-          "triangles": 193500
+          "sizeBytes": 3483812
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664337+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828333+00:00"
     },
     {
       "id": "15_royal_stag",
@@ -2150,7 +2030,7 @@
           "sizeBytes": 3348000
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.664419+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828392+00:00"
     },
     {
       "id": "160_land_mine_disc",
@@ -2174,12 +2054,97 @@
           "filename": "160_land_mine_disc_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5749076,
-          "vertices": 159676,
-          "triangles": 319348
+          "sizeBytes": 5749076
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707493+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828452+00:00"
+    },
+    {
+      "id": "161_inn_tavern",
+      "name": "161_inn_tavern",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/161_inn_tavern",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "161_inn_tavern_hunyuan.glb",
+      "previewStats": {
+        "vertices": 298274,
+        "triangles": 596564,
+        "bytes": 10738844
+      },
+      "models": {
+        "161_inn_tavern_hunyuan.glb": {
+          "filename": "161_inn_tavern_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10738844,
+          "vertices": 298274,
+          "triangles": 596564
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828512+00:00"
+    },
+    {
+      "id": "162_blacksmith_forge",
+      "name": "162_blacksmith_forge",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/162_blacksmith_forge",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "162_blacksmith_forge_hunyuan.glb",
+      "previewStats": {
+        "vertices": 288752,
+        "triangles": 577576,
+        "bytes": 10396724
+      },
+      "models": {
+        "162_blacksmith_forge_hunyuan.glb": {
+          "filename": "162_blacksmith_forge_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10396724,
+          "vertices": 288752,
+          "triangles": 577576
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828590+00:00"
+    },
+    {
+      "id": "163_alchemist_magic_shop",
+      "name": "163_alchemist_magic_shop",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/163_alchemist_magic_shop",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "163_alchemist_magic_shop_hunyuan.glb",
+      "previewStats": {
+        "vertices": 301813,
+        "triangles": 603654,
+        "bytes": 10866392
+      },
+      "models": {
+        "163_alchemist_magic_shop_hunyuan.glb": {
+          "filename": "163_alchemist_magic_shop_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10866392,
+          "vertices": 301813,
+          "triangles": 603654
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828643+00:00"
     },
     {
       "id": "164_general_merchant_house",
@@ -2203,12 +2168,97 @@
           "filename": "164_general_merchant_house_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9056876,
-          "vertices": 251552,
-          "triangles": 503122
+          "sizeBytes": 9056876
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707591+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828693+00:00"
+    },
+    {
+      "id": "165_rentable_cottage_a",
+      "name": "165_rentable_cottage_a",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/165_rentable_cottage_a",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "165_rentable_cottage_a_hunyuan.glb",
+      "previewStats": {
+        "vertices": 326150,
+        "triangles": 652278,
+        "bytes": 11741924
+      },
+      "models": {
+        "165_rentable_cottage_a_hunyuan.glb": {
+          "filename": "165_rentable_cottage_a_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 11741924,
+          "vertices": 326150,
+          "triangles": 652278
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828755+00:00"
+    },
+    {
+      "id": "166_rentable_cottage_b",
+      "name": "166_rentable_cottage_b",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/166_rentable_cottage_b",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "166_rentable_cottage_b_hunyuan.glb",
+      "previewStats": {
+        "vertices": 266151,
+        "triangles": 532342,
+        "bytes": 9582704
+      },
+      "models": {
+        "166_rentable_cottage_b_hunyuan.glb": {
+          "filename": "166_rentable_cottage_b_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9582704,
+          "vertices": 266151,
+          "triangles": 532342
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828809+00:00"
+    },
+    {
+      "id": "167_tavern_oak_barrel",
+      "name": "167_tavern_oak_barrel",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/167_tavern_oak_barrel",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "167_tavern_oak_barrel_hunyuan.glb",
+      "previewStats": {
+        "vertices": 282378,
+        "triangles": 564752,
+        "bytes": 10166348
+      },
+      "models": {
+        "167_tavern_oak_barrel_hunyuan.glb": {
+          "filename": "167_tavern_oak_barrel_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10166348,
+          "vertices": 282378,
+          "triangles": 564752
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.828862+00:00"
     },
     {
       "id": "168_wooden_supply_crate",
@@ -2232,12 +2282,39 @@
           "filename": "168_wooden_supply_crate_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 12775304,
-          "vertices": 354861,
-          "triangles": 709682
+          "sizeBytes": 12775304
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707701+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.828913+00:00"
+    },
+    {
+      "id": "169_rustic_wooden_bench",
+      "name": "169_rustic_wooden_bench",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/169_rustic_wooden_bench",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "169_rustic_wooden_bench_hunyuan.glb",
+      "previewStats": {
+        "vertices": 124096,
+        "triangles": 248216,
+        "bytes": 4468528
+      },
+      "models": {
+        "169_rustic_wooden_bench_hunyuan.glb": {
+          "filename": "169_rustic_wooden_bench_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4468528,
+          "vertices": 124096,
+          "triangles": 248216
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920039+00:00"
     },
     {
       "id": "16_grizzly_bear",
@@ -2264,7 +2341,65 @@
           "sizeBytes": 10933148
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707787+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.920257+00:00"
+    },
+    {
+      "id": "170_stone_campfire_pit",
+      "name": "170_stone_campfire_pit",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/170_stone_campfire_pit",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "170_stone_campfire_pit_hunyuan.glb",
+      "previewStats": {
+        "vertices": 255678,
+        "triangles": 511400,
+        "bytes": 9205724
+      },
+      "models": {
+        "170_stone_campfire_pit_hunyuan.glb": {
+          "filename": "170_stone_campfire_pit_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9205724,
+          "vertices": 255678,
+          "triangles": 511400
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920355+00:00"
+    },
+    {
+      "id": "171_guild_banner_red",
+      "name": "171_guild_banner_red",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/171_guild_banner_red",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "171_guild_banner_red_hunyuan.glb",
+      "previewStats": {
+        "vertices": 27322,
+        "triangles": 54660,
+        "bytes": 984572
+      },
+      "models": {
+        "171_guild_banner_red_hunyuan.glb": {
+          "filename": "171_guild_banner_red_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 984572,
+          "vertices": 27322,
+          "triangles": 54660
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920421+00:00"
     },
     {
       "id": "172_village_banner_teal",
@@ -2288,12 +2423,97 @@
           "filename": "172_village_banner_teal_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 889228,
-          "vertices": 24824,
-          "triangles": 49213
+          "sizeBytes": 889228
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707885+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.920484+00:00"
+    },
+    {
+      "id": "173_shrine_mossy_floor_slab",
+      "name": "173_shrine_mossy_floor_slab",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/173_shrine_mossy_floor_slab",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "173_shrine_mossy_floor_slab_hunyuan.glb",
+      "previewStats": {
+        "vertices": 127758,
+        "triangles": 255512,
+        "bytes": 4600028
+      },
+      "models": {
+        "173_shrine_mossy_floor_slab_hunyuan.glb": {
+          "filename": "173_shrine_mossy_floor_slab_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4600028,
+          "vertices": 127758,
+          "triangles": 255512
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920552+00:00"
+    },
+    {
+      "id": "174_ruin_column_tall",
+      "name": "174_ruin_column_tall",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/174_ruin_column_tall",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "174_ruin_column_tall_hunyuan.glb",
+      "previewStats": {
+        "vertices": 77971,
+        "triangles": 155938,
+        "bytes": 2807688
+      },
+      "models": {
+        "174_ruin_column_tall_hunyuan.glb": {
+          "filename": "174_ruin_column_tall_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2807688,
+          "vertices": 77971,
+          "triangles": 155938
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920615+00:00"
+    },
+    {
+      "id": "175_ruin_column_short",
+      "name": "175_ruin_column_short",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/175_ruin_column_short",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "175_ruin_column_short_hunyuan.glb",
+      "previewStats": {
+        "vertices": 150396,
+        "triangles": 300788,
+        "bytes": 5414992
+      },
+      "models": {
+        "175_ruin_column_short_hunyuan.glb": {
+          "filename": "175_ruin_column_short_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5414992,
+          "vertices": 150396,
+          "triangles": 300788
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920668+00:00"
     },
     {
       "id": "176_tavern_wooden_mug",
@@ -2317,12 +2537,97 @@
           "filename": "176_tavern_wooden_mug_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 13845440,
-          "vertices": 384574,
-          "triangles": 769147
+          "sizeBytes": 13845440
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.707971+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.920811+00:00"
+    },
+    {
+      "id": "177_ruin_column_medium_vines",
+      "name": "177_ruin_column_medium_vines",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/177_ruin_column_medium_vines",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "177_ruin_column_medium_vines_hunyuan.glb",
+      "previewStats": {
+        "vertices": 111749,
+        "triangles": 223493,
+        "bytes": 4023692
+      },
+      "models": {
+        "177_ruin_column_medium_vines_hunyuan.glb": {
+          "filename": "177_ruin_column_medium_vines_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4023692,
+          "vertices": 111749,
+          "triangles": 223493
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920885+00:00"
+    },
+    {
+      "id": "178_ruin_stone_arch",
+      "name": "178_ruin_stone_arch",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/178_ruin_stone_arch",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "178_ruin_stone_arch_hunyuan.glb",
+      "previewStats": {
+        "vertices": 127672,
+        "triangles": 255340,
+        "bytes": 4596932
+      },
+      "models": {
+        "178_ruin_stone_arch_hunyuan.glb": {
+          "filename": "178_ruin_stone_arch_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4596932,
+          "vertices": 127672,
+          "triangles": 255340
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920941+00:00"
+    },
+    {
+      "id": "179_central_rune_altar",
+      "name": "179_central_rune_altar",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/179_central_rune_altar",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "179_central_rune_altar_hunyuan.glb",
+      "previewStats": {
+        "vertices": 251262,
+        "triangles": 502520,
+        "bytes": 9046172
+      },
+      "models": {
+        "179_central_rune_altar_hunyuan.glb": {
+          "filename": "179_central_rune_altar_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9046172,
+          "vertices": 251262,
+          "triangles": 502520
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.920992+00:00"
     },
     {
       "id": "17_armored_warhorse",
@@ -2349,7 +2654,7 @@
           "sizeBytes": 6692792
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708050+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.921042+00:00"
     },
     {
       "id": "180_ruin_fallen_column_steps",
@@ -2373,12 +2678,97 @@
           "filename": "180_ruin_fallen_column_steps_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5694788,
-          "vertices": 158168,
-          "triangles": 316332
+          "sizeBytes": 5694788
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708144+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.921101+00:00"
+    },
+    {
+      "id": "181_wind_temple_gate",
+      "name": "181_wind_temple_gate",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/181_wind_temple_gate",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "181_wind_temple_gate_hunyuan.glb",
+      "previewStats": {
+        "vertices": 215307,
+        "triangles": 430595,
+        "bytes": 7751612
+      },
+      "models": {
+        "181_wind_temple_gate_hunyuan.glb": {
+          "filename": "181_wind_temple_gate_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7751612,
+          "vertices": 215307,
+          "triangles": 430595
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921195+00:00"
+    },
+    {
+      "id": "182_celestial_stone_temple",
+      "name": "182_celestial_stone_temple",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/182_celestial_stone_temple",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "182_celestial_stone_temple_hunyuan.glb",
+      "previewStats": {
+        "vertices": 350883,
+        "triangles": 701808,
+        "bytes": 12633080
+      },
+      "models": {
+        "182_celestial_stone_temple_hunyuan.glb": {
+          "filename": "182_celestial_stone_temple_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12633080,
+          "vertices": 350883,
+          "triangles": 701808
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921254+00:00"
+    },
+    {
+      "id": "183_mossy_fox_shrine",
+      "name": "183_mossy_fox_shrine",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/183_mossy_fox_shrine",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "183_mossy_fox_shrine_hunyuan.glb",
+      "previewStats": {
+        "vertices": 293085,
+        "triangles": 586301,
+        "bytes": 10553420
+      },
+      "models": {
+        "183_mossy_fox_shrine_hunyuan.glb": {
+          "filename": "183_mossy_fox_shrine_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10553420,
+          "vertices": 293085,
+          "triangles": 586301
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921316+00:00"
     },
     {
       "id": "184_healing_waypoint_pillar",
@@ -2402,12 +2792,155 @@
           "filename": "184_healing_waypoint_pillar_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7037000,
-          "vertices": 195448,
-          "triangles": 390903
+          "sizeBytes": 7037000
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708233+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.921367+00:00"
+    },
+    {
+      "id": "185_windswept_pine_tree",
+      "name": "185_windswept_pine_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/185_windswept_pine_tree",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "185_windswept_pine_tree_hunyuan.glb",
+      "previewStats": {
+        "vertices": 394220,
+        "triangles": 789098,
+        "bytes": 14200604
+      },
+      "models": {
+        "185_windswept_pine_tree_hunyuan.glb": {
+          "filename": "185_windswept_pine_tree_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14200604,
+          "vertices": 394220,
+          "triangles": 789098
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921428+00:00"
+    },
+    {
+      "id": "186_golden_ginkgo_tree",
+      "name": "186_golden_ginkgo_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/186_golden_ginkgo_tree",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "186_golden_ginkgo_tree_hunyuan.glb",
+      "previewStats": {
+        "vertices": 673399,
+        "triangles": 1359294,
+        "bytes": 24393108
+      },
+      "models": {
+        "186_golden_ginkgo_tree_hunyuan.glb": {
+          "filename": "186_golden_ginkgo_tree_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 24393108,
+          "vertices": 673399,
+          "triangles": 1359294
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921485+00:00"
+    },
+    {
+      "id": "187_cherry_blossom_tree",
+      "name": "187_cherry_blossom_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/187_cherry_blossom_tree",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "187_cherry_blossom_tree_hunyuan.glb",
+      "previewStats": {
+        "vertices": 1190157,
+        "triangles": 2398154,
+        "bytes": 43060524
+      },
+      "models": {
+        "187_cherry_blossom_tree_hunyuan.glb": {
+          "filename": "187_cherry_blossom_tree_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 43060524,
+          "vertices": 1190157,
+          "triangles": 2398154
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921534+00:00"
+    },
+    {
+      "id": "188_weeping_willow_tree",
+      "name": "188_weeping_willow_tree",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/188_weeping_willow_tree",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "188_weeping_willow_tree_hunyuan.glb",
+      "previewStats": {
+        "vertices": 637469,
+        "triangles": 1278366,
+        "bytes": 22990808
+      },
+      "models": {
+        "188_weeping_willow_tree_hunyuan.glb": {
+          "filename": "188_weeping_willow_tree_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 22990808,
+          "vertices": 637469,
+          "triangles": 1278366
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921583+00:00"
+    },
+    {
+      "id": "189_giant_glow_mushroom",
+      "name": "189_giant_glow_mushroom",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/189_giant_glow_mushroom",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "189_giant_glow_mushroom_hunyuan.glb",
+      "previewStats": {
+        "vertices": 290540,
+        "triangles": 581076,
+        "bytes": 10460180
+      },
+      "models": {
+        "189_giant_glow_mushroom_hunyuan.glb": {
+          "filename": "189_giant_glow_mushroom_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10460180,
+          "vertices": 290540,
+          "triangles": 581076
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:51.921630+00:00"
     },
     {
       "id": "18_desert_camel",
@@ -2434,7 +2967,297 @@
           "sizeBytes": 6377576
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708318+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:51.921690+00:00"
+    },
+    {
+      "id": "190_magical_flower_bush",
+      "name": "190_magical_flower_bush",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/190_magical_flower_bush",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "190_magical_flower_bush_hunyuan.glb",
+      "previewStats": {
+        "vertices": 625582,
+        "triangles": 1254100,
+        "bytes": 22556972
+      },
+      "models": {
+        "190_magical_flower_bush_hunyuan.glb": {
+          "filename": "190_magical_flower_bush_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 22556972,
+          "vertices": 625582,
+          "triangles": 1254100
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.015559+00:00"
+    },
+    {
+      "id": "191_tall_fern_cluster",
+      "name": "191_tall_fern_cluster",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/191_tall_fern_cluster",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "191_tall_fern_cluster_hunyuan.glb",
+      "previewStats": {
+        "vertices": 332332,
+        "triangles": 665246,
+        "bytes": 11971724
+      },
+      "models": {
+        "191_tall_fern_cluster_hunyuan.glb": {
+          "filename": "191_tall_fern_cluster_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 11971724,
+          "vertices": 332332,
+          "triangles": 665246
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.015777+00:00"
+    },
+    {
+      "id": "192_lotus_lily_rock",
+      "name": "192_lotus_lily_rock",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/192_lotus_lily_rock",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "192_lotus_lily_rock_hunyuan.glb",
+      "previewStats": {
+        "vertices": 340179,
+        "triangles": 680574,
+        "bytes": 12249824
+      },
+      "models": {
+        "192_lotus_lily_rock_hunyuan.glb": {
+          "filename": "192_lotus_lily_rock_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12249824,
+          "vertices": 340179,
+          "triangles": 680574
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.015849+00:00"
+    },
+    {
+      "id": "193_jade_spirit_fox",
+      "name": "193_jade_spirit_fox",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/193_jade_spirit_fox",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "193_jade_spirit_fox_hunyuan.glb",
+      "previewStats": {
+        "vertices": 193728,
+        "triangles": 387464,
+        "bytes": 6975092
+      },
+      "models": {
+        "193_jade_spirit_fox_hunyuan.glb": {
+          "filename": "193_jade_spirit_fox_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6975092,
+          "vertices": 193728,
+          "triangles": 387464
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.015909+00:00"
+    },
+    {
+      "id": "194_meadow_sika_deer",
+      "name": "194_meadow_sika_deer",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/194_meadow_sika_deer",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "194_meadow_sika_deer_hunyuan.glb",
+      "previewStats": {
+        "vertices": 111504,
+        "triangles": 223004,
+        "bytes": 4014880
+      },
+      "models": {
+        "194_meadow_sika_deer_hunyuan.glb": {
+          "filename": "194_meadow_sika_deer_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 4014880,
+          "vertices": 111504,
+          "triangles": 223004
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.015962+00:00"
+    },
+    {
+      "id": "195_songbird_finch",
+      "name": "195_songbird_finch",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/195_songbird_finch",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "195_songbird_finch_hunyuan.glb",
+      "previewStats": {
+        "vertices": 217073,
+        "triangles": 434178,
+        "bytes": 7815800
+      },
+      "models": {
+        "195_songbird_finch_hunyuan.glb": {
+          "filename": "195_songbird_finch_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7815800,
+          "vertices": 217073,
+          "triangles": 434178
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016018+00:00"
+    },
+    {
+      "id": "196_emerald_swamp_frog",
+      "name": "196_emerald_swamp_frog",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/196_emerald_swamp_frog",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "196_emerald_swamp_frog_hunyuan.glb",
+      "previewStats": {
+        "vertices": 275050,
+        "triangles": 550127,
+        "bytes": 9902912
+      },
+      "models": {
+        "196_emerald_swamp_frog_hunyuan.glb": {
+          "filename": "196_emerald_swamp_frog_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 9902912,
+          "vertices": 275050,
+          "triangles": 550127
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016072+00:00"
+    },
+    {
+      "id": "197_golden_carp_koi",
+      "name": "197_golden_carp_koi",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/197_golden_carp_koi",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "197_golden_carp_koi_hunyuan.glb",
+      "previewStats": {
+        "vertices": 171807,
+        "triangles": 343622,
+        "bytes": 6185932
+      },
+      "models": {
+        "197_golden_carp_koi_hunyuan.glb": {
+          "filename": "197_golden_carp_koi_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6185932,
+          "vertices": 171807,
+          "triangles": 343622
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016275+00:00"
+    },
+    {
+      "id": "198_mossy_forest_rabbit",
+      "name": "198_mossy_forest_rabbit",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/198_mossy_forest_rabbit",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "198_mossy_forest_rabbit_hunyuan.glb",
+      "previewStats": {
+        "vertices": 179550,
+        "triangles": 359164,
+        "bytes": 6465356
+      },
+      "models": {
+        "198_mossy_forest_rabbit_hunyuan.glb": {
+          "filename": "198_mossy_forest_rabbit_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6465356,
+          "vertices": 179550,
+          "triangles": 359164
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016332+00:00"
+    },
+    {
+      "id": "199_crystal_scarab_beetle",
+      "name": "199_crystal_scarab_beetle",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/199_crystal_scarab_beetle",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "199_crystal_scarab_beetle_hunyuan.glb",
+      "previewStats": {
+        "vertices": 175406,
+        "triangles": 350812,
+        "bytes": 6315400
+      },
+      "models": {
+        "199_crystal_scarab_beetle_hunyuan.glb": {
+          "filename": "199_crystal_scarab_beetle_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6315400,
+          "vertices": 175406,
+          "triangles": 350812
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016384+00:00"
     },
     {
       "id": "19_armored_war_rhino",
@@ -2461,7 +3284,36 @@
           "sizeBytes": 6869464
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708413+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016435+00:00"
+    },
+    {
+      "id": "200_white_meadow_crane",
+      "name": "200_white_meadow_crane",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/200_white_meadow_crane",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "200_white_meadow_crane_hunyuan.glb",
+      "previewStats": {
+        "vertices": 110535,
+        "triangles": 221195,
+        "bytes": 3981548
+      },
+      "models": {
+        "200_white_meadow_crane_hunyuan.glb": {
+          "filename": "200_white_meadow_crane_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3981548,
+          "vertices": 110535,
+          "triangles": 221195
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.016513+00:00"
     },
     {
       "id": "20_golden_griffin",
@@ -2488,7 +3340,7 @@
           "sizeBytes": 8357576
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708511+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016578+00:00"
     },
     {
       "id": "21_crystal_slime",
@@ -2515,7 +3367,7 @@
           "sizeBytes": 8796044
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708870+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016641+00:00"
     },
     {
       "id": "22_mushroom_sprite",
@@ -2542,7 +3394,7 @@
           "sizeBytes": 8927552
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.708976+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016702+00:00"
     },
     {
       "id": "23_baby_red_wyvern",
@@ -2569,7 +3421,7 @@
           "sizeBytes": 5614600
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.751584+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016767+00:00"
     },
     {
       "id": "24_golden_phoenix_owl",
@@ -2596,7 +3448,7 @@
           "sizeBytes": 3526156
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.752989+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016829+00:00"
     },
     {
       "id": "25_double_battle_axe",
@@ -2623,7 +3475,7 @@
           "sizeBytes": 1206376
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753174+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016888+00:00"
     },
     {
       "id": "26_spiked_warhammer",
@@ -2650,7 +3502,7 @@
           "sizeBytes": 1575880
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753272+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.016946+00:00"
     },
     {
       "id": "27_golden_scimitar",
@@ -2677,7 +3529,7 @@
           "sizeBytes": 899152
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753373+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.017004+00:00"
     },
     {
       "id": "28_steel_halberd",
@@ -2704,7 +3556,7 @@
           "sizeBytes": 817716
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753469+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.121966+00:00"
     },
     {
       "id": "29_elven_recurve_bow",
@@ -2731,7 +3583,7 @@
           "sizeBytes": 999784
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753565+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122203+00:00"
     },
     {
       "id": "30_leather_arrow_quiver",
@@ -2758,7 +3610,7 @@
           "sizeBytes": 4394816
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753676+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122286+00:00"
     },
     {
       "id": "31_rune_spellbook",
@@ -2785,7 +3637,7 @@
           "sizeBytes": 5775140
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.753774+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122357+00:00"
     },
     {
       "id": "32_tavern_lantern",
@@ -2812,7 +3664,7 @@
           "sizeBytes": 5940380
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.754105+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122421+00:00"
     },
     {
       "id": "33_health_potion",
@@ -2839,7 +3691,7 @@
           "sizeBytes": 7237820
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.754674+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122494+00:00"
     },
     {
       "id": "34_blue_mana_flask",
@@ -2866,7 +3718,7 @@
           "sizeBytes": 4707412
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.798916+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122558+00:00"
     },
     {
       "id": "35_royal_gold_crown",
@@ -2893,7 +3745,7 @@
           "sizeBytes": 7812980
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.800758+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122620+00:00"
     },
     {
       "id": "36_gold_coin_sack",
@@ -2920,7 +3772,7 @@
           "sizeBytes": 10577624
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.800890+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122681+00:00"
     },
     {
       "id": "37_wooden_ale_barrel",
@@ -2947,7 +3799,7 @@
           "sizeBytes": 9308780
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801002+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.122747+00:00"
     },
     {
       "id": "38_healing_shrine_statue",
@@ -2974,7 +3826,7 @@
           "sizeBytes": 9343160
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801102+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.227533+00:00"
     },
     {
       "id": "39_medieval_camp_tent",
@@ -3001,7 +3853,7 @@
           "sizeBytes": 7602212
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801236+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.227745+00:00"
     },
     {
       "id": "40_iron_fire_brazier",
@@ -3028,7 +3880,7 @@
           "sizeBytes": 6970040
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801339+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.227826+00:00"
     },
     {
       "id": "41_frost_dagger",
@@ -3052,12 +3904,10 @@
           "filename": "41_frost_dagger_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 1104496,
-          "vertices": 30660,
-          "triangles": 61316
+          "sizeBytes": 1104496
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801438+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.227897+00:00"
     },
     {
       "id": "42_dwarven_crossbow",
@@ -3084,7 +3934,7 @@
           "sizeBytes": 3430108
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801527+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.227963+00:00"
     },
     {
       "id": "43_flanged_mace",
@@ -3108,12 +3958,10 @@
           "filename": "43_flanged_mace_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 1559680,
-          "vertices": 43304,
-          "triangles": 86604
+          "sizeBytes": 1559680
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801622+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228036+00:00"
     },
     {
       "id": "44_druid_scythe",
@@ -3137,12 +3985,10 @@
           "filename": "44_druid_scythe_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 1226896,
-          "vertices": 34060,
-          "triangles": 68116
+          "sizeBytes": 1226896
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801752+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228097+00:00"
     },
     {
       "id": "45_dragonscale_chestplate",
@@ -3166,12 +4012,10 @@
           "filename": "45_dragonscale_chestplate_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8641028,
-          "vertices": 240004,
-          "triangles": 480016
+          "sizeBytes": 8641028
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801839+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228192+00:00"
     },
     {
       "id": "46_ranger_leather_brigandine",
@@ -3198,7 +4042,7 @@
           "sizeBytes": 10342220
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.801920+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228261+00:00"
     },
     {
       "id": "47_paladin_plate_cuirass",
@@ -3222,12 +4066,10 @@
           "filename": "47_paladin_plate_cuirass_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8639588,
-          "vertices": 239964,
-          "triangles": 479936
+          "sizeBytes": 8639588
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802020+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228325+00:00"
     },
     {
       "id": "48_bone_necromancer_cuirass",
@@ -3251,12 +4093,10 @@
           "filename": "48_bone_necromancer_cuirass_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 12065204,
-          "vertices": 335116,
-          "triangles": 670252
+          "sizeBytes": 12065204
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802175+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228385+00:00"
     },
     {
       "id": "49_archmage_velvet_robe",
@@ -3280,12 +4120,10 @@
           "filename": "49_archmage_velvet_robe_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10778724,
-          "vertices": 299375,
-          "triangles": 598786
+          "sizeBytes": 10778724
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802254+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228447+00:00"
     },
     {
       "id": "50_elven_forest_tunic",
@@ -3312,7 +4150,7 @@
           "sizeBytes": 6874448
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802334+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228507+00:00"
     },
     {
       "id": "51_noble_royal_doublet",
@@ -3336,12 +4174,10 @@
           "filename": "51_noble_royal_doublet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 11117408,
-          "vertices": 308803,
-          "triangles": 617582
+          "sizeBytes": 11117408
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802437+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228568+00:00"
     },
     {
       "id": "52_shadow_assassin_coat",
@@ -3365,12 +4201,10 @@
           "filename": "52_shadow_assassin_coat_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7114988,
-          "vertices": 197610,
-          "triangles": 395240
+          "sizeBytes": 7114988
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802524+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228630+00:00"
     },
     {
       "id": "53_steel_plate_gauntlet",
@@ -3394,12 +4228,10 @@
           "filename": "53_steel_plate_gauntlet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4770872,
-          "vertices": 132497,
-          "triangles": 265010
+          "sizeBytes": 4770872
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802607+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228693+00:00"
     },
     {
       "id": "54_assassin_leather_glove",
@@ -3426,7 +4258,7 @@
           "sizeBytes": 5000540
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802706+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228752+00:00"
     },
     {
       "id": "55_frost_mage_mitt",
@@ -3450,12 +4282,10 @@
           "filename": "55_frost_mage_mitt_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4846988,
-          "vertices": 134610,
-          "triangles": 269240
+          "sizeBytes": 4846988
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802811+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.228809+00:00"
     },
     {
       "id": "56_obsidian_claw_gauntlet",
@@ -3479,12 +4309,10 @@
           "filename": "56_obsidian_claw_gauntlet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4885016,
-          "vertices": 135673,
-          "triangles": 271346
+          "sizeBytes": 4885016
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802897+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.325526+00:00"
     },
     {
       "id": "57_knight_plate_greave_boot",
@@ -3508,12 +4336,10 @@
           "filename": "57_knight_plate_greave_boot_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6210308,
-          "vertices": 172488,
-          "triangles": 344972
+          "sizeBytes": 6210308
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.802982+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.325759+00:00"
     },
     {
       "id": "58_ranger_cuffed_leather_boot",
@@ -3540,7 +4366,7 @@
           "sizeBytes": 7194260
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.803060+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.325839+00:00"
     },
     {
       "id": "59_arcane_silk_slipper",
@@ -3564,12 +4390,10 @@
           "filename": "59_arcane_silk_slipper_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8641676,
-          "vertices": 240026,
-          "triangles": 480048
+          "sizeBytes": 8641676
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.847093+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.325911+00:00"
     },
     {
       "id": "60_fur_lined_nordic_boot",
@@ -3593,12 +4417,10 @@
           "filename": "60_fur_lined_nordic_boot_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9370028,
-          "vertices": 260250,
-          "triangles": 520520
+          "sizeBytes": 9370028
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.847222+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.325975+00:00"
     },
     {
       "id": "61_winged_valkyrie_helm",
@@ -3622,12 +4444,10 @@
           "filename": "61_winged_valkyrie_helm_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8675396,
-          "vertices": 240969,
-          "triangles": 481915
+          "sizeBytes": 8675396
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.847322+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326042+00:00"
     },
     {
       "id": "62_wizard_pointed_hat",
@@ -3654,7 +4474,7 @@
           "sizeBytes": 7661252
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.847421+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326254+00:00"
     },
     {
       "id": "63_viking_horned_helmet",
@@ -3678,12 +4498,10 @@
           "filename": "63_viking_horned_helmet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8047052,
-          "vertices": 223506,
-          "triangles": 447016
+          "sizeBytes": 8047052
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.901741+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326320+00:00"
     },
     {
       "id": "64_plague_doctor_mask_hat",
@@ -3707,12 +4525,10 @@
           "filename": "64_plague_doctor_mask_hat_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7917260,
-          "vertices": 219945,
-          "triangles": 439761
+          "sizeBytes": 7917260
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.901936+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326381+00:00"
     },
     {
       "id": "65_champion_gold_belt",
@@ -3736,12 +4552,10 @@
           "filename": "65_champion_gold_belt_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5762732,
-          "vertices": 160054,
-          "triangles": 320108
+          "sizeBytes": 5762732
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902048+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326441+00:00"
     },
     {
       "id": "66_alchemist_potion_belt",
@@ -3765,12 +4579,10 @@
           "filename": "66_alchemist_potion_belt_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8077832,
-          "vertices": 224305,
-          "triangles": 448782
+          "sizeBytes": 8077832
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902154+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326500+00:00"
     },
     {
       "id": "67_iron_chain_war_belt",
@@ -3794,12 +4606,10 @@
           "filename": "67_iron_chain_war_belt_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 7476212,
-          "vertices": 207637,
-          "triangles": 415315
+          "sizeBytes": 7476212
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902265+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326560+00:00"
     },
     {
       "id": "68_ranger_leather_sash_belt",
@@ -3823,12 +4633,10 @@
           "filename": "68_ranger_leather_sash_belt_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 6127340,
-          "vertices": 170138,
-          "triangles": 340408
+          "sizeBytes": 6127340
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902366+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326619+00:00"
     },
     {
       "id": "69_steel_knight_cuisses",
@@ -3852,12 +4660,10 @@
           "filename": "69_steel_knight_cuisses_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3940580,
-          "vertices": 109440,
-          "triangles": 218876
+          "sizeBytes": 3940580
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902472+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326679+00:00"
     },
     {
       "id": "70_studded_leather_trousers",
@@ -3881,12 +4687,10 @@
           "filename": "70_studded_leather_trousers_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3775844,
-          "vertices": 104864,
-          "triangles": 209724
+          "sizeBytes": 3775844
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902555+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.326737+00:00"
     },
     {
       "id": "71_royal_embroidered_leggings",
@@ -3910,12 +4714,10 @@
           "filename": "71_royal_embroidered_leggings_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3763784,
-          "vertices": 104529,
-          "triangles": 209054
+          "sizeBytes": 3763784
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902779+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.427874+00:00"
     },
     {
       "id": "72_barbarian_fur_kilt_pants",
@@ -3939,12 +4741,10 @@
           "filename": "72_barbarian_fur_kilt_pants_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5323904,
-          "vertices": 147838,
-          "triangles": 295755
+          "sizeBytes": 5323904
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902872+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428103+00:00"
     },
     {
       "id": "73_crimson_royal_cape",
@@ -3968,12 +4768,10 @@
           "filename": "73_crimson_royal_cape_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 15550112,
-          "vertices": 431551,
-          "triangles": 864226
+          "sizeBytes": 15550112
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.902959+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428222+00:00"
     },
     {
       "id": "74_adventurer_leather_backpack",
@@ -3997,12 +4795,10 @@
           "filename": "74_adventurer_leather_backpack_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9269708,
-          "vertices": 257470,
-          "triangles": 514940
+          "sizeBytes": 9269708
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903043+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428297+00:00"
     },
     {
       "id": "75_golden_seraph_wings",
@@ -4026,12 +4822,10 @@
           "filename": "75_golden_seraph_wings_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 3409916,
-          "vertices": 94698,
-          "triangles": 189396
+          "sizeBytes": 3409916
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903125+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428365+00:00"
     },
     {
       "id": "76_alchemist_boiler_pack",
@@ -4055,12 +4849,10 @@
           "filename": "76_alchemist_boiler_pack_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9986048,
-          "vertices": 277363,
-          "triangles": 554742
+          "sizeBytes": 9986048
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903206+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428429+00:00"
     },
     {
       "id": "77_ruby_signet_ring",
@@ -4084,12 +4876,10 @@
           "filename": "77_ruby_signet_ring_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8220736,
-          "vertices": 228332,
-          "triangles": 456664
+          "sizeBytes": 8220736
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903293+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428493+00:00"
     },
     {
       "id": "78_emerald_dragon_amulet",
@@ -4113,12 +4903,10 @@
           "filename": "78_emerald_dragon_amulet_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5241716,
-          "vertices": 145576,
-          "triangles": 291168
+          "sizeBytes": 5241716
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903372+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428557+00:00"
     },
     {
       "id": "79_lion_plate_pauldron",
@@ -4142,12 +4930,10 @@
           "filename": "79_lion_plate_pauldron_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8149444,
-          "vertices": 226345,
-          "triangles": 452710
+          "sizeBytes": 8149444
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903454+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428620+00:00"
     },
     {
       "id": "80_steel_spiked_bracer",
@@ -4171,12 +4957,10 @@
           "filename": "80_steel_spiked_bracer_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 12629096,
-          "vertices": 350777,
-          "triangles": 701582
+          "sizeBytes": 12629096
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903533+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428683+00:00"
     },
     {
       "id": "81_ancient_oak_tree",
@@ -4200,12 +4984,10 @@
           "filename": "81_ancient_oak_tree_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 26318648,
-          "vertices": 729336,
-          "triangles": 1463819
+          "sizeBytes": 26318648
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903611+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428746+00:00"
     },
     {
       "id": "82_desert_cactus_rock",
@@ -4229,12 +5011,10 @@
           "filename": "82_desert_cactus_rock_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 4553296,
-          "vertices": 126460,
-          "triangles": 252916
+          "sizeBytes": 4553296
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903726+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428806+00:00"
     },
     {
       "id": "83_glowing_crystal_cluster",
@@ -4258,12 +5038,10 @@
           "filename": "83_glowing_crystal_cluster_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 8404616,
-          "vertices": 233441,
-          "triangles": 466878
+          "sizeBytes": 8404616
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903808+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428872+00:00"
     },
     {
       "id": "84_mossy_ruin_pillar",
@@ -4287,12 +5065,10 @@
           "filename": "84_mossy_ruin_pillar_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 5158928,
-          "vertices": 143275,
-          "triangles": 286570
+          "sizeBytes": 5158928
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903885+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.428931+00:00"
     },
     {
       "id": "85_medieval_stone_cottage",
@@ -4316,12 +5092,10 @@
           "filename": "85_medieval_stone_cottage_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 10043804,
-          "vertices": 278974,
-          "triangles": 557944
+          "sizeBytes": 10043804
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.903971+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.429079+00:00"
     },
     {
       "id": "86_stone_watchtower",
@@ -4345,12 +5119,10 @@
           "filename": "86_stone_watchtower_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9747272,
-          "vertices": 270737,
-          "triangles": 541470
+          "sizeBytes": 9747272
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904049+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.429170+00:00"
     },
     {
       "id": "87_desert_adobe_house",
@@ -4374,12 +5146,358 @@
           "filename": "87_desert_adobe_house_hunyuan.glb",
           "engine": "Hunyuan3D-2mv-Turbo",
           "textured": false,
-          "sizeBytes": 9588716,
-          "vertices": 266329,
-          "triangles": 532665
+          "sizeBytes": 9588716
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904131+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.429242+00:00"
+    },
+    {
+      "id": "88_scifi_bunker_pod",
+      "name": "88_scifi_bunker_pod",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/88_scifi_bunker_pod",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "88_scifi_bunker_pod_hunyuan.glb",
+      "previewStats": {
+        "vertices": 214986,
+        "triangles": 429968,
+        "bytes": 7740236
+      },
+      "models": {
+        "88_scifi_bunker_pod_hunyuan.glb": {
+          "filename": "88_scifi_bunker_pod_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7740236,
+          "vertices": 214986,
+          "triangles": 429968
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429304+00:00"
+    },
+    {
+      "id": "89_wooden_stone_well",
+      "name": "89_wooden_stone_well",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/89_wooden_stone_well",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "89_wooden_stone_well_hunyuan.glb",
+      "previewStats": {
+        "vertices": 241491,
+        "triangles": 483026,
+        "bytes": 8694992
+      },
+      "models": {
+        "89_wooden_stone_well_hunyuan.glb": {
+          "filename": "89_wooden_stone_well_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8694992,
+          "vertices": 241491,
+          "triangles": 483026
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429391+00:00"
+    },
+    {
+      "id": "90_fantasy_street_lamp",
+      "name": "90_fantasy_street_lamp",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/90_fantasy_street_lamp",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "90_fantasy_street_lamp_hunyuan.glb",
+      "previewStats": {
+        "vertices": 48938,
+        "triangles": 97916,
+        "bytes": 1763032
+      },
+      "models": {
+        "90_fantasy_street_lamp_hunyuan.glb": {
+          "filename": "90_fantasy_street_lamp_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1763032,
+          "vertices": 48938,
+          "triangles": 97916
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429443+00:00"
+    },
+    {
+      "id": "91_wooden_bridge_arch",
+      "name": "91_wooden_bridge_arch",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/91_wooden_bridge_arch",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "91_wooden_bridge_arch_hunyuan.glb",
+      "previewStats": {
+        "vertices": 153512,
+        "triangles": 307068,
+        "bytes": 5527748
+      },
+      "models": {
+        "91_wooden_bridge_arch_hunyuan.glb": {
+          "filename": "91_wooden_bridge_arch_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5527748,
+          "vertices": 153512,
+          "triangles": 307068
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429493+00:00"
+    },
+    {
+      "id": "92_wooden_supply_cart",
+      "name": "92_wooden_supply_cart",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/92_wooden_supply_cart",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "92_wooden_supply_cart_hunyuan.glb",
+      "previewStats": {
+        "vertices": 211662,
+        "triangles": 423504,
+        "bytes": 7622780
+      },
+      "models": {
+        "92_wooden_supply_cart_hunyuan.glb": {
+          "filename": "92_wooden_supply_cart_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7622780,
+          "vertices": 211662,
+          "triangles": 423504
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429542+00:00"
+    },
+    {
+      "id": "93_concrete_jersey_barrier",
+      "name": "93_concrete_jersey_barrier",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/93_concrete_jersey_barrier",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "93_concrete_jersey_barrier_hunyuan.glb",
+      "previewStats": {
+        "vertices": 170548,
+        "triangles": 341092,
+        "bytes": 6140468
+      },
+      "models": {
+        "93_concrete_jersey_barrier_hunyuan.glb": {
+          "filename": "93_concrete_jersey_barrier_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6140468,
+          "vertices": 170548,
+          "triangles": 341092
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429597+00:00"
+    },
+    {
+      "id": "94_cyber_vending_machine",
+      "name": "94_cyber_vending_machine",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/94_cyber_vending_machine",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "94_cyber_vending_machine_hunyuan.glb",
+      "previewStats": {
+        "vertices": 235438,
+        "triangles": 470872,
+        "bytes": 8476508
+      },
+      "models": {
+        "94_cyber_vending_machine_hunyuan.glb": {
+          "filename": "94_cyber_vending_machine_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8476508,
+          "vertices": 235438,
+          "triangles": 470872
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429645+00:00"
+    },
+    {
+      "id": "95_scifi_energy_generator",
+      "name": "95_scifi_energy_generator",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/95_scifi_energy_generator",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "95_scifi_energy_generator_hunyuan.glb",
+      "previewStats": {
+        "vertices": 293174,
+        "triangles": 586416,
+        "bytes": 10555868
+      },
+      "models": {
+        "95_scifi_energy_generator_hunyuan.glb": {
+          "filename": "95_scifi_energy_generator_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10555868,
+          "vertices": 293174,
+          "triangles": 586416
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429698+00:00"
+    },
+    {
+      "id": "96_red_fire_hydrant",
+      "name": "96_red_fire_hydrant",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/96_red_fire_hydrant",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "96_red_fire_hydrant_hunyuan.glb",
+      "previewStats": {
+        "vertices": 155727,
+        "triangles": 311450,
+        "bytes": 5606908
+      },
+      "models": {
+        "96_red_fire_hydrant_hunyuan.glb": {
+          "filename": "96_red_fire_hydrant_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5606908,
+          "vertices": 155727,
+          "triangles": 311450
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429746+00:00"
+    },
+    {
+      "id": "97_swamp_hydraling",
+      "name": "97_swamp_hydraling",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/97_swamp_hydraling",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "97_swamp_hydraling_hunyuan.glb",
+      "previewStats": {
+        "vertices": 281148,
+        "triangles": 562534,
+        "bytes": 10124972
+      },
+      "models": {
+        "97_swamp_hydraling_hunyuan.glb": {
+          "filename": "97_swamp_hydraling_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10124972,
+          "vertices": 281148,
+          "triangles": 562534
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429796+00:00"
+    },
+    {
+      "id": "98_sand_worm_beast",
+      "name": "98_sand_worm_beast",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/98_sand_worm_beast",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "98_sand_worm_beast_hunyuan.glb",
+      "previewStats": {
+        "vertices": 196199,
+        "triangles": 392402,
+        "bytes": 7064000
+      },
+      "models": {
+        "98_sand_worm_beast_hunyuan.glb": {
+          "filename": "98_sand_worm_beast_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7064000,
+          "vertices": 196199,
+          "triangles": 392402
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429843+00:00"
+    },
+    {
+      "id": "99_cyclops_brute",
+      "name": "99_cyclops_brute",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/99_cyclops_brute",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "99_cyclops_brute_hunyuan.glb",
+      "previewStats": {
+        "vertices": 220574,
+        "triangles": 441144,
+        "bytes": 7941404
+      },
+      "models": {
+        "99_cyclops_brute_hunyuan.glb": {
+          "filename": "99_cyclops_brute_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7941404,
+          "vertices": 220574,
+          "triangles": 441144
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T22:09:52.429892+00:00"
     },
     {
       "id": "dragon_single_demo",
@@ -4406,7 +5524,7 @@
           "sizeBytes": 4735756
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904222+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.429941+00:00"
     },
     {
       "id": "mmorpg_arcane_staff",
@@ -4433,7 +5551,7 @@
           "sizeBytes": 1495252
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904336+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522189+00:00"
     },
     {
       "id": "mmorpg_greatsword",
@@ -4460,7 +5578,7 @@
           "sizeBytes": 890728
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904443+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522436+00:00"
     },
     {
       "id": "mmorpg_knight_armor",
@@ -4487,7 +5605,7 @@
           "sizeBytes": 8562380
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904551+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522528+00:00"
     },
     {
       "id": "mmorpg_royal_shield",
@@ -4514,7 +5632,7 @@
           "sizeBytes": 3902480
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904671+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522603+00:00"
     },
     {
       "id": "scout_mech_mv_sheet",
@@ -4541,7 +5659,7 @@
           "sizeBytes": 6719876
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.904800+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522667+00:00"
     },
     {
       "id": "treasure_chest_mv_sheet",
@@ -4568,7 +5686,7 @@
           "sizeBytes": 10200104
         }
       },
-      "lastSyncedUtc": "2026-12-27T19:16:12.905358+00:00"
+      "lastSyncedUtc": "2026-12-27T22:09:52.522730+00:00"
     }
   ]
 }

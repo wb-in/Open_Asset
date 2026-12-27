@@ -1,0 +1,29 @@
+{
+  "id": "94_cyber_vending_machine",
+  "name": "94_cyber_vending_machine",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/94_cyber_vending_machine",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "94_cyber_vending_machine_hunyuan.glb",
+  "previewStats": {
+    "vertices": 235438,
+    "triangles": 470872,
+    "bytes": 8476508
+  },
+  "models": {
+    "94_cyber_vending_machine_hunyuan.glb": {
+      "filename": "94_cyber_vending_machine_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8476508,
+      "vertices": 235438,
+      "triangles": 470872
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429645+00:00"
+}

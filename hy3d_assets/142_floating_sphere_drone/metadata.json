@@ -20,10 +20,8 @@
       "filename": "142_floating_sphere_drone_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 6788900,
-      "vertices": 188560,
-      "triangles": 377116
+      "sizeBytes": 6788900
     }
   },
-  "lastSyncedUtc": "2026-12-27T19:16:12.662497+00:00"
+  "lastSyncedUtc": "2026-12-27T22:09:51.777922+00:00"
 }

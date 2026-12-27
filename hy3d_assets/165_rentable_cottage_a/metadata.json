@@ -1,0 +1,29 @@
+{
+  "id": "165_rentable_cottage_a",
+  "name": "165_rentable_cottage_a",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/165_rentable_cottage_a",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "165_rentable_cottage_a_hunyuan.glb",
+  "previewStats": {
+    "vertices": 326150,
+    "triangles": 652278,
+    "bytes": 11741924
+  },
+  "models": {
+    "165_rentable_cottage_a_hunyuan.glb": {
+      "filename": "165_rentable_cottage_a_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 11741924,
+      "vertices": 326150,
+      "triangles": 652278
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.828755+00:00"
+}

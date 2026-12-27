@@ -1,0 +1,29 @@
+{
+  "id": "185_windswept_pine_tree",
+  "name": "185_windswept_pine_tree",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/185_windswept_pine_tree",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "185_windswept_pine_tree_hunyuan.glb",
+  "previewStats": {
+    "vertices": 394220,
+    "triangles": 789098,
+    "bytes": 14200604
+  },
+  "models": {
+    "185_windswept_pine_tree_hunyuan.glb": {
+      "filename": "185_windswept_pine_tree_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 14200604,
+      "vertices": 394220,
+      "triangles": 789098
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.921428+00:00"
+}

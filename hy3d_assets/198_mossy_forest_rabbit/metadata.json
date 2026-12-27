@@ -1,0 +1,29 @@
+{
+  "id": "198_mossy_forest_rabbit",
+  "name": "198_mossy_forest_rabbit",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/198_mossy_forest_rabbit",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "198_mossy_forest_rabbit_hunyuan.glb",
+  "previewStats": {
+    "vertices": 179550,
+    "triangles": 359164,
+    "bytes": 6465356
+  },
+  "models": {
+    "198_mossy_forest_rabbit_hunyuan.glb": {
+      "filename": "198_mossy_forest_rabbit_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6465356,
+      "vertices": 179550,
+      "triangles": 359164
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.016332+00:00"
+}

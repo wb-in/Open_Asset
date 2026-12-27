@@ -1,0 +1,29 @@
+{
+  "id": "170_stone_campfire_pit",
+  "name": "170_stone_campfire_pit",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/170_stone_campfire_pit",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "170_stone_campfire_pit_hunyuan.glb",
+  "previewStats": {
+    "vertices": 255678,
+    "triangles": 511400,
+    "bytes": 9205724
+  },
+  "models": {
+    "170_stone_campfire_pit_hunyuan.glb": {
+      "filename": "170_stone_campfire_pit_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9205724,
+      "vertices": 255678,
+      "triangles": 511400
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.920355+00:00"
+}

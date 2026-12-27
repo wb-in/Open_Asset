@@ -1,0 +1,29 @@
+{
+  "id": "99_cyclops_brute",
+  "name": "99_cyclops_brute",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/99_cyclops_brute",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "99_cyclops_brute_hunyuan.glb",
+  "previewStats": {
+    "vertices": 220574,
+    "triangles": 441144,
+    "bytes": 7941404
+  },
+  "models": {
+    "99_cyclops_brute_hunyuan.glb": {
+      "filename": "99_cyclops_brute_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7941404,
+      "vertices": 220574,
+      "triangles": 441144
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429892+00:00"
+}

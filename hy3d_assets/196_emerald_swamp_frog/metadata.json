@@ -1,0 +1,29 @@
+{
+  "id": "196_emerald_swamp_frog",
+  "name": "196_emerald_swamp_frog",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/196_emerald_swamp_frog",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "196_emerald_swamp_frog_hunyuan.glb",
+  "previewStats": {
+    "vertices": 275050,
+    "triangles": 550127,
+    "bytes": 9902912
+  },
+  "models": {
+    "196_emerald_swamp_frog_hunyuan.glb": {
+      "filename": "196_emerald_swamp_frog_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9902912,
+      "vertices": 275050,
+      "triangles": 550127
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.016072+00:00"
+}

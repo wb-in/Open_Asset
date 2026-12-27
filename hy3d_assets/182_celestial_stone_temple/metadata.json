@@ -1,0 +1,29 @@
+{
+  "id": "182_celestial_stone_temple",
+  "name": "182_celestial_stone_temple",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/182_celestial_stone_temple",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "182_celestial_stone_temple_hunyuan.glb",
+  "previewStats": {
+    "vertices": 350883,
+    "triangles": 701808,
+    "bytes": 12633080
+  },
+  "models": {
+    "182_celestial_stone_temple_hunyuan.glb": {
+      "filename": "182_celestial_stone_temple_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12633080,
+      "vertices": 350883,
+      "triangles": 701808
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.921254+00:00"
+}

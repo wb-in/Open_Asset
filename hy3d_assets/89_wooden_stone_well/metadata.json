@@ -1,0 +1,29 @@
+{
+  "id": "89_wooden_stone_well",
+  "name": "89_wooden_stone_well",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/89_wooden_stone_well",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "89_wooden_stone_well_hunyuan.glb",
+  "previewStats": {
+    "vertices": 241491,
+    "triangles": 483026,
+    "bytes": 8694992
+  },
+  "models": {
+    "89_wooden_stone_well_hunyuan.glb": {
+      "filename": "89_wooden_stone_well_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8694992,
+      "vertices": 241491,
+      "triangles": 483026
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429391+00:00"
+}

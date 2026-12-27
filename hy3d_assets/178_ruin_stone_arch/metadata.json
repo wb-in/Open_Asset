@@ -1,0 +1,29 @@
+{
+  "id": "178_ruin_stone_arch",
+  "name": "178_ruin_stone_arch",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/178_ruin_stone_arch",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "178_ruin_stone_arch_hunyuan.glb",
+  "previewStats": {
+    "vertices": 127672,
+    "triangles": 255340,
+    "bytes": 4596932
+  },
+  "models": {
+    "178_ruin_stone_arch_hunyuan.glb": {
+      "filename": "178_ruin_stone_arch_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4596932,
+      "vertices": 127672,
+      "triangles": 255340
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:51.920941+00:00"
+}

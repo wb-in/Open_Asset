@@ -1,0 +1,29 @@
+{
+  "id": "88_scifi_bunker_pod",
+  "name": "88_scifi_bunker_pod",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/88_scifi_bunker_pod",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "88_scifi_bunker_pod_hunyuan.glb",
+  "previewStats": {
+    "vertices": 214986,
+    "triangles": 429968,
+    "bytes": 7740236
+  },
+  "models": {
+    "88_scifi_bunker_pod_hunyuan.glb": {
+      "filename": "88_scifi_bunker_pod_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7740236,
+      "vertices": 214986,
+      "triangles": 429968
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429304+00:00"
+}

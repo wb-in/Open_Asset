@@ -1,0 +1,29 @@
+{
+  "id": "197_golden_carp_koi",
+  "name": "197_golden_carp_koi",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/197_golden_carp_koi",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "197_golden_carp_koi_hunyuan.glb",
+  "previewStats": {
+    "vertices": 171807,
+    "triangles": 343622,
+    "bytes": 6185932
+  },
+  "models": {
+    "197_golden_carp_koi_hunyuan.glb": {
+      "filename": "197_golden_carp_koi_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6185932,
+      "vertices": 171807,
+      "triangles": 343622
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.016275+00:00"
+}

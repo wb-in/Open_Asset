@@ -1,0 +1,29 @@
+{
+  "id": "194_meadow_sika_deer",
+  "name": "194_meadow_sika_deer",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/194_meadow_sika_deer",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "194_meadow_sika_deer_hunyuan.glb",
+  "previewStats": {
+    "vertices": 111504,
+    "triangles": 223004,
+    "bytes": 4014880
+  },
+  "models": {
+    "194_meadow_sika_deer_hunyuan.glb": {
+      "filename": "194_meadow_sika_deer_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4014880,
+      "vertices": 111504,
+      "triangles": 223004
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.015962+00:00"
+}

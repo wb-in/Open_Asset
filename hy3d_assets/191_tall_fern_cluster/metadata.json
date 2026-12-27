@@ -1,0 +1,29 @@
+{
+  "id": "191_tall_fern_cluster",
+  "name": "191_tall_fern_cluster",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/191_tall_fern_cluster",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "191_tall_fern_cluster_hunyuan.glb",
+  "previewStats": {
+    "vertices": 332332,
+    "triangles": 665246,
+    "bytes": 11971724
+  },
+  "models": {
+    "191_tall_fern_cluster_hunyuan.glb": {
+      "filename": "191_tall_fern_cluster_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 11971724,
+      "vertices": 332332,
+      "triangles": 665246
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.015777+00:00"
+}

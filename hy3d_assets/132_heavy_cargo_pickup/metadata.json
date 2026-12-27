@@ -20,10 +20,8 @@
       "filename": "132_heavy_cargo_pickup_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 7734596,
-      "vertices": 214820,
-      "triangles": 429664
+      "sizeBytes": 7734596
     }
   },
-  "lastSyncedUtc": "2026-12-27T19:16:12.660573+00:00"
+  "lastSyncedUtc": "2026-12-27T22:09:51.700591+00:00"
 }

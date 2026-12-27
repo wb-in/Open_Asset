@@ -1,0 +1,29 @@
+{
+  "id": "92_wooden_supply_cart",
+  "name": "92_wooden_supply_cart",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/92_wooden_supply_cart",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "92_wooden_supply_cart_hunyuan.glb",
+  "previewStats": {
+    "vertices": 211662,
+    "triangles": 423504,
+    "bytes": 7622780
+  },
+  "models": {
+    "92_wooden_supply_cart_hunyuan.glb": {
+      "filename": "92_wooden_supply_cart_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7622780,
+      "vertices": 211662,
+      "triangles": 423504
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429542+00:00"
+}

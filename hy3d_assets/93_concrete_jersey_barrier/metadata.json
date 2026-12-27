@@ -1,0 +1,29 @@
+{
+  "id": "93_concrete_jersey_barrier",
+  "name": "93_concrete_jersey_barrier",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/93_concrete_jersey_barrier",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "93_concrete_jersey_barrier_hunyuan.glb",
+  "previewStats": {
+    "vertices": 170548,
+    "triangles": 341092,
+    "bytes": 6140468
+  },
+  "models": {
+    "93_concrete_jersey_barrier_hunyuan.glb": {
+      "filename": "93_concrete_jersey_barrier_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6140468,
+      "vertices": 170548,
+      "triangles": 341092
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T22:09:52.429597+00:00"
+}
