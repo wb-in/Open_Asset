@@ -1,0 +1,29 @@
+{
+  "id": "mmorpg_royal_shield",
+  "name": "mmorpg_royal_shield",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/mmorpg_royal_shield",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "mmorpg_royal_shield_hunyuan.glb",
+  "previewStats": {
+    "vertices": 108382,
+    "triangles": 216759,
+    "bytes": 3902480
+  },
+  "models": {
+    "mmorpg_royal_shield_hunyuan.glb": {
+      "filename": "mmorpg_royal_shield_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3902480,
+      "vertices": 108382,
+      "triangles": 216759
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T10:33:55.101752+00:00"
+}

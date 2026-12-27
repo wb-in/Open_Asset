@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-27T09:40:54.299507+00:00",
-  "totalAssets": 3,
+  "updatedAtUtc": "2026-12-27T10:33:55.104172+00:00",
+  "totalAssets": 7,
   "assets": [
     {
       "id": "dragon_single_demo",
@@ -32,7 +32,123 @@
           "sizeBytes": 4735756
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:40:54.298606+00:00"
+      "lastSyncedUtc": "2026-12-27T10:30:46.521405+00:00"
+    },
+    {
+      "id": "mmorpg_arcane_staff",
+      "name": "mmorpg_arcane_staff",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/mmorpg_arcane_staff",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "mmorpg_arcane_staff_hunyuan.glb",
+      "previewStats": {
+        "vertices": 41513,
+        "triangles": 83026,
+        "bytes": 1495252
+      },
+      "models": {
+        "mmorpg_arcane_staff_hunyuan.glb": {
+          "filename": "mmorpg_arcane_staff_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1495252,
+          "vertices": 41513,
+          "triangles": 83026
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T10:31:06.094744+00:00"
+    },
+    {
+      "id": "mmorpg_greatsword",
+      "name": "mmorpg_greatsword",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/mmorpg_greatsword",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "mmorpg_greatsword_hunyuan.glb",
+      "previewStats": {
+        "vertices": 24722,
+        "triangles": 49440,
+        "bytes": 890728
+      },
+      "models": {
+        "mmorpg_greatsword_hunyuan.glb": {
+          "filename": "mmorpg_greatsword_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 890728,
+          "vertices": 24722,
+          "triangles": 49440
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T10:31:18.742077+00:00"
+    },
+    {
+      "id": "mmorpg_knight_armor",
+      "name": "mmorpg_knight_armor",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/mmorpg_knight_armor",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "mmorpg_knight_armor_hunyuan.glb",
+      "previewStats": {
+        "vertices": 237754,
+        "triangles": 475712,
+        "bytes": 8562380
+      },
+      "models": {
+        "mmorpg_knight_armor_hunyuan.glb": {
+          "filename": "mmorpg_knight_armor_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8562380,
+          "vertices": 237754,
+          "triangles": 475712
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T10:33:00.835345+00:00"
+    },
+    {
+      "id": "mmorpg_royal_shield",
+      "name": "mmorpg_royal_shield",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/mmorpg_royal_shield",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "mmorpg_royal_shield_hunyuan.glb",
+      "previewStats": {
+        "vertices": 108382,
+        "triangles": 216759,
+        "bytes": 3902480
+      },
+      "models": {
+        "mmorpg_royal_shield_hunyuan.glb": {
+          "filename": "mmorpg_royal_shield_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3902480,
+          "vertices": 108382,
+          "triangles": 216759
+        }
+      },
+      "lastSyncedUtc": "2026-12-27T10:33:55.101752+00:00"
     },
     {
       "id": "scout_mech_mv_sheet",
@@ -59,7 +175,7 @@
           "sizeBytes": 6719876
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:40:54.298927+00:00"
+      "lastSyncedUtc": "2026-12-27T10:33:55.102156+00:00"
     },
     {
       "id": "treasure_chest_mv_sheet",
@@ -86,7 +202,7 @@
           "sizeBytes": 10200104
         }
       },
-      "lastSyncedUtc": "2026-12-27T09:40:54.299187+00:00"
+      "lastSyncedUtc": "2026-12-27T10:33:55.102920+00:00"
     }
   ]
 }

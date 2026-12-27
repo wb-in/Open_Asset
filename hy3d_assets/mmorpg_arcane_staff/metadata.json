@@ -1,0 +1,29 @@
+{
+  "id": "mmorpg_arcane_staff",
+  "name": "mmorpg_arcane_staff",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/mmorpg_arcane_staff",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "mmorpg_arcane_staff_hunyuan.glb",
+  "previewStats": {
+    "vertices": 41513,
+    "triangles": 83026,
+    "bytes": 1495252
+  },
+  "models": {
+    "mmorpg_arcane_staff_hunyuan.glb": {
+      "filename": "mmorpg_arcane_staff_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1495252,
+      "vertices": 41513,
+      "triangles": 83026
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T10:31:06.094744+00:00"
+}

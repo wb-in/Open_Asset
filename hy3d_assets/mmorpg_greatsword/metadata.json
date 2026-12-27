@@ -1,0 +1,29 @@
+{
+  "id": "mmorpg_greatsword",
+  "name": "mmorpg_greatsword",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/mmorpg_greatsword",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "mmorpg_greatsword_hunyuan.glb",
+  "previewStats": {
+    "vertices": 24722,
+    "triangles": 49440,
+    "bytes": 890728
+  },
+  "models": {
+    "mmorpg_greatsword_hunyuan.glb": {
+      "filename": "mmorpg_greatsword_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 890728,
+      "vertices": 24722,
+      "triangles": 49440
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T10:31:18.742077+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "mmorpg_knight_armor",
+  "name": "mmorpg_knight_armor",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/mmorpg_knight_armor",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "mmorpg_knight_armor_hunyuan.glb",
+  "previewStats": {
+    "vertices": 237754,
+    "triangles": 475712,
+    "bytes": 8562380
+  },
+  "models": {
+    "mmorpg_knight_armor_hunyuan.glb": {
+      "filename": "mmorpg_knight_armor_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 8562380,
+      "vertices": 237754,
+      "triangles": 475712
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T10:33:00.835345+00:00"
+}
