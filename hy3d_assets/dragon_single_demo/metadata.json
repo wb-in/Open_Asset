@@ -1,0 +1,29 @@
+{
+  "id": "dragon_single_demo",
+  "name": "dragon_single_demo",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/dragon_single_demo",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "dragon_single_demo_hunyuan.glb",
+  "previewStats": {
+    "vertices": 131521,
+    "triangles": 263060,
+    "bytes": 4735756
+  },
+  "models": {
+    "dragon_single_demo_hunyuan.glb": {
+      "filename": "dragon_single_demo_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4735756,
+      "vertices": 131521,
+      "triangles": 263060
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T09:32:46.693454+00:00"
+}
