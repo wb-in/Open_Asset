@@ -1,0 +1,29 @@
+{
+  "id": "40_iron_fire_brazier",
+  "name": "40_iron_fire_brazier",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/40_iron_fire_brazier",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "40_iron_fire_brazier_hunyuan.glb",
+  "previewStats": {
+    "vertices": 193569,
+    "triangles": 387202,
+    "bytes": 6970040
+  },
+  "models": {
+    "40_iron_fire_brazier_hunyuan.glb": {
+      "filename": "40_iron_fire_brazier_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6970040,
+      "vertices": 193569,
+      "triangles": 387202
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:26:20.412548+00:00"
+}

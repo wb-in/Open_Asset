@@ -1,0 +1,29 @@
+{
+  "id": "31_rune_spellbook",
+  "name": "31_rune_spellbook",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/31_rune_spellbook",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "31_rune_spellbook_hunyuan.glb",
+  "previewStats": {
+    "vertices": 160400,
+    "triangles": 320796,
+    "bytes": 5775140
+  },
+  "models": {
+    "31_rune_spellbook_hunyuan.glb": {
+      "filename": "31_rune_spellbook_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5775140,
+      "vertices": 160400,
+      "triangles": 320796
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:18:04.751884+00:00"
+}

@@ -20,10 +20,8 @@
       "filename": "22_mushroom_sprite_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 8927552,
-      "vertices": 247967,
-      "triangles": 495930
+      "sizeBytes": 8927552
     }
   },
-  "lastSyncedUtc": "2026-12-27T14:07:37.224728+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.546638+00:00"
 }

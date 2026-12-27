@@ -1,0 +1,29 @@
+{
+  "id": "32_tavern_lantern",
+  "name": "32_tavern_lantern",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/32_tavern_lantern",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "32_tavern_lantern_hunyuan.glb",
+  "previewStats": {
+    "vertices": 164922,
+    "triangles": 330044,
+    "bytes": 5940380
+  },
+  "models": {
+    "32_tavern_lantern_hunyuan.glb": {
+      "filename": "32_tavern_lantern_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5940380,
+      "vertices": 164922,
+      "triangles": 330044
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:18:46.846810+00:00"
+}

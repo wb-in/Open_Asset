@@ -20,10 +20,8 @@
       "filename": "07_stone_gargoyle_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 8435432,
-      "vertices": 234289,
-      "triangles": 468598
+      "sizeBytes": 8435432
     }
   },
-  "lastSyncedUtc": "2026-12-27T13:44:54.705749+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.543590+00:00"
 }

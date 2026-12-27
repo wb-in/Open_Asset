@@ -1,0 +1,29 @@
+{
+  "id": "46_ranger_leather_brigandine",
+  "name": "46_ranger_leather_brigandine",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/46_ranger_leather_brigandine",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "46_ranger_leather_brigandine_hunyuan.glb",
+  "previewStats": {
+    "vertices": 287260,
+    "triangles": 574526,
+    "bytes": 10342220
+  },
+  "models": {
+    "46_ranger_leather_brigandine_hunyuan.glb": {
+      "filename": "46_ranger_leather_brigandine_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10342220,
+      "vertices": 287260,
+      "triangles": 574526
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:28:03.822816+00:00"
+}

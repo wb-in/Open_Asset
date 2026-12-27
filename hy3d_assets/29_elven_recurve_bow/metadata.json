@@ -1,0 +1,29 @@
+{
+  "id": "29_elven_recurve_bow",
+  "name": "29_elven_recurve_bow",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/29_elven_recurve_bow",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "29_elven_recurve_bow_hunyuan.glb",
+  "previewStats": {
+    "vertices": 27750,
+    "triangles": 55500,
+    "bytes": 999784
+  },
+  "models": {
+    "29_elven_recurve_bow_hunyuan.glb": {
+      "filename": "29_elven_recurve_bow_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 999784,
+      "vertices": 27750,
+      "triangles": 55500
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:16:52.286368+00:00"
+}

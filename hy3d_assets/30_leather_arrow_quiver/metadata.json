@@ -1,0 +1,29 @@
+{
+  "id": "30_leather_arrow_quiver",
+  "name": "30_leather_arrow_quiver",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/30_leather_arrow_quiver",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "30_leather_arrow_quiver_hunyuan.glb",
+  "previewStats": {
+    "vertices": 121927,
+    "triangles": 244242,
+    "bytes": 4394816
+  },
+  "models": {
+    "30_leather_arrow_quiver_hunyuan.glb": {
+      "filename": "30_leather_arrow_quiver_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4394816,
+      "vertices": 121927,
+      "triangles": 244242
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:17:24.793542+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "42_dwarven_crossbow",
+  "name": "42_dwarven_crossbow",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/42_dwarven_crossbow",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "42_dwarven_crossbow_hunyuan.glb",
+  "previewStats": {
+    "vertices": 95255,
+    "triangles": 190522,
+    "bytes": 3430108
+  },
+  "models": {
+    "42_dwarven_crossbow_hunyuan.glb": {
+      "filename": "42_dwarven_crossbow_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3430108,
+      "vertices": 95255,
+      "triangles": 190522
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:26:45.591733+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "62_wizard_pointed_hat",
+  "name": "62_wizard_pointed_hat",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/62_wizard_pointed_hat",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "62_wizard_pointed_hat_hunyuan.glb",
+  "previewStats": {
+    "vertices": 212792,
+    "triangles": 425580,
+    "bytes": 7661252
+  },
+  "models": {
+    "62_wizard_pointed_hat_hunyuan.glb": {
+      "filename": "62_wizard_pointed_hat_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7661252,
+      "vertices": 212792,
+      "triangles": 425580
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:31:14.082532+00:00"
+}

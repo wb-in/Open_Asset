@@ -1,0 +1,29 @@
+{
+  "id": "39_medieval_camp_tent",
+  "name": "39_medieval_camp_tent",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/39_medieval_camp_tent",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "39_medieval_camp_tent_hunyuan.glb",
+  "previewStats": {
+    "vertices": 211103,
+    "triangles": 422349,
+    "bytes": 7602212
+  },
+  "models": {
+    "39_medieval_camp_tent_hunyuan.glb": {
+      "filename": "39_medieval_camp_tent_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7602212,
+      "vertices": 211103,
+      "triangles": 422349
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:25:32.373718+00:00"
+}

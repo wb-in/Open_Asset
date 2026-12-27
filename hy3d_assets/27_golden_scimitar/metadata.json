@@ -20,10 +20,8 @@
       "filename": "27_golden_scimitar_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 899152,
-      "vertices": 24956,
-      "triangles": 49908
+      "sizeBytes": 899152
     }
   },
-  "lastSyncedUtc": "2026-12-27T14:10:12.907943+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.547608+00:00"
 }

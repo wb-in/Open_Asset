@@ -1,0 +1,29 @@
+{
+  "id": "36_gold_coin_sack",
+  "name": "36_gold_coin_sack",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/36_gold_coin_sack",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "36_gold_coin_sack_hunyuan.glb",
+  "previewStats": {
+    "vertices": 293767,
+    "triangles": 587636,
+    "bytes": 10577624
+  },
+  "models": {
+    "36_gold_coin_sack_hunyuan.glb": {
+      "filename": "36_gold_coin_sack_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10577624,
+      "vertices": 293767,
+      "triangles": 587636
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:22:26.550010+00:00"
+}

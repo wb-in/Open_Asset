@@ -20,10 +20,8 @@
       "filename": "01_goblin_raider_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 6224288,
-      "vertices": 172874,
-      "triangles": 345751
+      "sizeBytes": 6224288
     }
   },
-  "lastSyncedUtc": "2026-12-27T13:35:18.552355+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.541632+00:00"
 }

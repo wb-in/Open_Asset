@@ -20,10 +20,8 @@
       "filename": "20_golden_griffin_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 8357576,
-      "vertices": 232095,
-      "triangles": 464304
+      "sizeBytes": 8357576
     }
   },
-  "lastSyncedUtc": "2026-12-27T14:04:02.913077+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.546258+00:00"
 }

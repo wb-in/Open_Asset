@@ -1,0 +1,29 @@
+{
+  "id": "33_health_potion",
+  "name": "33_health_potion",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/33_health_potion",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "33_health_potion_hunyuan.glb",
+  "previewStats": {
+    "vertices": 200918,
+    "triangles": 402168,
+    "bytes": 7237820
+  },
+  "models": {
+    "33_health_potion_hunyuan.glb": {
+      "filename": "33_health_potion_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7237820,
+      "vertices": 200918,
+      "triangles": 402168
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T17:19:39.660594+00:00"
+}

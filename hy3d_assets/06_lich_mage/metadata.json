@@ -20,10 +20,8 @@
       "filename": "06_lich_mage_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 12596600,
-      "vertices": 349705,
-      "triangles": 699946
+      "sizeBytes": 12596600
     }
   },
-  "lastSyncedUtc": "2026-12-27T13:43:19.423656+00:00"
+  "lastSyncedUtc": "2026-12-27T17:16:44.543410+00:00"
 }
