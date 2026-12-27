@@ -111,3 +111,17 @@
 - Removed TripoSR completely from `wb-in/HF_3d` (`3276df9` + deleted `.github/workflows/local-cpu-3d.yml`). Backup `1000978019.glb` (`520,404 B`) remains preserved in `Open_Asset/assets/1000978019/`.
 - Added proprietary `scripts/blender_polish.py` (welds doubles, removes `<0.5%` micro-islands, recalculates outward normals, UV-preserving decimate `<=15,000` tris, smooth shading, centers X/Z & plants floor at `Y=0`, clamps PBR factors, writes `*_sf3d_game.glb`).
 - Wired automatically into `scripts/vault_sync.py` (default ON, `apt-get` installs Blender on Ubuntu CI, `blender_limit=6` backlog cap per run, prioritized hero assets first).
+
+### Blender Auto-Polish v2 & Smooth Preview Verification (`6582fc2` + `52048149310` -> `f395088`)
+- Fixed critical v1 bug in `scripts/blender_polish.py` where UV-seam splits caused `_remove_tiny_islands` to delete real mesh chunks (7.5–30.8% loss on v1).
+- Upgraded `blender_polish.py` to **v2**: quantized 3D position-based shell connectivity (`bm.verts/faces.index_update()`), `min_island_ratio=0.002`, `max_drop_ratio=0.05` safety cap, `delimit={'UV'}` on `DECIMATE`, custom split-normal clearing after decimation, `polishVersion=2` flag.
+- Upgraded `scripts/render_preview.py` from flat per-triangle centroid polygons to a **pure NumPy orthographic z-buffer rasterizer** with position-welded smooth vertex normals and bilinear UV texture sampling (zero extra apt deps).
+- Updated `scripts/vault_sync.py` to auto re-polish models with `polishVersion < 2` and log `shells` + `droppedTris`.
+- **Live verified (`52048149310`, `completed/success`, commit `f395088`):** all 6 priority assets polished with **`0` dropped islands / `0` dropped tris** and visually verified crisp & hole-free:
+  - `goblin_king_sf3d_game.glb`: `29,250 -> 15,000 tris`, `shells=1`, `0` dropped, `1,776,808 B`. **Visual: EXCELLENT.**
+  - `mmorpg_treasure_chest_sf3d_game.glb`: `42,297 -> 15,000 tris`, `shells=1`, `0` dropped, `1,902,040 B`. **Visual: EXCELLENT.**
+  - `oak_tree_sf3d_game.glb`: `41,592 -> 15,000 tris`, `shells=2`, `0` dropped, `2,370,776 B`. **Visual: EXCELLENT.**
+  - `mmorpg_runic_hammer_sf3d_game.glb`: `8,788 -> 8,788 tris`, `shells=1`, `0` dropped, `1,133,748 B`. **Visual: EXCELLENT.**
+  - `mmorpg_battle_axe_sf3d_game.glb`: `8,400 -> 8,400 tris`, `shells=1`, `0` dropped, `1,302,536 B`. **Visual: EXCELLENT.**
+  - `mmorpg_crystal_rock_sf3d_game.glb`: `32,110 -> 14,999 tris`, `shells=1`, `0` dropped, `1,590,292 B`. **Visual: EXCELLENT.**
+- Note: remaining 15 older vault assets will auto-polish in batches of `6` on future `vault-sync.yml` runs (daily cron or manual dispatch).

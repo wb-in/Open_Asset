@@ -1,3 +1,9 @@
+## 2026-12-26 — Blender Auto-Polish v2 (Zero Holes) & Smooth Textured Previews
+- Fixed `scripts/blender_polish.py` (v2, `6582fc2`): replaced UV-index island pruning with quantized 3D position shell detection (`bm.verts/faces.index_update()`), `min_island_ratio=0.002`, and `5%` max-drop safety cap so real surface chunks are never deleted.
+- Upgraded `scripts/render_preview.py` to a pure NumPy smooth UV-textured z-buffer rasterizer (eliminated flat-shaded low-poly mosaic artifacts).
+- Updated `scripts/vault_sync.py` to auto re-polish any asset with `polishVersion < 2` and log shell/dropped-tri counts.
+- Verified live (`52048149310` -> `f395088`): all 6 priority assets (`goblin_king`, `mmorpg_treasure_chest`, `oak_tree`, `mmorpg_runic_hammer`, `mmorpg_battle_axe`, `mmorpg_crystal_rock`) passed with **`0` dropped islands / `0` dropped tris** and visually spotless smooth previews.
+
 ## 2026-12-26 — Remove TripoSR & Add Headless Blender Auto-Polish
 - Removed TripoSR from `wb-in/HF_3d` (`run_triposr_cpu.py`, `requirements-cpu.txt`, `download/1000978019.glb`, `.github/workflows/local-cpu-3d.yml`, UI buttons/filters/radios).
 - Added proprietary `scripts/blender_polish.py` and wired it automatically into `scripts/vault_sync.py` (`SF3D → HD → Blender → preview.jpg`).
