@@ -147,3 +147,16 @@
   - `fantasy_dragon_sf3d_game.glb`: `2,008,852 B` (`26,614 -> 14,998 tris`, `shells=1`, `0` dropped, `AO OK mean=0.31 str=0.35`, grounded `Y=0.0`)
   - `fantasy_dragon_sf3d_mobile.glb`: `332,144 B` (**`324 KB`, `6.0×` smaller!**)
 - **Visual verdict: EXCELLENT MMORPG boss** — fierce amber eyes, bronze horns, gold belly plates, armor chest plate, crisp crimson wings, clean non-mirrored back, zero holes. Minor flaw: small pale white-bleed patch at the inner curl of the tail tip near the left wing. Static mesh (0 bones/animations).
+
+### Option A: 6-View Turnaround Sheet Splitter & Multi-View HD Projector (`15eed48` + `173ccd3` -> `52054557617` / auto `52054905983` -> `8b948d4`)
+- Added `scripts/split_turnaround.py` (4×2 landscape grid detector/splitter extracting `front`, `left`, `right`, `back`, `top`, `bottom` PNGs + `views_split.jpg`, stripping labels & divider lines).
+- Added `scripts/project_multiview.py` (auto-tests orientation for `left`/`right`/`top`/`bottom` against actual silhouette IoU so swapped labels never invert; fuses all accepted views into `1024×1024` texture).
+- Wired into `scripts/vault_sync.py` (auto-detects turnaround sheets, saves `views/` + `views_split.jpg`, runs multiview HD before Blender v3 + AO + `gltfpack` mobile).
+- Added `crop_turnaround_front()` inside `wb-in/HF_3d/run_sf3d_cpu.py` so uploading one `*_sheet.png` automatically feeds only the clean `FRONT` panel to SF3D.
+- Added `docs/turnaround_demo.png` + full Option A upload instructions & prompt to both `wb-in/HF_3d/README.md` (removed stale TripoSR docs) and `wb-in/Open_Asset/README.md`.
+- **Live verified on user's 4×2 dragon sheet (`dragon_mv_sheet.png`, `52054557617` -> auto `52054905983` -> `8b948d4`):**
+  - `views_split.jpg`: **10/10 spotless** — all 6 clean white-background views extracted with labels/dividers removed.
+  - Multi-view fusion: `front=0.80` (OK), `back=0.78` (OK); `left=0.38`, `right=0.37`, `top=0.21`, `bottom=0.21` **safely skipped** because SF3D reconstructed the wide-wingspread front view as a thin flat slab (`depth=0.21` vs `width=0.97`, no long tail/hind legs).
+  - `dragon_mv_sheet_sf3d_game.glb`: `12,676 tris`, `0` dropped, AO OK (`1,586,388 B`); `dragon_mv_sheet_sf3d_mobile.glb`: `276,928 B` (**5.7× smaller**).
+  - Minor defect logged: `hd_compare.jpg` from `project_multiview.py` shows dark seam speckling from `uvp` / `base_tex` gutter sampling (real `preview.jpg` is smooth).
+  - Key lesson: SF3D handles compact tucked poses (`fantasy_dragon`) far better than wide straight-on wing spreads; true multi-view shape fusion needs a GPU model (e.g. Hunyuan3D-2 MV).
