@@ -9,6 +9,9 @@
   "hdModel": "zth_guild_banner_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=184 pitch=-8 IoU=0.97 match=0.55 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "zth_guild_banner_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 7,400->7,400 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.28, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.51
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:19.656647+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:11.203968+00:00"
 }

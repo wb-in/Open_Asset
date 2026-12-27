@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_crystal_rock_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "mmorpg_crystal_rock_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 32,110->14,999 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.36, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.0
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:02.793036+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.276596+00:00"
 }

@@ -9,6 +9,9 @@
   "hdModel": "zth_blacksmith_anvil_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-8 IoU=0.90 match=0.40 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "zth_blacksmith_anvil_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 36,168->15,000 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.35, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 5.94
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:16.671355+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:11.203456+00:00"
 }

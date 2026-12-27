@@ -9,6 +9,9 @@
   "hdModel": "1000978019_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=160 pitch=-8 IoU=0.78 match=0.39 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "1000978019_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 17,000->14,999 tris, shells=2, dropped=0 (0 tris), AO OK (mean=0.29, str=0.35, 512px)",
   "blenderStats": {
@@ -91,5 +94,5 @@
       "ratio": 5.89
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:46.441844+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.277076+00:00"
 }

@@ -9,6 +9,9 @@
   "hdModel": "oak_tree_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "oak_tree_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 41,592->15,000 tris, shells=2, dropped=0 (0 tris), AO OK (mean=0.39, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 5.58
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:02.791104+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.274253+00:00"
 }

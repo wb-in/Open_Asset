@@ -9,6 +9,9 @@
   "hdModel": "zth_warden_shield_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=178 pitch=-7 IoU=0.98 match=0.31 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
@@ -36,5 +39,5 @@
       "triangles": 19974
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:22.967039+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:39.240855+00:00"
 }

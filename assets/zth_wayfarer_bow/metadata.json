@@ -9,6 +9,9 @@
   "hdModel": null,
   "hdCompareFile": null,
   "hdStatus": "yaw=178 pitch=0 IoU=0.36 match=0.48 mirror=False SKIPPED (poor match, original kept)",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
@@ -27,5 +30,5 @@
       "sizeBytes": 347660
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:23.863636+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:40.293890+00:00"
 }

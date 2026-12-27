@@ -9,6 +9,9 @@
   "hdModel": "zth_woldgate_arch_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.25 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
@@ -36,5 +39,5 @@
       "triangles": 23700
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:23.864692+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:40.294936+00:00"
 }

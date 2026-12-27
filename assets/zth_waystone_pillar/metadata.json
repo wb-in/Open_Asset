@@ -9,6 +9,9 @@
   "hdModel": "zth_waystone_pillar_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=15 IoU=0.92 match=0.26 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
@@ -36,5 +39,5 @@
       "triangles": 15800
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:23.864274+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:40.294513+00:00"
 }

@@ -9,6 +9,9 @@
   "hdModel": "goblin_king_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "goblin_king_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 29,250->15,000 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.37, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.05
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:02.790293+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.273158+00:00"
 }

@@ -9,23 +9,76 @@
   "hdModel": null,
   "hdCompareFile": null,
   "hdStatus": "yaw=182 pitch=0 IoU=0.71 match=-0.12 mirror=False SKIPPED (poor match, original kept)",
-  "gameModel": null,
-  "blenderStatus": null,
-  "blenderStats": null,
-  "mobileModel": null,
-  "gltfpackStatus": null,
-  "gltfpackStats": null,
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
+  "gameModel": "zth_runic_katana_sf3d_game.glb",
+  "blenderStatus": "Blender 5.0.1 OK (v3): 1,851->1,851 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.31, str=0.35, 512px)",
+  "blenderStats": {
+    "polishVersion": 3,
+    "blenderVersion": "5.0.1",
+    "vertsBefore": 1319,
+    "trisBefore": 1851,
+    "vertsAfter": 1319,
+    "trisAfter": 1851,
+    "weldedVerts": 0,
+    "shellsBefore": 1,
+    "removedIslands": 0,
+    "droppedTris": 0,
+    "decimated": false,
+    "uvSafe": true,
+    "aoBaked": true,
+    "aoMean": 0.3079,
+    "aoStrength": 0.35,
+    "aoStatus": "AO OK (mean=0.31, str=0.35, 512px)",
+    "maxTris": 15000,
+    "bboxMinBlenderZUp": [
+      -0.0678,
+      -0.0677,
+      0.0
+    ],
+    "bboxMaxBlenderZUp": [
+      0.0678,
+      0.0677,
+      0.3445
+    ],
+    "bytes": 408212
+  },
+  "mobileModel": "zth_runic_katana_sf3d_mobile.glb",
+  "gltfpackStatus": "gltfpack OK: 398KB -> 92KB (4.3x smaller)",
+  "gltfpackStats": {
+    "version": "1.3",
+    "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+    "inputBytes": 408212,
+    "bytes": 94692,
+    "ratio": 4.31
+  },
   "previewStats": {
-    "vertices": 1334,
+    "vertices": 1323,
     "triangles": 1851,
-    "bytes": 341676
+    "bytes": 408212
   },
   "models": {
     "zth_runic_katana_sf3d.glb": {
       "filename": "zth_runic_katana_sf3d.glb",
       "engine": "SF3D",
       "sizeBytes": 341676
+    },
+    "zth_runic_katana_sf3d_game.glb": {
+      "filename": "zth_runic_katana_sf3d_game.glb",
+      "engine": "SF3D_GAME",
+      "sizeBytes": 408212,
+      "vertices": 1323,
+      "triangles": 1851
+    },
+    "zth_runic_katana_sf3d_mobile.glb": {
+      "filename": "zth_runic_katana_sf3d_mobile.glb",
+      "engine": "SF3D_MOBILE",
+      "sizeBytes": 94692,
+      "vertices": 1319,
+      "triangles": 1851,
+      "ratio": 4.31
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:22.965945+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:39.239843+00:00"
 }

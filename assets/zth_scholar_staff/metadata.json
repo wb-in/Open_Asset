@@ -9,6 +9,9 @@
   "hdModel": "zth_scholar_staff_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=0 IoU=0.88 match=0.39 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
@@ -36,5 +39,5 @@
       "triangles": 4272
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:22.966596+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:39.240398+00:00"
 }

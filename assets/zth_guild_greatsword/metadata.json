@@ -9,6 +9,9 @@
   "hdModel": "zth_guild_greatsword_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=178 pitch=0 IoU=0.97 match=0.47 mirror=True OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "zth_guild_greatsword_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 4,168->4,168 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.25, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.25
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:21.833289+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:11.204429+00:00"
 }

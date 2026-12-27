@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_health_potion_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=7 IoU=0.93 match=0.28 mirror=False OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "mmorpg_health_potion_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 27,858->14,999 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.41, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.46
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:45:10.730523+00:00"
+  "lastSyncedUtc": "2026-12-27T04:11:11.202769+00:00"
 }

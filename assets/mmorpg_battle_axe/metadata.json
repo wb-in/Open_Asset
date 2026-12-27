@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_battle_axe_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "mmorpg_battle_axe_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 8,400->8,400 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.32, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.35
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:02.792695+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.276093+00:00"
 }

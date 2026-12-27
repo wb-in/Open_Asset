@@ -9,6 +9,9 @@
   "hdModel": "mmorpg_runic_hammer_sf3d_hd.glb",
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
+  "isTurnaroundSheet": false,
+  "viewsSplitFile": null,
+  "multiViewStats": null,
   "gameModel": "mmorpg_runic_hammer_sf3d_game.glb",
   "blenderStatus": "Blender 5.0.1 OK (v3): 8,788->8,788 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.31, str=0.35, 512px)",
   "blenderStats": {
@@ -86,5 +89,5 @@
       "ratio": 6.47
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:44:02.791457+00:00"
+  "lastSyncedUtc": "2026-12-27T04:10:16.274749+00:00"
 }
