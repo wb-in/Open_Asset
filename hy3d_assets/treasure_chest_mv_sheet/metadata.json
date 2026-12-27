@@ -1,0 +1,29 @@
+{
+  "id": "treasure_chest_mv_sheet",
+  "name": "treasure_chest_mv_sheet",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/treasure_chest_mv_sheet",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "treasure_chest_mv_sheet_hunyuan.glb",
+  "previewStats": {
+    "vertices": 283313,
+    "triangles": 566630,
+    "bytes": 10200104
+  },
+  "models": {
+    "treasure_chest_mv_sheet_hunyuan.glb": {
+      "filename": "treasure_chest_mv_sheet_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10200104,
+      "vertices": 283313,
+      "triangles": 566630
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T09:04:50.252853+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "scout_mech_mv_sheet",
+  "name": "scout_mech_mv_sheet",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/scout_mech_mv_sheet",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "scout_mech_mv_sheet_hunyuan.glb",
+  "previewStats": {
+    "vertices": 186640,
+    "triangles": 373284,
+    "bytes": 6719876
+  },
+  "models": {
+    "scout_mech_mv_sheet_hunyuan.glb": {
+      "filename": "scout_mech_mv_sheet_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6719876,
+      "vertices": 186640,
+      "triangles": 373284
+    }
+  },
+  "lastSyncedUtc": "2026-12-27T09:03:56.560730+00:00"
+}
