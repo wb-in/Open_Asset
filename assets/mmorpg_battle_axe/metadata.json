@@ -10,9 +10,9 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
   "gameModel": "mmorpg_battle_axe_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK (v2): 8,400->8,400 tris, shells=1, dropped_islands=0 (0 tris)",
+  "blenderStatus": "Blender 5.0.1 OK (v3): 8,400->8,400 tris, shells=1, dropped=0 (0 tris), AO OK (mean=0.32, str=0.35, 512px)",
   "blenderStats": {
-    "polishVersion": 2,
+    "polishVersion": 3,
     "blenderVersion": "5.0.1",
     "vertsBefore": 6090,
     "trisBefore": 8400,
@@ -24,6 +24,10 @@
     "droppedTris": 0,
     "decimated": false,
     "uvSafe": true,
+    "aoBaked": true,
+    "aoMean": 0.3231,
+    "aoStrength": 0.35,
+    "aoStatus": "AO OK (mean=0.32, str=0.35, 512px)",
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
       -0.1996,
@@ -35,12 +39,21 @@
       0.1613,
       0.947
     ],
-    "bytes": 1302536
+    "bytes": 1610696
+  },
+  "mobileModel": "mmorpg_battle_axe_sf3d_mobile.glb",
+  "gltfpackStatus": "gltfpack OK: 1572KB -> 247KB (6.3x smaller)",
+  "gltfpackStats": {
+    "version": "1.3",
+    "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+    "inputBytes": 1610696,
+    "bytes": 253800,
+    "ratio": 6.35
   },
   "previewStats": {
     "vertices": 6143,
     "triangles": 8400,
-    "bytes": 1302536
+    "bytes": 1610696
   },
   "models": {
     "mmorpg_battle_axe_sf3d.glb": {
@@ -60,10 +73,18 @@
     "mmorpg_battle_axe_sf3d_game.glb": {
       "filename": "mmorpg_battle_axe_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 1302536,
+      "sizeBytes": 1610696,
       "vertices": 6143,
       "triangles": 8400
+    },
+    "mmorpg_battle_axe_sf3d_mobile.glb": {
+      "filename": "mmorpg_battle_axe_sf3d_mobile.glb",
+      "engine": "SF3D_MOBILE",
+      "sizeBytes": 253800,
+      "vertices": 6090,
+      "triangles": 8400,
+      "ratio": 6.35
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:05:19.006132+00:00"
+  "lastSyncedUtc": "2026-12-27T03:19:45.997240+00:00"
 }

@@ -12,6 +12,9 @@
   "gameModel": null,
   "blenderStatus": null,
   "blenderStats": null,
+  "mobileModel": null,
+  "gltfpackStatus": null,
+  "gltfpackStats": null,
   "previewStats": {
     "vertices": 6556,
     "triangles": 8448,
@@ -33,5 +36,5 @@
       "triangles": 8448
     }
   },
-  "lastSyncedUtc": "2026-12-27T03:05:22.927029+00:00"
+  "lastSyncedUtc": "2026-12-27T03:19:51.020008+00:00"
 }
