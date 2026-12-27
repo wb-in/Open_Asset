@@ -1,0 +1,19 @@
+{
+  "id": "175_ruin_column_short",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 300610,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 5.16,
+  "finishedGlbMB": 1.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.926,
+    "back": 0.926,
+    "right": 0.927,
+    "left": 0.927
+  },
+  "elapsedSec": 40.3
+}

@@ -1,0 +1,17 @@
+{
+  "id": "178_ruin_stone_arch",
+  "mode": "sym",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 255188,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 4.38,
+  "finishedGlbMB": 1.22,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.784,
+    "back": 0.784
+  },
+  "elapsedSec": 29.4
+}

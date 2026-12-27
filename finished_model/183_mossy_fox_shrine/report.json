@@ -1,0 +1,19 @@
+{
+  "id": "183_mossy_fox_shrine",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 585872,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 10.06,
+  "finishedGlbMB": 1.39,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.976,
+    "right": 0.972,
+    "back": 0.975,
+    "left": 0.972
+  },
+  "elapsedSec": 62.4
+}

@@ -1,0 +1,19 @@
+{
+  "id": "162_blacksmith_forge",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 577024,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 9.92,
+  "finishedGlbMB": 1.17,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.979,
+    "right": 0.979,
+    "back": 0.978,
+    "left": 0.977
+  },
+  "elapsedSec": 62.8
+}

@@ -1,0 +1,19 @@
+{
+  "id": "189_giant_glow_mushroom",
+  "mode": "radial",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 580574,
+  "finishedTriangles": 9998,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 9.98,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.854,
+    "back": 0.854,
+    "right": 0.582,
+    "left": 0.582
+  },
+  "elapsedSec": 66.4
+}

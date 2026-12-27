@@ -1,0 +1,19 @@
+{
+  "id": "187_cherry_blossom_tree",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 2396079,
+  "finishedTriangles": 48135,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 41.07,
+  "finishedGlbMB": 3.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.826,
+    "back": 0.826,
+    "right": 0.68,
+    "left": 0.68
+  },
+  "elapsedSec": 231.7
+}

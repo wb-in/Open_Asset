@@ -1,0 +1,19 @@
+{
+  "id": "170_stone_campfire_pit",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 511012,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 8.78,
+  "finishedGlbMB": 1.14,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.729,
+    "back": 0.729,
+    "right": 0.737,
+    "left": 0.737
+  },
+  "elapsedSec": 52.8
+}

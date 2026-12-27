@@ -1,0 +1,19 @@
+{
+  "id": "177_ruin_column_medium_vines",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 223316,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 96.9,
+  "rawGlbMB": 3.84,
+  "finishedGlbMB": 1.66,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.921,
+    "back": 0.921,
+    "right": 0.89,
+    "left": 0.89
+  },
+  "elapsedSec": 31.1
+}

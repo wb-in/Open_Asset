@@ -1,0 +1,18 @@
+{
+  "id": "179_central_rune_altar",
+  "mode": "top_radial",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 502258,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 8.63,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "top": 0.865,
+    "front": 0.804,
+    "back": 0.804
+  },
+  "elapsedSec": 54.4
+}

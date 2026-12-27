@@ -1,0 +1,19 @@
+{
+  "id": "169_rustic_wooden_bench",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 248106,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 4.26,
+  "finishedGlbMB": 1.58,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.944,
+    "right": 0.915,
+    "back": 0.948,
+    "left": 0.92
+  },
+  "elapsedSec": 28.7
+}

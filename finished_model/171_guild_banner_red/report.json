@@ -1,0 +1,17 @@
+{
+  "id": "171_guild_banner_red",
+  "mode": "sym",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 54634,
+  "finishedTriangles": 5000,
+  "triangleReductionPct": 90.8,
+  "rawGlbMB": 0.94,
+  "finishedGlbMB": 1.29,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.841,
+    "back": 0.841
+  },
+  "elapsedSec": 13.3
+}

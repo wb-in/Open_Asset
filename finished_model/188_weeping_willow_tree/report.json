@@ -1,0 +1,19 @@
+{
+  "id": "188_weeping_willow_tree",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 1277339,
+  "finishedTriangles": 14999,
+  "triangleReductionPct": 98.8,
+  "rawGlbMB": 21.93,
+  "finishedGlbMB": 1.06,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.775,
+    "back": 0.775,
+    "right": 0.752,
+    "left": 0.751
+  },
+  "elapsedSec": 118.5
+}

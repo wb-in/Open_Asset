@@ -1,0 +1,19 @@
+{
+  "id": "185_windswept_pine_tree",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 788356,
+  "finishedTriangles": 13999,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 13.54,
+  "finishedGlbMB": 0.96,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.804,
+    "back": 0.804,
+    "right": 0.654,
+    "left": 0.654
+  },
+  "elapsedSec": 75.7
+}

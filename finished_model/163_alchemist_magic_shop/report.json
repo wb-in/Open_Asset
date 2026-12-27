@@ -1,0 +1,19 @@
+{
+  "id": "163_alchemist_magic_shop",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 603002,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 10.36,
+  "finishedGlbMB": 1.66,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.978,
+    "right": 0.981,
+    "back": 0.98,
+    "left": 0.981
+  },
+  "elapsedSec": 64.9
+}

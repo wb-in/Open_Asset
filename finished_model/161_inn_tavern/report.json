@@ -1,0 +1,19 @@
+{
+  "id": "161_inn_tavern",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 596070,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 10.24,
+  "finishedGlbMB": 1.85,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.976,
+    "right": 0.984,
+    "back": 0.973,
+    "left": 0.985
+  },
+  "elapsedSec": 69.4
+}

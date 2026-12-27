@@ -1,0 +1,19 @@
+{
+  "id": "167_tavern_oak_barrel",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 564352,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 98.8,
+  "rawGlbMB": 9.7,
+  "finishedGlbMB": 1.37,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.931,
+    "back": 0.931,
+    "right": 0.928,
+    "left": 0.928
+  },
+  "elapsedSec": 58.7
+}

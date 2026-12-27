@@ -1,0 +1,19 @@
+{
+  "id": "165_rentable_cottage_a",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 651642,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 11.2,
+  "finishedGlbMB": 1.67,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.985,
+    "right": 0.989,
+    "back": 0.986,
+    "left": 0.989
+  },
+  "elapsedSec": 70.1
+}

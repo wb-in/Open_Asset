@@ -1,0 +1,19 @@
+{
+  "id": "182_celestial_stone_temple",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 701439,
+  "finishedTriangles": 13999,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 12.05,
+  "finishedGlbMB": 1.15,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.705,
+    "back": 0.705,
+    "right": 0.715,
+    "left": 0.715
+  },
+  "elapsedSec": 59.3
+}

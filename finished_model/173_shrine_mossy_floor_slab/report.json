@@ -1,0 +1,18 @@
+{
+  "id": "173_shrine_mossy_floor_slab",
+  "mode": "top_radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 255426,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 4.39,
+  "finishedGlbMB": 1.21,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "top": 0.989,
+    "front": 0.844,
+    "back": 0.844
+  },
+  "elapsedSec": 29.0
+}
