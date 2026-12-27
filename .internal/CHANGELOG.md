@@ -1,3 +1,7 @@
+## 2026-12-26 — New `fantasy_dragon` (First Full Hands-Free v3 Chain Proof)
+- Uploaded `input/fantasy_dragon.png` (`10b6ff3`), ran `local-cpu-sf3d.yml` (`52051831483`), and verified `vault-sync.yml` (`52052257949`) **auto-triggered** and produced all tiers in `wb-in/Open_Asset/assets/fantasy_dragon/` (`3195334`): `_sf3d.glb` (`1.35 MB`), `_sf3d_hd.glb` (`1.99 MB`, `IoU=0.80`), `_sf3d_game.glb` (`1.92 MB`, `14,998` tris, `0` holes, AO baked), and `_sf3d_mobile.glb` (`324 KB`, `6.0×` smaller!).
+- Visual check: **EXCELLENT** — crisp front/3/4/right/back dragon boss, clean non-mirrored back wings, minor pale spot on tail tip curl.
+
 ## 2026-12-26 — Blender AO Baking (v3) & `gltfpack` v1.3 Mobile Compression
 - Upgraded `scripts/blender_polish.py` (v3, `b1e138e`) with gentle Cycles CPU Ambient Occlusion baking (`ShaderNodeAmbientOcclusion -> EMIT`, `str=0.35`, `512px`, safe fallback).
 - Upgraded `scripts/vault_sync.py` with official `gltfpack` v1.3 producing separate compressed `*_sf3d_mobile.glb` files (`5.6×–6.5×` smaller with quality-8 color WebP + quality-10 normal WebP) alongside universal `*_sf3d_game.glb`.

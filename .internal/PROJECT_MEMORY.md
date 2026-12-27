@@ -137,3 +137,13 @@
   - `mmorpg_battle_axe`: `1,572 KB -> 247 KB` (**6.3× smaller**), `AO mean=0.32`
   - `mmorpg_crystal_rock`: `1,907 KB -> 317 KB` (**6.0× smaller**), `AO mean=0.36`
 - Note: `aoMean` averages over the whole UV image including empty `0.0` gutter pixels; visible surface islands have natural gentle crevice shading with zero black seams.
+
+### Full Hands-Free End-to-End Test: `fantasy_dragon` (`10b6ff3` -> `52051831483` -> auto `52052257949` -> `3195334`)
+- Generated clean white-background MMORPG `fantasy_dragon.png` (`853 KB`) and uploaded to `wb-in/HF_3d/input/` (`10b6ff3`).
+- Dispatched `local-cpu-sf3d.yml` (`52051831483`, `completed/success`).
+- **`Vault Sync & 24h Cleanup` (`52052257949`, `workflow_run`) auto-triggered hands-free**, bypassed the 6-model backlog limit via `sf3d_updated=True`, and generated all 4 tiers + smooth preview + `hd_compare.jpg`:
+  - `fantasy_dragon_sf3d.glb`: `1,414,304 B`
+  - `fantasy_dragon_sf3d_hd.glb`: `2,085,812 B` (`1024×1024`, `yaw=180 pitch=-8 IoU=0.80 match=0.37 mirror=False OK`)
+  - `fantasy_dragon_sf3d_game.glb`: `2,008,852 B` (`26,614 -> 14,998 tris`, `shells=1`, `0` dropped, `AO OK mean=0.31 str=0.35`, grounded `Y=0.0`)
+  - `fantasy_dragon_sf3d_mobile.glb`: `332,144 B` (**`324 KB`, `6.0×` smaller!**)
+- **Visual verdict: EXCELLENT MMORPG boss** — fierce amber eyes, bronze horns, gold belly plates, armor chest plate, crisp crimson wings, clean non-mirrored back, zero holes. Minor flaw: small pale white-bleed patch at the inner curl of the tail tip near the left wing. Static mesh (0 bones/animations).
