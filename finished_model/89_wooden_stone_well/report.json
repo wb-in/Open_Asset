@@ -1,0 +1,19 @@
+{
+  "id": "89_wooden_stone_well",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 482696,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 8.29,
+  "finishedGlbMB": 1.57,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.958,
+    "right": 0.954,
+    "back": 0.96,
+    "left": 0.961
+  },
+  "elapsedSec": 49.3
+}

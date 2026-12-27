@@ -1,18 +1,18 @@
 # Finished Production-Ready 3D Assets (`finished_model/`)
 
-Upgraded **160 / 161** raw untextured Hunyuan3D assets from `hy3d_assets/` into game-ready PBR `.glb` models with baked normal maps, ambient occlusion, metallic/roughness (ORM) maps, emissive maps where applicable, and studio turnaround screenshots.
+Upgraded **206 / 207** raw untextured Hunyuan3D assets from `hy3d_assets/` into game-ready PBR `.glb` models with baked normal maps, ambient occlusion, metallic/roughness (ORM) maps, emissive maps where applicable, and studio turnaround screenshots.
 
-![Batch 2 Gallery (126 New Assets)](GALLERY_BATCH2.jpg)
+![Batch 3 Gallery (46 New Assets)](GALLERY_BATCH3.jpg)
 
-*(Full 160-asset stacked gallery available in [`GALLERY.jpg`](GALLERY.jpg).)*
+*(Full galleries: [`GALLERY_BATCH2.jpg`](GALLERY_BATCH2.jpg) and combined [`GALLERY.jpg`](GALLERY.jpg).)*
 
-## Summary Totals (All 160 Completed Assets)
+## Summary Totals (All 206 Completed Assets)
 
-- **Completed assets:** 160 / 161 (Batch 1: 34, Batch 2: 126)
+- **Completed assets:** 206 / 207 (Batch 1: 34, Batch 2: 126, Batch 3: 46)
 - **Skipped:** `03_oak_treant` (raw mesh had melted crown foliage and thin fused twig legs unsuitable for automated projection)
-- **Total triangles:** 58,865,024 -> **1,495,957** (**-97.5%**)
-- **Total GLB size:** 1011.2 MB -> **302.0 MB**
-- **Image API efficiency:** 33 packed clay-guided multi-view sheet calls total across all 160 models (zero API calls for 42 symmetrical weapons, firearms, shields, turnaround sheets, and radial props)
+- **Total triangles:** 83,321,388 -> **2,002,133** (**-97.6%**)
+- **Total GLB size:** 1431.2 MB -> **373.0 MB**
+- **Image API efficiency:** 40 packed clay-guided multi-view sheet calls total across all 206 models (zero API calls for 61 symmetrical weapons, firearms, shields, trees, ruins, turnaround sheets, and radial props)
 
 ## Folder Contents (per asset)
 
@@ -186,3 +186,49 @@ Upgraded **160 / 161** raw untextured Hunyuan3D assets from `hy3d_assets/` into 
 | [`77_ruby_signet_ring`](77_ruby_signet_ring/) | 2 | `mv4` | `gold` | 456,254 | 6,000 | -98.7% | 7.84 | 1.37 | No |
 | [`79_lion_plate_pauldron`](79_lion_plate_pauldron/) | 2 | `mv4` | `metal` | 452,252 | 7,998 | -98.2% | 7.77 | 1.59 | No |
 | [`80_steel_spiked_bracer`](80_steel_spiked_bracer/) | 2 | `mv4` | `metal` | 700,836 | 7,000 | -99.0% | 12.04 | 1.21 | No |
+| [`171_guild_banner_red`](171_guild_banner_red/) | 3 | `sym` | `standard` | 54,634 | 5,000 | -90.8% | 0.94 | 1.29 | No |
+| [`178_ruin_stone_arch`](178_ruin_stone_arch/) | 3 | `sym` | `organic` | 255,188 | 7,000 | -97.3% | 4.38 | 1.22 | No |
+| [`173_shrine_mossy_floor_slab`](173_shrine_mossy_floor_slab/) | 3 | `top_radial` | `organic` | 255,426 | 6,000 | -97.7% | 4.39 | 1.21 | No |
+| [`179_central_rune_altar`](179_central_rune_altar/) | 3 | `top_radial` | `crystal` | 502,258 | 8,000 | -98.4% | 8.63 | 1.61 | Yes |
+| [`167_tavern_oak_barrel`](167_tavern_oak_barrel/) | 3 | `radial` | `standard` | 564,352 | 7,000 | -98.8% | 9.70 | 1.37 | No |
+| [`170_stone_campfire_pit`](170_stone_campfire_pit/) | 3 | `radial` | `organic` | 511,012 | 8,000 | -98.4% | 8.78 | 1.14 | No |
+| [`174_ruin_column_tall`](174_ruin_column_tall/) | 3 | `radial` | `organic` | 155,800 | 6,000 | -96.1% | 2.68 | 1.82 | No |
+| [`175_ruin_column_short`](175_ruin_column_short/) | 3 | `radial` | `organic` | 300,610 | 6,000 | -98.0% | 5.16 | 1.50 | No |
+| [`177_ruin_column_medium_vines`](177_ruin_column_medium_vines/) | 3 | `radial` | `organic` | 223,316 | 7,000 | -96.9% | 3.84 | 1.66 | No |
+| [`182_celestial_stone_temple`](182_celestial_stone_temple/) | 3 | `radial` | `organic` | 701,439 | 13,999 | -98.0% | 12.05 | 1.15 | No |
+| [`185_windswept_pine_tree`](185_windswept_pine_tree/) | 3 | `radial` | `organic` | 788,356 | 13,999 | -98.2% | 13.54 | 0.96 | No |
+| [`186_golden_ginkgo_tree`](186_golden_ginkgo_tree/) | 3 | `radial` | `organic` | 1,358,141 | 36,051 | -97.3% | 23.26 | 2.60 | No |
+| [`187_cherry_blossom_tree`](187_cherry_blossom_tree/) | 3 | `radial` | `organic` | 2,396,079 | 48,135 | -98.0% | 41.07 | 3.50 | No |
+| [`188_weeping_willow_tree`](188_weeping_willow_tree/) | 3 | `radial` | `organic` | 1,277,339 | 14,999 | -98.8% | 21.93 | 1.06 | No |
+| [`189_giant_glow_mushroom`](189_giant_glow_mushroom/) | 3 | `radial` | `crystal` | 580,574 | 9,998 | -98.3% | 9.98 | 1.74 | Yes |
+| [`190_magical_flower_bush`](190_magical_flower_bush/) | 3 | `radial` | `organic` | 1,252,994 | 14,000 | -98.9% | 21.51 | 0.93 | No |
+| [`191_tall_fern_cluster`](191_tall_fern_cluster/) | 3 | `radial` | `organic` | 664,592 | 9,999 | -98.5% | 11.42 | 0.99 | No |
+| [`90_fantasy_street_lamp`](90_fantasy_street_lamp/) | 3 | `radial` | `metal` | 97,830 | 7,000 | -92.8% | 1.68 | 1.92 | No |
+| [`96_red_fire_hydrant`](96_red_fire_hydrant/) | 3 | `radial` | `metal` | 311,236 | 7,000 | -97.8% | 5.35 | 1.75 | No |
+| [`161_inn_tavern`](161_inn_tavern/) | 3 | `mv4` | `organic` | 596,070 | 12,000 | -98.0% | 10.24 | 1.85 | No |
+| [`162_blacksmith_forge`](162_blacksmith_forge/) | 3 | `mv4` | `standard` | 577,024 | 12,000 | -97.9% | 9.92 | 1.17 | No |
+| [`163_alchemist_magic_shop`](163_alchemist_magic_shop/) | 3 | `mv4` | `standard` | 603,002 | 12,000 | -98.0% | 10.36 | 1.66 | No |
+| [`165_rentable_cottage_a`](165_rentable_cottage_a/) | 3 | `mv4` | `organic` | 651,642 | 12,000 | -98.2% | 11.20 | 1.67 | No |
+| [`166_rentable_cottage_b`](166_rentable_cottage_b/) | 3 | `mv4` | `organic` | 531,788 | 12,000 | -97.7% | 9.14 | 1.74 | No |
+| [`181_wind_temple_gate`](181_wind_temple_gate/) | 3 | `mv4` | `organic` | 430,329 | 11,000 | -97.4% | 7.39 | 1.21 | No |
+| [`183_mossy_fox_shrine`](183_mossy_fox_shrine/) | 3 | `mv4` | `organic` | 585,872 | 10,000 | -98.3% | 10.06 | 1.39 | No |
+| [`89_wooden_stone_well`](89_wooden_stone_well/) | 3 | `mv4` | `organic` | 482,696 | 10,000 | -97.9% | 8.29 | 1.57 | No |
+| [`169_rustic_wooden_bench`](169_rustic_wooden_bench/) | 3 | `mv4` | `standard` | 248,106 | 7,000 | -97.2% | 4.26 | 1.58 | No |
+| [`192_lotus_lily_rock`](192_lotus_lily_rock/) | 3 | `mv4` | `organic` | 679,918 | 10,000 | -98.5% | 11.68 | 1.10 | No |
+| [`91_wooden_bridge_arch`](91_wooden_bridge_arch/) | 3 | `mv4` | `organic` | 306,908 | 9,000 | -97.1% | 5.27 | 1.15 | No |
+| [`92_wooden_supply_cart`](92_wooden_supply_cart/) | 3 | `mv4` | `standard` | 423,080 | 9,999 | -97.6% | 7.27 | 1.61 | No |
+| [`88_scifi_bunker_pod`](88_scifi_bunker_pod/) | 3 | `mv4` | `metal` | 429,672 | 10,000 | -97.7% | 7.38 | 1.83 | No |
+| [`93_concrete_jersey_barrier`](93_concrete_jersey_barrier/) | 3 | `mv4` | `standard` | 340,948 | 6,000 | -98.2% | 5.86 | 1.25 | No |
+| [`94_cyber_vending_machine`](94_cyber_vending_machine/) | 3 | `mv4` | `plasma` | 470,474 | 9,000 | -98.1% | 8.08 | 1.74 | Yes |
+| [`95_scifi_energy_generator`](95_scifi_energy_generator/) | 3 | `mv4` | `plasma` | 585,912 | 11,000 | -98.1% | 10.07 | 1.63 | Yes |
+| [`193_jade_spirit_fox`](193_jade_spirit_fox/) | 3 | `mv4` | `organic` | 387,036 | 10,000 | -97.4% | 6.65 | 1.54 | No |
+| [`194_meadow_sika_deer`](194_meadow_sika_deer/) | 3 | `mv4` | `organic` | 222,810 | 10,000 | -95.5% | 3.83 | 1.56 | No |
+| [`195_songbird_finch`](195_songbird_finch/) | 3 | `mv4` | `organic` | 433,800 | 7,999 | -98.2% | 7.45 | 1.43 | No |
+| [`196_emerald_swamp_frog`](196_emerald_swamp_frog/) | 3 | `mv4` | `organic` | 549,619 | 8,999 | -98.4% | 9.44 | 1.42 | No |
+| [`197_golden_carp_koi`](197_golden_carp_koi/) | 3 | `mv4` | `organic` | 343,340 | 9,000 | -97.4% | 5.90 | 1.70 | No |
+| [`198_mossy_forest_rabbit`](198_mossy_forest_rabbit/) | 3 | `mv4` | `organic` | 358,792 | 9,000 | -97.5% | 6.17 | 1.64 | No |
+| [`199_crystal_scarab_beetle`](199_crystal_scarab_beetle/) | 3 | `mv4` | `crystal` | 350,542 | 9,000 | -97.4% | 6.02 | 1.67 | Yes |
+| [`200_white_meadow_crane`](200_white_meadow_crane/) | 3 | `mv4` | `organic` | 221,057 | 9,000 | -95.9% | 3.80 | 1.67 | No |
+| [`97_swamp_hydraling`](97_swamp_hydraling/) | 3 | `mv4` | `organic` | 561,955 | 11,999 | -97.9% | 9.66 | 1.60 | No |
+| [`98_sand_worm_beast`](98_sand_worm_beast/) | 3 | `mv4` | `organic` | 392,082 | 11,000 | -97.2% | 6.74 | 1.64 | No |
+| [`99_cyclops_brute`](99_cyclops_brute/) | 3 | `mv4` | `organic` | 440,714 | 12,000 | -97.3% | 7.57 | 1.62 | No |

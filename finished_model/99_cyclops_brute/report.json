@@ -1,0 +1,19 @@
+{
+  "id": "99_cyclops_brute",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 440714,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 7.57,
+  "finishedGlbMB": 1.62,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.974,
+    "right": 0.966,
+    "back": 0.976,
+    "left": 0.971
+  },
+  "elapsedSec": 42.2
+}

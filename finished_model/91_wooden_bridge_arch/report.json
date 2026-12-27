@@ -1,0 +1,19 @@
+{
+  "id": "91_wooden_bridge_arch",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 306908,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 97.1,
+  "rawGlbMB": 5.27,
+  "finishedGlbMB": 1.15,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.954,
+    "right": 0.92,
+    "back": 0.956,
+    "left": 0.92
+  },
+  "elapsedSec": 34.1
+}

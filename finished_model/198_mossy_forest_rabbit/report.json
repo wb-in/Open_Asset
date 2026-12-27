@@ -1,0 +1,19 @@
+{
+  "id": "198_mossy_forest_rabbit",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 358792,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 97.5,
+  "rawGlbMB": 6.17,
+  "finishedGlbMB": 1.64,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.96,
+    "right": 0.962,
+    "back": 0.966,
+    "left": 0.976
+  },
+  "elapsedSec": 40.3
+}

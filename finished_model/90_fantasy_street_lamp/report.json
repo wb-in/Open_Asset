@@ -1,0 +1,19 @@
+{
+  "id": "90_fantasy_street_lamp",
+  "mode": "radial",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 97830,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 92.8,
+  "rawGlbMB": 1.68,
+  "finishedGlbMB": 1.92,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.796,
+    "back": 0.796,
+    "right": 0.798,
+    "left": 0.798
+  },
+  "elapsedSec": 20.4
+}

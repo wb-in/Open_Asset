@@ -1,0 +1,19 @@
+{
+  "id": "95_scifi_energy_generator",
+  "mode": "mv4",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 585912,
+  "finishedTriangles": 11000,
+  "triangleReductionPct": 98.1,
+  "rawGlbMB": 10.07,
+  "finishedGlbMB": 1.63,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.983,
+    "right": 0.991,
+    "back": 0.984,
+    "left": 0.991
+  },
+  "elapsedSec": 63.8
+}

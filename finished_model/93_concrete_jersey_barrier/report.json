@@ -1,0 +1,19 @@
+{
+  "id": "93_concrete_jersey_barrier",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 340948,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 5.86,
+  "finishedGlbMB": 1.25,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.991,
+    "right": 0.978,
+    "back": 0.99,
+    "left": 0.98
+  },
+  "elapsedSec": 42.5
+}

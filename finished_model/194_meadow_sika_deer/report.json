@@ -1,0 +1,19 @@
+{
+  "id": "194_meadow_sika_deer",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 222810,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 95.5,
+  "rawGlbMB": 3.83,
+  "finishedGlbMB": 1.56,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.93,
+    "right": 0.94,
+    "back": 0.939,
+    "left": 0.943
+  },
+  "elapsedSec": 32.4
+}

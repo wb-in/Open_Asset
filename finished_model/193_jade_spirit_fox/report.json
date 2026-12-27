@@ -1,0 +1,19 @@
+{
+  "id": "193_jade_spirit_fox",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 387036,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 97.4,
+  "rawGlbMB": 6.65,
+  "finishedGlbMB": 1.54,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.928,
+    "right": 0.97,
+    "back": 0.968,
+    "left": 0.971
+  },
+  "elapsedSec": 46.0
+}

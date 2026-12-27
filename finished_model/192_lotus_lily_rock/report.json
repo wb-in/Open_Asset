@@ -1,0 +1,19 @@
+{
+  "id": "192_lotus_lily_rock",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 679918,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 11.68,
+  "finishedGlbMB": 1.1,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.953,
+    "right": 0.962,
+    "back": 0.947,
+    "left": 0.965
+  },
+  "elapsedSec": 64.9
+}

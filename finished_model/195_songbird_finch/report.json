@@ -1,0 +1,19 @@
+{
+  "id": "195_songbird_finch",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 433800,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.45,
+  "finishedGlbMB": 1.43,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.957,
+    "right": 0.973,
+    "back": 0.967,
+    "left": 0.975
+  },
+  "elapsedSec": 48.1
+}

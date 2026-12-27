@@ -1,0 +1,19 @@
+{
+  "id": "199_crystal_scarab_beetle",
+  "mode": "mv4",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 350542,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 97.4,
+  "rawGlbMB": 6.02,
+  "finishedGlbMB": 1.67,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.961,
+    "right": 0.97,
+    "back": 0.959,
+    "left": 0.962
+  },
+  "elapsedSec": 43.1
+}

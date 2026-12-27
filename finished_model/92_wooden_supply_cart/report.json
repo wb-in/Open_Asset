@@ -1,0 +1,19 @@
+{
+  "id": "92_wooden_supply_cart",
+  "mode": "mv4",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 423080,
+  "finishedTriangles": 9999,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 7.27,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.884,
+    "right": 0.975,
+    "back": 0.882,
+    "left": 0.975
+  },
+  "elapsedSec": 44.0
+}

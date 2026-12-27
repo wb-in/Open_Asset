@@ -1,0 +1,19 @@
+{
+  "id": "98_sand_worm_beast",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 392082,
+  "finishedTriangles": 11000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 6.74,
+  "finishedGlbMB": 1.64,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.88,
+    "right": 0.919,
+    "back": 0.955,
+    "left": 0.918
+  },
+  "elapsedSec": 44.7
+}

@@ -1,0 +1,19 @@
+{
+  "id": "200_white_meadow_crane",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 221057,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 95.9,
+  "rawGlbMB": 3.8,
+  "finishedGlbMB": 1.67,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.893,
+    "right": 0.909,
+    "back": 0.892,
+    "left": 0.917
+  },
+  "elapsedSec": 29.2
+}

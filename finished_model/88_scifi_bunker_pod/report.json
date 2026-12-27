@@ -1,0 +1,19 @@
+{
+  "id": "88_scifi_bunker_pod",
+  "mode": "mv4",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 429672,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 7.38,
+  "finishedGlbMB": 1.83,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.968,
+    "right": 0.972,
+    "back": 0.971,
+    "left": 0.971
+  },
+  "elapsedSec": 53.3
+}

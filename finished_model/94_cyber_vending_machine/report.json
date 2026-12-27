@@ -1,0 +1,19 @@
+{
+  "id": "94_cyber_vending_machine",
+  "mode": "mv4",
+  "style": "plasma",
+  "textureRes": 1024,
+  "rawTriangles": 470474,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 98.1,
+  "rawGlbMB": 8.08,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.953,
+    "right": 0.99,
+    "back": 0.98,
+    "left": 0.995
+  },
+  "elapsedSec": 52.8
+}

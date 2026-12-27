@@ -1,0 +1,19 @@
+{
+  "id": "96_red_fire_hydrant",
+  "mode": "radial",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 311236,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 5.35,
+  "finishedGlbMB": 1.75,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.89,
+    "back": 0.89,
+    "right": 0.894,
+    "left": 0.894
+  },
+  "elapsedSec": 30.7
+}

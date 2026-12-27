@@ -1,0 +1,19 @@
+{
+  "id": "196_emerald_swamp_frog",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 549619,
+  "finishedTriangles": 8999,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 9.44,
+  "finishedGlbMB": 1.42,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.98,
+    "right": 0.984,
+    "back": 0.989,
+    "left": 0.983
+  },
+  "elapsedSec": 59.1
+}

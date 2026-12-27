@@ -1,0 +1,19 @@
+{
+  "id": "191_tall_fern_cluster",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 664592,
+  "finishedTriangles": 9999,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 11.42,
+  "finishedGlbMB": 0.99,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.758,
+    "back": 0.758,
+    "right": 0.608,
+    "left": 0.608
+  },
+  "elapsedSec": 63.9
+}

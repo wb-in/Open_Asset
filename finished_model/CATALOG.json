@@ -1,6 +1,6 @@
 {
-  "totalCompleted": 160,
-  "totalSourceAssets": 161,
+  "totalCompleted": 206,
+  "totalSourceAssets": 207,
   "skipped": [
     {
       "id": "03_oak_treant",
@@ -10,15 +10,16 @@
   "imageApiCallsUsed": {
     "batch1_34_assets": 9,
     "batch2_126_assets": 24,
-    "total": 33
+    "batch3_46_assets": 7,
+    "total": 40
   },
-  "imageApiSavingsNote": "Packed clay-guided 4x4 orthographic grids (4 assets x 4 views = 16 views per image call) + zero-API sym/radial projection for 42 weapons/firearms/shields/props cut total image API calls by >93% vs single-view generation.",
+  "imageApiSavingsNote": "Packed 4x4 clay-guided orthographic grids (4 assets x 4 views = 16 views per call) + zero-API sym/radial/top_radial projection for 61 props/weapons/trees cut total image API calls by >94% vs single-view generation.",
   "totals": {
-    "rawTriangles": 58865024,
-    "finishedTriangles": 1495957,
-    "triangleReductionPct": 97.5,
-    "rawGlbMB": 1011.2,
-    "finishedGlbMB": 302.0
+    "rawTriangles": 83321388,
+    "finishedTriangles": 2002133,
+    "triangleReductionPct": 97.6,
+    "rawGlbMB": 1431.2,
+    "finishedGlbMB": 373.0
   },
   "assets": [
     {
@@ -3110,6 +3111,966 @@
         "left": 0.979
       },
       "path": "finished_model/80_steel_spiked_bracer/80_steel_spiked_bracer_finished.glb"
+    },
+    {
+      "id": "171_guild_banner_red",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "sym",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 54634,
+      "finishedTriangles": 5000,
+      "triangleReductionPct": 90.8,
+      "rawGlbMB": 0.94,
+      "finishedGlbMB": 1.29,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.841,
+        "back": 0.841
+      },
+      "path": "finished_model/171_guild_banner_red/171_guild_banner_red_finished.glb"
+    },
+    {
+      "id": "178_ruin_stone_arch",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "sym",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 255188,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 4.38,
+      "finishedGlbMB": 1.22,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.784,
+        "back": 0.784
+      },
+      "path": "finished_model/178_ruin_stone_arch/178_ruin_stone_arch_finished.glb"
+    },
+    {
+      "id": "173_shrine_mossy_floor_slab",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "top_radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 255426,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 97.7,
+      "rawGlbMB": 4.39,
+      "finishedGlbMB": 1.21,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "top": 0.989,
+        "front": 0.844,
+        "back": 0.844
+      },
+      "path": "finished_model/173_shrine_mossy_floor_slab/173_shrine_mossy_floor_slab_finished.glb"
+    },
+    {
+      "id": "179_central_rune_altar",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "top_radial",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 502258,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 8.63,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "top": 0.865,
+        "front": 0.804,
+        "back": 0.804
+      },
+      "path": "finished_model/179_central_rune_altar/179_central_rune_altar_finished.glb"
+    },
+    {
+      "id": "167_tavern_oak_barrel",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 564352,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 98.8,
+      "rawGlbMB": 9.7,
+      "finishedGlbMB": 1.37,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.931,
+        "back": 0.931,
+        "right": 0.928,
+        "left": 0.928
+      },
+      "path": "finished_model/167_tavern_oak_barrel/167_tavern_oak_barrel_finished.glb"
+    },
+    {
+      "id": "170_stone_campfire_pit",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 511012,
+      "finishedTriangles": 8000,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 8.78,
+      "finishedGlbMB": 1.14,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.729,
+        "back": 0.729,
+        "right": 0.737,
+        "left": 0.737
+      },
+      "path": "finished_model/170_stone_campfire_pit/170_stone_campfire_pit_finished.glb"
+    },
+    {
+      "id": "174_ruin_column_tall",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 155800,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 96.1,
+      "rawGlbMB": 2.68,
+      "finishedGlbMB": 1.82,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.908,
+        "back": 0.908,
+        "right": 0.903,
+        "left": 0.903
+      },
+      "path": "finished_model/174_ruin_column_tall/174_ruin_column_tall_finished.glb"
+    },
+    {
+      "id": "175_ruin_column_short",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 300610,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 5.16,
+      "finishedGlbMB": 1.5,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.926,
+        "back": 0.926,
+        "right": 0.927,
+        "left": 0.927
+      },
+      "path": "finished_model/175_ruin_column_short/175_ruin_column_short_finished.glb"
+    },
+    {
+      "id": "177_ruin_column_medium_vines",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 223316,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 96.9,
+      "rawGlbMB": 3.84,
+      "finishedGlbMB": 1.66,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.921,
+        "back": 0.921,
+        "right": 0.89,
+        "left": 0.89
+      },
+      "path": "finished_model/177_ruin_column_medium_vines/177_ruin_column_medium_vines_finished.glb"
+    },
+    {
+      "id": "182_celestial_stone_temple",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 701439,
+      "finishedTriangles": 13999,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 12.05,
+      "finishedGlbMB": 1.15,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.705,
+        "back": 0.705,
+        "right": 0.715,
+        "left": 0.715
+      },
+      "path": "finished_model/182_celestial_stone_temple/182_celestial_stone_temple_finished.glb"
+    },
+    {
+      "id": "185_windswept_pine_tree",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 788356,
+      "finishedTriangles": 13999,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 13.54,
+      "finishedGlbMB": 0.96,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.804,
+        "back": 0.804,
+        "right": 0.654,
+        "left": 0.654
+      },
+      "path": "finished_model/185_windswept_pine_tree/185_windswept_pine_tree_finished.glb"
+    },
+    {
+      "id": "186_golden_ginkgo_tree",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 1358141,
+      "finishedTriangles": 36051,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 23.26,
+      "finishedGlbMB": 2.6,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.698,
+        "back": 0.698,
+        "right": 0.562,
+        "left": 0.562
+      },
+      "path": "finished_model/186_golden_ginkgo_tree/186_golden_ginkgo_tree_finished.glb"
+    },
+    {
+      "id": "187_cherry_blossom_tree",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 2396079,
+      "finishedTriangles": 48135,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 41.07,
+      "finishedGlbMB": 3.5,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.826,
+        "back": 0.826,
+        "right": 0.68,
+        "left": 0.68
+      },
+      "path": "finished_model/187_cherry_blossom_tree/187_cherry_blossom_tree_finished.glb"
+    },
+    {
+      "id": "188_weeping_willow_tree",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 1277339,
+      "finishedTriangles": 14999,
+      "triangleReductionPct": 98.8,
+      "rawGlbMB": 21.93,
+      "finishedGlbMB": 1.06,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.775,
+        "back": 0.775,
+        "right": 0.752,
+        "left": 0.751
+      },
+      "path": "finished_model/188_weeping_willow_tree/188_weeping_willow_tree_finished.glb"
+    },
+    {
+      "id": "189_giant_glow_mushroom",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 580574,
+      "finishedTriangles": 9998,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 9.98,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.854,
+        "back": 0.854,
+        "right": 0.582,
+        "left": 0.582
+      },
+      "path": "finished_model/189_giant_glow_mushroom/189_giant_glow_mushroom_finished.glb"
+    },
+    {
+      "id": "190_magical_flower_bush",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 1252994,
+      "finishedTriangles": 14000,
+      "triangleReductionPct": 98.9,
+      "rawGlbMB": 21.51,
+      "finishedGlbMB": 0.93,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.881,
+        "back": 0.881,
+        "right": 0.881,
+        "left": 0.881
+      },
+      "path": "finished_model/190_magical_flower_bush/190_magical_flower_bush_finished.glb"
+    },
+    {
+      "id": "191_tall_fern_cluster",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 664592,
+      "finishedTriangles": 9999,
+      "triangleReductionPct": 98.5,
+      "rawGlbMB": 11.42,
+      "finishedGlbMB": 0.99,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.758,
+        "back": 0.758,
+        "right": 0.608,
+        "left": 0.608
+      },
+      "path": "finished_model/191_tall_fern_cluster/191_tall_fern_cluster_finished.glb"
+    },
+    {
+      "id": "90_fantasy_street_lamp",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 97830,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 92.8,
+      "rawGlbMB": 1.68,
+      "finishedGlbMB": 1.92,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.796,
+        "back": 0.796,
+        "right": 0.798,
+        "left": 0.798
+      },
+      "path": "finished_model/90_fantasy_street_lamp/90_fantasy_street_lamp_finished.glb"
+    },
+    {
+      "id": "96_red_fire_hydrant",
+      "batch": 3,
+      "group": "zero_api",
+      "mode": "radial",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 311236,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.8,
+      "rawGlbMB": 5.35,
+      "finishedGlbMB": 1.75,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.89,
+        "back": 0.89,
+        "right": 0.894,
+        "left": 0.894
+      },
+      "path": "finished_model/96_red_fire_hydrant/96_red_fire_hydrant_finished.glb"
+    },
+    {
+      "id": "161_inn_tavern",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 596070,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 10.24,
+      "finishedGlbMB": 1.85,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.976,
+        "right": 0.984,
+        "back": 0.973,
+        "left": 0.985
+      },
+      "path": "finished_model/161_inn_tavern/161_inn_tavern_finished.glb"
+    },
+    {
+      "id": "162_blacksmith_forge",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 577024,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 9.92,
+      "finishedGlbMB": 1.17,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.979,
+        "right": 0.979,
+        "back": 0.978,
+        "left": 0.977
+      },
+      "path": "finished_model/162_blacksmith_forge/162_blacksmith_forge_finished.glb"
+    },
+    {
+      "id": "163_alchemist_magic_shop",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 603002,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 98.0,
+      "rawGlbMB": 10.36,
+      "finishedGlbMB": 1.66,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.978,
+        "right": 0.981,
+        "back": 0.98,
+        "left": 0.981
+      },
+      "path": "finished_model/163_alchemist_magic_shop/163_alchemist_magic_shop_finished.glb"
+    },
+    {
+      "id": "165_rentable_cottage_a",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 651642,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 11.2,
+      "finishedGlbMB": 1.67,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.985,
+        "right": 0.989,
+        "back": 0.986,
+        "left": 0.989
+      },
+      "path": "finished_model/165_rentable_cottage_a/165_rentable_cottage_a_finished.glb"
+    },
+    {
+      "id": "166_rentable_cottage_b",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 531788,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.7,
+      "rawGlbMB": 9.14,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.962,
+        "right": 0.965,
+        "back": 0.963,
+        "left": 0.968
+      },
+      "path": "finished_model/166_rentable_cottage_b/166_rentable_cottage_b_finished.glb"
+    },
+    {
+      "id": "181_wind_temple_gate",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 430329,
+      "finishedTriangles": 11000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 7.39,
+      "finishedGlbMB": 1.21,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.943,
+        "right": 0.334,
+        "back": 0.944,
+        "left": 0.921
+      },
+      "path": "finished_model/181_wind_temple_gate/181_wind_temple_gate_finished.glb"
+    },
+    {
+      "id": "183_mossy_fox_shrine",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 585872,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 98.3,
+      "rawGlbMB": 10.06,
+      "finishedGlbMB": 1.39,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.976,
+        "right": 0.972,
+        "back": 0.975,
+        "left": 0.972
+      },
+      "path": "finished_model/183_mossy_fox_shrine/183_mossy_fox_shrine_finished.glb"
+    },
+    {
+      "id": "89_wooden_stone_well",
+      "batch": 3,
+      "group": "buildings_shrines",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 482696,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 8.29,
+      "finishedGlbMB": 1.57,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.958,
+        "right": 0.954,
+        "back": 0.96,
+        "left": 0.961
+      },
+      "path": "finished_model/89_wooden_stone_well/89_wooden_stone_well_finished.glb"
+    },
+    {
+      "id": "169_rustic_wooden_bench",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 248106,
+      "finishedTriangles": 7000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 4.26,
+      "finishedGlbMB": 1.58,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.944,
+        "right": 0.915,
+        "back": 0.948,
+        "left": 0.92
+      },
+      "path": "finished_model/169_rustic_wooden_bench/169_rustic_wooden_bench_finished.glb"
+    },
+    {
+      "id": "192_lotus_lily_rock",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 679918,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 98.5,
+      "rawGlbMB": 11.68,
+      "finishedGlbMB": 1.1,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.953,
+        "right": 0.962,
+        "back": 0.947,
+        "left": 0.965
+      },
+      "path": "finished_model/192_lotus_lily_rock/192_lotus_lily_rock_finished.glb"
+    },
+    {
+      "id": "91_wooden_bridge_arch",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 306908,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 97.1,
+      "rawGlbMB": 5.27,
+      "finishedGlbMB": 1.15,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.954,
+        "right": 0.92,
+        "back": 0.956,
+        "left": 0.92
+      },
+      "path": "finished_model/91_wooden_bridge_arch/91_wooden_bridge_arch_finished.glb"
+    },
+    {
+      "id": "92_wooden_supply_cart",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 423080,
+      "finishedTriangles": 9999,
+      "triangleReductionPct": 97.6,
+      "rawGlbMB": 7.27,
+      "finishedGlbMB": 1.61,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.884,
+        "right": 0.975,
+        "back": 0.882,
+        "left": 0.975
+      },
+      "path": "finished_model/92_wooden_supply_cart/92_wooden_supply_cart_finished.glb"
+    },
+    {
+      "id": "88_scifi_bunker_pod",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "metal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 429672,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 97.7,
+      "rawGlbMB": 7.38,
+      "finishedGlbMB": 1.83,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.968,
+        "right": 0.972,
+        "back": 0.971,
+        "left": 0.971
+      },
+      "path": "finished_model/88_scifi_bunker_pod/88_scifi_bunker_pod_finished.glb"
+    },
+    {
+      "id": "93_concrete_jersey_barrier",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "standard",
+      "textureRes": "1024x1024",
+      "rawTriangles": 340948,
+      "finishedTriangles": 6000,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 5.86,
+      "finishedGlbMB": 1.25,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.991,
+        "right": 0.978,
+        "back": 0.99,
+        "left": 0.98
+      },
+      "path": "finished_model/93_concrete_jersey_barrier/93_concrete_jersey_barrier_finished.glb"
+    },
+    {
+      "id": "94_cyber_vending_machine",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 470474,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 98.1,
+      "rawGlbMB": 8.08,
+      "finishedGlbMB": 1.74,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.953,
+        "right": 0.99,
+        "back": 0.98,
+        "left": 0.995
+      },
+      "path": "finished_model/94_cyber_vending_machine/94_cyber_vending_machine_finished.glb"
+    },
+    {
+      "id": "95_scifi_energy_generator",
+      "batch": 3,
+      "group": "props_scifi",
+      "mode": "mv4",
+      "style": "plasma",
+      "textureRes": "1024x1024",
+      "rawTriangles": 585912,
+      "finishedTriangles": 11000,
+      "triangleReductionPct": 98.1,
+      "rawGlbMB": 10.07,
+      "finishedGlbMB": 1.63,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.983,
+        "right": 0.991,
+        "back": 0.984,
+        "left": 0.991
+      },
+      "path": "finished_model/95_scifi_energy_generator/95_scifi_energy_generator_finished.glb"
+    },
+    {
+      "id": "193_jade_spirit_fox",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 387036,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 6.65,
+      "finishedGlbMB": 1.54,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.928,
+        "right": 0.97,
+        "back": 0.968,
+        "left": 0.971
+      },
+      "path": "finished_model/193_jade_spirit_fox/193_jade_spirit_fox_finished.glb"
+    },
+    {
+      "id": "194_meadow_sika_deer",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 222810,
+      "finishedTriangles": 10000,
+      "triangleReductionPct": 95.5,
+      "rawGlbMB": 3.83,
+      "finishedGlbMB": 1.56,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.93,
+        "right": 0.94,
+        "back": 0.939,
+        "left": 0.943
+      },
+      "path": "finished_model/194_meadow_sika_deer/194_meadow_sika_deer_finished.glb"
+    },
+    {
+      "id": "195_songbird_finch",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 433800,
+      "finishedTriangles": 7999,
+      "triangleReductionPct": 98.2,
+      "rawGlbMB": 7.45,
+      "finishedGlbMB": 1.43,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.957,
+        "right": 0.973,
+        "back": 0.967,
+        "left": 0.975
+      },
+      "path": "finished_model/195_songbird_finch/195_songbird_finch_finished.glb"
+    },
+    {
+      "id": "196_emerald_swamp_frog",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 549619,
+      "finishedTriangles": 8999,
+      "triangleReductionPct": 98.4,
+      "rawGlbMB": 9.44,
+      "finishedGlbMB": 1.42,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.98,
+        "right": 0.984,
+        "back": 0.989,
+        "left": 0.983
+      },
+      "path": "finished_model/196_emerald_swamp_frog/196_emerald_swamp_frog_finished.glb"
+    },
+    {
+      "id": "197_golden_carp_koi",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 343340,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 5.9,
+      "finishedGlbMB": 1.7,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.972,
+        "right": 0.975,
+        "back": 0.97,
+        "left": 0.969
+      },
+      "path": "finished_model/197_golden_carp_koi/197_golden_carp_koi_finished.glb"
+    },
+    {
+      "id": "198_mossy_forest_rabbit",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 358792,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 97.5,
+      "rawGlbMB": 6.17,
+      "finishedGlbMB": 1.64,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.96,
+        "right": 0.962,
+        "back": 0.966,
+        "left": 0.976
+      },
+      "path": "finished_model/198_mossy_forest_rabbit/198_mossy_forest_rabbit_finished.glb"
+    },
+    {
+      "id": "199_crystal_scarab_beetle",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "crystal",
+      "textureRes": "1024x1024",
+      "rawTriangles": 350542,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 97.4,
+      "rawGlbMB": 6.02,
+      "finishedGlbMB": 1.67,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.961,
+        "right": 0.97,
+        "back": 0.959,
+        "left": 0.962
+      },
+      "path": "finished_model/199_crystal_scarab_beetle/199_crystal_scarab_beetle_finished.glb"
+    },
+    {
+      "id": "200_white_meadow_crane",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 221057,
+      "finishedTriangles": 9000,
+      "triangleReductionPct": 95.9,
+      "rawGlbMB": 3.8,
+      "finishedGlbMB": 1.67,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.893,
+        "right": 0.909,
+        "back": 0.892,
+        "left": 0.917
+      },
+      "path": "finished_model/200_white_meadow_crane/200_white_meadow_crane_finished.glb"
+    },
+    {
+      "id": "97_swamp_hydraling",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 561955,
+      "finishedTriangles": 11999,
+      "triangleReductionPct": 97.9,
+      "rawGlbMB": 9.66,
+      "finishedGlbMB": 1.6,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.926,
+        "right": 0.954,
+        "back": 0.926,
+        "left": 0.949
+      },
+      "path": "finished_model/97_swamp_hydraling/97_swamp_hydraling_finished.glb"
+    },
+    {
+      "id": "98_sand_worm_beast",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 392082,
+      "finishedTriangles": 11000,
+      "triangleReductionPct": 97.2,
+      "rawGlbMB": 6.74,
+      "finishedGlbMB": 1.64,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.88,
+        "right": 0.919,
+        "back": 0.955,
+        "left": 0.918
+      },
+      "path": "finished_model/98_sand_worm_beast/98_sand_worm_beast_finished.glb"
+    },
+    {
+      "id": "99_cyclops_brute",
+      "batch": 3,
+      "group": "creatures",
+      "mode": "mv4",
+      "style": "organic",
+      "textureRes": "1024x1024",
+      "rawTriangles": 440714,
+      "finishedTriangles": 12000,
+      "triangleReductionPct": 97.3,
+      "rawGlbMB": 7.57,
+      "finishedGlbMB": 1.62,
+      "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.974,
+        "right": 0.966,
+        "back": 0.976,
+        "left": 0.971
+      },
+      "path": "finished_model/99_cyclops_brute/99_cyclops_brute_finished.glb"
     }
   ]
 }
