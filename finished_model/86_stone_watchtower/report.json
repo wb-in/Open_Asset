@@ -1,0 +1,19 @@
+{
+  "id": "86_stone_watchtower",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 541108,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 9.3,
+  "finishedGlbMB": 1.61,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.914,
+    "back": 0.914,
+    "right": 0.917,
+    "left": 0.917
+  },
+  "elapsedSec": 50.2
+}

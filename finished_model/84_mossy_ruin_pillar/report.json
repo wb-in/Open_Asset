@@ -1,0 +1,19 @@
+{
+  "id": "84_mossy_ruin_pillar",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 286326,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 4.92,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.902,
+    "back": 0.902,
+    "right": 0.889,
+    "left": 0.888
+  },
+  "elapsedSec": 36.0
+}

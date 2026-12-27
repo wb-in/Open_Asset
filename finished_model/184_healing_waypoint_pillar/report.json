@@ -1,0 +1,19 @@
+{
+  "id": "184_healing_waypoint_pillar",
+  "mode": "radial",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 390585,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 6.71,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.728,
+    "back": 0.729,
+    "right": 0.691,
+    "left": 0.691
+  },
+  "elapsedSec": 46.9
+}

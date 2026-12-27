@@ -1,0 +1,19 @@
+{
+  "id": "106_pit_fiend_colossus",
+  "mode": "mv4",
+  "style": "lava",
+  "textureRes": 1024,
+  "rawTriangles": 437678,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 7.52,
+  "finishedGlbMB": 1.48,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.961,
+    "right": 0.977,
+    "back": 0.961,
+    "left": 0.975
+  },
+  "elapsedSec": 61.3
+}

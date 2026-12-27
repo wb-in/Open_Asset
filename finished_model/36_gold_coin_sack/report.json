@@ -1,0 +1,19 @@
+{
+  "id": "36_gold_coin_sack",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 587022,
+  "finishedTriangles": 6999,
+  "triangleReductionPct": 98.8,
+  "rawGlbMB": 10.09,
+  "finishedGlbMB": 1.23,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.846,
+    "back": 0.846,
+    "right": 0.846,
+    "left": 0.846
+  },
+  "elapsedSec": 65.3
+}

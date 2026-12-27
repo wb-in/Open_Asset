@@ -1,0 +1,19 @@
+{
+  "id": "168_wooden_supply_crate",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 709226,
+  "finishedTriangles": 5999,
+  "triangleReductionPct": 99.2,
+  "rawGlbMB": 12.18,
+  "finishedGlbMB": 1.59,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.851,
+    "back": 0.851,
+    "right": 0.847,
+    "left": 0.847
+  },
+  "elapsedSec": 73.6
+}

@@ -1,0 +1,19 @@
+{
+  "id": "101_forest_unicorn",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 253828,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 95.3,
+  "rawGlbMB": 4.36,
+  "finishedGlbMB": 1.74,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.916,
+    "right": 0.932,
+    "back": 0.926,
+    "left": 0.924
+  },
+  "elapsedSec": 33.7
+}

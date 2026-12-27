@@ -1,0 +1,19 @@
+{
+  "id": "104_shadow_panther",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 210408,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 95.2,
+  "rawGlbMB": 3.62,
+  "finishedGlbMB": 1.53,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.965,
+    "right": 0.968,
+    "back": 0.963,
+    "left": 0.97
+  },
+  "elapsedSec": 34.9
+}

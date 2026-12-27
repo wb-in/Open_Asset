@@ -1,0 +1,19 @@
+{
+  "id": "32_tavern_lantern",
+  "mode": "radial",
+  "style": "lava",
+  "textureRes": 1024,
+  "rawTriangles": 329838,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 5.67,
+  "finishedGlbMB": 1.25,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.589,
+    "back": 0.589,
+    "right": 0.582,
+    "left": 0.582
+  },
+  "elapsedSec": 32.5
+}

@@ -1,0 +1,19 @@
+{
+  "id": "40_iron_fire_brazier",
+  "mode": "radial",
+  "style": "metal",
+  "textureRes": 1024,
+  "rawTriangles": 386844,
+  "finishedTriangles": 6998,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 6.65,
+  "finishedGlbMB": 1.48,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.505,
+    "back": 0.505,
+    "right": 0.494,
+    "left": 0.494
+  },
+  "elapsedSec": 43.1
+}

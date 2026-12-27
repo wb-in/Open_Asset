@@ -1,0 +1,19 @@
+{
+  "id": "82_desert_cactus_rock",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 252738,
+  "finishedTriangles": 7000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 4.34,
+  "finishedGlbMB": 1.72,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.849,
+    "back": 0.849,
+    "right": 0.651,
+    "left": 0.651
+  },
+  "elapsedSec": 31.4
+}

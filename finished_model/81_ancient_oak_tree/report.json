@@ -1,0 +1,19 @@
+{
+  "id": "81_ancient_oak_tree",
+  "mode": "radial",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 1462395,
+  "finishedTriangles": 14999,
+  "triangleReductionPct": 99.0,
+  "rawGlbMB": 25.1,
+  "finishedGlbMB": 1.05,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.822,
+    "back": 0.822,
+    "right": 0.772,
+    "left": 0.769
+  },
+  "elapsedSec": 127.5
+}

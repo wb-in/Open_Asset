@@ -1,0 +1,19 @@
+{
+  "id": "83_glowing_crystal_cluster",
+  "mode": "radial",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 466494,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 8.02,
+  "finishedGlbMB": 1.37,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.815,
+    "back": 0.815,
+    "right": 0.782,
+    "left": 0.782
+  },
+  "elapsedSec": 53.0
+}

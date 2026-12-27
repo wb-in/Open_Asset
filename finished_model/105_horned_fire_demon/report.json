@@ -1,0 +1,19 @@
+{
+  "id": "105_horned_fire_demon",
+  "mode": "mv4",
+  "style": "lava",
+  "textureRes": 1024,
+  "rawTriangles": 422876,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 7.27,
+  "finishedGlbMB": 1.49,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.947,
+    "right": 0.927,
+    "back": 0.947,
+    "left": 0.926
+  },
+  "elapsedSec": 50.9
+}

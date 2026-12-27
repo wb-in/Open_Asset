@@ -1,0 +1,19 @@
+{
+  "id": "39_medieval_camp_tent",
+  "mode": "radial",
+  "style": "standard",
+  "textureRes": 1024,
+  "rawTriangles": 421960,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 98.1,
+  "rawGlbMB": 7.25,
+  "finishedGlbMB": 1.19,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.767,
+    "back": 0.767,
+    "right": 0.743,
+    "left": 0.743
+  },
+  "elapsedSec": 45.3
+}

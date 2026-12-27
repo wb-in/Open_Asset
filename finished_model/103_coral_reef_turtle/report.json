@@ -1,0 +1,19 @@
+{
+  "id": "103_coral_reef_turtle",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 380442,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 96.8,
+  "rawGlbMB": 6.54,
+  "finishedGlbMB": 1.55,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.955,
+    "right": 0.956,
+    "back": 0.952,
+    "left": 0.954
+  },
+  "elapsedSec": 51.0
+}

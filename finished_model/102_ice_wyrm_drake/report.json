@@ -1,0 +1,19 @@
+{
+  "id": "102_ice_wyrm_drake",
+  "mode": "mv4",
+  "style": "crystal",
+  "textureRes": 1024,
+  "rawTriangles": 417140,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.1,
+  "rawGlbMB": 7.17,
+  "finishedGlbMB": 1.8,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.933,
+    "right": 0.966,
+    "back": 0.935,
+    "left": 0.961
+  },
+  "elapsedSec": 60.6
+}

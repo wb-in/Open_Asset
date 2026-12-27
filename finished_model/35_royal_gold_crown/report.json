@@ -1,0 +1,19 @@
+{
+  "id": "35_royal_gold_crown",
+  "mode": "radial",
+  "style": "gold",
+  "textureRes": 1024,
+  "rawTriangles": 433734,
+  "finishedTriangles": 8000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.45,
+  "finishedGlbMB": 1.45,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.817,
+    "back": 0.817,
+    "right": 0.728,
+    "left": 0.728
+  },
+  "elapsedSec": 47.2
+}

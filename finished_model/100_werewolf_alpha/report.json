@@ -1,0 +1,19 @@
+{
+  "id": "100_werewolf_alpha",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": 1024,
+  "rawTriangles": 462056,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.4,
+  "rawGlbMB": 7.94,
+  "finishedGlbMB": 1.22,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.952,
+    "right": 0.948,
+    "back": 0.942,
+    "left": 0.943
+  },
+  "elapsedSec": 53.8
+}
