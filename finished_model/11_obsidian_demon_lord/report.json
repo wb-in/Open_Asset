@@ -1,0 +1,28 @@
+{
+  "asset": "11_obsidian_demon_lord",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 51.1,
+  "raw": {
+    "vertices": 178528,
+    "triangles": 357064,
+    "size_bytes": 6427892
+  },
+  "finished": {
+    "file": "11_obsidian_demon_lord_finished.glb",
+    "vertices": 5996,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.6,
+    "size_bytes": 3401916,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.957,
+      "side_1": 0.4429,
+      "side_2": 0.4647,
+      "back": 0.9464
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "asset": "12_spider_queen",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 54.7,
+  "raw": {
+    "vertices": 214302,
+    "triangles": 428599,
+    "size_bytes": 7715600
+  },
+  "finished": {
+    "file": "12_spider_queen_finished.glb",
+    "vertices": 5995,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.2,
+    "size_bytes": 3396764,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9539,
+      "side_1": 0.9623,
+      "side_2": 0.9701,
+      "back": 0.9644
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

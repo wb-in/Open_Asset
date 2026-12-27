@@ -1,0 +1,28 @@
+{
+  "asset": "13_dire_wolf",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 53.5,
+  "raw": {
+    "vertices": 212315,
+    "triangles": 425906,
+    "size_bytes": 7659440
+  },
+  "finished": {
+    "file": "13_dire_wolf_finished.glb",
+    "vertices": 5362,
+    "triangles": 12000,
+    "triangle_reduction_pct": 97.2,
+    "size_bytes": 3488748,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.919,
+      "side_1": 0.954,
+      "side_2": 0.9552,
+      "back": 0.9268
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

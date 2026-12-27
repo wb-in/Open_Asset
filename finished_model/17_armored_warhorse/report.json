@@ -1,0 +1,28 @@
+{
+  "asset": "17_armored_warhorse",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 51.5,
+  "raw": {
+    "vertices": 185789,
+    "triangles": 371878,
+    "size_bytes": 6692792
+  },
+  "finished": {
+    "file": "17_armored_warhorse_finished.glb",
+    "vertices": 5841,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.8,
+    "size_bytes": 3464932,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9703,
+      "side_1": 0.9675,
+      "side_2": 0.9685,
+      "back": 0.9681
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

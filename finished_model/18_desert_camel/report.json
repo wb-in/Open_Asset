@@ -1,0 +1,28 @@
+{
+  "asset": "18_desert_camel",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 51.5,
+  "raw": {
+    "vertices": 177113,
+    "triangles": 354286,
+    "size_bytes": 6377576
+  },
+  "finished": {
+    "file": "18_desert_camel_finished.glb",
+    "vertices": 5970,
+    "triangles": 12000,
+    "triangle_reduction_pct": 96.6,
+    "size_bytes": 3296128,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9329,
+      "side_1": 0.9394,
+      "side_2": 0.9355,
+      "back": 0.928
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

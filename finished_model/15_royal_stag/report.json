@@ -1,0 +1,28 @@
+{
+  "asset": "15_royal_stag",
+  "mode": "mv4",
+  "style": "default",
+  "elapsed_seconds": 40.4,
+  "raw": {
+    "vertices": 92977,
+    "triangles": 185958,
+    "size_bytes": 3348000
+  },
+  "finished": {
+    "file": "15_royal_stag_finished.glb",
+    "vertices": 5998,
+    "triangles": 12000,
+    "triangle_reduction_pct": 93.5,
+    "size_bytes": 3032488,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9252,
+      "side_1": 0.9274,
+      "side_2": 0.9244,
+      "back": 0.925
+    },
+    "direct_coverage_pct": 100.0
+  }
+}
