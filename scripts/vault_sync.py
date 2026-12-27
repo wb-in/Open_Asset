@@ -109,6 +109,7 @@ def _try_blender_polish(
     in_glb: Path,
     out_glb: Path,
     max_tris: int = 15000,
+    bake_ao: bool = True,
 ) -> tuple[bool, str, dict | None]:
     if not BLENDER_SCRIPT.exists():
         return False, "blender_polish.py missing", None
@@ -128,7 +129,9 @@ def _try_blender_polish(
             "--max-tris", str(max_tris),
             "--json-out", str(report_path),
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+        if not bake_ao:
+            cmd.append("--no-ao")
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
         if res.returncode != 0 or not out_glb.exists():
             tail = (res.stderr or res.stdout or "").strip()[-240:]
             return False, f"Blender failed (code {res.returncode}): {tail}", None
@@ -136,11 +139,13 @@ def _try_blender_polish(
         if report_path.exists():
             report_path.unlink()
         if stats:
+            ao_tag = stats.get("aoStatus") or ("AO" if stats.get("aoBaked") else "no-AO")
             status = (
-                f"Blender {stats['blenderVersion'].split()[0]} OK (v{stats.get('polishVersion', 2)}): "
+                f"Blender {stats['blenderVersion'].split()[0]} OK (v{stats.get('polishVersion', 3)}): "
                 f"{stats['trisBefore']:,}->{stats['trisAfter']:,} tris, "
                 f"shells={stats.get('shellsBefore', '?')}, "
-                f"dropped_islands={stats['removedIslands']} ({stats.get('droppedTris', 0)} tris)"
+                f"dropped={stats['removedIslands']} ({stats.get('droppedTris', 0)} tris), "
+                f"{ao_tag}"
             )
         else:
             status = "Blender OK"
@@ -149,6 +154,71 @@ def _try_blender_polish(
         if report_path.exists():
             report_path.unlink()
         return False, f"Blender error: {exc}", None
+
+GLTFPACK_URL = "https://github.com/zeux/meshoptimizer/releases/download/v1.3/gltfpack-ubuntu.zip"
+GLTFPACK_CACHE = Path("/tmp/gltfpack_bin/gltfpack")
+
+
+def _ensure_gltfpack() -> tuple[str | None, str]:
+    found = shutil.which("gltfpack")
+    if found:
+        return found, "found"
+    if GLTFPACK_CACHE.exists():
+        return str(GLTFPACK_CACHE), "cached"
+    try:
+        import stat
+        import urllib.request
+        import zipfile
+
+        GLTFPACK_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        zip_path = GLTFPACK_CACHE.parent / "gltfpack-ubuntu.zip"
+        print("  [gltfpack] Downloading meshoptimizer gltfpack v1.3...", flush=True)
+        urllib.request.urlretrieve(GLTFPACK_URL, zip_path)
+        with zipfile.ZipFile(zip_path, "r") as zf:
+            zf.extractall(GLTFPACK_CACHE.parent)
+        zip_path.unlink(missing_ok=True)
+        if not GLTFPACK_CACHE.exists():
+            return None, "gltfpack binary missing after unzip"
+        GLTFPACK_CACHE.chmod(GLTFPACK_CACHE.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
+        return str(GLTFPACK_CACHE), "downloaded"
+    except Exception as exc:
+        return None, f"download failed: {exc}"
+
+
+def _try_gltfpack_compress(in_glb: Path, out_glb: Path) -> tuple[bool, str, dict | None]:
+    gp, msg = _ensure_gltfpack()
+    if not gp:
+        return False, f"gltfpack skipped ({msg})", None
+    try:
+        cmd = [
+            gp,
+            "-i", str(in_glb),
+            "-o", str(out_glb),
+            "-cc",
+            "-tw",
+            "-tq", "color", "8",
+            "-tq", "normal", "10",
+            "-kn",
+            "-km",
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+        if res.returncode != 0 or not out_glb.exists():
+            tail = (res.stderr or res.stdout or "").strip()[-200:]
+            return False, f"gltfpack failed (code {res.returncode}): {tail}", None
+        in_b = in_glb.stat().st_size
+        out_b = out_glb.stat().st_size
+        ratio = (in_b / out_b) if out_b > 0 else 1.0
+        stats = {
+            "version": "1.3",
+            "flags": "-cc -tw -tq color 8 -tq normal 10 -kn -km",
+            "inputBytes": in_b,
+            "bytes": out_b,
+            "ratio": round(ratio, 2),
+        }
+        return True, f"gltfpack OK: {in_b//1024}KB -> {out_b//1024}KB ({ratio:.1f}x smaller)", stats
+    except Exception as exc:
+        return False, f"gltfpack error: {exc}", None
+
 
 def _ensure_hd_deps() -> tuple[bool, str]:
     missing = []
@@ -203,6 +273,8 @@ def backup_from_factory(
     polish_blender: bool = False,
     blender_max_tris: int = 15000,
     blender_limit: int = 6,
+    bake_ao: bool = True,
+    compress_mobile: bool = True,
 ) -> dict[str, dict]:
     inp_dir = factory_dir / "input"
     dl_dir = factory_dir / "download"
@@ -317,12 +389,12 @@ def backup_from_factory(
                 or src_copied
                 or not game_glb_path.exists()
                 or not (blender_stats or {}).get('uvSafe')
-                or int((blender_stats or {}).get('polishVersion') or 0) < 2
+                or int((blender_stats or {}).get('polishVersion') or 0) < 3
             )
         )
         if blender_needed and (blender_limit <= 0 or blender_runs < blender_limit or sf3d_updated):
             print(f"  [Blender] Polishing {base} (max_tris={blender_max_tris})...", flush=True)
-            b_ok, b_msg, b_stats = _try_blender_polish(blender_src, game_glb_path, max_tris=blender_max_tris)
+            b_ok, b_msg, b_stats = _try_blender_polish(blender_src, game_glb_path, max_tris=blender_max_tris, bake_ao=bake_ao)
             blender_runs += 1
             blender_status = b_msg
             blender_stats = b_stats
@@ -337,6 +409,33 @@ def backup_from_factory(
                     "triangles": (b_stats or {}).get("trisAfter"),
                 }
                 needs_preview = True
+
+        mobile_file_name = meta.get("mobileModel")
+        gltfpack_status = meta.get("gltfpackStatus")
+        gltfpack_stats = meta.get("gltfpackStats")
+        mobile_glb_path = (folder / f"{sf3d_glb.stem}_mobile.glb") if sf3d_glb is not None else None
+        mobile_needed = (
+            compress_mobile
+            and game_glb_path is not None
+            and game_glb_path.exists()
+            and mobile_glb_path is not None
+            and (needs_preview or not mobile_glb_path.exists())
+        )
+        if mobile_needed:
+            gp_ok, gp_msg, gp_stats = _try_gltfpack_compress(game_glb_path, mobile_glb_path)
+            gltfpack_status = gp_msg
+            gltfpack_stats = gp_stats
+            print(f"  [gltfpack] {base}: {gp_msg}", flush=True)
+            if gp_ok:
+                mobile_file_name = mobile_glb_path.name
+                models_meta[mobile_glb_path.name] = {
+                    "filename": mobile_glb_path.name,
+                    "engine": "SF3D_MOBILE",
+                    "sizeBytes": mobile_glb_path.stat().st_size,
+                    "vertices": (blender_stats or {}).get("vertsAfter"),
+                    "triangles": (blender_stats or {}).get("trisAfter"),
+                    "ratio": (gp_stats or {}).get("ratio"),
+                }
 
         preview_target = (
             game_glb_path
@@ -366,6 +465,9 @@ def backup_from_factory(
             "gameModel": game_file_name if (game_glb_path is not None and game_glb_path.exists()) else None,
             "blenderStatus": blender_status,
             "blenderStats": blender_stats,
+            "mobileModel": mobile_file_name if (mobile_glb_path is not None and mobile_glb_path.exists()) else None,
+            "gltfpackStatus": gltfpack_status,
+            "gltfpackStats": gltfpack_stats,
             "previewStats": preview_stats,
             "models": models_meta,
             "lastSyncedUtc": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -497,6 +599,8 @@ def main() -> int:
     ap.add_argument("--no-blender", action="store_true", help="Disable automatic Blender mesh polish")
     ap.add_argument("--blender-max-tris", type=int, default=15000)
     ap.add_argument("--blender-limit", type=int, default=6, help="Max backlog models to polish per CI run (0 = all)")
+    ap.add_argument("--no-ao", action="store_true", help="Disable Blender Ambient Occlusion baking")
+    ap.add_argument("--no-gltfpack", action="store_true", help="Disable gltfpack mobile GLB compression")
     args = ap.parse_args()
     backup_from_factory(
         args.factory_dir,
@@ -507,6 +611,8 @@ def main() -> int:
         polish_blender=not args.no_blender,
         blender_max_tris=args.blender_max_tris,
         blender_limit=args.blender_limit,
+        bake_ao=not args.no_ao,
+        compress_mobile=not args.no_gltfpack,
     )
     if args.cleanup:
         removed = cleanup_factory_older_than(args.factory_dir, args.vault_dir, args.min_age_hours)

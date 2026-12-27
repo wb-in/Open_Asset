@@ -1,4 +1,4 @@
-"""Proprietary headless Blender auto-polish pipeline for SF3D / HD GLB assets.
+"""Proprietary headless Blender auto-polish + AO bake pipeline for SF3D / HD GLB assets.
 
 Copyright (c) 2026 Tamal Mitra (tamalmitra1@gmail.com) — All Rights Reserved.
 NOT open source. Stored privately inside wb-in/Open_Asset.
@@ -18,9 +18,10 @@ from pathlib import Path
 
 import bmesh
 import bpy
+import numpy as np
 from mathutils import Vector
 
-POLISH_VERSION = 2
+POLISH_VERSION = 3
 
 
 def _parse_args() -> argparse.Namespace:
@@ -35,6 +36,11 @@ def _parse_args() -> argparse.Namespace:
     ap.add_argument("--max-tris", type=int, default=15000)
     ap.add_argument("--min-island-ratio", type=float, default=0.002)
     ap.add_argument("--max-drop-ratio", type=float, default=0.05)
+    ap.add_argument("--no-ao", action="store_true")
+    ap.add_argument("--ao-strength", type=float, default=0.35)
+    ap.add_argument("--ao-res", type=int, default=512)
+    ap.add_argument("--ao-samples", type=int, default=12)
+    ap.add_argument("--ao-distance-ratio", type=float, default=0.22)
     ap.add_argument("--json-out", type=Path, default=None)
     return ap.parse_args(argv)
 
@@ -63,8 +69,6 @@ def _remove_tiny_3d_shells(
     SF3D / xatlas meshes split surfaces into thousands of tiny UV islands.
     Connecting faces by quantized 3D vertex position (NOT mesh edge/UV index)
     prevents UV seams from ever being misclassified as floating dust.
-
-    Returns: (shells_before, removed_shells, removed_faces)
     """
     bm.verts.ensure_lookup_table()
     bm.faces.ensure_lookup_table()
@@ -77,14 +81,10 @@ def _remove_tiny_3d_shells(
     xs = [v.co.x for v in bm.verts]
     ys = [v.co.y for v in bm.verts]
     zs = [v.co.z for v in bm.verts]
-    dx = max(xs) - min(xs)
-    dy = max(ys) - min(ys)
-    dz = max(zs) - min(zs)
-    diag = math.sqrt(dx * dx + dy * dy + dz * dz) or 1.0
+    diag = math.sqrt((max(xs) - min(xs)) ** 2 + (max(ys) - min(ys)) ** 2 + (max(zs) - min(zs)) ** 2) or 1.0
     eps = max(1e-6, diag * 1e-4)
     inv_eps = 1.0 / eps
 
-    # Map every vertex to its quantized 3D position key so UV-split duplicates join cleanly.
     vert_key = [
         (int(round(v.co.x * inv_eps)), int(round(v.co.y * inv_eps)), int(round(v.co.z * inv_eps)))
         for v in bm.verts
@@ -125,7 +125,6 @@ def _remove_tiny_3d_shells(
     cutoff = max(4, int(total * min_ratio))
     drop_budget = int(total * max_drop_ratio)
 
-    # Sort smallest first so we respect the safety drop budget cleanly.
     candidates = sorted(
         (c for c in components if len(c) < cutoff and len(c) < largest),
         key=len,
@@ -158,7 +157,6 @@ def _ground_and_center(obj) -> tuple[list[float], list[float]]:
     cx = 0.5 * (min(xs) + max(xs))
     cy = 0.5 * (min(ys) + max(ys))
     min_z = min(zs)
-    # In Blender Z-up, moving Z by -min_z seats the model flush on glTF floor Y = 0.0.
     obj.location += Vector((-cx, -cy, -min_z))
     _select_only(obj)
     bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
@@ -185,6 +183,145 @@ def _polish_materials(obj) -> None:
                         node.inputs["Roughness"].default_value = max(
                             0.45, min(0.95, node.inputs["Roughness"].default_value)
                         )
+
+
+def _find_base_color_image_node(node, depth: int = 0):
+    if depth > 4 or node is None:
+        return None
+    if node.type == "TEX_IMAGE" and node.image is not None:
+        return node
+    for inp in node.inputs:
+        if inp.is_linked:
+            for lk in inp.links:
+                found = _find_base_color_image_node(lk.from_node, depth + 1)
+                if found is not None:
+                    return found
+    return None
+
+
+def _bilinear_resize_gray(arr: np.ndarray, out_h: int, out_w: int) -> np.ndarray:
+    in_h, in_w = arr.shape
+    if in_h == out_h and in_w == out_w:
+        return arr
+    ys = np.linspace(0.0, in_h - 1, out_h, dtype=np.float32)
+    xs = np.linspace(0.0, in_w - 1, out_w, dtype=np.float32)
+    y0 = np.floor(ys).astype(np.int64)
+    x0 = np.floor(xs).astype(np.int64)
+    y1 = np.minimum(y0 + 1, in_h - 1)
+    x1 = np.minimum(x0 + 1, in_w - 1)
+    fy = (ys - y0)[:, None]
+    fx = (xs - x0)[None, :]
+    top = arr[y0[:, None], x0[None, :]] * (1.0 - fx) + arr[y0[:, None], x1[None, :]] * fx
+    bot = arr[y1[:, None], x0[None, :]] * (1.0 - fx) + arr[y1[:, None], x1[None, :]] * fx
+    return top * (1.0 - fy) + bot * fy
+
+
+def _bake_soft_ao_into_basecolor(
+    obj,
+    diag: float,
+    ao_strength: float,
+    ao_res: int,
+    ao_samples: int,
+    ao_dist_ratio: float,
+    tmp_dir: Path,
+) -> tuple[bool, str, float | None, list[Path]]:
+    """Bake gentle Ambient Occlusion via Cycles EMIT pass and multiply into baseColorTexture."""
+    temp_files: list[Path] = []
+    if not obj.data.uv_layers:
+        return False, "skipped (no UVs)", None, temp_files
+    if not obj.material_slots or not obj.material_slots[0].material:
+        return False, "skipped (no material)", None, temp_files
+    mat = obj.material_slots[0].material
+    if not mat.use_nodes or not mat.node_tree:
+        return False, "skipped (no node tree)", None, temp_files
+
+    nt = mat.node_tree
+    out_node = next((n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"), None)
+    bsdf_node = next((n for n in nt.nodes if n.type == "BSDF_PRINCIPLED"), None)
+    if out_node is None or bsdf_node is None:
+        return False, "skipped (missing Principled/Output)", None, temp_files
+
+    bc_input = bsdf_node.inputs.get("Base Color")
+    if bc_input is None or not bc_input.is_linked:
+        return False, "skipped (no linked baseColorTexture)", None, temp_files
+    base_node = _find_base_color_image_node(bc_input.links[0].from_node)
+    if base_node is None or base_node.image is None:
+        return False, "skipped (baseColor image not found)", None, temp_files
+    base_img = base_node.image
+    base_w, base_h = int(base_img.size[0]), int(base_img.size[1])
+    if base_w <= 0 or base_h <= 0:
+        return False, "skipped (empty baseColor image)", None, temp_files
+
+    orig_surface_from = out_node.inputs["Surface"].links[0].from_socket if out_node.inputs["Surface"].is_linked else None
+    orig_engine = bpy.context.scene.render.engine
+    orig_colorspace = base_img.colorspace_settings.name
+
+    ao_img = bpy.data.images.new("TempAOBake", width=ao_res, height=ao_res, alpha=False, float_buffer=True)
+    ao_img.colorspace_settings.name = "Non-Color"
+    ao_node = nt.nodes.new("ShaderNodeAmbientOcclusion")
+    ao_node.samples = max(4, int(ao_samples))
+    ao_node.inputs["Distance"].default_value = max(0.05, diag * ao_dist_ratio)
+    emit_node = nt.nodes.new("ShaderNodeEmission")
+    bake_tex = nt.nodes.new("ShaderNodeTexImage")
+    bake_tex.image = ao_img
+
+    try:
+        nt.links.new(ao_node.outputs["AO"], emit_node.inputs["Color"])
+        nt.links.new(emit_node.outputs["Emission"], out_node.inputs["Surface"])
+
+        for n in nt.nodes:
+            n.select = False
+        bake_tex.select = True
+        nt.nodes.active = bake_tex
+
+        scene = bpy.context.scene
+        scene.render.engine = "CYCLES"
+        scene.cycles.device = "CPU"
+        scene.cycles.samples = 2
+        scene.cycles.max_bounces = 2
+        scene.cycles.use_denoising = False
+        scene.cycles.use_adaptive_sampling = False
+        scene.render.bake.margin = 6
+        scene.render.bake.use_clear = True
+
+        _select_only(obj)
+        bpy.ops.object.bake(type="EMIT")
+
+        ao_px = np.empty(ao_res * ao_res * 4, dtype=np.float32)
+        ao_img.pixels.foreach_get(ao_px)
+        ao_gray = np.clip(ao_px.reshape((ao_res, ao_res, 4))[..., 0], 0.0, 1.0)
+        ao_mean = float(ao_gray.mean())
+        if ao_mean < 0.05 or ao_mean > 0.999:
+            return False, f"skipped (degenerate bake mean={ao_mean:.3f})", round(ao_mean, 4), temp_files
+
+        ao_up = _bilinear_resize_gray(ao_gray, base_h, base_w)
+        # Soft crevice shading only — never crushes darks to pitch black.
+        factor = 1.0 - max(0.0, min(0.65, ao_strength)) * np.clip(1.0 - ao_up, 0.0, 1.0)
+
+        base_px = np.empty(base_w * base_h * 4, dtype=np.float32)
+        base_img.pixels.foreach_get(base_px)
+        base_arr = base_px.reshape((base_h, base_w, 4))
+        base_arr[..., :3] = np.clip(base_arr[..., :3] * factor[..., None], 0.0, 1.0)
+        tmp_png = tmp_dir / ".ao_baked_basecolor.png"
+        out_img = bpy.data.images.new("AOBakedBaseColor", width=base_w, height=base_h, alpha=True)
+        out_img.colorspace_settings.name = orig_colorspace
+        out_img.pixels.foreach_set(base_arr.ravel())
+        out_img.filepath_raw = str(tmp_png)
+        out_img.file_format = "PNG"
+        out_img.save()
+        out_img.pack()
+        base_node.image = out_img
+        temp_files.append(tmp_png)
+
+        return True, f"AO OK (mean={ao_mean:.2f}, str={ao_strength:.2f}, {ao_res}px)", round(ao_mean, 4), temp_files
+    finally:
+        if orig_surface_from is not None:
+            nt.links.new(orig_surface_from, out_node.inputs["Surface"])
+        nt.nodes.remove(ao_node)
+        nt.nodes.remove(emit_node)
+        nt.nodes.remove(bake_tex)
+        bpy.data.images.remove(ao_img)
+        bpy.context.scene.render.engine = orig_engine
 
 
 def main() -> int:
@@ -221,7 +358,7 @@ def main() -> int:
     bm.free()
     obj.data.update()
 
-    # 2. UV-safe Decimation: delimit={'UV'} prevents collapsing across UV islands!
+    # 2. UV-safe Decimation: delimit={'UV'} prevents collapsing across UV islands.
     tris_cur = _count_tris(obj.data)
     decimated = False
     if args.max_tris > 0 and tris_cur > args.max_tris:
@@ -249,26 +386,55 @@ def main() -> int:
 
     # 4. Center X/Y and seat lowest point flush at floor (glTF Y = 0.0).
     bmin, bmax = _ground_and_center(obj)
+    diag = math.sqrt((bmax[0] - bmin[0]) ** 2 + (bmax[1] - bmin[1]) ** 2 + (bmax[2] - bmin[2]) ** 2) or 1.0
 
-    # 5. Clean material flags & export standard game-ready GLB 2.0.
-    _polish_materials(obj)
-    args.output_glb.parent.mkdir(parents=True, exist_ok=True)
-    _select_only(obj)
+    # 5. Gentle Ambient Occlusion bake (safe fallback if Cycles unavailable).
+    ao_baked = False
+    ao_status = "disabled"
+    ao_mean = None
+    temp_files: list[Path] = []
+    if not args.no_ao and args.ao_strength > 0:
+        try:
+            ao_baked, ao_status, ao_mean, temp_files = _bake_soft_ao_into_basecolor(
+                obj,
+                diag=diag,
+                ao_strength=args.ao_strength,
+                ao_res=args.ao_res,
+                ao_samples=args.ao_samples,
+                ao_dist_ratio=args.ao_distance_ratio,
+                tmp_dir=args.output_glb.parent,
+            )
+        except Exception as exc:
+            ao_baked = False
+            ao_status = f"skipped (error: {str(exc)[:120]})"
 
-    op_props = set(bpy.ops.export_scene.gltf.get_rna_type().properties.keys())
-    export_kwargs = {
-        "filepath": str(args.output_glb),
-        "export_format": "GLB",
-        "use_selection": True,
-        "export_apply": True,
-        "export_texcoords": True,
-        "export_normals": True,
-        "export_materials": "EXPORT",
-        "export_yup": True,
-    }
-    if "export_image_format" in op_props:
-        export_kwargs["export_image_format"] = "AUTO"
-    bpy.ops.export_scene.gltf(**export_kwargs)
+    # 6. Clean material flags & export standard game-ready GLB 2.0.
+    try:
+        _polish_materials(obj)
+        args.output_glb.parent.mkdir(parents=True, exist_ok=True)
+        _select_only(obj)
+
+        op_props = set(bpy.ops.export_scene.gltf.get_rna_type().properties.keys())
+        export_kwargs = {
+            "filepath": str(args.output_glb),
+            "export_format": "GLB",
+            "use_selection": True,
+            "export_apply": True,
+            "export_texcoords": True,
+            "export_normals": True,
+            "export_materials": "EXPORT",
+            "export_yup": True,
+        }
+        if "export_image_format" in op_props:
+            export_kwargs["export_image_format"] = "AUTO"
+        bpy.ops.export_scene.gltf(**export_kwargs)
+    finally:
+        for tf in temp_files:
+            try:
+                if tf.exists():
+                    tf.unlink()
+            except Exception:
+                pass
 
     report = {
         "polishVersion": POLISH_VERSION,
@@ -283,6 +449,10 @@ def main() -> int:
         "droppedTris": dropped_tris,
         "decimated": decimated,
         "uvSafe": True,
+        "aoBaked": ao_baked,
+        "aoMean": ao_mean,
+        "aoStrength": args.ao_strength if not args.no_ao else 0.0,
+        "aoStatus": ao_status,
         "maxTris": args.max_tris,
         "bboxMinBlenderZUp": bmin,
         "bboxMaxBlenderZUp": bmax,
