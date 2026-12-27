@@ -2,7 +2,7 @@
   "owner": "Tamal Mitra",
   "contact": "tamalmitra1@gmail.com",
   "license": "Proprietary \u2014 All Rights Reserved (NOT open source)",
-  "updatedAtUtc": "2026-12-26T18:36:00.615204+00:00",
+  "updatedAtUtc": "2026-12-27T03:05:26.357270+00:00",
   "totalAssets": 21,
   "assets": [
     {
@@ -45,7 +45,7 @@
           "triangles": 17000
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.359541+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.925515+00:00"
     },
     {
       "id": "goblin_king",
@@ -59,34 +59,37 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=0 IoU=0.91 match=0.33 mirror=False OK",
       "gameModel": "goblin_king_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 29,250->14,998 tris, welded=0, dropped_islands=1584",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 29,250->15,000 tris, shells=1, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 21842,
         "trisBefore": 29250,
-        "vertsAfter": 9731,
-        "trisAfter": 14998,
+        "vertsAfter": 14658,
+        "trisAfter": 15000,
         "weldedVerts": 0,
-        "removedIslands": 1584,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": true,
         "uvSafe": true,
         "maxTris": 15000,
         "bboxMinBlenderZUp": [
-          -0.3615,
-          -0.2939,
+          -0.3684,
+          -0.2941,
           0.0
         ],
         "bboxMaxBlenderZUp": [
-          0.3615,
-          0.2939,
-          0.9302
+          0.3684,
+          0.2941,
+          0.9326
         ],
-        "bytes": 1621404
+        "bytes": 1776808
       },
       "previewStats": {
-        "vertices": 9810,
-        "triangles": 14998,
-        "bytes": 1621404
+        "vertices": 14666,
+        "triangles": 15000,
+        "bytes": 1776808
       },
       "models": {
         "goblin_king_sf3d.glb": {
@@ -106,12 +109,12 @@
         "goblin_king_sf3d_game.glb": {
           "filename": "goblin_king_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 1621404,
-          "vertices": 9810,
-          "triangles": 14998
+          "sizeBytes": 1776808,
+          "vertices": 14666,
+          "triangles": 15000
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:51.459023+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:06.859174+00:00"
     },
     {
       "id": "mmorpg_battle_axe",
@@ -125,15 +128,18 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=188 pitch=-8 IoU=0.72 match=0.44 mirror=True OK",
       "gameModel": "mmorpg_battle_axe_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 8,400->7,577 tris, welded=0, dropped_islands=390",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 8,400->8,400 tris, shells=1, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 6090,
         "trisBefore": 8400,
-        "vertsAfter": 4604,
-        "trisAfter": 7577,
+        "vertsAfter": 6090,
+        "trisAfter": 8400,
         "weldedVerts": 0,
-        "removedIslands": 390,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": false,
         "uvSafe": true,
         "maxTris": 15000,
@@ -147,12 +153,12 @@
           0.1613,
           0.947
         ],
-        "bytes": 1248736
+        "bytes": 1302536
       },
       "previewStats": {
-        "vertices": 4616,
-        "triangles": 7577,
-        "bytes": 1248736
+        "vertices": 6143,
+        "triangles": 8400,
+        "bytes": 1302536
       },
       "models": {
         "mmorpg_battle_axe_sf3d.glb": {
@@ -172,12 +178,12 @@
         "mmorpg_battle_axe_sf3d_game.glb": {
           "filename": "mmorpg_battle_axe_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 1248736,
-          "vertices": 4616,
-          "triangles": 7577
+          "sizeBytes": 1302536,
+          "vertices": 6143,
+          "triangles": 8400
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:55.308149+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:19.006132+00:00"
     },
     {
       "id": "mmorpg_crystal_rock",
@@ -191,34 +197,37 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=174 pitch=-7 IoU=0.89 match=0.45 mirror=False OK",
       "gameModel": "mmorpg_crystal_rock_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 32,110->15,000 tris, welded=0, dropped_islands=668",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 32,110->14,999 tris, shells=1, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 20791,
         "trisBefore": 32110,
-        "vertsAfter": 9792,
-        "trisAfter": 15000,
+        "vertsAfter": 12187,
+        "trisAfter": 14999,
         "weldedVerts": 0,
-        "removedIslands": 668,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": true,
         "uvSafe": true,
         "maxTris": 15000,
         "bboxMinBlenderZUp": [
           -0.4018,
-          -0.3696,
+          -0.3697,
           0.0
         ],
         "bboxMaxBlenderZUp": [
           0.4018,
-          0.3696,
+          0.3697,
           0.8139
         ],
-        "bytes": 1517268
+        "bytes": 1590292
       },
       "previewStats": {
-        "vertices": 9915,
-        "triangles": 15000,
-        "bytes": 1517268
+        "vertices": 12197,
+        "triangles": 14999,
+        "bytes": 1590292
       },
       "models": {
         "mmorpg_crystal_rock_sf3d.glb": {
@@ -238,12 +247,12 @@
         "mmorpg_crystal_rock_sf3d_game.glb": {
           "filename": "mmorpg_crystal_rock_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 1517268,
-          "vertices": 9915,
-          "triangles": 15000
+          "sizeBytes": 1590292,
+          "vertices": 12197,
+          "triangles": 14999
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.358964+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.924966+00:00"
     },
     {
       "id": "mmorpg_health_potion",
@@ -280,7 +289,7 @@
           "triangles": 27858
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.359923+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.925852+00:00"
     },
     {
       "id": "mmorpg_runic_hammer",
@@ -294,15 +303,18 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-8 IoU=0.97 match=0.41 mirror=True OK",
       "gameModel": "mmorpg_runic_hammer_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 8,788->8,352 tris, welded=0, dropped_islands=283",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 8,788->8,788 tris, shells=1, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 6021,
         "trisBefore": 8788,
-        "vertsAfter": 5082,
-        "trisAfter": 8352,
+        "vertsAfter": 6021,
+        "trisAfter": 8788,
         "weldedVerts": 0,
-        "removedIslands": 283,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": false,
         "uvSafe": true,
         "maxTris": 15000,
@@ -314,14 +326,14 @@
         "bboxMaxBlenderZUp": [
           0.1924,
           0.0912,
-          0.9642
+          0.965
         ],
-        "bytes": 1100348
+        "bytes": 1133748
       },
       "previewStats": {
-        "vertices": 5108,
-        "triangles": 8352,
-        "bytes": 1100348
+        "vertices": 6070,
+        "triangles": 8788,
+        "bytes": 1133748
       },
       "models": {
         "mmorpg_runic_hammer_sf3d.glb": {
@@ -341,12 +353,12 @@
         "mmorpg_runic_hammer_sf3d_game.glb": {
           "filename": "mmorpg_runic_hammer_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 1100348,
-          "vertices": 5108,
-          "triangles": 8352
+          "sizeBytes": 1133748,
+          "vertices": 6070,
+          "triangles": 8788
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:54.548963+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:16.837668+00:00"
     },
     {
       "id": "mmorpg_treasure_chest",
@@ -360,34 +372,37 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
       "gameModel": "mmorpg_treasure_chest_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 42,297->14,999 tris, welded=0, dropped_islands=868",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 42,297->15,000 tris, shells=1, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 25626,
         "trisBefore": 42297,
-        "vertsAfter": 9188,
-        "trisAfter": 14999,
+        "vertsAfter": 11916,
+        "trisAfter": 15000,
         "weldedVerts": 0,
-        "removedIslands": 868,
+        "shellsBefore": 1,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": true,
         "uvSafe": true,
         "maxTris": 15000,
         "bboxMinBlenderZUp": [
-          -0.4905,
+          -0.4904,
           -0.4642,
           0.0
         ],
         "bboxMaxBlenderZUp": [
-          0.4905,
+          0.4904,
           0.4642,
-          0.8026
+          0.8024
         ],
-        "bytes": 1819024
+        "bytes": 1902040
       },
       "previewStats": {
-        "vertices": 9344,
-        "triangles": 14999,
-        "bytes": 1819024
+        "vertices": 11938,
+        "triangles": 15000,
+        "bytes": 1902040
       },
       "models": {
         "mmorpg_treasure_chest_sf3d.glb": {
@@ -407,12 +422,12 @@
         "mmorpg_treasure_chest_sf3d_game.glb": {
           "filename": "mmorpg_treasure_chest_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 1819024,
-          "vertices": 9344,
-          "triangles": 14999
+          "sizeBytes": 1902040,
+          "vertices": 11938,
+          "triangles": 15000
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:52.639707+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:10.800628+00:00"
     },
     {
       "id": "oak_tree",
@@ -426,34 +441,37 @@
       "hdCompareFile": "hd_compare.jpg",
       "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
       "gameModel": "oak_tree_sf3d_game.glb",
-      "blenderStatus": "Blender 5.0.1 OK: 41,592->15,000 tris, welded=0, dropped_islands=4276",
+      "blenderStatus": "Blender 5.0.1 OK (v2): 41,592->15,000 tris, shells=2, dropped_islands=0 (0 tris)",
       "blenderStats": {
+        "polishVersion": 2,
         "blenderVersion": "5.0.1",
         "vertsBefore": 38032,
         "trisBefore": 41592,
-        "vertsAfter": 11195,
+        "vertsAfter": 22119,
         "trisAfter": 15000,
         "weldedVerts": 0,
-        "removedIslands": 4276,
+        "shellsBefore": 2,
+        "removedIslands": 0,
+        "droppedTris": 0,
         "decimated": true,
         "uvSafe": true,
         "maxTris": 15000,
         "bboxMinBlenderZUp": [
-          -0.3936,
-          -0.418,
+          -0.3932,
+          -0.4211,
           0.0
         ],
         "bboxMaxBlenderZUp": [
-          0.3936,
-          0.418,
-          0.8585
+          0.3932,
+          0.4211,
+          0.8586
         ],
-        "bytes": 2055832
+        "bytes": 2370776
       },
       "previewStats": {
-        "vertices": 11371,
+        "vertices": 21213,
         "triangles": 15000,
-        "bytes": 2055832
+        "bytes": 2370776
       },
       "models": {
         "oak_tree_sf3d.glb": {
@@ -473,12 +491,12 @@
         "oak_tree_sf3d_game.glb": {
           "filename": "oak_tree_sf3d_game.glb",
           "engine": "SF3D_GAME",
-          "sizeBytes": 2055832,
-          "vertices": 11371,
+          "sizeBytes": 2370776,
+          "vertices": 21213,
           "triangles": 15000
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:53.739118+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:14.646099+00:00"
     },
     {
       "id": "zth_blacksmith_anvil",
@@ -515,7 +533,7 @@
           "triangles": 36168
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.360294+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.926194+00:00"
     },
     {
       "id": "zth_guild_banner",
@@ -552,7 +570,7 @@
           "triangles": 7400
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.360685+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.926480+00:00"
     },
     {
       "id": "zth_guild_greatsword",
@@ -589,7 +607,7 @@
           "triangles": 4168
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.361057+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.926747+00:00"
     },
     {
       "id": "zth_guild_lantern_post",
@@ -626,7 +644,7 @@
           "triangles": 8448
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.361526+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.927029+00:00"
     },
     {
       "id": "zth_guild_quest_board",
@@ -663,7 +681,7 @@
           "triangles": 28130
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.361878+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.927309+00:00"
     },
     {
       "id": "zth_rift_dagger",
@@ -700,7 +718,7 @@
           "triangles": 5168
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.362242+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.927575+00:00"
     },
     {
       "id": "zth_ruin_obelisk",
@@ -737,7 +755,7 @@
           "triangles": 15271
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:56.362600+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:22.927822+00:00"
     },
     {
       "id": "zth_runic_katana",
@@ -765,7 +783,7 @@
           "sizeBytes": 341676
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:59.659929+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:25.704598+00:00"
     },
     {
       "id": "zth_scholar_staff",
@@ -802,7 +820,7 @@
           "triangles": 4272
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:59.660535+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:25.706639+00:00"
     },
     {
       "id": "zth_warden_shield",
@@ -839,7 +857,7 @@
           "triangles": 19974
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:35:59.660925+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:25.707086+00:00"
     },
     {
       "id": "zth_wayfarer_bow",
@@ -867,7 +885,7 @@
           "sizeBytes": 347660
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:36:00.613090+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:26.355429+00:00"
     },
     {
       "id": "zth_waystone_pillar",
@@ -904,7 +922,7 @@
           "triangles": 15800
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:36:00.613705+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:26.356063+00:00"
     },
     {
       "id": "zth_woldgate_arch",
@@ -941,7 +959,7 @@
           "triangles": 23700
         }
       },
-      "lastSyncedUtc": "2026-12-26T18:36:00.614094+00:00"
+      "lastSyncedUtc": "2026-12-27T03:05:26.356440+00:00"
     }
   ]
 }

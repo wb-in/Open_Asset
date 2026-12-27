@@ -10,34 +10,37 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=180 pitch=-15 IoU=0.88 match=0.33 mirror=False OK",
   "gameModel": "mmorpg_treasure_chest_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK: 42,297->14,999 tris, welded=0, dropped_islands=868",
+  "blenderStatus": "Blender 5.0.1 OK (v2): 42,297->15,000 tris, shells=1, dropped_islands=0 (0 tris)",
   "blenderStats": {
+    "polishVersion": 2,
     "blenderVersion": "5.0.1",
     "vertsBefore": 25626,
     "trisBefore": 42297,
-    "vertsAfter": 9188,
-    "trisAfter": 14999,
+    "vertsAfter": 11916,
+    "trisAfter": 15000,
     "weldedVerts": 0,
-    "removedIslands": 868,
+    "shellsBefore": 1,
+    "removedIslands": 0,
+    "droppedTris": 0,
     "decimated": true,
     "uvSafe": true,
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
-      -0.4905,
+      -0.4904,
       -0.4642,
       0.0
     ],
     "bboxMaxBlenderZUp": [
-      0.4905,
+      0.4904,
       0.4642,
-      0.8026
+      0.8024
     ],
-    "bytes": 1819024
+    "bytes": 1902040
   },
   "previewStats": {
-    "vertices": 9344,
-    "triangles": 14999,
-    "bytes": 1819024
+    "vertices": 11938,
+    "triangles": 15000,
+    "bytes": 1902040
   },
   "models": {
     "mmorpg_treasure_chest_sf3d.glb": {
@@ -57,10 +60,10 @@
     "mmorpg_treasure_chest_sf3d_game.glb": {
       "filename": "mmorpg_treasure_chest_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 1819024,
-      "vertices": 9344,
-      "triangles": 14999
+      "sizeBytes": 1902040,
+      "vertices": 11938,
+      "triangles": 15000
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:35:52.639707+00:00"
+  "lastSyncedUtc": "2026-12-27T03:05:10.800628+00:00"
 }

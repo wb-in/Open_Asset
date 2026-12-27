@@ -10,34 +10,37 @@
   "hdCompareFile": "hd_compare.jpg",
   "hdStatus": "yaw=184 pitch=-8 IoU=0.87 match=0.40 mirror=False OK",
   "gameModel": "oak_tree_sf3d_game.glb",
-  "blenderStatus": "Blender 5.0.1 OK: 41,592->15,000 tris, welded=0, dropped_islands=4276",
+  "blenderStatus": "Blender 5.0.1 OK (v2): 41,592->15,000 tris, shells=2, dropped_islands=0 (0 tris)",
   "blenderStats": {
+    "polishVersion": 2,
     "blenderVersion": "5.0.1",
     "vertsBefore": 38032,
     "trisBefore": 41592,
-    "vertsAfter": 11195,
+    "vertsAfter": 22119,
     "trisAfter": 15000,
     "weldedVerts": 0,
-    "removedIslands": 4276,
+    "shellsBefore": 2,
+    "removedIslands": 0,
+    "droppedTris": 0,
     "decimated": true,
     "uvSafe": true,
     "maxTris": 15000,
     "bboxMinBlenderZUp": [
-      -0.3936,
-      -0.418,
+      -0.3932,
+      -0.4211,
       0.0
     ],
     "bboxMaxBlenderZUp": [
-      0.3936,
-      0.418,
-      0.8585
+      0.3932,
+      0.4211,
+      0.8586
     ],
-    "bytes": 2055832
+    "bytes": 2370776
   },
   "previewStats": {
-    "vertices": 11371,
+    "vertices": 21213,
     "triangles": 15000,
-    "bytes": 2055832
+    "bytes": 2370776
   },
   "models": {
     "oak_tree_sf3d.glb": {
@@ -57,10 +60,10 @@
     "oak_tree_sf3d_game.glb": {
       "filename": "oak_tree_sf3d_game.glb",
       "engine": "SF3D_GAME",
-      "sizeBytes": 2055832,
-      "vertices": 11371,
+      "sizeBytes": 2370776,
+      "vertices": 21213,
       "triangles": 15000
     }
   },
-  "lastSyncedUtc": "2026-12-26T18:35:53.739118+00:00"
+  "lastSyncedUtc": "2026-12-27T03:05:14.646099+00:00"
 }
