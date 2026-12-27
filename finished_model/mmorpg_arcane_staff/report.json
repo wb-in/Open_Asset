@@ -1,0 +1,26 @@
+{
+  "asset": "mmorpg_arcane_staff",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 35.8,
+  "raw": {
+    "vertices": 41513,
+    "triangles": 83026,
+    "size_bytes": 1495252
+  },
+  "finished": {
+    "file": "mmorpg_arcane_staff_finished.glb",
+    "vertices": 2500,
+    "triangles": 5000,
+    "triangle_reduction_pct": 94.0,
+    "size_bytes": 3672844,
+    "texture_resolution": "1024x1024",
+    "has_emissive": true,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.8233,
+      "back": 0.8221
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

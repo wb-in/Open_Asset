@@ -1,0 +1,26 @@
+{
+  "asset": "mmorpg_royal_shield",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 43.1,
+  "raw": {
+    "vertices": 108382,
+    "triangles": 216759,
+    "size_bytes": 3902480
+  },
+  "finished": {
+    "file": "mmorpg_royal_shield_finished.glb",
+    "vertices": 4002,
+    "triangles": 7999,
+    "triangle_reduction_pct": 96.3,
+    "size_bytes": 2756660,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.9525,
+      "back": 0.9476
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

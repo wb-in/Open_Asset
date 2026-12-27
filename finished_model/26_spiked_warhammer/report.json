@@ -1,0 +1,26 @@
+{
+  "asset": "26_spiked_warhammer",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 35.8,
+  "raw": {
+    "vertices": 43754,
+    "triangles": 87504,
+    "size_bytes": 1575880
+  },
+  "finished": {
+    "file": "26_spiked_warhammer_finished.glb",
+    "vertices": 2502,
+    "triangles": 5000,
+    "triangle_reduction_pct": 94.3,
+    "size_bytes": 3223204,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.7969,
+      "back": 0.7827
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

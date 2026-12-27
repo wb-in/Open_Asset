@@ -1,0 +1,26 @@
+{
+  "asset": "25_double_battle_axe",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 33.5,
+  "raw": {
+    "vertices": 33490,
+    "triangles": 66976,
+    "size_bytes": 1206376
+  },
+  "finished": {
+    "file": "25_double_battle_axe_finished.glb",
+    "vertices": 2502,
+    "triangles": 5000,
+    "triangle_reduction_pct": 92.5,
+    "size_bytes": 2627660,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.809,
+      "back": 0.7996
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

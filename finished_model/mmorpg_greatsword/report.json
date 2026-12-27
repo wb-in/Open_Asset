@@ -1,0 +1,26 @@
+{
+  "asset": "mmorpg_greatsword",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 32.7,
+  "raw": {
+    "vertices": 24722,
+    "triangles": 49440,
+    "size_bytes": 890728
+  },
+  "finished": {
+    "file": "mmorpg_greatsword_finished.glb",
+    "vertices": 2502,
+    "triangles": 5000,
+    "triangle_reduction_pct": 89.9,
+    "size_bytes": 2016860,
+    "texture_resolution": "1024x1024",
+    "has_emissive": true,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.8923,
+      "back": 0.8909
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

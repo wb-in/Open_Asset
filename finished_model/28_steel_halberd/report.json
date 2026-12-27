@@ -1,0 +1,26 @@
+{
+  "asset": "28_steel_halberd",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 28.2,
+  "raw": {
+    "vertices": 22694,
+    "triangles": 45384,
+    "size_bytes": 817716
+  },
+  "finished": {
+    "file": "28_steel_halberd_finished.glb",
+    "vertices": 2502,
+    "triangles": 5000,
+    "triangle_reduction_pct": 89.0,
+    "size_bytes": 1211652,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.6826,
+      "back": 0.7087
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

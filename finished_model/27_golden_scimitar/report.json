@@ -1,0 +1,26 @@
+{
+  "asset": "27_golden_scimitar",
+  "mode": "sym",
+  "style": "weapon",
+  "elapsed_seconds": 28.3,
+  "raw": {
+    "vertices": 24956,
+    "triangles": 49908,
+    "size_bytes": 899152
+  },
+  "finished": {
+    "file": "27_golden_scimitar_finished.glb",
+    "vertices": 2502,
+    "triangles": 5000,
+    "triangle_reduction_pct": 90.0,
+    "size_bytes": 1439744,
+    "texture_resolution": "1024x1024",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.7656,
+      "back": 0.7759
+    },
+    "direct_coverage_pct": 100.0
+  }
+}

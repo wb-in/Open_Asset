@@ -1,0 +1,30 @@
+{
+  "asset": "scout_mech_mv_sheet",
+  "mode": "mv6",
+  "style": "mech",
+  "elapsed_seconds": 78.3,
+  "raw": {
+    "vertices": 186640,
+    "triangles": 373284,
+    "size_bytes": 6719876
+  },
+  "finished": {
+    "file": "scout_mech_mv_sheet_finished.glb",
+    "vertices": 6998,
+    "triangles": 14000,
+    "triangle_reduction_pct": 96.2,
+    "size_bytes": 6161380,
+    "texture_resolution": "1536x1536",
+    "has_emissive": false,
+    "shells_removed": 0,
+    "view_alignment_iou": {
+      "front": 0.905,
+      "back": 0.9068,
+      "side_1": 0.9048,
+      "side_2": 0.9,
+      "top": 0.7642,
+      "bottom": 0.7736
+    },
+    "direct_coverage_pct": 100.0
+  }
+}
