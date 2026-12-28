@@ -20,10 +20,8 @@
       "filename": "202_single_bed_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 5912080,
-      "vertices": 164204,
-      "triangles": 328404
+      "sizeBytes": 5912080
     }
   },
-  "lastSyncedUtc": "2026-12-28T07:04:04.235353+00:00"
+  "lastSyncedUtc": "2026-12-28T09:46:42.725860+00:00"
 }
