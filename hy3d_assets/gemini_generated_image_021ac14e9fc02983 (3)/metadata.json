@@ -1,0 +1,29 @@
+{
+  "id": "gemini_generated_image_021ac14e9fc02983 (3)",
+  "name": "gemini_generated_image_021ac14e9fc02983 (3)",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/gemini_generated_image_021ac14e9fc02983 (3)",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "Gemini_Generated_Image_021ac14e9fc02983 (3)_hunyuan.glb",
+  "previewStats": {
+    "vertices": 499970,
+    "triangles": 1000274,
+    "bytes": 18003720
+  },
+  "models": {
+    "Gemini_Generated_Image_021ac14e9fc02983 (3)_hunyuan.glb": {
+      "filename": "Gemini_Generated_Image_021ac14e9fc02983 (3)_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 18003720,
+      "vertices": 499970,
+      "triangles": 1000274
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T09:55:54.607320+00:00"
+}
