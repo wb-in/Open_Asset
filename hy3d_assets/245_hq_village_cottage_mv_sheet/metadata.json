@@ -1,0 +1,29 @@
+{
+  "id": "245_hq_village_cottage_mv_sheet",
+  "name": "245_hq_village_cottage_mv_sheet",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/245_hq_village_cottage_mv_sheet",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "245_hq_village_cottage_mv_sheet_hunyuan.glb",
+  "previewStats": {
+    "vertices": 491343,
+    "triangles": 982690,
+    "bytes": 17689184
+  },
+  "models": {
+    "245_hq_village_cottage_mv_sheet_hunyuan.glb": {
+      "filename": "245_hq_village_cottage_mv_sheet_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 17689184,
+      "vertices": 491343,
+      "triangles": 982690
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T15:11:05.314185+00:00"
+}

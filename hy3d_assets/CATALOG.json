@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-28T09:55:54.623336+00:00",
-  "totalAssets": 255,
+  "updatedAtUtc": "2026-12-28T15:11:05.329021+00:00",
+  "totalAssets": 259,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -4542,6 +4542,122 @@
         }
       },
       "lastSyncedUtc": "2026-12-28T09:55:54.288460+00:00"
+    },
+    {
+      "id": "245_hq_village_cottage_mv_sheet",
+      "name": "245_hq_village_cottage_mv_sheet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/245_hq_village_cottage_mv_sheet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "245_hq_village_cottage_mv_sheet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 491343,
+        "triangles": 982690,
+        "bytes": 17689184
+      },
+      "models": {
+        "245_hq_village_cottage_mv_sheet_hunyuan.glb": {
+          "filename": "245_hq_village_cottage_mv_sheet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 17689184,
+          "vertices": 491343,
+          "triangles": 982690
+        }
+      },
+      "lastSyncedUtc": "2026-12-28T15:11:05.314185+00:00"
+    },
+    {
+      "id": "246_hq_market_stall_mv_sheet",
+      "name": "246_hq_market_stall_mv_sheet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/246_hq_market_stall_mv_sheet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "246_hq_market_stall_mv_sheet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 460231,
+        "triangles": 920502,
+        "bytes": 16569588
+      },
+      "models": {
+        "246_hq_market_stall_mv_sheet_hunyuan.glb": {
+          "filename": "246_hq_market_stall_mv_sheet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 16569588,
+          "vertices": 460231,
+          "triangles": 920502
+        }
+      },
+      "lastSyncedUtc": "2026-12-28T15:11:05.314359+00:00"
+    },
+    {
+      "id": "247_hq_royal_knight_armor_mv_sheet",
+      "name": "247_hq_royal_knight_armor_mv_sheet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/247_hq_royal_knight_armor_mv_sheet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "247_hq_royal_knight_armor_mv_sheet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 280529,
+        "triangles": 561062,
+        "bytes": 10099884
+      },
+      "models": {
+        "247_hq_royal_knight_armor_mv_sheet_hunyuan.glb": {
+          "filename": "247_hq_royal_knight_armor_mv_sheet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10099884,
+          "vertices": 280529,
+          "triangles": 561062
+        }
+      },
+      "lastSyncedUtc": "2026-12-28T15:11:05.314461+00:00"
+    },
+    {
+      "id": "248_hq_arcane_war_golem_mv_sheet",
+      "name": "248_hq_arcane_war_golem_mv_sheet",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/248_hq_arcane_war_golem_mv_sheet",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb",
+      "previewStats": {
+        "vertices": 360838,
+        "triangles": 721688,
+        "bytes": 12991100
+      },
+      "models": {
+        "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb": {
+          "filename": "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12991100,
+          "vertices": 360838,
+          "triangles": 721688
+        }
+      },
+      "lastSyncedUtc": "2026-12-28T15:11:05.314551+00:00"
     },
     {
       "id": "24_golden_phoenix_owl",

@@ -1,0 +1,29 @@
+{
+  "id": "248_hq_arcane_war_golem_mv_sheet",
+  "name": "248_hq_arcane_war_golem_mv_sheet",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/248_hq_arcane_war_golem_mv_sheet",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb",
+  "previewStats": {
+    "vertices": 360838,
+    "triangles": 721688,
+    "bytes": 12991100
+  },
+  "models": {
+    "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb": {
+      "filename": "248_hq_arcane_war_golem_mv_sheet_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12991100,
+      "vertices": 360838,
+      "triangles": 721688
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T15:11:05.314551+00:00"
+}
