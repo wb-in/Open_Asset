@@ -1,0 +1,29 @@
+{
+  "id": "234_mossy_cliff_rock",
+  "name": "234_mossy_cliff_rock",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/234_mossy_cliff_rock",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "234_mossy_cliff_rock_hunyuan.glb",
+  "previewStats": {
+    "vertices": 276506,
+    "triangles": 553080,
+    "bytes": 9955820
+  },
+  "models": {
+    "234_mossy_cliff_rock_hunyuan.glb": {
+      "filename": "234_mossy_cliff_rock_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9955820,
+      "vertices": 276506,
+      "triangles": 553080
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.238819+00:00"
+}

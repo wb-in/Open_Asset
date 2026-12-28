@@ -1,0 +1,29 @@
+{
+  "id": "223_sign_inn_tankard",
+  "name": "223_sign_inn_tankard",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/223_sign_inn_tankard",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "223_sign_inn_tankard_hunyuan.glb",
+  "previewStats": {
+    "vertices": 130316,
+    "triangles": 260660,
+    "bytes": 4692500
+  },
+  "models": {
+    "223_sign_inn_tankard_hunyuan.glb": {
+      "filename": "223_sign_inn_tankard_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4692500,
+      "vertices": 130316,
+      "triangles": 260660
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.237736+00:00"
+}

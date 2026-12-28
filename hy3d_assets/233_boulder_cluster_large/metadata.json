@@ -1,0 +1,29 @@
+{
+  "id": "233_boulder_cluster_large",
+  "name": "233_boulder_cluster_large",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/233_boulder_cluster_large",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "233_boulder_cluster_large_hunyuan.glb",
+  "previewStats": {
+    "vertices": 216436,
+    "triangles": 433366,
+    "bytes": 7798408
+  },
+  "models": {
+    "233_boulder_cluster_large_hunyuan.glb": {
+      "filename": "233_boulder_cluster_large_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7798408,
+      "vertices": 216436,
+      "triangles": 433366
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.238743+00:00"
+}

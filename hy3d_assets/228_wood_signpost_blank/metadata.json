@@ -1,0 +1,29 @@
+{
+  "id": "228_wood_signpost_blank",
+  "name": "228_wood_signpost_blank",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/228_wood_signpost_blank",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "228_wood_signpost_blank_hunyuan.glb",
+  "previewStats": {
+    "vertices": 55132,
+    "triangles": 110260,
+    "bytes": 1985488
+  },
+  "models": {
+    "228_wood_signpost_blank_hunyuan.glb": {
+      "filename": "228_wood_signpost_blank_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1985488,
+      "vertices": 55132,
+      "triangles": 110260
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.238220+00:00"
+}

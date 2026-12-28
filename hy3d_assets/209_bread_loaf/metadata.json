@@ -1,0 +1,29 @@
+{
+  "id": "209_bread_loaf",
+  "name": "209_bread_loaf",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/209_bread_loaf",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "209_bread_loaf_hunyuan.glb",
+  "previewStats": {
+    "vertices": 209646,
+    "triangles": 419288,
+    "bytes": 7547996
+  },
+  "models": {
+    "209_bread_loaf_hunyuan.glb": {
+      "filename": "209_bread_loaf_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7547996,
+      "vertices": 209646,
+      "triangles": 419288
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.236057+00:00"
+}

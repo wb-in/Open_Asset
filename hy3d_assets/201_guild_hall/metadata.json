@@ -1,0 +1,29 @@
+{
+  "id": "201_guild_hall",
+  "name": "201_guild_hall",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/201_guild_hall",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "201_guild_hall_hunyuan.glb",
+  "previewStats": {
+    "vertices": 378134,
+    "triangles": 756262,
+    "bytes": 13613540
+  },
+  "models": {
+    "201_guild_hall_hunyuan.glb": {
+      "filename": "201_guild_hall_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 13613540,
+      "vertices": 378134,
+      "triangles": 756262
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.235234+00:00"
+}

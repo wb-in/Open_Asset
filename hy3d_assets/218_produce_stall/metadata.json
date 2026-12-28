@@ -1,0 +1,29 @@
+{
+  "id": "218_produce_stall",
+  "name": "218_produce_stall",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/218_produce_stall",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "218_produce_stall_hunyuan.glb",
+  "previewStats": {
+    "vertices": 450541,
+    "triangles": 901614,
+    "bytes": 16226648
+  },
+  "models": {
+    "218_produce_stall_hunyuan.glb": {
+      "filename": "218_produce_stall_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 16226648,
+      "vertices": 450541,
+      "triangles": 901614
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.237152+00:00"
+}

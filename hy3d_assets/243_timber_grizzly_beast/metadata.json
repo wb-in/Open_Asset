@@ -1,0 +1,29 @@
+{
+  "id": "243_timber_grizzly_beast",
+  "name": "243_timber_grizzly_beast",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/243_timber_grizzly_beast",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "243_timber_grizzly_beast_hunyuan.glb",
+  "previewStats": {
+    "vertices": 275508,
+    "triangles": 551364,
+    "bytes": 9923252
+  },
+  "models": {
+    "243_timber_grizzly_beast_hunyuan.glb": {
+      "filename": "243_timber_grizzly_beast_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9923252,
+      "vertices": 275508,
+      "triangles": 551364
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.239783+00:00"
+}

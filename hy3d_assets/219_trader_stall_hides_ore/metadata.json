@@ -1,0 +1,29 @@
+{
+  "id": "219_trader_stall_hides_ore",
+  "name": "219_trader_stall_hides_ore",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/219_trader_stall_hides_ore",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "219_trader_stall_hides_ore_hunyuan.glb",
+  "previewStats": {
+    "vertices": 394724,
+    "triangles": 789647,
+    "bytes": 14213240
+  },
+  "models": {
+    "219_trader_stall_hides_ore_hunyuan.glb": {
+      "filename": "219_trader_stall_hides_ore_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 14213240,
+      "vertices": 394724,
+      "triangles": 789647
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.237241+00:00"
+}

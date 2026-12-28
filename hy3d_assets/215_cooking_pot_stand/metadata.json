@@ -1,0 +1,29 @@
+{
+  "id": "215_cooking_pot_stand",
+  "name": "215_cooking_pot_stand",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/215_cooking_pot_stand",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "215_cooking_pot_stand_hunyuan.glb",
+  "previewStats": {
+    "vertices": 208922,
+    "triangles": 417880,
+    "bytes": 7522412
+  },
+  "models": {
+    "215_cooking_pot_stand_hunyuan.glb": {
+      "filename": "215_cooking_pot_stand_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7522412,
+      "vertices": 208922,
+      "triangles": 417880
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.236750+00:00"
+}

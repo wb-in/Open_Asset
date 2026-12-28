@@ -1,0 +1,29 @@
+{
+  "id": "203_wooden_table",
+  "name": "203_wooden_table",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/203_wooden_table",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "203_wooden_table_hunyuan.glb",
+  "previewStats": {
+    "vertices": 159010,
+    "triangles": 318036,
+    "bytes": 5725340
+  },
+  "models": {
+    "203_wooden_table_hunyuan.glb": {
+      "filename": "203_wooden_table_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5725340,
+      "vertices": 159010,
+      "triangles": 318036
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.235444+00:00"
+}

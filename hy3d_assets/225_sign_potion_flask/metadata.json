@@ -1,0 +1,29 @@
+{
+  "id": "225_sign_potion_flask",
+  "name": "225_sign_potion_flask",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/225_sign_potion_flask",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "225_sign_potion_flask_hunyuan.glb",
+  "previewStats": {
+    "vertices": 122112,
+    "triangles": 244256,
+    "bytes": 4397204
+  },
+  "models": {
+    "225_sign_potion_flask_hunyuan.glb": {
+      "filename": "225_sign_potion_flask_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4397204,
+      "vertices": 122112,
+      "triangles": 244256
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.237921+00:00"
+}

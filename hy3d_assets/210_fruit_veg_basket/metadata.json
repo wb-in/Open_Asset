@@ -1,0 +1,29 @@
+{
+  "id": "210_fruit_veg_basket",
+  "name": "210_fruit_veg_basket",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/210_fruit_veg_basket",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "210_fruit_veg_basket_hunyuan.glb",
+  "previewStats": {
+    "vertices": 407318,
+    "triangles": 814850,
+    "bytes": 14666804
+  },
+  "models": {
+    "210_fruit_veg_basket_hunyuan.glb": {
+      "filename": "210_fruit_veg_basket_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 14666804,
+      "vertices": 407318,
+      "triangles": 814850
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.236286+00:00"
+}

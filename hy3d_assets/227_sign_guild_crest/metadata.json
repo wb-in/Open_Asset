@@ -1,0 +1,29 @@
+{
+  "id": "227_sign_guild_crest",
+  "name": "227_sign_guild_crest",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/227_sign_guild_crest",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "227_sign_guild_crest_hunyuan.glb",
+  "previewStats": {
+    "vertices": 107617,
+    "triangles": 215238,
+    "bytes": 3875048
+  },
+  "models": {
+    "227_sign_guild_crest_hunyuan.glb": {
+      "filename": "227_sign_guild_crest_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3875048,
+      "vertices": 107617,
+      "triangles": 215238
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.238137+00:00"
+}

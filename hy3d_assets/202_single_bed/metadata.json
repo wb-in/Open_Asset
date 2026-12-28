@@ -1,0 +1,29 @@
+{
+  "id": "202_single_bed",
+  "name": "202_single_bed",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/202_single_bed",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "202_single_bed_hunyuan.glb",
+  "previewStats": {
+    "vertices": 164204,
+    "triangles": 328404,
+    "bytes": 5912080
+  },
+  "models": {
+    "202_single_bed_hunyuan.glb": {
+      "filename": "202_single_bed_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5912080,
+      "vertices": 164204,
+      "triangles": 328404
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.235353+00:00"
+}

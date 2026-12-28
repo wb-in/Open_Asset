@@ -1,0 +1,29 @@
+{
+  "id": "207_stone_fireplace",
+  "name": "207_stone_fireplace",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/207_stone_fireplace",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "207_stone_fireplace_hunyuan.glb",
+  "previewStats": {
+    "vertices": 277186,
+    "triangles": 554384,
+    "bytes": 9979628
+  },
+  "models": {
+    "207_stone_fireplace_hunyuan.glb": {
+      "filename": "207_stone_fireplace_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9979628,
+      "vertices": 277186,
+      "triangles": 554384
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.235830+00:00"
+}

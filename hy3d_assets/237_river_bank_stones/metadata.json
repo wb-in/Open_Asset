@@ -1,0 +1,29 @@
+{
+  "id": "237_river_bank_stones",
+  "name": "237_river_bank_stones",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/237_river_bank_stones",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "237_river_bank_stones_hunyuan.glb",
+  "previewStats": {
+    "vertices": 127412,
+    "triangles": 254928,
+    "bytes": 4588864
+  },
+  "models": {
+    "237_river_bank_stones_hunyuan.glb": {
+      "filename": "237_river_bank_stones_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4588864,
+      "vertices": 127412,
+      "triangles": 254928
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.239096+00:00"
+}

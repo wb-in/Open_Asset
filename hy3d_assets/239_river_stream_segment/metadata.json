@@ -1,0 +1,29 @@
+{
+  "id": "239_river_stream_segment",
+  "name": "239_river_stream_segment",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/239_river_stream_segment",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "239_river_stream_segment_hunyuan.glb",
+  "previewStats": {
+    "vertices": 182103,
+    "triangles": 364546,
+    "bytes": 6560576
+  },
+  "models": {
+    "239_river_stream_segment_hunyuan.glb": {
+      "filename": "239_river_stream_segment_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6560576,
+      "vertices": 182103,
+      "triangles": 364546
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.239328+00:00"
+}

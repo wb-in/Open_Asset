@@ -1,0 +1,29 @@
+{
+  "id": "206_empty_wooden_shelf",
+  "name": "206_empty_wooden_shelf",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/206_empty_wooden_shelf",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "206_empty_wooden_shelf_hunyuan.glb",
+  "previewStats": {
+    "vertices": 273408,
+    "triangles": 546812,
+    "bytes": 9843428
+  },
+  "models": {
+    "206_empty_wooden_shelf_hunyuan.glb": {
+      "filename": "206_empty_wooden_shelf_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9843428,
+      "vertices": 273408,
+      "triangles": 546812
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T07:04:04.235740+00:00"
+}
