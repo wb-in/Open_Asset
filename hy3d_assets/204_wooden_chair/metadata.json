@@ -1,0 +1,29 @@
+{
+  "id": "204_wooden_chair",
+  "name": "204_wooden_chair",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/204_wooden_chair",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "204_wooden_chair_hunyuan.glb",
+  "previewStats": {
+    "vertices": 133746,
+    "triangles": 267504,
+    "bytes": 4815788
+  },
+  "models": {
+    "204_wooden_chair_hunyuan.glb": {
+      "filename": "204_wooden_chair_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4815788,
+      "vertices": 133746,
+      "triangles": 267504
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T05:06:02.208333+00:00"
+}

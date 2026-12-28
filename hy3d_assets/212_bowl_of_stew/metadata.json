@@ -1,0 +1,29 @@
+{
+  "id": "212_bowl_of_stew",
+  "name": "212_bowl_of_stew",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/212_bowl_of_stew",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "212_bowl_of_stew_hunyuan.glb",
+  "previewStats": {
+    "vertices": 252338,
+    "triangles": 504647,
+    "bytes": 9084608
+  },
+  "models": {
+    "212_bowl_of_stew_hunyuan.glb": {
+      "filename": "212_bowl_of_stew_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9084608,
+      "vertices": 252338,
+      "triangles": 504647
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T05:06:02.208531+00:00"
+}

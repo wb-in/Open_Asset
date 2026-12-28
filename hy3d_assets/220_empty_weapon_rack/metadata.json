@@ -1,0 +1,29 @@
+{
+  "id": "220_empty_weapon_rack",
+  "name": "220_empty_weapon_rack",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/220_empty_weapon_rack",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "220_empty_weapon_rack_hunyuan.glb",
+  "previewStats": {
+    "vertices": 146067,
+    "triangles": 292162,
+    "bytes": 5259532
+  },
+  "models": {
+    "220_empty_weapon_rack_hunyuan.glb": {
+      "filename": "220_empty_weapon_rack_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5259532,
+      "vertices": 146067,
+      "triangles": 292162
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T05:06:02.208725+00:00"
+}

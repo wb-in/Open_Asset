@@ -1,0 +1,29 @@
+{
+  "id": "224_sign_smith_anvil",
+  "name": "224_sign_smith_anvil",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/224_sign_smith_anvil",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "224_sign_smith_anvil_hunyuan.glb",
+  "previewStats": {
+    "vertices": 107570,
+    "triangles": 215168,
+    "bytes": 3873644
+  },
+  "models": {
+    "224_sign_smith_anvil_hunyuan.glb": {
+      "filename": "224_sign_smith_anvil_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 3873644,
+      "vertices": 107570,
+      "triangles": 215168
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T05:06:02.208783+00:00"
+}

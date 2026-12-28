@@ -1,0 +1,29 @@
+{
+  "id": "208_wooden_fence_piece",
+  "name": "208_wooden_fence_piece",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/208_wooden_fence_piece",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "208_wooden_fence_piece_hunyuan.glb",
+  "previewStats": {
+    "vertices": 68668,
+    "triangles": 137336,
+    "bytes": 2472832
+  },
+  "models": {
+    "208_wooden_fence_piece_hunyuan.glb": {
+      "filename": "208_wooden_fence_piece_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2472832,
+      "vertices": 68668,
+      "triangles": 137336
+    }
+  },
+  "lastSyncedUtc": "2026-12-28T05:06:02.208409+00:00"
+}
