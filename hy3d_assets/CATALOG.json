@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-28T15:11:05.329021+00:00",
-  "totalAssets": 259,
+  "updatedAtUtc": "2026-12-28T18:16:31.241610+00:00",
+  "totalAssets": 260,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -4658,6 +4658,35 @@
         }
       },
       "lastSyncedUtc": "2026-12-28T15:11:05.314551+00:00"
+    },
+    {
+      "id": "249_hq_vanguard_apose",
+      "name": "249_hq_vanguard_apose",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/249_hq_vanguard_apose",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "249_hq_vanguard_apose_hunyuan.glb",
+      "previewStats": {
+        "vertices": 222724,
+        "triangles": 445444,
+        "bytes": 8018804
+      },
+      "models": {
+        "249_hq_vanguard_apose_hunyuan.glb": {
+          "filename": "249_hq_vanguard_apose_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8018804,
+          "vertices": 222724,
+          "triangles": 445444
+        }
+      },
+      "lastSyncedUtc": "2026-12-28T18:16:31.232540+00:00"
     },
     {
       "id": "24_golden_phoenix_owl",
