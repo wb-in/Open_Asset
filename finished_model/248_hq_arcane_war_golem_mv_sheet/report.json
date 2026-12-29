@@ -2,20 +2,22 @@
   "id": "248_hq_arcane_war_golem_mv_sheet",
   "batch": 4,
   "group": "characters",
-  "mode": "mv_sheet",
+  "polishedPass": 2,
+  "mode": "mv4_sheet",
   "style": "golem",
-  "textureRes": "1024x1024",
+  "textureRes": "2048x2048",
   "rawTriangles": 720708,
-  "finishedTriangles": 14000,
-  "triangleReductionPct": 98.1,
+  "finishedTriangles": 18000,
+  "triangleReductionPct": 97.5,
   "rawGlbMB": 12.39,
-  "finishedGlbMB": 4.15,
+  "finishedGlbMB": 12.04,
+  "shellsRemoved": 0,
   "hasEmissive": true,
   "viewIoUs": {
-    "front": 0.929,
-    "back": 0.929,
-    "right": 0.781,
-    "left": 0.885
+    "front": 0.9302,
+    "right": 0.7522,
+    "back": 0.9342,
+    "left": 0.7522
   },
   "path": "finished_model/248_hq_arcane_war_golem_mv_sheet/248_hq_arcane_war_golem_mv_sheet_finished.glb"
 }

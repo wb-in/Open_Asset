@@ -2,20 +2,22 @@
   "id": "247_hq_royal_knight_armor_mv_sheet",
   "batch": 4,
   "group": "characters",
-  "mode": "mv_sheet",
-  "style": "armor",
-  "textureRes": "1024x1024",
+  "polishedPass": 2,
+  "mode": "mv4_sheet",
+  "style": "royal_knight",
+  "textureRes": "2048x2048",
   "rawTriangles": 560364,
-  "finishedTriangles": 12000,
-  "triangleReductionPct": 97.9,
+  "finishedTriangles": 24000,
+  "triangleReductionPct": 95.7,
   "rawGlbMB": 9.63,
-  "finishedGlbMB": 3.9,
+  "finishedGlbMB": 10.87,
+  "shellsRemoved": 0,
   "hasEmissive": false,
   "viewIoUs": {
-    "front": 0.919,
-    "back": 0.909,
-    "right": 0.644,
-    "left": 0.901
+    "front": 0.9386,
+    "right": 0.8979,
+    "back": 0.9316,
+    "left": 0.853
   },
   "path": "finished_model/247_hq_royal_knight_armor_mv_sheet/247_hq_royal_knight_armor_mv_sheet_finished.glb"
 }

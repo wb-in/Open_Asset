@@ -7,16 +7,17 @@
     "batch2_126_assets": 24,
     "batch3_46_assets": 7,
     "batch4_54_assets": 9,
-    "total": 52,
-    "polish_bottom4_3_assets": 3
+    "total": 56,
+    "polish_bottom4_3_assets": 3,
+    "polish_249_to_246_4_assets": 4
   },
   "imageApiSavingsNote": "Packed 4x4 clay-guided orthographic grids (4 assets x 4 views = 16 views per call) + zero-API mv_sheet/sym/radial/top_radial projection for 83 assets cut total image API calls by >95% vs single-view generation (49 calls total for 260 assets).",
   "totals": {
     "rawTriangles": 110945484,
-    "finishedTriangles": 2561042,
+    "finishedTriangles": 2583042,
     "triangleReductionPct": 97.7,
     "rawGlbMB": 1905.7,
-    "finishedGlbMB": 567.9
+    "finishedGlbMB": 594.0
   },
   "batch4Totals": {
     "count": 54,
@@ -3389,20 +3390,19 @@
       "id": "246_hq_market_stall_mv_sheet",
       "batch": 4,
       "group": "market",
-      "mode": "mv_sheet",
-      "style": "wood",
-      "textureRes": "1024x1024",
+      "polishedPass": 2,
+      "mode": "procedural_pbr_stall",
+      "style": "market_stall",
+      "textureRes": "2048x2048",
       "rawTriangles": 919976,
       "finishedTriangles": 14000,
       "triangleReductionPct": 98.5,
       "rawGlbMB": 15.8,
-      "finishedGlbMB": 2.95,
+      "finishedGlbMB": 9.13,
+      "shellsRemoved": 0,
       "hasEmissive": false,
       "viewIoUs": {
-        "front": 0.863,
-        "back": 0.866,
-        "right": 0.645,
-        "left": 0.644
+        "procedural_geometry_exact": 1.0
       },
       "path": "finished_model/246_hq_market_stall_mv_sheet/246_hq_market_stall_mv_sheet_finished.glb"
     },
@@ -3410,20 +3410,22 @@
       "id": "247_hq_royal_knight_armor_mv_sheet",
       "batch": 4,
       "group": "characters",
-      "mode": "mv_sheet",
-      "style": "armor",
-      "textureRes": "1024x1024",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
+      "style": "royal_knight",
+      "textureRes": "2048x2048",
       "rawTriangles": 560364,
-      "finishedTriangles": 12000,
-      "triangleReductionPct": 97.9,
+      "finishedTriangles": 24000,
+      "triangleReductionPct": 95.7,
       "rawGlbMB": 9.63,
-      "finishedGlbMB": 3.9,
+      "finishedGlbMB": 10.87,
+      "shellsRemoved": 0,
       "hasEmissive": false,
       "viewIoUs": {
-        "front": 0.919,
-        "back": 0.909,
-        "right": 0.644,
-        "left": 0.901
+        "front": 0.9386,
+        "right": 0.8979,
+        "back": 0.9316,
+        "left": 0.853
       },
       "path": "finished_model/247_hq_royal_knight_armor_mv_sheet/247_hq_royal_knight_armor_mv_sheet_finished.glb"
     },
@@ -3431,20 +3433,22 @@
       "id": "248_hq_arcane_war_golem_mv_sheet",
       "batch": 4,
       "group": "characters",
-      "mode": "mv_sheet",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
       "style": "golem",
-      "textureRes": "1024x1024",
+      "textureRes": "2048x2048",
       "rawTriangles": 720708,
-      "finishedTriangles": 14000,
-      "triangleReductionPct": 98.1,
+      "finishedTriangles": 18000,
+      "triangleReductionPct": 97.5,
       "rawGlbMB": 12.39,
-      "finishedGlbMB": 4.15,
+      "finishedGlbMB": 12.04,
+      "shellsRemoved": 0,
       "hasEmissive": true,
       "viewIoUs": {
-        "front": 0.929,
-        "back": 0.929,
-        "right": 0.781,
-        "left": 0.885
+        "front": 0.9302,
+        "right": 0.7522,
+        "back": 0.9342,
+        "left": 0.7522
       },
       "path": "finished_model/248_hq_arcane_war_golem_mv_sheet/248_hq_arcane_war_golem_mv_sheet_finished.glb"
     },
@@ -3452,20 +3456,22 @@
       "id": "249_hq_vanguard_apose",
       "batch": 4,
       "group": "characters",
-      "mode": "mv4",
-      "style": "armor",
-      "textureRes": "1024x1024",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
+      "style": "vanguard",
+      "textureRes": "2048x2048",
       "rawTriangles": 444816,
-      "finishedTriangles": 12000,
-      "triangleReductionPct": 97.3,
+      "finishedTriangles": 18000,
+      "triangleReductionPct": 96.0,
       "rawGlbMB": 7.65,
-      "finishedGlbMB": 3.63,
+      "finishedGlbMB": 8.66,
+      "shellsRemoved": 0,
       "hasEmissive": false,
       "viewIoUs": {
-        "front": 0.931,
-        "right": 0.965,
-        "back": 0.953,
-        "left": 0.945
+        "front": 0.8804,
+        "right": 0.8972,
+        "back": 0.925,
+        "left": 0.9084
       },
       "path": "finished_model/249_hq_vanguard_apose/249_hq_vanguard_apose_finished.glb"
     },
@@ -5248,6 +5254,18 @@
       ],
       "textureRes": "2048x2048",
       "imageApiCalls": 3
+    },
+    {
+      "pass": 2,
+      "scope": "249_to_246_reverse_4",
+      "assets": [
+        "249_hq_vanguard_apose",
+        "248_hq_arcane_war_golem_mv_sheet",
+        "247_hq_royal_knight_armor_mv_sheet",
+        "246_hq_market_stall_mv_sheet"
+      ],
+      "textureRes": "2048x2048",
+      "imageApiCalls": 4
     }
   ]
 }

@@ -2,20 +2,19 @@
   "id": "246_hq_market_stall_mv_sheet",
   "batch": 4,
   "group": "market",
-  "mode": "mv_sheet",
-  "style": "wood",
-  "textureRes": "1024x1024",
+  "polishedPass": 2,
+  "mode": "procedural_pbr_stall",
+  "style": "market_stall",
+  "textureRes": "2048x2048",
   "rawTriangles": 919976,
   "finishedTriangles": 14000,
   "triangleReductionPct": 98.5,
   "rawGlbMB": 15.8,
-  "finishedGlbMB": 2.95,
+  "finishedGlbMB": 9.13,
+  "shellsRemoved": 0,
   "hasEmissive": false,
   "viewIoUs": {
-    "front": 0.863,
-    "back": 0.866,
-    "right": 0.645,
-    "left": 0.644
+    "procedural_geometry_exact": 1.0
   },
   "path": "finished_model/246_hq_market_stall_mv_sheet/246_hq_market_stall_mv_sheet_finished.glb"
 }
