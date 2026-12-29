@@ -1,0 +1,29 @@
+{
+  "id": "250_wpn_vanguard_broadsword",
+  "name": "250_wpn_vanguard_broadsword",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/250_wpn_vanguard_broadsword",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "250_wpn_vanguard_broadsword_hunyuan.glb",
+  "previewStats": {
+    "vertices": 49637,
+    "triangles": 99274,
+    "bytes": 1787720
+  },
+  "models": {
+    "250_wpn_vanguard_broadsword_hunyuan.glb": {
+      "filename": "250_wpn_vanguard_broadsword_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1787720,
+      "vertices": 49637,
+      "triangles": 99274
+    }
+  },
+  "lastSyncedUtc": "2026-12-29T20:16:12.948345+00:00"
+}

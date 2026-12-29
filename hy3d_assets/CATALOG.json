@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-28T18:16:31.241610+00:00",
-  "totalAssets": 260,
+  "updatedAtUtc": "2026-12-29T20:16:12.956162+00:00",
+  "totalAssets": 264,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -4714,6 +4714,122 @@
         }
       },
       "lastSyncedUtc": "2026-12-28T09:55:54.294725+00:00"
+    },
+    {
+      "id": "250_wpn_vanguard_broadsword",
+      "name": "250_wpn_vanguard_broadsword",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/250_wpn_vanguard_broadsword",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "250_wpn_vanguard_broadsword_hunyuan.glb",
+      "previewStats": {
+        "vertices": 49637,
+        "triangles": 99274,
+        "bytes": 1787720
+      },
+      "models": {
+        "250_wpn_vanguard_broadsword_hunyuan.glb": {
+          "filename": "250_wpn_vanguard_broadsword_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1787720,
+          "vertices": 49637,
+          "triangles": 99274
+        }
+      },
+      "lastSyncedUtc": "2026-12-29T20:16:12.948345+00:00"
+    },
+    {
+      "id": "251_wpn_tower_kite_shield",
+      "name": "251_wpn_tower_kite_shield",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/251_wpn_tower_kite_shield",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "251_wpn_tower_kite_shield_hunyuan.glb",
+      "previewStats": {
+        "vertices": 200862,
+        "triangles": 401740,
+        "bytes": 7232012
+      },
+      "models": {
+        "251_wpn_tower_kite_shield_hunyuan.glb": {
+          "filename": "251_wpn_tower_kite_shield_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7232012,
+          "vertices": 200862,
+          "triangles": 401740
+        }
+      },
+      "lastSyncedUtc": "2026-12-29T20:16:12.948461+00:00"
+    },
+    {
+      "id": "252_wpn_double_greataxe",
+      "name": "252_wpn_double_greataxe",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/252_wpn_double_greataxe",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "252_wpn_double_greataxe_hunyuan.glb",
+      "previewStats": {
+        "vertices": 99298,
+        "triangles": 198592,
+        "bytes": 3575464
+      },
+      "models": {
+        "252_wpn_double_greataxe_hunyuan.glb": {
+          "filename": "252_wpn_double_greataxe_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3575464,
+          "vertices": 99298,
+          "triangles": 198592
+        }
+      },
+      "lastSyncedUtc": "2026-12-29T20:16:12.948521+00:00"
+    },
+    {
+      "id": "253_wpn_astrolabe_staff",
+      "name": "253_wpn_astrolabe_staff",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/253_wpn_astrolabe_staff",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "253_wpn_astrolabe_staff_hunyuan.glb",
+      "previewStats": {
+        "vertices": 68893,
+        "triangles": 137862,
+        "bytes": 2481844
+      },
+      "models": {
+        "253_wpn_astrolabe_staff_hunyuan.glb": {
+          "filename": "253_wpn_astrolabe_staff_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2481844,
+          "vertices": 68893,
+          "triangles": 137862
+        }
+      },
+      "lastSyncedUtc": "2026-12-29T20:16:12.948575+00:00"
     },
     {
       "id": "25_double_battle_axe",

@@ -1,0 +1,29 @@
+{
+  "id": "251_wpn_tower_kite_shield",
+  "name": "251_wpn_tower_kite_shield",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/251_wpn_tower_kite_shield",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "251_wpn_tower_kite_shield_hunyuan.glb",
+  "previewStats": {
+    "vertices": 200862,
+    "triangles": 401740,
+    "bytes": 7232012
+  },
+  "models": {
+    "251_wpn_tower_kite_shield_hunyuan.glb": {
+      "filename": "251_wpn_tower_kite_shield_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7232012,
+      "vertices": 200862,
+      "triangles": 401740
+    }
+  },
+  "lastSyncedUtc": "2026-12-29T20:16:12.948461+00:00"
+}

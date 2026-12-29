@@ -1,0 +1,29 @@
+{
+  "id": "253_wpn_astrolabe_staff",
+  "name": "253_wpn_astrolabe_staff",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/253_wpn_astrolabe_staff",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "253_wpn_astrolabe_staff_hunyuan.glb",
+  "previewStats": {
+    "vertices": 68893,
+    "triangles": 137862,
+    "bytes": 2481844
+  },
+  "models": {
+    "253_wpn_astrolabe_staff_hunyuan.glb": {
+      "filename": "253_wpn_astrolabe_staff_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2481844,
+      "vertices": 68893,
+      "triangles": 137862
+    }
+  },
+  "lastSyncedUtc": "2026-12-29T20:16:12.948575+00:00"
+}
