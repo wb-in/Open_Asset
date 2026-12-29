@@ -1,0 +1,21 @@
+{
+  "id": "243_timber_grizzly_beast",
+  "batch": 4,
+  "group": "creatures",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": "1024x1024",
+  "rawTriangles": 550840,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 9.46,
+  "finishedGlbMB": 4.3,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.983,
+    "right": 0.985,
+    "back": 0.985,
+    "left": 0.986
+  },
+  "path": "finished_model/243_timber_grizzly_beast/243_timber_grizzly_beast_finished.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gemini_generated_image_021ac14e9fc02983 (3)",
+  "batch": 4,
+  "group": "market",
+  "mode": "mv4",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 999566,
+  "finishedTriangles": 14992,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 17.17,
+  "finishedGlbMB": 4.21,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.962,
+    "right": 0.953,
+    "back": 0.964,
+    "left": 0.952
+  },
+  "path": "finished_model/gemini_generated_image_021ac14e9fc02983 (3)/gemini_generated_image_021ac14e9fc02983 (3)_finished.glb"
+}

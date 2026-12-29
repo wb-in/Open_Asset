@@ -1,0 +1,21 @@
+{
+  "id": "246_hq_market_stall_mv_sheet",
+  "batch": 4,
+  "group": "market",
+  "mode": "mv_sheet",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 919976,
+  "finishedTriangles": 14000,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 15.8,
+  "finishedGlbMB": 2.95,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.863,
+    "back": 0.866,
+    "right": 0.645,
+    "left": 0.644
+  },
+  "path": "finished_model/246_hq_market_stall_mv_sheet/246_hq_market_stall_mv_sheet_finished.glb"
+}

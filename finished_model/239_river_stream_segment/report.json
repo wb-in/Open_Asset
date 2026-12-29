@@ -1,0 +1,21 @@
+{
+  "id": "239_river_stream_segment",
+  "batch": 4,
+  "group": "nature",
+  "mode": "mv4",
+  "style": "water_rock",
+  "textureRes": "1024x1024",
+  "rawTriangles": 364344,
+  "finishedTriangles": 8500,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 6.26,
+  "finishedGlbMB": 3.69,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.963,
+    "right": 0.971,
+    "back": 0.965,
+    "left": 0.971
+  },
+  "path": "finished_model/239_river_stream_segment/239_river_stream_segment_finished.glb"
+}

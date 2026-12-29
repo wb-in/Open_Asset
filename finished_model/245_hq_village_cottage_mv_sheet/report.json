@@ -1,0 +1,21 @@
+{
+  "id": "245_hq_village_cottage_mv_sheet",
+  "batch": 4,
+  "group": "buildings",
+  "mode": "mv_sheet",
+  "style": "building",
+  "textureRes": "1024x1024",
+  "rawTriangles": 981844,
+  "finishedTriangles": 15000,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 16.87,
+  "finishedGlbMB": 3.69,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.964,
+    "back": 0.967,
+    "right": 0.901,
+    "left": 0.894
+  },
+  "path": "finished_model/245_hq_village_cottage_mv_sheet/245_hq_village_cottage_mv_sheet_finished.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "244_shadow_forest_lynx",
+  "batch": 4,
+  "group": "creatures",
+  "mode": "mv4",
+  "style": "organic",
+  "textureRes": "1024x1024",
+  "rawTriangles": 372224,
+  "finishedTriangles": 10999,
+  "triangleReductionPct": 97.0,
+  "rawGlbMB": 6.39,
+  "finishedGlbMB": 4.19,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.954,
+    "right": 0.975,
+    "back": 0.969,
+    "left": 0.972
+  },
+  "path": "finished_model/244_shadow_forest_lynx/244_shadow_forest_lynx_finished.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "238_river_waterfall_ledge",
+  "batch": 4,
+  "group": "nature",
+  "mode": "mv4",
+  "style": "water_rock",
+  "textureRes": "1024x1024",
+  "rawTriangles": 476292,
+  "finishedTriangles": 10000,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 8.18,
+  "finishedGlbMB": 2.95,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.988,
+    "right": 0.995,
+    "back": 0.996,
+    "left": 0.995
+  },
+  "path": "finished_model/238_river_waterfall_ledge/238_river_waterfall_ledge_finished.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "249_hq_vanguard_apose",
+  "batch": 4,
+  "group": "characters",
+  "mode": "mv4",
+  "style": "armor",
+  "textureRes": "1024x1024",
+  "rawTriangles": 444816,
+  "finishedTriangles": 12000,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 7.65,
+  "finishedGlbMB": 3.63,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.931,
+    "right": 0.965,
+    "back": 0.953,
+    "left": 0.945
+  },
+  "path": "finished_model/249_hq_vanguard_apose/249_hq_vanguard_apose_finished.glb"
+}

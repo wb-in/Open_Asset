@@ -1,0 +1,21 @@
+{
+  "id": "236_forest_grass_clump",
+  "batch": 4,
+  "group": "nature",
+  "mode": "radial",
+  "style": "foliage",
+  "textureRes": "1024x1024",
+  "rawTriangles": 1072337,
+  "finishedTriangles": 16080,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 18.41,
+  "finishedGlbMB": 3.45,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.763,
+    "right": 0.756,
+    "back": 0.757,
+    "left": 0.765
+  },
+  "path": "finished_model/236_forest_grass_clump/236_forest_grass_clump_finished.glb"
+}

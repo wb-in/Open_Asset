@@ -1,0 +1,22 @@
+{
+  "id": "237_river_bank_stones",
+  "batch": 4,
+  "group": "nature",
+  "mode": "top_radial",
+  "style": "stone",
+  "textureRes": "1024x1024",
+  "rawTriangles": 254802,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.6,
+  "rawGlbMB": 4.38,
+  "finishedGlbMB": 3.19,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "top": 0.852,
+    "front": 0.591,
+    "right": 0.455,
+    "back": 0.576,
+    "left": 0.457
+  },
+  "path": "finished_model/237_river_bank_stones/237_river_bank_stones_finished.glb"
+}

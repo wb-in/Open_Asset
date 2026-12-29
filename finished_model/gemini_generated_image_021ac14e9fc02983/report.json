@@ -1,0 +1,21 @@
+{
+  "id": "gemini_generated_image_021ac14e9fc02983",
+  "batch": 4,
+  "group": "buildings",
+  "mode": "mv4",
+  "style": "building",
+  "textureRes": "1024x1024",
+  "rawTriangles": 603788,
+  "finishedTriangles": 13999,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 10.37,
+  "finishedGlbMB": 4.02,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.982,
+    "right": 0.988,
+    "back": 0.992,
+    "left": 0.986
+  },
+  "path": "finished_model/gemini_generated_image_021ac14e9fc02983/gemini_generated_image_021ac14e9fc02983_finished.glb"
+}
