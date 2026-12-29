@@ -7,15 +7,16 @@
     "batch2_126_assets": 24,
     "batch3_46_assets": 7,
     "batch4_54_assets": 9,
-    "total": 49
+    "total": 52,
+    "polish_bottom4_3_assets": 3
   },
   "imageApiSavingsNote": "Packed 4x4 clay-guided orthographic grids (4 assets x 4 views = 16 views per call) + zero-API mv_sheet/sym/radial/top_radial projection for 83 assets cut total image API calls by >95% vs single-view generation (49 calls total for 260 assets).",
   "totals": {
-    "rawTriangles": 110946670,
-    "finishedTriangles": 2551042,
+    "rawTriangles": 110945484,
+    "finishedTriangles": 2561042,
     "triangleReductionPct": 97.7,
     "rawGlbMB": 1905.7,
-    "finishedGlbMB": 547.2
+    "finishedGlbMB": 567.9
   },
   "batch4Totals": {
     "count": 54,
@@ -5147,58 +5148,106 @@
     {
       "id": "mmorpg_knight_armor",
       "batch": 1,
-      "mode": "mv4",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
       "style": "default",
-      "textureRes": "1024x1024",
-      "rawTriangles": 475712,
-      "finishedTriangles": 12000,
-      "triangleReductionPct": 97.5,
+      "textureRes": "2048x2048",
+      "rawTriangles": 475246,
+      "finishedTriangles": 18000,
+      "triangleReductionPct": 96.2,
       "rawGlbMB": 8.17,
-      "finishedGlbMB": 3.67,
-      "hasEmissive": false,
+      "finishedGlbMB": 13.25,
+      "shellsRemoved": 0,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.9788,
+        "right": 0.9807,
+        "back": 0.9825,
+        "left": 0.9787
+      },
       "path": "finished_model/mmorpg_knight_armor/mmorpg_knight_armor_finished.glb"
     },
     {
       "id": "mmorpg_royal_shield",
       "batch": 1,
-      "mode": "sym",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
       "style": "weapon",
-      "textureRes": "1024x1024",
-      "rawTriangles": 216759,
-      "finishedTriangles": 7999,
-      "triangleReductionPct": 96.3,
+      "textureRes": "2048x2048",
+      "rawTriangles": 216623,
+      "finishedTriangles": 9999,
+      "triangleReductionPct": 95.4,
       "rawGlbMB": 3.72,
-      "finishedGlbMB": 2.63,
+      "finishedGlbMB": 8.29,
+      "shellsRemoved": 0,
       "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.9964,
+        "right": 0.9787,
+        "back": 0.9929,
+        "left": 0.9779
+      },
       "path": "finished_model/mmorpg_royal_shield/mmorpg_royal_shield_finished.glb"
     },
     {
       "id": "scout_mech_mv_sheet",
       "batch": 1,
-      "mode": "mv6",
+      "polishedPass": 2,
+      "mode": "mv4_sheet",
       "style": "mech",
-      "textureRes": "1536x1536",
-      "rawTriangles": 373284,
-      "finishedTriangles": 14000,
-      "triangleReductionPct": 96.2,
+      "textureRes": "2048x2048",
+      "rawTriangles": 373002,
+      "finishedTriangles": 16000,
+      "triangleReductionPct": 95.7,
       "rawGlbMB": 6.41,
-      "finishedGlbMB": 5.88,
-      "hasEmissive": false,
+      "finishedGlbMB": 11.17,
+      "shellsRemoved": 0,
+      "hasEmissive": true,
+      "viewIoUs": {
+        "front": 0.9718,
+        "right": 0.9669,
+        "back": 0.9815,
+        "left": 0.9879
+      },
       "path": "finished_model/scout_mech_mv_sheet/scout_mech_mv_sheet_finished.glb"
     },
     {
       "id": "treasure_chest_mv_sheet",
       "batch": 1,
-      "mode": "",
+      "polishedPass": 2,
+      "mode": "mv6_chest",
       "style": "standard",
       "textureRes": "2048x2048",
-      "rawTriangles": 566630,
+      "rawTriangles": 566328,
       "finishedTriangles": 14000,
       "triangleReductionPct": 97.5,
       "rawGlbMB": 9.73,
-      "finishedGlbMB": 9.08,
+      "finishedGlbMB": 9.3,
+      "shellsRemoved": 0,
       "hasEmissive": false,
+      "viewIoUs": {
+        "front": 0.9695,
+        "back": 0.9681,
+        "top": 0.9431,
+        "bottom": 0.9257,
+        "right": 0.9489,
+        "left": 0.9493
+      },
       "path": "finished_model/treasure_chest_mv_sheet/treasure_chest_mv_sheet_finished.glb"
+    }
+  ],
+  "polishHistory": [
+    {
+      "pass": 2,
+      "scope": "bottom_4",
+      "assets": [
+        "treasure_chest_mv_sheet",
+        "scout_mech_mv_sheet",
+        "mmorpg_royal_shield",
+        "mmorpg_knight_armor"
+      ],
+      "textureRes": "2048x2048",
+      "imageApiCalls": 3
     }
   ]
 }

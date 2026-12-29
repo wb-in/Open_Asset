@@ -1,28 +1,20 @@
 {
-  "asset": "mmorpg_knight_armor",
-  "mode": "mv4",
-  "style": "default",
-  "elapsed_seconds": 58.4,
-  "raw": {
-    "vertices": 237754,
-    "triangles": 475712,
-    "size_bytes": 8562380
+  "id": "mmorpg_knight_armor",
+  "polishedPass": 2,
+  "mode": "mv4_sheet",
+  "textureRes": "2048x2048",
+  "rawTriangles": 475246,
+  "finishedTriangles": 18000,
+  "triangleReductionPct": 96.2,
+  "rawGlbMB": 8.17,
+  "finishedGlbMB": 13.25,
+  "shellsRemoved": 0,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.9788,
+    "right": 0.9807,
+    "back": 0.9825,
+    "left": 0.9787
   },
-  "finished": {
-    "file": "mmorpg_knight_armor_finished.glb",
-    "vertices": 5898,
-    "triangles": 12000,
-    "triangle_reduction_pct": 97.5,
-    "size_bytes": 3850180,
-    "texture_resolution": "1024x1024",
-    "has_emissive": false,
-    "shells_removed": 0,
-    "view_alignment_iou": {
-      "front": 0.9685,
-      "side_1": 0.9575,
-      "side_2": 0.9536,
-      "back": 0.9683
-    },
-    "direct_coverage_pct": 100.0
-  }
+  "path": "finished_model/mmorpg_knight_armor/mmorpg_knight_armor_finished.glb"
 }

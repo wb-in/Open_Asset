@@ -25,7 +25,7 @@ All **260 / 260 (100%)** Hunyuan3D source assets from `hy3d_assets/` have been c
 - **Batch 4 (54 assets):** Guild hall, cottages, market stalls, village furniture, food, signs, forest/river biome, wildlife, vanguard hero, arcane war golem, royal knight armor, 4 `gemini_generated_image_*` assets, and **`03_oak_treant`** (`8` packed 4×4 sheets + `1` orthographic crate tile = `9` calls; `22` assets zero-API via `mv_sheet`/`sym`/`radial`/`top_radial`).
 
 ## Contents Per Asset Folder
-- `<asset_id>_finished.glb` — Game-ready PBR mesh with embedded textures (note: `treasure_chest_mv_sheet` retains its original demo filename `treasure_chest_finished.glb`).
+- `<asset_id>_finished.glb` — Game-ready PBR mesh with embedded textures.
 - `report.json` — Triangle counts, file sizes, reduction %, projection mode, view IoUs, emissive flag.
 - `textures/` — `albedo.png`, `normal.png`, `ao.png`, `roughness.png`, `metallic.png`, `orm.png` (`R=AO, G=Roughness, B=Metallic`), and `emissive.png` where glowing elements are present.
 - `screenshots/01_before_after.png` — Side-by-side raw clay vs finished PBR render.

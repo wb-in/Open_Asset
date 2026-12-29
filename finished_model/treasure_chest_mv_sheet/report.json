@@ -1,47 +1,22 @@
 {
-  "asset": "treasure_chest_mv_sheet",
-  "pipeline": "Blender 4.2.23 LTS (headless Cycles CPU) + 6-view orthographic projection + smart PBR material synthesis",
-  "elapsed_seconds": 212.1,
-  "raw": {
-    "file": "hy3d_assets/treasure_chest_mv_sheet/treasure_chest_mv_sheet_hunyuan.glb",
-    "vertices": 283313,
-    "triangles": 566630,
-    "size_bytes": 10200104,
-    "textured": false,
-    "has_uv": false,
-    "has_normals": false
+  "id": "treasure_chest_mv_sheet",
+  "polishedPass": 2,
+  "mode": "mv6_chest",
+  "textureRes": "2048x2048",
+  "rawTriangles": 566328,
+  "finishedTriangles": 14000,
+  "triangleReductionPct": 97.5,
+  "rawGlbMB": 9.73,
+  "finishedGlbMB": 9.3,
+  "shellsRemoved": 0,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.9695,
+    "back": 0.9681,
+    "top": 0.9431,
+    "bottom": 0.9257,
+    "right": 0.9489,
+    "left": 0.9493
   },
-  "finished": {
-    "file": "finished_model/treasure_chest_mv_sheet/treasure_chest_finished.glb",
-    "vertices": 6998,
-    "triangles": 14000,
-    "triangle_reduction_pct": 97.5,
-    "size_bytes": 9525248,
-    "textured": true,
-    "texture_resolution": "2048x2048",
-    "maps": [
-      "albedo.png",
-      "normal.png",
-      "ao.png",
-      "roughness.png",
-      "metallic.png",
-      "orm.png"
-    ],
-    "shells_removed": 0,
-    "view_alignment_iou": {
-      "front": 0.9763,
-      "back": 0.9717,
-      "side_1": 0.9694,
-      "side_2": 0.9693,
-      "top": 0.9401,
-      "bottom": 0.9251
-    },
-    "direct_6view_coverage_pct": 100.0,
-    "bounds_meters": {
-      "width_x": 1.0,
-      "depth_y": 0.766,
-      "height_z": 0.837,
-      "pivot": "bottom-center (0, 0, 0), front=-Y"
-    }
-  }
+  "path": "finished_model/treasure_chest_mv_sheet/treasure_chest_mv_sheet_finished.glb"
 }

@@ -1,30 +1,20 @@
 {
-  "asset": "scout_mech_mv_sheet",
-  "mode": "mv6",
-  "style": "mech",
-  "elapsed_seconds": 78.3,
-  "raw": {
-    "vertices": 186640,
-    "triangles": 373284,
-    "size_bytes": 6719876
+  "id": "scout_mech_mv_sheet",
+  "polishedPass": 2,
+  "mode": "mv4_sheet",
+  "textureRes": "2048x2048",
+  "rawTriangles": 373002,
+  "finishedTriangles": 16000,
+  "triangleReductionPct": 95.7,
+  "rawGlbMB": 6.41,
+  "finishedGlbMB": 11.17,
+  "shellsRemoved": 0,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.9718,
+    "right": 0.9669,
+    "back": 0.9815,
+    "left": 0.9879
   },
-  "finished": {
-    "file": "scout_mech_mv_sheet_finished.glb",
-    "vertices": 6998,
-    "triangles": 14000,
-    "triangle_reduction_pct": 96.2,
-    "size_bytes": 6161380,
-    "texture_resolution": "1536x1536",
-    "has_emissive": false,
-    "shells_removed": 0,
-    "view_alignment_iou": {
-      "front": 0.905,
-      "back": 0.9068,
-      "side_1": 0.9048,
-      "side_2": 0.9,
-      "top": 0.7642,
-      "bottom": 0.7736
-    },
-    "direct_coverage_pct": 100.0
-  }
+  "path": "finished_model/scout_mech_mv_sheet/scout_mech_mv_sheet_finished.glb"
 }
