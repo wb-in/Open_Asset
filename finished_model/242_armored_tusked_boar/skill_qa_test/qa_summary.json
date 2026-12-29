@@ -1,0 +1,32 @@
+{
+  "model": "242_armored_tusked_boar",
+  "attempts": 3,
+  "gateVerdict": "NEEDS_HUMAN_REVIEW",
+  "origMB": 4.28,
+  "newMB": 4.7,
+  "origTris": 11000,
+  "newTris": 11002,
+  "origUv": "only 10% of texture used",
+  "newUvEstPct": 61.5,
+  "openEdges": [
+    3,
+    0
+  ],
+  "colourOutlier": [
+    54,
+    46
+  ],
+  "uvStretch": [
+    0,
+    1
+  ],
+  "textureSpecks": [
+    1,
+    0
+  ],
+  "surfaceSpikes": [
+    252,
+    252
+  ],
+  "specksFixed": 437
+}

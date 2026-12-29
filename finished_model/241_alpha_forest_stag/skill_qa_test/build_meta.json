@@ -1,0 +1,12 @@
+{
+  "model": "241_alpha_forest_stag",
+  "attempt": 2,
+  "holesClosed": 0,
+  "triangles": 11000,
+  "glbMB": 4.31,
+  "uvCovEstPct": 72.6,
+  "packMargin": 0.0005,
+  "smartAngleDeg": 85.0,
+  "specksFixed": 429,
+  "fixedDegenUV": 3
+}

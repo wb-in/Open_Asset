@@ -1,0 +1,32 @@
+{
+  "model": "241_alpha_forest_stag",
+  "attempts": 2,
+  "gateVerdict": "NEEDS_HUMAN_REVIEW",
+  "origMB": 3.94,
+  "newMB": 4.31,
+  "origTris": 11000,
+  "newTris": 11000,
+  "origUv": "only 20% of texture used",
+  "newUvEstPct": 72.6,
+  "openEdges": [
+    0,
+    0
+  ],
+  "colourOutlier": [
+    59,
+    56
+  ],
+  "uvStretch": [
+    0,
+    3
+  ],
+  "textureSpecks": [
+    0,
+    0
+  ],
+  "surfaceSpikes": [
+    50,
+    50
+  ],
+  "specksFixed": 429
+}

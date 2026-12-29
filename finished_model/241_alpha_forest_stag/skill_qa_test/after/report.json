@@ -1,0 +1,245 @@
+{
+ "model": "/tmp/qa_work/241_alpha_forest_stag/candidate.glb",
+ "triangles": 11000,
+ "size": [
+  0.673,
+  1.001,
+  0.783
+ ],
+ "issues": [
+  {
+   "severity": "info",
+   "check": "sliver_triangles",
+   "faces": 6,
+   "detail": "very thin triangles",
+   "bbox_min": [
+    0.06,
+    0.508,
+    -0.036
+   ],
+   "bbox_max": [
+    0.137,
+    0.532,
+    0.041
+   ],
+   "face_ids": [
+    4544,
+    4585,
+    4586,
+    4619,
+    5646,
+    5648
+   ]
+  },
+  {
+   "severity": "warn",
+   "check": "surface_spikes",
+   "faces": 50,
+   "detail": "vertex far from its neighbours (can be a real tip)",
+   "bbox_min": [
+    -0.116,
+    0.311,
+    -0.019
+   ],
+   "bbox_max": [
+    0.187,
+    0.878,
+    0.269
+   ],
+   "face_ids": [
+    859,
+    863,
+    864,
+    867,
+    872,
+    886,
+    2664,
+    2665,
+    2719,
+    2720,
+    2737,
+    2739,
+    2796,
+    2818,
+    2861,
+    2884,
+    2919,
+    2964,
+    2965,
+    3179,
+    3253,
+    3276,
+    3304,
+    3305,
+    3876,
+    3904,
+    3925,
+    3992,
+    4541,
+    4579,
+    4711,
+    4742,
+    4743,
+    4807,
+    4842,
+    4843,
+    4907,
+    4965,
+    4966,
+    5053,
+    5054,
+    6484,
+    6511,
+    6589,
+    6619,
+    6651,
+    7136,
+    7202,
+    7225,
+    7248
+   ]
+  },
+  {
+   "severity": "warn",
+   "check": "uv_stretch",
+   "faces": 3,
+   "detail": "anisotropy over 4.0:1",
+   "bbox_min": [
+    0.06,
+    0.508,
+    -0.036
+   ],
+   "bbox_max": [
+    0.133,
+    0.529,
+    0.034
+   ],
+   "face_ids": [
+    4585,
+    4619,
+    5648
+   ]
+  },
+  {
+   "severity": "info",
+   "check": "uneven_texel_density",
+   "faces": 3,
+   "detail": "much sharper or blurrier than the rest",
+   "bbox_min": [
+    0.06,
+    0.508,
+    -0.036
+   ],
+   "bbox_max": [
+    0.133,
+    0.529,
+    0.034
+   ],
+   "face_ids": [
+    4585,
+    4619,
+    5648
+   ]
+  },
+  {
+   "severity": "warn",
+   "check": "colour_outlier",
+   "faces": 56,
+   "detail": "face colour differs from an otherwise even neighbourhood",
+   "bbox_min": [
+    -0.319,
+    0.001,
+    -0.368
+   ],
+   "bbox_max": [
+    0.33,
+    0.956,
+    0.391
+   ],
+   "face_ids": [
+    68,
+    80,
+    81,
+    278,
+    441,
+    581,
+    618,
+    846,
+    1257,
+    1329,
+    1567,
+    1755,
+    1889,
+    1937,
+    3049,
+    3122,
+    5227,
+    5648,
+    5794,
+    5845,
+    5933,
+    5959,
+    6081,
+    6131,
+    6258,
+    6408,
+    6599,
+    6747,
+    6856,
+    7799,
+    7860,
+    7872,
+    8120,
+    8200,
+    8852,
+    8889,
+    8904,
+    8919,
+    8962,
+    9078,
+    9082,
+    9121,
+    9184,
+    9644,
+    9958,
+    9991,
+    10059,
+    10064,
+    10066,
+    10119,
+    10257,
+    10272,
+    10560,
+    10569,
+    10897,
+    10975
+   ]
+  }
+ ],
+ "compare": {
+  "colour_outlier": [
+   59,
+   56
+  ],
+  "low_uv_coverage": [
+   11000,
+   0
+  ],
+  "sliver_triangles": [
+   6,
+   6
+  ],
+  "surface_spikes": [
+   50,
+   50
+  ],
+  "uneven_texel_density": [
+   0,
+   3
+  ],
+  "uv_stretch": [
+   0,
+   3
+  ]
+ }
+}

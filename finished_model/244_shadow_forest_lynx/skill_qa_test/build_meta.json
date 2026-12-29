@@ -1,0 +1,12 @@
+{
+  "model": "244_shadow_forest_lynx",
+  "attempt": 2,
+  "holesClosed": 1,
+  "triangles": 11000,
+  "glbMB": 4.52,
+  "uvCovEstPct": 74.2,
+  "packMargin": 0.0005,
+  "smartAngleDeg": 85.0,
+  "specksFixed": 442,
+  "fixedDegenUV": 0
+}

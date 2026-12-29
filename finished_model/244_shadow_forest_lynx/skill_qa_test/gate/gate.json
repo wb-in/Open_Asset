@@ -1,0 +1,52 @@
+{
+ "verdict": "NEEDS_HUMAN_REVIEW",
+ "reasons": [],
+ "old": {
+  "sliver_triangles": [
+   "info",
+   6
+  ],
+  "open_edges": [
+   "warn",
+   3
+  ],
+  "surface_spikes": [
+   "warn",
+   108
+  ],
+  "low_uv_coverage": [
+   "warn",
+   10999
+  ],
+  "texture_specks": [
+   "info",
+   2
+  ],
+  "colour_outlier": [
+   "warn",
+   89
+  ]
+ },
+ "new": {
+  "sliver_triangles": [
+   "info",
+   6
+  ],
+  "surface_spikes": [
+   "warn",
+   108
+  ],
+  "uv_stretch": [
+   "warn",
+   1
+  ],
+  "uneven_texel_density": [
+   "info",
+   1
+  ],
+  "colour_outlier": [
+   "warn",
+   57
+  ]
+ }
+}

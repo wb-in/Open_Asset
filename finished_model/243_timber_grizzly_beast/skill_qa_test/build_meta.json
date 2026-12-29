@@ -1,0 +1,12 @@
+{
+  "model": "243_timber_grizzly_beast",
+  "attempt": 3,
+  "holesClosed": 0,
+  "triangles": 12000,
+  "glbMB": 4.53,
+  "uvCovEstPct": 62.7,
+  "packMargin": 0.0005,
+  "smartAngleDeg": 85.0,
+  "specksFixed": 331,
+  "fixedDegenUV": 0
+}

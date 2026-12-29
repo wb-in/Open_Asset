@@ -1,0 +1,32 @@
+{
+  "model": "243_timber_grizzly_beast",
+  "attempts": 3,
+  "gateVerdict": "NEEDS_HUMAN_REVIEW",
+  "origMB": 4.3,
+  "newMB": 4.53,
+  "origTris": 12000,
+  "newTris": 12000,
+  "origUv": "only 12% of texture used",
+  "newUvEstPct": 62.7,
+  "openEdges": [
+    0,
+    0
+  ],
+  "colourOutlier": [
+    49,
+    44
+  ],
+  "uvStretch": [
+    0,
+    0
+  ],
+  "textureSpecks": [
+    0,
+    0
+  ],
+  "surfaceSpikes": [
+    220,
+    220
+  ],
+  "specksFixed": 331
+}

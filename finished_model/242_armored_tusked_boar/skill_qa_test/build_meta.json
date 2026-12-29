@@ -1,0 +1,12 @@
+{
+  "model": "242_armored_tusked_boar",
+  "attempt": 3,
+  "holesClosed": 1,
+  "triangles": 11002,
+  "glbMB": 4.7,
+  "uvCovEstPct": 61.5,
+  "packMargin": 0.0004,
+  "smartAngleDeg": 85.0,
+  "specksFixed": 437,
+  "fixedDegenUV": 0
+}

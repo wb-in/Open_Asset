@@ -1,0 +1,44 @@
+{
+ "verdict": "NEEDS_HUMAN_REVIEW",
+ "reasons": [],
+ "old": {
+  "sliver_triangles": [
+   "info",
+   6
+  ],
+  "surface_spikes": [
+   "warn",
+   50
+  ],
+  "low_uv_coverage": [
+   "warn",
+   11000
+  ],
+  "colour_outlier": [
+   "warn",
+   59
+  ]
+ },
+ "new": {
+  "sliver_triangles": [
+   "info",
+   6
+  ],
+  "surface_spikes": [
+   "warn",
+   50
+  ],
+  "uv_stretch": [
+   "warn",
+   3
+  ],
+  "uneven_texel_density": [
+   "info",
+   3
+  ],
+  "colour_outlier": [
+   "warn",
+   56
+  ]
+ }
+}

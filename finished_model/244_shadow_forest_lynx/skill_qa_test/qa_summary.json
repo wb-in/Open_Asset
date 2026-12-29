@@ -1,0 +1,32 @@
+{
+  "model": "244_shadow_forest_lynx",
+  "attempts": 2,
+  "gateVerdict": "NEEDS_HUMAN_REVIEW",
+  "origMB": 4.19,
+  "newMB": 4.52,
+  "origTris": 10999,
+  "newTris": 11000,
+  "origUv": "only 21% of texture used",
+  "newUvEstPct": 74.2,
+  "openEdges": [
+    3,
+    0
+  ],
+  "colourOutlier": [
+    89,
+    57
+  ],
+  "uvStretch": [
+    0,
+    1
+  ],
+  "textureSpecks": [
+    2,
+    0
+  ],
+  "surfaceSpikes": [
+    108,
+    108
+  ],
+  "specksFixed": 442
+}
