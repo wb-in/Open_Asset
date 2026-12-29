@@ -1,0 +1,70 @@
+{
+  "rawTriangles": 980022,
+  "finishedTriangles": 9997,
+  "realHeightMeters": 6.5,
+  "textureRes": "1024x1024",
+  "uvIslandsEstimateBeforeExport": 861,
+  "uvAreaPctBeforeCheck": 39.2,
+  "finishedGlbMB": 3.22,
+  "viewIoUs": {
+    "front": 0.9579,
+    "right": 0.9004,
+    "back": 0.9555,
+    "left": 0.8911
+  },
+  "pass": 3,
+  "asset": "245_hq_village_cottage_mv_sheet",
+  "comparisonMode": "non-destructive skill_test alongside untouched live model",
+  "skillCheck": {
+    "old": {
+      "islands": 975,
+      "baseColorRes": "1024x1024",
+      "darkPct": 1,
+      "brightPct": 0,
+      "uvSpaceUsedPct": 32,
+      "halfMetalPct": 11,
+      "triangles": 15000,
+      "fails": 0,
+      "warns": 3
+    },
+    "skillP3": {
+      "islands": 861,
+      "baseColorRes": "1024x1024",
+      "darkPct": 0,
+      "brightPct": 0,
+      "uvSpaceUsedPct": 42,
+      "halfMetalPct": 0,
+      "triangles": 9997,
+      "fails": 0,
+      "warns": 2
+    }
+  },
+  "gltfValidator": {
+    "old": {
+      "errors": 0,
+      "warnings": 1,
+      "note": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+    },
+    "skillP3": {
+      "errors": 0,
+      "warnings": 0,
+      "note": "clean"
+    }
+  },
+  "materialExports": {
+    "old": {
+      "doubleSided": true,
+      "hasOcclusionTexture": false,
+      "normalSource": "2D Sobel from albedo",
+      "heightMeters": 1.0,
+      "sizeMB": 3.69
+    },
+    "skillP3": {
+      "doubleSided": false,
+      "hasOcclusionTexture": true,
+      "normalSource": "HighPoly 980k -> LowPoly 10k OpenGL +Y bake",
+      "heightMeters": 6.5,
+      "sizeMB": 3.22
+    }
+  }
+}
