@@ -1,0 +1,21 @@
+{
+  "id": "211_cooked_meat_plate",
+  "batch": 4,
+  "group": "food",
+  "mode": "mv4",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 436993,
+  "finishedTriangles": 7498,
+  "triangleReductionPct": 98.3,
+  "rawGlbMB": 7.51,
+  "finishedGlbMB": 2.44,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.981,
+    "right": 0.981,
+    "back": 0.981,
+    "left": 0.981
+  },
+  "path": "finished_model/211_cooked_meat_plate/211_cooked_meat_plate_finished.glb"
+}

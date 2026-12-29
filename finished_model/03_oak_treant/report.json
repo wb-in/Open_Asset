@@ -1,0 +1,21 @@
+{
+  "id": "03_oak_treant",
+  "batch": 4,
+  "group": "creatures",
+  "mode": "mv4",
+  "style": "treant",
+  "textureRes": "1024x1024",
+  "rawTriangles": 448424,
+  "finishedTriangles": 13998,
+  "triangleReductionPct": 96.9,
+  "rawGlbMB": 7.7,
+  "finishedGlbMB": 4.17,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.892,
+    "right": 0.957,
+    "back": 0.939,
+    "left": 0.948
+  },
+  "path": "finished_model/03_oak_treant/03_oak_treant_finished.glb"
+}

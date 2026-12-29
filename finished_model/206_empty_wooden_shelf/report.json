@@ -1,0 +1,21 @@
+{
+  "id": "206_empty_wooden_shelf",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 546668,
+  "finishedTriangles": 8197,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 9.39,
+  "finishedGlbMB": 2.39,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.968,
+    "right": 0.971,
+    "back": 0.977,
+    "left": 0.971
+  },
+  "path": "finished_model/206_empty_wooden_shelf/206_empty_wooden_shelf_finished.glb"
+}

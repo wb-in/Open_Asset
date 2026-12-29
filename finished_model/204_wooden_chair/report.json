@@ -1,0 +1,21 @@
+{
+  "id": "204_wooden_chair",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 267374,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 4.59,
+  "finishedGlbMB": 2.27,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.955,
+    "right": 0.936,
+    "back": 0.955,
+    "left": 0.933
+  },
+  "path": "finished_model/204_wooden_chair/204_wooden_chair_finished.glb"
+}

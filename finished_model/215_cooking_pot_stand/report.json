@@ -1,0 +1,21 @@
+{
+  "id": "215_cooking_pot_stand",
+  "batch": 4,
+  "group": "props",
+  "mode": "radial",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 417490,
+  "finishedTriangles": 9000,
+  "triangleReductionPct": 97.8,
+  "rawGlbMB": 7.17,
+  "finishedGlbMB": 2.93,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.452,
+    "right": 0.336,
+    "back": 0.454,
+    "left": 0.351
+  },
+  "path": "finished_model/215_cooking_pot_stand/215_cooking_pot_stand_finished.glb"
+}

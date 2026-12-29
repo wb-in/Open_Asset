@@ -1,0 +1,21 @@
+{
+  "id": "201_guild_hall",
+  "batch": 4,
+  "group": "buildings",
+  "mode": "mv4",
+  "style": "building",
+  "textureRes": "1024x1024",
+  "rawTriangles": 755849,
+  "finishedTriangles": 15999,
+  "triangleReductionPct": 97.9,
+  "rawGlbMB": 12.98,
+  "finishedGlbMB": 3.76,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.989,
+    "right": 0.987,
+    "back": 0.99,
+    "left": 0.985
+  },
+  "path": "finished_model/201_guild_hall/201_guild_hall_finished.glb"
+}

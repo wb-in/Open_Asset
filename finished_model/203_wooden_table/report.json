@@ -1,0 +1,21 @@
+{
+  "id": "203_wooden_table",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 317770,
+  "finishedTriangles": 6500,
+  "triangleReductionPct": 98.0,
+  "rawGlbMB": 5.46,
+  "finishedGlbMB": 2.45,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.948,
+    "right": 0.949,
+    "back": 0.951,
+    "left": 0.95
+  },
+  "path": "finished_model/203_wooden_table/203_wooden_table_finished.glb"
+}

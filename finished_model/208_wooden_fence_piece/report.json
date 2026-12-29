@@ -1,0 +1,19 @@
+{
+  "id": "208_wooden_fence_piece",
+  "batch": 4,
+  "group": "props",
+  "mode": "sym",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 137288,
+  "finishedTriangles": 4500,
+  "triangleReductionPct": 96.7,
+  "rawGlbMB": 2.36,
+  "finishedGlbMB": 1.86,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.628,
+    "back": 0.628
+  },
+  "path": "finished_model/208_wooden_fence_piece/208_wooden_fence_piece_finished.glb"
+}

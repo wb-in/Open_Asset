@@ -1,0 +1,21 @@
+{
+  "id": "216_cheese_wheel_wedge",
+  "batch": 4,
+  "group": "food",
+  "mode": "mv4",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 410854,
+  "finishedTriangles": 6498,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 7.06,
+  "finishedGlbMB": 2.24,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.971,
+    "right": 0.971,
+    "back": 0.972,
+    "left": 0.971
+  },
+  "path": "finished_model/216_cheese_wheel_wedge/216_cheese_wheel_wedge_finished.glb"
+}

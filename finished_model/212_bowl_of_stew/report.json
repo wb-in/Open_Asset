@@ -1,0 +1,21 @@
+{
+  "id": "212_bowl_of_stew",
+  "batch": 4,
+  "group": "food",
+  "mode": "mv4",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 504246,
+  "finishedTriangles": 7999,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 8.66,
+  "finishedGlbMB": 2.48,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.971,
+    "right": 0.987,
+    "back": 0.978,
+    "left": 0.989
+  },
+  "path": "finished_model/212_bowl_of_stew/212_bowl_of_stew_finished.glb"
+}

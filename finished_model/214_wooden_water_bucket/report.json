@@ -1,0 +1,21 @@
+{
+  "id": "214_wooden_water_bucket",
+  "batch": 4,
+  "group": "props",
+  "mode": "radial",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 480102,
+  "finishedTriangles": 7200,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 8.25,
+  "finishedGlbMB": 2.5,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.772,
+    "right": 0.67,
+    "back": 0.774,
+    "left": 0.67
+  },
+  "path": "finished_model/214_wooden_water_bucket/214_wooden_water_bucket_finished.glb"
+}

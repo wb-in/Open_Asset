@@ -1,0 +1,21 @@
+{
+  "id": "210_fruit_veg_basket",
+  "batch": 4,
+  "group": "food",
+  "mode": "radial",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 814134,
+  "finishedTriangles": 12211,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 13.99,
+  "finishedGlbMB": 4.1,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.716,
+    "right": 0.707,
+    "back": 0.702,
+    "left": 0.71
+  },
+  "path": "finished_model/210_fruit_veg_basket/210_fruit_veg_basket_finished.glb"
+}

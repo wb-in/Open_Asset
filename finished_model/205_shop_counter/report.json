@@ -1,0 +1,21 @@
+{
+  "id": "205_shop_counter",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 241120,
+  "finishedTriangles": 6500,
+  "triangleReductionPct": 97.3,
+  "rawGlbMB": 4.14,
+  "finishedGlbMB": 1.96,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.996,
+    "right": 0.99,
+    "back": 0.996,
+    "left": 0.983
+  },
+  "path": "finished_model/205_shop_counter/205_shop_counter_finished.glb"
+}
