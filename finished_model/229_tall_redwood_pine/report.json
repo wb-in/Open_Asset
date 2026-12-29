@@ -1,0 +1,21 @@
+{
+  "id": "229_tall_redwood_pine",
+  "batch": 4,
+  "group": "nature",
+  "mode": "radial",
+  "style": "foliage",
+  "textureRes": "1024x1024",
+  "rawTriangles": 403457,
+  "finishedTriangles": 15999,
+  "triangleReductionPct": 96.0,
+  "rawGlbMB": 6.93,
+  "finishedGlbMB": 4.34,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.851,
+    "right": 0.841,
+    "back": 0.847,
+    "left": 0.82
+  },
+  "path": "finished_model/229_tall_redwood_pine/229_tall_redwood_pine_finished.glb"
+}

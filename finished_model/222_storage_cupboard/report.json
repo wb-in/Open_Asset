@@ -1,0 +1,21 @@
+{
+  "id": "222_storage_cupboard",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 437712,
+  "finishedTriangles": 7998,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 7.52,
+  "finishedGlbMB": 2.22,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.991,
+    "right": 0.978,
+    "back": 0.994,
+    "left": 0.98
+  },
+  "path": "finished_model/222_storage_cupboard/222_storage_cupboard_finished.glb"
+}

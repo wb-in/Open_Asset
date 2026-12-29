@@ -1,0 +1,21 @@
+{
+  "id": "230_mossy_birch_tree",
+  "batch": 4,
+  "group": "nature",
+  "mode": "radial",
+  "style": "foliage",
+  "textureRes": "1024x1024",
+  "rawTriangles": 446439,
+  "finishedTriangles": 15997,
+  "triangleReductionPct": 96.4,
+  "rawGlbMB": 7.65,
+  "finishedGlbMB": 3.81,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.843,
+    "right": 0.609,
+    "back": 0.62,
+    "left": 0.625
+  },
+  "path": "finished_model/230_mossy_birch_tree/230_mossy_birch_tree_finished.glb"
+}

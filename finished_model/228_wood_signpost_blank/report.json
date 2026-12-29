@@ -1,0 +1,19 @@
+{
+  "id": "228_wood_signpost_blank",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "wood",
+  "textureRes": "1024x1024",
+  "rawTriangles": 110216,
+  "finishedTriangles": 4500,
+  "triangleReductionPct": 95.9,
+  "rawGlbMB": 1.89,
+  "finishedGlbMB": 2.14,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.867,
+    "back": 0.867
+  },
+  "path": "finished_model/228_wood_signpost_blank/228_wood_signpost_blank_finished.glb"
+}

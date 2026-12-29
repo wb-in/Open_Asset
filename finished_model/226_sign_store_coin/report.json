@@ -1,0 +1,19 @@
+{
+  "id": "226_sign_store_coin",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "sign_glow_gold",
+  "textureRes": "1024x1024",
+  "rawTriangles": 184257,
+  "finishedTriangles": 5999,
+  "triangleReductionPct": 96.7,
+  "rawGlbMB": 3.17,
+  "finishedGlbMB": 2.45,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.494,
+    "back": 0.496
+  },
+  "path": "finished_model/226_sign_store_coin/226_sign_store_coin_finished.glb"
+}

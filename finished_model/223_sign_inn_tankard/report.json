@@ -1,0 +1,19 @@
+{
+  "id": "223_sign_inn_tankard",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 260522,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.7,
+  "rawGlbMB": 4.48,
+  "finishedGlbMB": 2.82,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.646,
+    "back": 0.645
+  },
+  "path": "finished_model/223_sign_inn_tankard/223_sign_inn_tankard_finished.glb"
+}

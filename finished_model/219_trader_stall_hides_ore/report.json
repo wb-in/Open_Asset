@@ -1,0 +1,21 @@
+{
+  "id": "219_trader_stall_hides_ore",
+  "batch": 4,
+  "group": "market",
+  "mode": "mv4",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 788934,
+  "finishedTriangles": 14000,
+  "triangleReductionPct": 98.2,
+  "rawGlbMB": 13.55,
+  "finishedGlbMB": 4.22,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.952,
+    "right": 0.948,
+    "back": 0.943,
+    "left": 0.942
+  },
+  "path": "finished_model/219_trader_stall_hides_ore/219_trader_stall_hides_ore_finished.glb"
+}

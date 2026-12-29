@@ -1,0 +1,21 @@
+{
+  "id": "235_forest_berry_bush",
+  "batch": 4,
+  "group": "nature",
+  "mode": "radial",
+  "style": "foliage",
+  "textureRes": "1024x1024",
+  "rawTriangles": 1163434,
+  "finishedTriangles": 17448,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 19.97,
+  "finishedGlbMB": 3.81,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.828,
+    "right": 0.795,
+    "back": 0.803,
+    "left": 0.773
+  },
+  "path": "finished_model/235_forest_berry_bush/235_forest_berry_bush_finished.glb"
+}

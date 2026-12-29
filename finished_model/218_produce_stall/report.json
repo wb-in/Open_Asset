@@ -1,0 +1,21 @@
+{
+  "id": "218_produce_stall",
+  "batch": 4,
+  "group": "market",
+  "mode": "mv4",
+  "style": "food",
+  "textureRes": "1024x1024",
+  "rawTriangles": 900979,
+  "finishedTriangles": 13996,
+  "triangleReductionPct": 98.4,
+  "rawGlbMB": 15.47,
+  "finishedGlbMB": 4.02,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.968,
+    "right": 0.868,
+    "back": 0.967,
+    "left": 0.859
+  },
+  "path": "finished_model/218_produce_stall/218_produce_stall_finished.glb"
+}

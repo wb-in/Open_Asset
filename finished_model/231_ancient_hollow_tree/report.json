@@ -1,0 +1,21 @@
+{
+  "id": "231_ancient_hollow_tree",
+  "batch": 4,
+  "group": "nature",
+  "mode": "mv4",
+  "style": "foliage",
+  "textureRes": "1024x1024",
+  "rawTriangles": 1336546,
+  "finishedTriangles": 20032,
+  "triangleReductionPct": 98.5,
+  "rawGlbMB": 22.94,
+  "finishedGlbMB": 3.46,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.932,
+    "right": 0.937,
+    "back": 0.931,
+    "left": 0.944
+  },
+  "path": "finished_model/231_ancient_hollow_tree/231_ancient_hollow_tree_finished.glb"
+}

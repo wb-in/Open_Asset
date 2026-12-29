@@ -1,0 +1,19 @@
+{
+  "id": "225_sign_potion_flask",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "sign_glow_cyan",
+  "textureRes": "1024x1024",
+  "rawTriangles": 244120,
+  "finishedTriangles": 5996,
+  "triangleReductionPct": 97.5,
+  "rawGlbMB": 4.19,
+  "finishedGlbMB": 2.6,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.708,
+    "back": 0.702
+  },
+  "path": "finished_model/225_sign_potion_flask/225_sign_potion_flask_finished.glb"
+}

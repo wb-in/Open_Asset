@@ -1,0 +1,19 @@
+{
+  "id": "227_sign_guild_crest",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 215162,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 3.7,
+  "finishedGlbMB": 2.68,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.784,
+    "back": 0.784
+  },
+  "path": "finished_model/227_sign_guild_crest/227_sign_guild_crest_finished.glb"
+}

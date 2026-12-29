@@ -1,0 +1,19 @@
+{
+  "id": "224_sign_smith_anvil",
+  "batch": 4,
+  "group": "signs",
+  "mode": "sym",
+  "style": "wood_iron",
+  "textureRes": "1024x1024",
+  "rawTriangles": 215086,
+  "finishedTriangles": 6000,
+  "triangleReductionPct": 97.2,
+  "rawGlbMB": 3.69,
+  "finishedGlbMB": 2.94,
+  "hasEmissive": false,
+  "viewIoUs": {
+    "front": 0.648,
+    "back": 0.645
+  },
+  "path": "finished_model/224_sign_smith_anvil/224_sign_smith_anvil_finished.glb"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "221_potion_work_table",
+  "batch": 4,
+  "group": "furniture",
+  "mode": "mv4",
+  "style": "potion_table",
+  "textureRes": "1024x1024",
+  "rawTriangles": 506475,
+  "finishedTriangles": 9498,
+  "triangleReductionPct": 98.1,
+  "rawGlbMB": 8.7,
+  "finishedGlbMB": 3.55,
+  "hasEmissive": true,
+  "viewIoUs": {
+    "front": 0.946,
+    "right": 0.957,
+    "back": 0.957,
+    "left": 0.954
+  },
+  "path": "finished_model/221_potion_work_table/221_potion_work_table_finished.glb"
+}
