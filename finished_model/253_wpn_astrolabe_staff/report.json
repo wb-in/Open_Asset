@@ -1,0 +1,17 @@
+{
+  "name": "253_wpn_astrolabe_staff",
+  "raw_tris": 137482,
+  "final_tris": 7500,
+  "reduction_pct": 94.54,
+  "size_bytes": 2421456,
+  "texture_res": 1024,
+  "source_mode": "single_view_symmetric",
+  "views_projected": [
+    "back",
+    "front"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 54.3,
+  "metal_pct": 31.5,
+  "elapsed_s": 20.6
+}

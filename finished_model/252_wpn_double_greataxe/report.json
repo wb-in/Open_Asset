@@ -1,0 +1,17 @@
+{
+  "name": "252_wpn_double_greataxe",
+  "raw_tris": 198168,
+  "final_tris": 7500,
+  "reduction_pct": 96.22,
+  "size_bytes": 2304100,
+  "texture_res": 1024,
+  "source_mode": "single_view_symmetric",
+  "views_projected": [
+    "back",
+    "front"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 67.8,
+  "metal_pct": 34.4,
+  "elapsed_s": 24.4
+}

@@ -1,0 +1,16 @@
+{
+  "name": "251_wpn_tower_kite_shield",
+  "raw_tris": 400994,
+  "final_tris": 10000,
+  "reduction_pct": 97.51,
+  "size_bytes": 2322316,
+  "texture_res": 1024,
+  "source_mode": "single_view_shield_oak_back",
+  "views_projected": [
+    "front"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 64.8,
+  "metal_pct": 12.5,
+  "elapsed_s": 33.7
+}

@@ -1,0 +1,21 @@
+{
+  "name": "257_wpn_recurve_bow_4x2",
+  "raw_tris": 55982,
+  "final_tris": 7500,
+  "reduction_pct": 86.6,
+  "size_bytes": 1626180,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 36.7,
+  "metal_pct": 24.6,
+  "elapsed_s": 16.1
+}

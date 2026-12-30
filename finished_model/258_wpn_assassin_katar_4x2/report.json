@@ -1,0 +1,21 @@
+{
+  "name": "258_wpn_assassin_katar_4x2",
+  "raw_tris": 121602,
+  "final_tris": 7500,
+  "reduction_pct": 93.83,
+  "size_bytes": 2050292,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 64.0,
+  "metal_pct": 39.6,
+  "elapsed_s": 21.5
+}

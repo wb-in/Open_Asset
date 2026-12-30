@@ -1,0 +1,17 @@
+{
+  "name": "250_wpn_vanguard_broadsword",
+  "raw_tris": 98996,
+  "final_tris": 7500,
+  "reduction_pct": 92.42,
+  "size_bytes": 2022460,
+  "texture_res": 1024,
+  "source_mode": "single_view_symmetric",
+  "views_projected": [
+    "back",
+    "front"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 55.9,
+  "metal_pct": 56.5,
+  "elapsed_s": 18.8
+}

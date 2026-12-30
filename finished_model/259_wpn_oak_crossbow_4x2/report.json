@@ -1,0 +1,21 @@
+{
+  "name": "259_wpn_oak_crossbow_4x2",
+  "raw_tris": 135050,
+  "final_tris": 10000,
+  "reduction_pct": 92.6,
+  "size_bytes": 2154448,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 56.3,
+  "metal_pct": 11.4,
+  "elapsed_s": 21.9
+}
