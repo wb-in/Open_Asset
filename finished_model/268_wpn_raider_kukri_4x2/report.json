@@ -1,0 +1,21 @@
+{
+  "name": "268_wpn_raider_kukri_4x2",
+  "raw_tris": 83714,
+  "final_tris": 7500,
+  "reduction_pct": 91.04,
+  "size_bytes": 1552416,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 49.9,
+  "metal_pct": 63.1,
+  "elapsed_s": 16.0
+}

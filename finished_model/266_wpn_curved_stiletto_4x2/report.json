@@ -1,0 +1,23 @@
+{
+  "name": "266_wpn_curved_stiletto_4x2",
+  "raw_tris": 78504,
+  "final_tris": 7498,
+  "reduction_pct": 90.45,
+  "size_bytes": 1592900,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 51.1,
+  "metal_pct": 71.5,
+  "elapsed_s": 14.9,
+  "source_repair_note": "Raw Hunyuan3D GLB contained a large fused flat sheet plane spanning the entire dagger. Surgically stripped the plane, bridged with solidify+voxel remesh (0.0075), kept largest watertight component, decimated to 7,498 tris, UV-unwrapped, baked and textured from 4x2 sheet. Small narrow notch remains near the upper blade tip where the sheet intersected the curve.",
+  "qa_status": "review_minor_defect"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "267_wpn_parrying_dirk_4x2",
+  "raw_tris": 72474,
+  "final_tris": 7500,
+  "reduction_pct": 89.65,
+  "size_bytes": 1611224,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 40.7,
+  "metal_pct": 50.1,
+  "elapsed_s": 16.6,
+  "source_repair_note": "Raw Hunyuan3D GLB contained a thin horizontal needle hallucinated from a blueprint dashed line on the right side of the crossguard (x < -0.120). Removed cleanly, capped boundary, re-baked & textured.",
+  "qa_status": "review"
+}

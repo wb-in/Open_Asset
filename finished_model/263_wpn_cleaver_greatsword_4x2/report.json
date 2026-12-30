@@ -1,0 +1,21 @@
+{
+  "name": "263_wpn_cleaver_greatsword_4x2",
+  "raw_tris": 100366,
+  "final_tris": 7500,
+  "reduction_pct": 92.53,
+  "size_bytes": 1948160,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 67.6,
+  "metal_pct": 25.2,
+  "elapsed_s": 17.2
+}

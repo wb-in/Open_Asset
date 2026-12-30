@@ -1,0 +1,21 @@
+{
+  "name": "270_wpn_arrow_quiver_4x2",
+  "raw_tris": 215566,
+  "final_tris": 10000,
+  "reduction_pct": 95.36,
+  "size_bytes": 2523652,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 71.3,
+  "metal_pct": 7.2,
+  "elapsed_s": 24.0
+}

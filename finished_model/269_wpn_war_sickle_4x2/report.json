@@ -1,0 +1,21 @@
+{
+  "name": "269_wpn_war_sickle_4x2",
+  "raw_tris": 127622,
+  "final_tris": 7500,
+  "reduction_pct": 94.12,
+  "size_bytes": 1861964,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 54.6,
+  "metal_pct": 44.2,
+  "elapsed_s": 18.3
+}

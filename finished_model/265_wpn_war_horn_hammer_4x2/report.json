@@ -1,0 +1,21 @@
+{
+  "name": "265_wpn_war_horn_hammer_4x2",
+  "raw_tris": 289086,
+  "final_tris": 7500,
+  "reduction_pct": 97.41,
+  "size_bytes": 2357928,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 67.4,
+  "metal_pct": 30.0,
+  "elapsed_s": 32.7
+}

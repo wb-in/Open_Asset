@@ -1,0 +1,21 @@
+{
+  "name": "261_wpn_bone_scythe_4x2",
+  "raw_tris": 102514,
+  "final_tris": 7500,
+  "reduction_pct": 92.68,
+  "size_bytes": 2088100,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 54.6,
+  "metal_pct": 9.9,
+  "elapsed_s": 17.2
+}
