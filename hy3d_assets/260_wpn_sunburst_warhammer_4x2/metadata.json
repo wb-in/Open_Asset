@@ -1,0 +1,29 @@
+{
+  "id": "260_wpn_sunburst_warhammer_4x2",
+  "name": "260_wpn_sunburst_warhammer_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/260_wpn_sunburst_warhammer_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "260_wpn_sunburst_warhammer_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 69670,
+    "triangles": 139340,
+    "bytes": 2508980
+  },
+  "models": {
+    "260_wpn_sunburst_warhammer_4x2_hunyuan.glb": {
+      "filename": "260_wpn_sunburst_warhammer_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2508980,
+      "vertices": 69670,
+      "triangles": 139340
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.597674+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "256_wpn_spiked_maul_4x2",
+  "name": "256_wpn_spiked_maul_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/256_wpn_spiked_maul_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "256_wpn_spiked_maul_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 115655,
+    "triangles": 231306,
+    "bytes": 4164396
+  },
+  "models": {
+    "256_wpn_spiked_maul_4x2_hunyuan.glb": {
+      "filename": "256_wpn_spiked_maul_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 4164396,
+      "vertices": 115655,
+      "triangles": 231306
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.597488+00:00"
+}

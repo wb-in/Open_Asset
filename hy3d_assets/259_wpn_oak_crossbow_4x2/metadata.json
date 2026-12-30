@@ -1,0 +1,29 @@
+{
+  "id": "259_wpn_oak_crossbow_4x2",
+  "name": "259_wpn_oak_crossbow_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/259_wpn_oak_crossbow_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "259_wpn_oak_crossbow_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 67618,
+    "triangles": 135260,
+    "bytes": 2435396
+  },
+  "models": {
+    "259_wpn_oak_crossbow_4x2_hunyuan.glb": {
+      "filename": "259_wpn_oak_crossbow_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 2435396,
+      "vertices": 67618,
+      "triangles": 135260
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.597634+00:00"
+}

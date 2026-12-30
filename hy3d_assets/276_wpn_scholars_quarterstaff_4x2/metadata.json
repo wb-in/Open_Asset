@@ -1,0 +1,29 @@
+{
+  "id": "276_wpn_scholars_quarterstaff_4x2",
+  "name": "276_wpn_scholars_quarterstaff_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/276_wpn_scholars_quarterstaff_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "276_wpn_scholars_quarterstaff_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 38680,
+    "triangles": 77356,
+    "bytes": 1393296
+  },
+  "models": {
+    "276_wpn_scholars_quarterstaff_4x2_hunyuan.glb": {
+      "filename": "276_wpn_scholars_quarterstaff_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1393296,
+      "vertices": 38680,
+      "triangles": 77356
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.598280+00:00"
+}

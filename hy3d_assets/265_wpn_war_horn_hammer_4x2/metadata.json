@@ -1,0 +1,29 @@
+{
+  "id": "265_wpn_war_horn_hammer_4x2",
+  "name": "265_wpn_war_horn_hammer_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/265_wpn_war_horn_hammer_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "265_wpn_war_horn_hammer_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 144922,
+    "triangles": 289840,
+    "bytes": 5218008
+  },
+  "models": {
+    "265_wpn_war_horn_hammer_4x2_hunyuan.glb": {
+      "filename": "265_wpn_war_horn_hammer_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 5218008,
+      "vertices": 144922,
+      "triangles": 289840
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.598012+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "266_wpn_curved_stiletto_4x2",
+  "name": "266_wpn_curved_stiletto_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/266_wpn_curved_stiletto_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "266_wpn_curved_stiletto_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 171878,
+    "triangles": 343788,
+    "bytes": 6188856
+  },
+  "models": {
+    "266_wpn_curved_stiletto_4x2_hunyuan.glb": {
+      "filename": "266_wpn_curved_stiletto_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 6188856,
+      "vertices": 171878,
+      "triangles": 343788
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.598054+00:00"
+}

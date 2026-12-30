@@ -1,0 +1,29 @@
+{
+  "id": "271_wpn_elven_shortblade_4x2",
+  "name": "271_wpn_elven_shortblade_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/271_wpn_elven_shortblade_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "271_wpn_elven_shortblade_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 33632,
+    "triangles": 67260,
+    "bytes": 1211564
+  },
+  "models": {
+    "271_wpn_elven_shortblade_4x2_hunyuan.glb": {
+      "filename": "271_wpn_elven_shortblade_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 1211564,
+      "vertices": 33632,
+      "triangles": 67260
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T06:19:24.598205+00:00"
+}
