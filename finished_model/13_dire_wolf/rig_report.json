@@ -1,0 +1,36 @@
+{
+  "target": "13_dire_wolf",
+  "rig_id": "quadruped_wolf",
+  "source_rig_repo": "Mitra123456/grab3d-archive",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "align_rot_z_deg": -45.3,
+  "fit_scale": 0.8661,
+  "fit_shift": [
+    -0.0028,
+    -0.0284,
+    0.0019
+  ],
+  "bone_count": 34,
+  "bone_heat_used": true,
+  "bone_heat_coverage_pct": 100.0,
+  "fallback_weighted_verts": 0,
+  "total_verts": 18164,
+  "rigged_glb_mb": 4.4,
+  "animations": [
+    "death",
+    "howl",
+    "idle",
+    "run",
+    "walk"
+  ],
+  "max_vertex_displacement_m": {
+    "walk_quadruped_wolf_armature": 0.3492,
+    "run_quadruped_wolf_armature": 0.6386,
+    "howl_quadruped_wolf_armature": 0.5705
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+  "qa_note": "Clean walk, run, and howl posture across all four legs and tail."
+}

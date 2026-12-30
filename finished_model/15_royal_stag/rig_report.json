@@ -1,0 +1,36 @@
+{
+  "target": "15_royal_stag",
+  "rig_id": "quadruped_stag",
+  "source_rig_repo": "Mitra123456/grab3d-archive",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "align_rot_z_deg": -45.6,
+  "fit_scale": 0.4328,
+  "fit_shift": [
+    -0.0466,
+    -0.0486,
+    0.0063
+  ],
+  "bone_count": 48,
+  "bone_heat_used": true,
+  "bone_heat_coverage_pct": 100.0,
+  "fallback_weighted_verts": 0,
+  "total_verts": 10253,
+  "rigged_glb_mb": 3.72,
+  "animations": [
+    "idle",
+    "jump",
+    "look-around",
+    "run",
+    "walk"
+  ],
+  "max_vertex_displacement_m": {
+    "walk_quadruped_stag_armature": 0.1751,
+    "run_quadruped_stag_armature": 0.4633,
+    "look-around_quadruped_stag_armature": 0.3502
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+  "qa_note": "walk, run, idle, jump work cleanly on body and legs; look-around shows snout/antler deformation because the donor red-deer-stag head/jaw/antler proportions differ from the royal stag."
+}

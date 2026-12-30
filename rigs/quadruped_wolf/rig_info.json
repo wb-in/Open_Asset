@@ -1,0 +1,77 @@
+{
+  "rig_id": "quadruped_wolf",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_slug": "arctic-wolf",
+  "license": "CC0 1.0 Universal",
+  "bone_count": 34,
+  "bones": [
+    "root",
+    "hips",
+    "rearUpr.L",
+    "rearLwr.L",
+    "rearHorselink.L",
+    "rearFoot.L",
+    "rearToe.L",
+    "rearUpr.R",
+    "rearLwr.R",
+    "rearHorselink.R",
+    "rearFoot.R",
+    "rearToe.R",
+    "spine2",
+    "chest",
+    "clavicle.L",
+    "frontUpr.L",
+    "frontLwr.L",
+    "frontHorselink.L",
+    "frontToe.L",
+    "clavicle.R",
+    "frontUpr.R",
+    "frontLwr.R",
+    "frontHorselink.R",
+    "frontToe.R",
+    "neck_01",
+    "neck1",
+    "neck2",
+    "head",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "tail_05",
+    "tail_06"
+  ],
+  "animations": [
+    {
+      "name": "death",
+      "frame_start": 0,
+      "frame_end": 30,
+      "duration_sec_24fps": 1.25
+    },
+    {
+      "name": "howl",
+      "frame_start": 0,
+      "frame_end": 120,
+      "duration_sec_24fps": 5.0
+    },
+    {
+      "name": "idle",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67
+    },
+    {
+      "name": "run",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38
+    },
+    {
+      "name": "walk",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67
+    }
+  ],
+  "template_glb": "quadruped_wolf_rig_template.glb",
+  "template_size_kb": 239.0
+}

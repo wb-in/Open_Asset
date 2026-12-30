@@ -1,0 +1,33 @@
+{
+  "target": "119_catfolk_rogue",
+  "rig_id": "biped_humanoid",
+  "source_rig_repo": "Mitra123456/grab3d-archive",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "align_rot_z_deg": 0.0,
+  "fit_scale": 1.7879,
+  "fit_shift": [
+    0.0046,
+    -0.186,
+    0.0021
+  ],
+  "bone_count": 24,
+  "bone_heat_used": true,
+  "bone_heat_coverage_pct": 100.0,
+  "fallback_weighted_verts": 0,
+  "total_verts": 10489,
+  "rigged_glb_mb": 2.02,
+  "animations": [
+    "run",
+    "walk"
+  ],
+  "max_vertex_displacement_m": {
+    "walk_biped_humanoid_armature": 0.6525,
+    "run_biped_humanoid_armature": 1.1366,
+    "walk_biped_humanoid_armature_mid": 0.5565
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+  "qa_note": "Clean bipedal walk and run stride; tail moves rigidly with hips since humanoid template has no tail bones."
+}

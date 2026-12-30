@@ -1,0 +1,91 @@
+{
+  "rig_id": "quadruped_stag",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_slug": "red-deer-stag",
+  "license": "CC0 1.0 Universal",
+  "bone_count": 48,
+  "bones": [
+    "root",
+    "spine_06",
+    "spine_02",
+    "spine_03",
+    "chest",
+    "clavicle.L",
+    "frontUpr.L",
+    "frontLwr.L",
+    "frontHorselink.L",
+    "frontFoot.L",
+    "frontToe.L",
+    "clavicle.R",
+    "frontUpr.R",
+    "frontLwr.R",
+    "frontHorselink.R",
+    "frontFoot.R",
+    "frontToe.R",
+    "neck_01",
+    "neck_02",
+    "neck1",
+    "neck2",
+    "head",
+    "ear.L_01",
+    "ear.L",
+    "ear.R_01",
+    "ear.R",
+    "head_02",
+    "head_01",
+    "head_04",
+    "head_03",
+    "jaw_01",
+    "jaw",
+    "spine_07",
+    "hips",
+    "rearUpr.L",
+    "rearLwr.L",
+    "rearHorselink.L",
+    "rearFoot.L",
+    "rearToe.L",
+    "rearUpr.R",
+    "rearLwr.R",
+    "rearHorselink.R",
+    "rearFoot.R",
+    "rearToe.R",
+    "tail1",
+    "tail3",
+    "tail4",
+    "tail_04"
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "frame_start": 0,
+      "frame_end": 64,
+      "duration_sec_24fps": 2.67
+    },
+    {
+      "name": "jump",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67
+    },
+    {
+      "name": "look-around",
+      "frame_start": 0,
+      "frame_end": 92,
+      "duration_sec_24fps": 3.83
+    },
+    {
+      "name": "run",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38
+    },
+    {
+      "name": "walk",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67
+    }
+  ],
+  "template_glb": "quadruped_stag_rig_template.glb",
+  "template_size_kb": 303.9
+}

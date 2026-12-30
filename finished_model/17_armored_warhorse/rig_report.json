@@ -1,0 +1,36 @@
+{
+  "target": "17_armored_warhorse",
+  "rig_id": "quadruped_horse",
+  "source_rig_repo": "Mitra123456/grab3d-archive",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "align_rot_z_deg": 61.7,
+  "fit_scale": 0.5313,
+  "fit_shift": [
+    -0.0025,
+    -0.005,
+    0.0131
+  ],
+  "bone_count": 53,
+  "bone_heat_used": true,
+  "bone_heat_coverage_pct": 100.0,
+  "fallback_weighted_verts": 0,
+  "total_verts": 12393,
+  "rigged_glb_mb": 4.2,
+  "animations": [
+    "canter",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+  ],
+  "max_vertex_displacement_m": {
+    "walk_quadruped_horse_armature": 0.296,
+    "run_quadruped_horse_armature": 0.6285,
+    "canter_quadruped_horse_armature": 0.1461
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+  "qa_note": "Clean walk/canter/gallop; rear saddlebags/tail tips flex slightly with hind thigh on extreme run frame."
+}

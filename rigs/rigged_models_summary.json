@@ -1,0 +1,248 @@
+[
+  {
+    "target": "13_dire_wolf",
+    "rig_id": "quadruped_wolf",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "quad",
+    "align_rot_z_deg": -45.3,
+    "fit_scale": 0.8661,
+    "fit_shift": [
+      -0.0028,
+      -0.0284,
+      0.0019
+    ],
+    "bone_count": 34,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 18164,
+    "rigged_glb_mb": 4.4,
+    "animations": [
+      "death",
+      "howl",
+      "idle",
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_quadruped_wolf_armature": 0.3492,
+      "run_quadruped_wolf_armature": 0.6386,
+      "howl_quadruped_wolf_armature": 0.5705
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean walk, run, and howl posture across all four legs and tail."
+  },
+  {
+    "target": "14_wild_boar",
+    "rig_id": "quadruped_boar",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "quad",
+    "align_rot_z_deg": -46.0,
+    "fit_scale": 1.1742,
+    "fit_shift": [
+      -0.0033,
+      -0.0689,
+      -0.0148
+    ],
+    "bone_count": 39,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 16688,
+    "rigged_glb_mb": 4.2,
+    "animations": [
+      "death",
+      "idle",
+      "run",
+      "sniff",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_quadruped_boar_armature": 0.2886,
+      "run_quadruped_boar_armature": 0.6544,
+      "sniff_quadruped_boar_armature": 0.3921
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean deformation verified across exported rest, walk, run, and signature animation poses."
+  },
+  {
+    "target": "15_royal_stag",
+    "rig_id": "quadruped_stag",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "quad",
+    "align_rot_z_deg": -45.6,
+    "fit_scale": 0.4328,
+    "fit_shift": [
+      -0.0466,
+      -0.0486,
+      0.0063
+    ],
+    "bone_count": 48,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 10253,
+    "rigged_glb_mb": 3.72,
+    "animations": [
+      "idle",
+      "jump",
+      "look-around",
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_quadruped_stag_armature": 0.1751,
+      "run_quadruped_stag_armature": 0.4633,
+      "look-around_quadruped_stag_armature": 0.3502
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "walk, run, idle, jump work cleanly on body and legs; look-around shows snout/antler deformation because the donor red-deer-stag head/jaw/antler proportions differ from the royal stag."
+  },
+  {
+    "target": "16_grizzly_bear",
+    "rig_id": "quadruped_bear",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "quad",
+    "align_rot_z_deg": -43.2,
+    "fit_scale": 0.6133,
+    "fit_shift": [
+      -0.0032,
+      -0.0083,
+      0.0123
+    ],
+    "bone_count": 41,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 16593,
+    "rigged_glb_mb": 4.13,
+    "animations": [
+      "idle",
+      "lie-down",
+      "roar",
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_quadruped_bear_armature": 0.2694,
+      "run_quadruped_bear_armature": 0.571,
+      "roar_quadruped_bear_armature": 0.618
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean deformation verified across exported rest, walk, run, and signature animation poses."
+  },
+  {
+    "target": "17_armored_warhorse",
+    "rig_id": "quadruped_horse",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "quad",
+    "align_rot_z_deg": 61.7,
+    "fit_scale": 0.5313,
+    "fit_shift": [
+      -0.0025,
+      -0.005,
+      0.0131
+    ],
+    "bone_count": 53,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 12393,
+    "rigged_glb_mb": 4.2,
+    "animations": [
+      "canter",
+      "idle",
+      "jump",
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_quadruped_horse_armature": 0.296,
+      "run_quadruped_horse_armature": 0.6285,
+      "canter_quadruped_horse_armature": 0.1461
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean walk/canter/gallop; rear saddlebags/tail tips flex slightly with hind thigh on extreme run frame."
+  },
+  {
+    "target": "249_hq_vanguard_apose",
+    "rig_id": "biped_humanoid",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "biped",
+    "align_rot_z_deg": 0.0,
+    "fit_scale": 1.7893,
+    "fit_shift": [
+      0.0046,
+      -0.0306,
+      0.0021
+    ],
+    "bone_count": 24,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 13689,
+    "rigged_glb_mb": 9.64,
+    "animations": [
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_biped_humanoid_armature": 0.5763,
+      "run_biped_humanoid_armature": 1.0528,
+      "walk_biped_humanoid_armature_mid": 0.5586
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean deformation verified across exported rest, walk, run, and signature animation poses."
+  },
+  {
+    "target": "119_catfolk_rogue",
+    "rig_id": "biped_humanoid",
+    "source_rig_repo": "Mitra123456/grab3d-archive",
+    "rig_license": "CC0 1.0 Universal",
+    "mode": "biped",
+    "align_rot_z_deg": 0.0,
+    "fit_scale": 1.7879,
+    "fit_shift": [
+      0.0046,
+      -0.186,
+      0.0021
+    ],
+    "bone_count": 24,
+    "bone_heat_used": true,
+    "bone_heat_coverage_pct": 100.0,
+    "fallback_weighted_verts": 0,
+    "total_verts": 10489,
+    "rigged_glb_mb": 2.02,
+    "animations": [
+      "run",
+      "walk"
+    ],
+    "max_vertex_displacement_m": {
+      "walk_biped_humanoid_armature": 0.6525,
+      "run_biped_humanoid_armature": 1.1366,
+      "walk_biped_humanoid_armature_mid": 0.5565
+    },
+    "gltf_validator_errors": 0,
+    "gltf_validator_warnings": 1,
+    "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+    "qa_note": "Clean bipedal walk and run stride; tail moves rigidly with hips since humanoid template has no tail bones."
+  }
+]

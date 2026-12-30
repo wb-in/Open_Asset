@@ -1,0 +1,84 @@
+{
+  "rig_id": "quadruped_bear",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_slug": "grizzly-bear",
+  "license": "CC0 1.0 Universal",
+  "bone_count": 41,
+  "bones": [
+    "root",
+    "hips",
+    "rearUpr.L",
+    "rearLwr.L",
+    "rearHorselink.L",
+    "rearFoot.L",
+    "rearToe.L",
+    "rearUpr.R",
+    "rearLwr.R",
+    "rearLeg.R_03",
+    "rearFoot.R",
+    "rearToe.R",
+    "spine2",
+    "spine_03",
+    "spine_04",
+    "chest",
+    "clavicle.L",
+    "frontLwr.L",
+    "frontHorselink.L",
+    "frontFoot.L",
+    "frontToe.L",
+    "clavicle.R",
+    "frontLwr.R",
+    "frontHorselink.R",
+    "frontFoot.R",
+    "frontToe.R",
+    "neck_01",
+    "neck1",
+    "head",
+    "ear.L_01",
+    "ear.L",
+    "ear.R_01",
+    "ear.R",
+    "head_02",
+    "head_01",
+    "head_04",
+    "head_03",
+    "jaw_01",
+    "jaw",
+    "tail1",
+    "tail4"
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0
+    },
+    {
+      "name": "lie-down",
+      "frame_start": 0,
+      "frame_end": 88,
+      "duration_sec_24fps": 3.67
+    },
+    {
+      "name": "roar",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67
+    },
+    {
+      "name": "run",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38
+    },
+    {
+      "name": "walk",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67
+    }
+  ],
+  "template_glb": "quadruped_bear_rig_template.glb",
+  "template_size_kb": 262.4
+}

@@ -1,0 +1,50 @@
+{
+  "rig_id": "biped_humanoid",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_slug": "goblin",
+  "license": "CC0 1.0 Universal",
+  "bone_count": 24,
+  "bones": [
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine02",
+    "Spine01",
+    "Spine",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "neck",
+    "Head",
+    "head_end",
+    "headfront",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+  ],
+  "animations": [
+    {
+      "name": "run",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62
+    },
+    {
+      "name": "walk",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0
+    }
+  ],
+  "template_glb": "biped_humanoid_rig_template.glb",
+  "template_size_kb": 55.6,
+  "meter_scale_normalized": true
+}

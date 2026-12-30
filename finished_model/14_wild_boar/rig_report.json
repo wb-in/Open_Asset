@@ -1,0 +1,36 @@
+{
+  "target": "14_wild_boar",
+  "rig_id": "quadruped_boar",
+  "source_rig_repo": "Mitra123456/grab3d-archive",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "align_rot_z_deg": -46.0,
+  "fit_scale": 1.1742,
+  "fit_shift": [
+    -0.0033,
+    -0.0689,
+    -0.0148
+  ],
+  "bone_count": 39,
+  "bone_heat_used": true,
+  "bone_heat_coverage_pct": 100.0,
+  "fallback_weighted_verts": 0,
+  "total_verts": 16688,
+  "rigged_glb_mb": 4.2,
+  "animations": [
+    "death",
+    "idle",
+    "run",
+    "sniff",
+    "walk"
+  ],
+  "max_vertex_displacement_m": {
+    "walk_quadruped_boar_armature": 0.2886,
+    "run_quadruped_boar_armature": 0.6544,
+    "sniff_quadruped_boar_armature": 0.3921
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "gltf_validator_note": "1 info-level NODE_SKINNED_MESH_NON_ROOT warning (skinned mesh parented under armature node).",
+  "qa_note": "Clean deformation verified across exported rest, walk, run, and signature animation poses."
+}
