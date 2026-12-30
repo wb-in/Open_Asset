@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "map_name": "Sunlit Frontier \u2014 3-Section Open World Map",
+  "coordinate_system": "glTF right-handed Y-up, 1 unit = 1 meter",
+  "master_glb": "open_world_3section_map.glb",
+  "master_collider_glb": "open_world_collider.glb",
+  "master_glb_size_mb": 34.54,
+  "master_collider_size_mb": 0.79,
+  "total_triangles": 160136,
+  "default_player_spawn_yup": [
+    -6.5,
+    3.8,
+    7.2
+  ],
+  "sections": {
+    "01_ancient_temple_ruins": {
+      "glb": "sections/01_ancient_temple_ruins/01_ancient_temple_ruins.glb",
+      "collider_glb": "sections/01_ancient_temple_ruins/01_ancient_temple_ruins_collider.glb",
+      "triangles": 55000,
+      "collider_triangles": 6263,
+      "glb_size_mb": 12.08,
+      "collider_size_mb": 0.32,
+      "local_bounds_yup": {
+        "min": [
+          -13.983,
+          0.044,
+          13.828
+        ],
+        "max": [
+          14.005,
+          14.976,
+          -13.898
+        ],
+        "size_m": [
+          27.99,
+          14.93,
+          27.73
+        ]
+      },
+      "markers": [
+        {
+          "id": "SPAWN_Ruins_Entry",
+          "type": "spawn",
+          "label": "Ruins Entrance",
+          "prompt": "Entry point from Forest Camp road",
+          "interaction_radius_m": 2.0,
+          "local_position_yup": [
+            0.0,
+            2.66,
+            9.8
+          ]
+        },
+        {
+          "id": "INT_Temple_Archway",
+          "type": "portal",
+          "label": "Ancient Archway",
+          "prompt": "Enter Forgotten Sanctum",
+          "interaction_radius_m": 2.8,
+          "local_position_yup": [
+            0.0,
+            3.96,
+            -5.2
+          ]
+        },
+        {
+          "id": "INT_Healing_Fountain",
+          "type": "fountain",
+          "label": "Sacred Fountain",
+          "prompt": "Restore HP & MP",
+          "interaction_radius_m": 2.4,
+          "local_position_yup": [
+            0.0,
+            3.344,
+            3.2
+          ]
+        },
+        {
+          "id": "INT_Ancient_Statue",
+          "type": "shrine",
+          "label": "Hooded Statue",
+          "prompt": "Inspect Ancient Lore",
+          "interaction_radius_m": 2.0,
+          "local_position_yup": [
+            7.6,
+            7.655,
+            2.8
+          ]
+        },
+        {
+          "id": "INT_Stream_Bridge",
+          "type": "landmark",
+          "label": "Wooden Footbridge",
+          "prompt": "Cross the Temple Stream",
+          "interaction_radius_m": 2.0,
+          "local_position_yup": [
+            -9.0,
+            2.61,
+            3.0
+          ]
+        },
+        {
+          "id": "INT_Relic_Vase",
+          "type": "loot",
+          "label": "Ancient Urn",
+          "prompt": "Search for Relics",
+          "interaction_radius_m": 1.5,
+          "local_position_yup": [
+            2.8,
+            2.653,
+            7.8
+          ]
+        }
+      ],
+      "world_position_yup": [
+        -1.0,
+        0.0,
+        -31.5
+      ],
+      "world_rotation_y_deg": 0.0
+    },
+    "02_forest_camp_crossroads": {
+      "glb": "sections/02_forest_camp_crossroads/02_forest_camp_crossroads.glb",
+      "collider_glb": "sections/02_forest_camp_crossroads/02_forest_camp_crossroads_collider.glb",
+      "triangles": 50000,
+      "collider_triangles": 8612,
+      "glb_size_mb": 10.93,
+      "collider_size_mb": 0.41,
+      "local_bounds_yup": {
+        "min": [
+          -13.348,
+          -0.055,
+          13.998
+        ],
+        "max": [
+          13.401,
+          12.234,
+          -14.022
+        ],
+        "size_m": [
+          26.75,
+          12.29,
+          28.02
+        ]
+      },
+      "markers": [
+        {
+          "id": "SPAWN_Camp_Road",
+          "type": "spawn",
+          "label": "Crossroads Trail",
+          "prompt": "Starting player spawn point",
+          "interaction_radius_m": 2.2,
+          "local_position_yup": [
+            -6.5,
+            3.915,
+            7.2
+          ]
+        },
+        {
+          "id": "INT_Campfire_Cooking",
+          "type": "campfire",
+          "label": "Campfire & Stew Pot",
+          "prompt": "Cook Meal / Rest",
+          "interaction_radius_m": 2.2,
+          "local_position_yup": [
+            0.2,
+            3.371,
+            -0.4
+          ]
+        },
+        {
+          "id": "INT_Rest_Tent",
+          "type": "rest",
+          "label": "Traveler's Tent",
+          "prompt": "Save Progress & Sleep",
+          "interaction_radius_m": 2.4,
+          "local_position_yup": [
+            -4.0,
+            3.748,
+            -3.5
+          ]
+        },
+        {
+          "id": "INT_Crossroads_Signpost",
+          "type": "signpost",
+          "label": "Waystone Signpost",
+          "prompt": "Fast Travel / View Map",
+          "interaction_radius_m": 2.0,
+          "local_position_yup": [
+            5.8,
+            0.003,
+            3.2
+          ]
+        },
+        {
+          "id": "INT_Supply_Crates",
+          "type": "loot",
+          "label": "Camp Supply Crates",
+          "prompt": "Open Supply Stash",
+          "interaction_radius_m": 1.8,
+          "local_position_yup": [
+            -6.8,
+            2.809,
+            -1.8
+          ]
+        },
+        {
+          "id": "INT_Log_Seat",
+          "type": "seat",
+          "label": "Campfire Log Bench",
+          "prompt": "Sit by the Fire",
+          "interaction_radius_m": 1.6,
+          "local_position_yup": [
+            -1.2,
+            2.754,
+            2.2
+          ]
+        }
+      ],
+      "world_position_yup": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "world_rotation_y_deg": 0.0
+    },
+    "03_watchtower_outpost_gate": {
+      "glb": "sections/03_watchtower_outpost_gate/03_watchtower_outpost_gate.glb",
+      "collider_glb": "sections/03_watchtower_outpost_gate/03_watchtower_outpost_gate_collider.glb",
+      "triangles": 55000,
+      "collider_triangles": 3200,
+      "glb_size_mb": 11.41,
+      "collider_size_mb": 0.05,
+      "local_bounds_yup": {
+        "min": [
+          -13.823,
+          0.001,
+          13.987
+        ],
+        "max": [
+          13.833,
+          19.936,
+          -13.994
+        ],
+        "size_m": [
+          27.66,
+          19.93,
+          27.98
+        ]
+      },
+      "markers": [
+        {
+          "id": "SPAWN_Outpost_Road",
+          "type": "spawn",
+          "label": "Outpost Approach",
+          "prompt": "Entry road from Forest Camp",
+          "interaction_radius_m": 2.2,
+          "local_position_yup": [
+            -7.2,
+            3.953,
+            8.0
+          ]
+        },
+        {
+          "id": "INT_Watchtower_Door",
+          "type": "door",
+          "label": "Watchtower Entrance",
+          "prompt": "Climb Watchtower / Speak to Guard",
+          "interaction_radius_m": 2.4,
+          "local_position_yup": [
+            2.6,
+            13.876,
+            -4.0
+          ]
+        },
+        {
+          "id": "INT_Outpost_Gate",
+          "type": "gate",
+          "label": "Eastern Gate Arch",
+          "prompt": "Open / Travel to Highlands",
+          "interaction_radius_m": 3.0,
+          "local_position_yup": [
+            8.2,
+            3.962,
+            -2.8
+          ]
+        },
+        {
+          "id": "INT_Town_Well",
+          "type": "well",
+          "label": "Village Well",
+          "prompt": "Draw Fresh Water / Quest Board",
+          "interaction_radius_m": 2.2,
+          "local_position_yup": [
+            0.6,
+            3.958,
+            5.2
+          ]
+        },
+        {
+          "id": "INT_Market_Stall",
+          "type": "vendor",
+          "label": "Outpost Merchant",
+          "prompt": "Buy & Sell Supplies",
+          "interaction_radius_m": 2.4,
+          "local_position_yup": [
+            6.0,
+            3.958,
+            5.0
+          ]
+        },
+        {
+          "id": "INT_Supply_Cart",
+          "type": "quest",
+          "label": "Merchant Cart",
+          "prompt": "Inspect Caravan Goods",
+          "interaction_radius_m": 2.2,
+          "local_position_yup": [
+            2.8,
+            3.958,
+            9.0
+          ]
+        },
+        {
+          "id": "INT_Barrel_Stash",
+          "type": "loot",
+          "label": "Oak Barrel Stash",
+          "prompt": "Loot Barrels",
+          "interaction_radius_m": 1.6,
+          "local_position_yup": [
+            -4.2,
+            3.954,
+            9.2
+          ]
+        }
+      ],
+      "world_position_yup": [
+        30.0,
+        0.0,
+        1.5
+      ],
+      "world_rotation_y_deg": -18.0
+    }
+  },
+  "road_connectors": [
+    {
+      "name": "Road_Camp_To_Ruins",
+      "from": "02_forest_camp_crossroads",
+      "to": "01_ancient_temple_ruins",
+      "width_m": 6.2
+    },
+    {
+      "name": "Road_Camp_To_Tower",
+      "from": "02_forest_camp_crossroads",
+      "to": "03_watchtower_outpost_gate",
+      "width_m": 6.4
+    }
+  ],
+  "interactive_points": [
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__INT_Campfire_Cooking",
+      "name": "INT_Campfire_Cooking",
+      "type": "campfire",
+      "label": "Campfire & Stew Pot",
+      "prompt": "Cook Meal / Rest",
+      "interaction_radius_m": 2.2,
+      "world_position_yup": [
+        0.2,
+        3.371,
+        -0.4
+      ]
+    },
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__INT_Crossroads_Signpost",
+      "name": "INT_Crossroads_Signpost",
+      "type": "signpost",
+      "label": "Waystone Signpost",
+      "prompt": "Fast Travel / View Map",
+      "interaction_radius_m": 2.0,
+      "world_position_yup": [
+        5.8,
+        0.003,
+        3.2
+      ]
+    },
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__INT_Log_Seat",
+      "name": "INT_Log_Seat",
+      "type": "seat",
+      "label": "Campfire Log Bench",
+      "prompt": "Sit by the Fire",
+      "interaction_radius_m": 1.6,
+      "world_position_yup": [
+        -1.2,
+        2.754,
+        2.2
+      ]
+    },
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__INT_Rest_Tent",
+      "name": "INT_Rest_Tent",
+      "type": "rest",
+      "label": "Traveler's Tent",
+      "prompt": "Save Progress & Sleep",
+      "interaction_radius_m": 2.4,
+      "world_position_yup": [
+        -4.0,
+        3.748,
+        -3.5
+      ]
+    },
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__INT_Supply_Crates",
+      "name": "INT_Supply_Crates",
+      "type": "loot",
+      "label": "Camp Supply Crates",
+      "prompt": "Open Supply Stash",
+      "interaction_radius_m": 1.8,
+      "world_position_yup": [
+        -6.8,
+        2.809,
+        -1.8
+      ]
+    },
+    {
+      "section": "02_forest_camp_crossroads",
+      "id": "02_forest_camp_crossroads__SPAWN_Camp_Road",
+      "name": "SPAWN_Camp_Road",
+      "type": "spawn",
+      "label": "Crossroads Trail",
+      "prompt": "Starting player spawn point",
+      "interaction_radius_m": 2.2,
+      "world_position_yup": [
+        -6.5,
+        3.915,
+        7.2
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__INT_Ancient_Statue",
+      "name": "INT_Ancient_Statue",
+      "type": "shrine",
+      "label": "Hooded Statue",
+      "prompt": "Inspect Ancient Lore",
+      "interaction_radius_m": 2.0,
+      "world_position_yup": [
+        6.6,
+        7.655,
+        -28.7
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__INT_Healing_Fountain",
+      "name": "INT_Healing_Fountain",
+      "type": "fountain",
+      "label": "Sacred Fountain",
+      "prompt": "Restore HP & MP",
+      "interaction_radius_m": 2.4,
+      "world_position_yup": [
+        -1.0,
+        3.344,
+        -28.3
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__INT_Relic_Vase",
+      "name": "INT_Relic_Vase",
+      "type": "loot",
+      "label": "Ancient Urn",
+      "prompt": "Search for Relics",
+      "interaction_radius_m": 1.5,
+      "world_position_yup": [
+        1.8,
+        2.653,
+        -23.7
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__INT_Stream_Bridge",
+      "name": "INT_Stream_Bridge",
+      "type": "landmark",
+      "label": "Wooden Footbridge",
+      "prompt": "Cross the Temple Stream",
+      "interaction_radius_m": 2.0,
+      "world_position_yup": [
+        -10.0,
+        2.61,
+        -28.5
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__INT_Temple_Archway",
+      "name": "INT_Temple_Archway",
+      "type": "portal",
+      "label": "Ancient Archway",
+      "prompt": "Enter Forgotten Sanctum",
+      "interaction_radius_m": 2.8,
+      "world_position_yup": [
+        -1.0,
+        3.96,
+        -36.7
+      ]
+    },
+    {
+      "section": "01_ancient_temple_ruins",
+      "id": "01_ancient_temple_ruins__SPAWN_Ruins_Entry",
+      "name": "SPAWN_Ruins_Entry",
+      "type": "spawn",
+      "label": "Ruins Entrance",
+      "prompt": "Entry point from Forest Camp road",
+      "interaction_radius_m": 2.0,
+      "world_position_yup": [
+        -1.0,
+        2.66,
+        -21.7
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Barrel_Stash",
+      "name": "INT_Barrel_Stash",
+      "type": "loot",
+      "label": "Oak Barrel Stash",
+      "prompt": "Loot Barrels",
+      "interaction_radius_m": 1.6,
+      "world_position_yup": [
+        23.163,
+        3.954,
+        8.952
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Market_Stall",
+      "name": "INT_Market_Stall",
+      "type": "vendor",
+      "label": "Outpost Merchant",
+      "prompt": "Buy & Sell Supplies",
+      "interaction_radius_m": 2.4,
+      "world_position_yup": [
+        34.161,
+        3.958,
+        8.109
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Outpost_Gate",
+      "name": "INT_Outpost_Gate",
+      "type": "gate",
+      "label": "Eastern Gate Arch",
+      "prompt": "Open / Travel to Highlands",
+      "interaction_radius_m": 3.0,
+      "world_position_yup": [
+        38.664,
+        3.962,
+        1.371
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Supply_Cart",
+      "name": "INT_Supply_Cart",
+      "type": "quest",
+      "label": "Merchant Cart",
+      "prompt": "Inspect Caravan Goods",
+      "interaction_radius_m": 2.2,
+      "world_position_yup": [
+        29.882,
+        3.958,
+        10.925
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Town_Well",
+      "name": "INT_Town_Well",
+      "type": "well",
+      "label": "Village Well",
+      "prompt": "Draw Fresh Water / Quest Board",
+      "interaction_radius_m": 2.2,
+      "world_position_yup": [
+        28.964,
+        3.958,
+        6.631
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__INT_Watchtower_Door",
+      "name": "INT_Watchtower_Door",
+      "type": "door",
+      "label": "Watchtower Entrance",
+      "prompt": "Climb Watchtower / Speak to Guard",
+      "interaction_radius_m": 2.4,
+      "world_position_yup": [
+        33.709,
+        13.876,
+        -1.501
+      ]
+    },
+    {
+      "section": "03_watchtower_outpost_gate",
+      "id": "03_watchtower_outpost_gate__SPAWN_Outpost_Road",
+      "name": "SPAWN_Outpost_Road",
+      "type": "spawn",
+      "label": "Outpost Approach",
+      "prompt": "Entry road from Forest Camp",
+      "interaction_radius_m": 2.2,
+      "world_position_yup": [
+        20.68,
+        3.953,
+        6.884
+      ]
+    }
+  ]
+}
