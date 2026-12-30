@@ -11,19 +11,19 @@
   "previewFile": "preview.jpg",
   "primaryModel": "249_hq_vanguard_apose_hunyuan.glb",
   "previewStats": {
-    "vertices": 222724,
-    "triangles": 445444,
-    "bytes": 8018804
+    "vertices": 137488,
+    "triangles": 274984,
+    "bytes": 4950528
   },
   "models": {
     "249_hq_vanguard_apose_hunyuan.glb": {
       "filename": "249_hq_vanguard_apose_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 8018804,
-      "vertices": 222724,
-      "triangles": 445444
+      "sizeBytes": 4950528,
+      "vertices": 137488,
+      "triangles": 274984
     }
   },
-  "lastSyncedUtc": "2026-12-28T18:16:31.232540+00:00"
+  "lastSyncedUtc": "2026-12-30T15:02:22.951436+00:00"
 }

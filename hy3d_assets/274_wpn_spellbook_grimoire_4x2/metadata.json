@@ -1,0 +1,29 @@
+{
+  "id": "274_wpn_spellbook_grimoire_4x2",
+  "name": "274_wpn_spellbook_grimoire_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/274_wpn_spellbook_grimoire_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "274_wpn_spellbook_grimoire_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 279952,
+    "triangles": 559900,
+    "bytes": 10079088
+  },
+  "models": {
+    "274_wpn_spellbook_grimoire_4x2_hunyuan.glb": {
+      "filename": "274_wpn_spellbook_grimoire_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 10079088,
+      "vertices": 279952,
+      "triangles": 559900
+    }
+  },
+  "lastSyncedUtc": "2026-12-30T15:02:22.951697+00:00"
+}
