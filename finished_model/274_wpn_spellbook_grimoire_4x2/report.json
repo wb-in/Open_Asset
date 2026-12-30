@@ -1,0 +1,21 @@
+{
+  "name": "274_wpn_spellbook_grimoire_4x2",
+  "raw_tris": 559164,
+  "final_tris": 10000,
+  "reduction_pct": 98.21,
+  "size_bytes": 2007736,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 76.8,
+  "metal_pct": 13.9,
+  "elapsed_s": 41.4
+}

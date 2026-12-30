@@ -1,0 +1,21 @@
+{
+  "name": "281_wpn_iron_bo_staff_4x2",
+  "raw_tris": 66660,
+  "final_tris": 7500,
+  "reduction_pct": 88.75,
+  "size_bytes": 1430524,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 62.1,
+  "metal_pct": 27.6,
+  "elapsed_s": 15.5
+}

@@ -1,0 +1,21 @@
+{
+  "name": "273_wpn_oak_wand_4x2",
+  "raw_tris": 92554,
+  "final_tris": 7500,
+  "reduction_pct": 91.9,
+  "size_bytes": 1682416,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 55.6,
+  "metal_pct": 2.4,
+  "elapsed_s": 17.0
+}

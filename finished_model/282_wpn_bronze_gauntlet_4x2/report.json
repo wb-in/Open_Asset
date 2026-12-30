@@ -1,0 +1,21 @@
+{
+  "name": "282_wpn_bronze_gauntlet_4x2",
+  "raw_tris": 611616,
+  "final_tris": 10000,
+  "reduction_pct": 98.36,
+  "size_bytes": 2656928,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 68.4,
+  "metal_pct": 10.0,
+  "elapsed_s": 44.5
+}

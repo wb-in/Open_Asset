@@ -1,0 +1,21 @@
+{
+  "name": "276_wpn_scholars_quarterstaff_4x2",
+  "raw_tris": 77226,
+  "final_tris": 7500,
+  "reduction_pct": 90.29,
+  "size_bytes": 1403272,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 51.1,
+  "metal_pct": 5.0,
+  "elapsed_s": 16.0
+}

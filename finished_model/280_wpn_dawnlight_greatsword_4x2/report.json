@@ -1,0 +1,21 @@
+{
+  "name": "280_wpn_dawnlight_greatsword_4x2",
+  "raw_tris": 84810,
+  "final_tris": 7500,
+  "reduction_pct": 91.16,
+  "size_bytes": 1769544,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 56.2,
+  "metal_pct": 45.4,
+  "elapsed_s": 16.4
+}
