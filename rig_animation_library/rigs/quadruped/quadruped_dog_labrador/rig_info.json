@@ -1,0 +1,500 @@
+{
+  "rig_id": "quadruped_dog_labrador",
+  "group": "quadruped",
+  "description": "30-bone agile canine rig with eat and wag-tail.",
+  "best_for": "Dogs, hounds, companion pets",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_donor_slug": "labrador-retriever",
+  "matching_source_slugs_count": 1,
+  "matching_source_slugs": [
+    "labrador-retriever"
+  ],
+  "license": "CC0 1.0 Universal",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": false,
+  "original_armature_scale": 1.0,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.131,
+      -0.419,
+      0.013
+    ],
+    "max": [
+      0.135,
+      0.492,
+      0.657
+    ],
+    "size": [
+      0.266,
+      0.911,
+      0.644
+    ]
+  },
+  "bone_count": 30,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0021,
+        0.2213,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        0.2213,
+        0.4606
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "root",
+      "head": [
+        0.0021,
+        0.1955,
+        0.4468
+      ],
+      "tail": [
+        0.0021,
+        0.1955,
+        0.4778
+      ]
+    },
+    {
+      "name": "rearUpr.L",
+      "parent": "hips",
+      "head": [
+        0.0838,
+        0.217,
+        0.4296
+      ],
+      "tail": [
+        0.0838,
+        0.217,
+        0.5746
+      ]
+    },
+    {
+      "name": "rearLwr.L",
+      "parent": "rearUpr.L",
+      "head": [
+        0.1138,
+        0.2127,
+        0.2878
+      ],
+      "tail": [
+        0.1138,
+        0.2127,
+        0.4571
+      ]
+    },
+    {
+      "name": "rearHorselink.L",
+      "parent": "rearLwr.L",
+      "head": [
+        0.1053,
+        0.29,
+        0.1375
+      ],
+      "tail": [
+        0.1053,
+        0.29,
+        0.2503
+      ]
+    },
+    {
+      "name": "rearToe.L",
+      "parent": "rearHorselink.L",
+      "head": [
+        0.1353,
+        0.2728,
+        0.0301
+      ],
+      "tail": [
+        0.1353,
+        0.2728,
+        0.1429
+      ]
+    },
+    {
+      "name": "rearUpr.R",
+      "parent": "hips",
+      "head": [
+        -0.0795,
+        0.217,
+        0.4296
+      ],
+      "tail": [
+        -0.0795,
+        0.217,
+        0.5746
+      ]
+    },
+    {
+      "name": "rearLwr.R",
+      "parent": "rearUpr.R",
+      "head": [
+        -0.1096,
+        0.2127,
+        0.2878
+      ],
+      "tail": [
+        -0.1096,
+        0.2127,
+        0.4571
+      ]
+    },
+    {
+      "name": "rearHorselink.R",
+      "parent": "rearLwr.R",
+      "head": [
+        -0.101,
+        0.29,
+        0.1375
+      ],
+      "tail": [
+        -0.101,
+        0.29,
+        0.2503
+      ]
+    },
+    {
+      "name": "rearToe.R",
+      "parent": "rearHorselink.R",
+      "head": [
+        -0.131,
+        0.2728,
+        0.0301
+      ],
+      "tail": [
+        -0.131,
+        0.2728,
+        0.1429
+      ]
+    },
+    {
+      "name": "spine_02",
+      "parent": "hips",
+      "head": [
+        0.0021,
+        0.2213,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        0.2213,
+        0.6144
+      ]
+    },
+    {
+      "name": "spine2",
+      "parent": "spine_02",
+      "head": [
+        0.0021,
+        0.0365,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        0.0365,
+        0.6315
+      ]
+    },
+    {
+      "name": "spine_04",
+      "parent": "spine2",
+      "head": [
+        0.0021,
+        -0.1654,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        -0.1654,
+        0.4873
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": "spine_04",
+      "head": [
+        0.0021,
+        -0.1912,
+        0.3781
+      ],
+      "tail": [
+        0.0021,
+        -0.1912,
+        0.4377
+      ]
+    },
+    {
+      "name": "clavicle.L",
+      "parent": "chest",
+      "head": [
+        0.0924,
+        -0.2943,
+        0.4038
+      ],
+      "tail": [
+        0.0924,
+        -0.2943,
+        0.5723
+      ]
+    },
+    {
+      "name": "frontLwr.L",
+      "parent": "clavicle.L",
+      "head": [
+        0.0924,
+        -0.2384,
+        0.2449
+      ],
+      "tail": [
+        0.0924,
+        -0.2384,
+        0.4301
+      ]
+    },
+    {
+      "name": "frontHorselink.L",
+      "parent": "frontLwr.L",
+      "head": [
+        0.0924,
+        -0.2513,
+        0.0601
+      ],
+      "tail": [
+        0.0924,
+        -0.2513,
+        0.1068
+      ]
+    },
+    {
+      "name": "frontToe.L",
+      "parent": "frontHorselink.L",
+      "head": [
+        0.0967,
+        -0.2771,
+        0.0215
+      ],
+      "tail": [
+        0.0967,
+        -0.2771,
+        0.0681
+      ]
+    },
+    {
+      "name": "clavicle.R",
+      "parent": "chest",
+      "head": [
+        -0.0881,
+        -0.2943,
+        0.4038
+      ],
+      "tail": [
+        -0.0881,
+        -0.2943,
+        0.5723
+      ]
+    },
+    {
+      "name": "frontLwr.R",
+      "parent": "clavicle.R",
+      "head": [
+        -0.0881,
+        -0.2384,
+        0.2449
+      ],
+      "tail": [
+        -0.0881,
+        -0.2384,
+        0.4301
+      ]
+    },
+    {
+      "name": "frontHorselink.R",
+      "parent": "frontLwr.R",
+      "head": [
+        -0.0881,
+        -0.2513,
+        0.0601
+      ],
+      "tail": [
+        -0.0881,
+        -0.2513,
+        0.1155
+      ]
+    },
+    {
+      "name": "frontToe.R",
+      "parent": "frontHorselink.R",
+      "head": [
+        -0.101,
+        -0.2771,
+        0.0129
+      ],
+      "tail": [
+        -0.101,
+        -0.2771,
+        0.0682
+      ]
+    },
+    {
+      "name": "neck_01",
+      "parent": "chest",
+      "head": [
+        0.0021,
+        -0.2213,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        -0.2213,
+        0.5549
+      ]
+    },
+    {
+      "name": "neck1",
+      "parent": "neck_01",
+      "head": [
+        0.0021,
+        -0.2857,
+        0.537
+      ],
+      "tail": [
+        0.0021,
+        -0.2857,
+        0.6874
+      ]
+    },
+    {
+      "name": "neck2",
+      "parent": "neck1",
+      "head": [
+        0.0021,
+        -0.3759,
+        0.6573
+      ],
+      "tail": [
+        0.0021,
+        -0.3759,
+        0.7244
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck2",
+      "head": [
+        0.0021,
+        -0.4189,
+        0.6058
+      ],
+      "tail": [
+        0.0021,
+        -0.4189,
+        0.6729
+      ]
+    },
+    {
+      "name": "tail1",
+      "parent": "hips",
+      "head": [
+        0.0021,
+        0.2986,
+        0.4296
+      ],
+      "tail": [
+        0.0021,
+        0.2986,
+        0.5224
+      ]
+    },
+    {
+      "name": "tail2",
+      "parent": "tail1",
+      "head": [
+        0.0236,
+        0.3888,
+        0.4296
+      ],
+      "tail": [
+        0.0236,
+        0.3888,
+        0.5202
+      ]
+    },
+    {
+      "name": "tail4",
+      "parent": "tail2",
+      "head": [
+        0.0709,
+        0.4662,
+        0.4296
+      ],
+      "tail": [
+        0.0709,
+        0.4662,
+        0.4656
+      ]
+    },
+    {
+      "name": "tail_04",
+      "parent": "tail4",
+      "head": [
+        0.0924,
+        0.4919,
+        0.4425
+      ],
+      "tail": [
+        0.0924,
+        0.4919,
+        0.4784
+      ]
+    }
+  ],
+  "combined_glb": "quadruped_dog_labrador.glb",
+  "combined_glb_kb": 114.6,
+  "animations": [
+    {
+      "name": "eat",
+      "file": "animations/eat.glb",
+      "frame_start": 0,
+      "frame_end": 100,
+      "duration_sec_24fps": 4.17,
+      "size_kb": 95.6
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 152,
+      "duration_sec_24fps": 6.33,
+      "size_kb": 95.6
+    },
+    {
+      "name": "run",
+      "file": "animations/run.glb",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38,
+      "size_kb": 95.6
+    },
+    {
+      "name": "wag-tail",
+      "file": "animations/wag-tail.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 95.6
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 95.6
+    }
+  ]
+}

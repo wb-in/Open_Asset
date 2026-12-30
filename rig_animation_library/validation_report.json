@@ -1,0 +1,7 @@
+{
+  "validator": "khronos gltf-validator",
+  "total_glb_files": 126,
+  "total_errors": 0,
+  "total_warnings": 0,
+  "issues": []
+}

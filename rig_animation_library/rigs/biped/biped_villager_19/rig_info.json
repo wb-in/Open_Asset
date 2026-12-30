@@ -1,0 +1,365 @@
+{
+  "rig_id": "biped_villager_19",
+  "group": "biped",
+  "description": "Compact 19-bone stylized villager/NPC rig with idle, jump, walk, run, and wave.",
+  "best_for": "Cozy/stylized NPCs, townsfolk, shopkeepers, casual characters",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_donor_slug": "cozy-villager-baker",
+  "matching_source_slugs_count": 20,
+  "matching_source_slugs": [
+    "cozy-villager-baker",
+    "cozy-villager-blacksmith",
+    "cozy-villager-doctor",
+    "cozy-villager-farmer",
+    "cozy-villager-firefighter",
+    "cozy-villager-fisherman",
+    "cozy-villager-gardener",
+    "cozy-villager-grandma",
+    "cozy-villager-grandpa",
+    "cozy-villager-hiker",
+    "cozy-villager-kid",
+    "cozy-villager-librarian",
+    "cozy-villager-mail-carrier",
+    "cozy-villager-market-vendor",
+    "cozy-villager-painter",
+    "cozy-villager-police-officer",
+    "cozy-villager-shopkeeper",
+    "cozy-villager-teacher",
+    "cozy-villager-teen",
+    "cozy-villager-toddler"
+  ],
+  "license": "CC0 1.0 Universal",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": false,
+  "original_armature_scale": 1.0,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.443,
+      -0.0,
+      0.107
+    ],
+    "max": [
+      0.443,
+      0.0,
+      1.01
+    ],
+    "size": [
+      0.885,
+      0.0,
+      0.902
+    ]
+  },
+  "bone_count": 19,
+  "bones": [
+    {
+      "name": "hips",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.4732
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.5963
+      ]
+    },
+    {
+      "name": "spine",
+      "parent": "hips",
+      "head": [
+        0.0,
+        0.0,
+        0.5994
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.7414
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": "spine",
+      "head": [
+        0.0,
+        0.0,
+        0.7414
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.8688
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "chest",
+      "head": [
+        0.0,
+        0.0,
+        0.9228
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.0096
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "head": [
+        0.0,
+        0.0,
+        1.0096
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.0963
+      ]
+    },
+    {
+      "name": "shoulder.L",
+      "parent": "chest",
+      "head": [
+        0.0473,
+        0.0,
+        0.8597
+      ],
+      "tail": [
+        0.1861,
+        0.0,
+        0.8597
+      ]
+    },
+    {
+      "name": "upperArm.L",
+      "parent": "shoulder.L",
+      "head": [
+        0.1861,
+        0.0,
+        0.8597
+      ],
+      "tail": [
+        0.3256,
+        0.0,
+        0.7203
+      ]
+    },
+    {
+      "name": "lowerArm.L",
+      "parent": "upperArm.L",
+      "head": [
+        0.3256,
+        0.0,
+        0.7203
+      ],
+      "tail": [
+        0.4427,
+        -0.0,
+        0.6032
+      ]
+    },
+    {
+      "name": "hand.L",
+      "parent": "lowerArm.L",
+      "head": [
+        0.4427,
+        -0.0,
+        0.6032
+      ],
+      "tail": [
+        0.5598,
+        -0.0,
+        0.486
+      ]
+    },
+    {
+      "name": "shoulder.R",
+      "parent": "chest",
+      "head": [
+        -0.0473,
+        0.0,
+        0.8597
+      ],
+      "tail": [
+        -0.1861,
+        0.0,
+        0.8597
+      ]
+    },
+    {
+      "name": "upperArm.R",
+      "parent": "shoulder.R",
+      "head": [
+        -0.1861,
+        0.0,
+        0.8597
+      ],
+      "tail": [
+        -0.3256,
+        -0.0,
+        0.7203
+      ]
+    },
+    {
+      "name": "lowerArm.R",
+      "parent": "upperArm.R",
+      "head": [
+        -0.3256,
+        -0.0,
+        0.7203
+      ],
+      "tail": [
+        -0.4427,
+        -0.0,
+        0.6032
+      ]
+    },
+    {
+      "name": "hand.R",
+      "parent": "lowerArm.R",
+      "head": [
+        -0.4427,
+        -0.0,
+        0.6032
+      ],
+      "tail": [
+        -0.5598,
+        -0.0,
+        0.486
+      ]
+    },
+    {
+      "name": "upperLeg.L",
+      "parent": "hips",
+      "head": [
+        0.123,
+        0.0,
+        0.4732
+      ],
+      "tail": [
+        0.123,
+        -0.0,
+        0.2839
+      ]
+    },
+    {
+      "name": "lowerLeg.L",
+      "parent": "upperLeg.L",
+      "head": [
+        0.123,
+        -0.0,
+        0.2839
+      ],
+      "tail": [
+        0.123,
+        -0.0,
+        0.1073
+      ]
+    },
+    {
+      "name": "foot.L",
+      "parent": "lowerLeg.L",
+      "head": [
+        0.123,
+        -0.0,
+        0.1073
+      ],
+      "tail": [
+        0.123,
+        -0.1577,
+        0.0275
+      ]
+    },
+    {
+      "name": "upperLeg.R",
+      "parent": "hips",
+      "head": [
+        -0.123,
+        0.0,
+        0.4732
+      ],
+      "tail": [
+        -0.123,
+        -0.0,
+        0.2839
+      ]
+    },
+    {
+      "name": "lowerLeg.R",
+      "parent": "upperLeg.R",
+      "head": [
+        -0.123,
+        -0.0,
+        0.2839
+      ],
+      "tail": [
+        -0.123,
+        -0.0,
+        0.1073
+      ]
+    },
+    {
+      "name": "foot.R",
+      "parent": "lowerLeg.R",
+      "head": [
+        -0.123,
+        -0.0,
+        0.1073
+      ],
+      "tail": [
+        -0.123,
+        -0.1577,
+        0.0275
+      ]
+    }
+  ],
+  "combined_glb": "biped_villager_19.glb",
+  "combined_glb_kb": 73.3,
+  "animations": [
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0,
+      "size_kb": 61.3
+    },
+    {
+      "name": "jump",
+      "file": "animations/jump.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.1,
+      "size_kb": 61.3
+    },
+    {
+      "name": "run",
+      "file": "animations/run.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 61.3
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 61.3
+    },
+    {
+      "name": "wave",
+      "file": "animations/wave.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.6,
+      "size_kb": 61.3
+    }
+  ]
+}

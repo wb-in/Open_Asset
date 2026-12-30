@@ -1,0 +1,724 @@
+{
+  "rig_id": "quadruped_dog_golden",
+  "group": "quadruped",
+  "description": "46-bone detailed canine rig with eat and sit.",
+  "best_for": "Large companion dogs, loyal hounds",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_donor_slug": "golden-retriever",
+  "matching_source_slugs_count": 1,
+  "matching_source_slugs": [
+    "golden-retriever"
+  ],
+  "license": "CC0 1.0 Universal",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": false,
+  "original_armature_scale": 1.0,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.101,
+      -0.509,
+      0.01
+    ],
+    "max": [
+      0.11,
+      0.492,
+      0.612
+    ],
+    "size": [
+      0.21,
+      1.001,
+      0.601
+    ]
+  },
+  "bone_count": 46,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0022,
+        0.1266,
+        0.4098
+      ],
+      "tail": [
+        0.0022,
+        0.1266,
+        0.4345
+      ]
+    },
+    {
+      "name": "spine_07",
+      "parent": "root",
+      "head": [
+        0.0065,
+        0.1438,
+        0.3926
+      ],
+      "tail": [
+        0.0065,
+        0.1438,
+        0.4775
+      ]
+    },
+    {
+      "name": "spine_08",
+      "parent": "spine_07",
+      "head": [
+        0.0022,
+        0.0493,
+        0.3841
+      ],
+      "tail": [
+        0.0022,
+        0.0493,
+        0.471
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "spine_08",
+      "head": [
+        -0.002,
+        -0.0366,
+        0.3712
+      ],
+      "tail": [
+        -0.002,
+        -0.0366,
+        0.3976
+      ]
+    },
+    {
+      "name": "rearLeg.L_01",
+      "parent": "hips",
+      "head": [
+        0.0667,
+        0.1223,
+        0.4098
+      ],
+      "tail": [
+        0.0667,
+        0.1223,
+        0.5909
+      ]
+    },
+    {
+      "name": "rearLwr.L",
+      "parent": "rearLeg.L_01",
+      "head": [
+        0.0796,
+        0.1309,
+        0.2294
+      ],
+      "tail": [
+        0.0796,
+        0.1309,
+        0.3337
+      ]
+    },
+    {
+      "name": "rearHorselink.L",
+      "parent": "rearLwr.L",
+      "head": [
+        0.0925,
+        0.1996,
+        0.1521
+      ],
+      "tail": [
+        0.0925,
+        0.1996,
+        0.2599
+      ]
+    },
+    {
+      "name": "rearFoot.L",
+      "parent": "rearHorselink.L",
+      "head": [
+        0.101,
+        0.2039,
+        0.0447
+      ],
+      "tail": [
+        0.101,
+        0.2039,
+        0.0824
+      ]
+    },
+    {
+      "name": "rearToe.L",
+      "parent": "rearFoot.L",
+      "head": [
+        0.1096,
+        0.191,
+        0.0104
+      ],
+      "tail": [
+        0.1096,
+        0.191,
+        0.048
+      ]
+    },
+    {
+      "name": "rearLeg.R_01",
+      "parent": "hips",
+      "head": [
+        -0.0579,
+        0.1309,
+        0.4098
+      ],
+      "tail": [
+        -0.0579,
+        0.1309,
+        0.5869
+      ]
+    },
+    {
+      "name": "rearLwr.R",
+      "parent": "rearLeg.R_01",
+      "head": [
+        -0.0708,
+        0.118,
+        0.2337
+      ],
+      "tail": [
+        -0.0708,
+        0.118,
+        0.3389
+      ]
+    },
+    {
+      "name": "rearHorselink.R",
+      "parent": "rearLwr.R",
+      "head": [
+        -0.0794,
+        0.1782,
+        0.1478
+      ],
+      "tail": [
+        -0.0794,
+        0.1782,
+        0.2516
+      ]
+    },
+    {
+      "name": "rearFoot.R",
+      "parent": "rearHorselink.R",
+      "head": [
+        -0.088,
+        0.1696,
+        0.0447
+      ],
+      "tail": [
+        -0.088,
+        0.1696,
+        0.0804
+      ]
+    },
+    {
+      "name": "rearToe.R",
+      "parent": "rearFoot.R",
+      "head": [
+        -0.0965,
+        0.1524,
+        0.0147
+      ],
+      "tail": [
+        -0.0965,
+        0.1524,
+        0.0503
+      ]
+    },
+    {
+      "name": "spine1",
+      "parent": "hips",
+      "head": [
+        -0.0063,
+        -0.0624,
+        0.3755
+      ],
+      "tail": [
+        -0.0063,
+        -0.0624,
+        0.4922
+      ]
+    },
+    {
+      "name": "spine2",
+      "parent": "spine1",
+      "head": [
+        -0.0106,
+        -0.1784,
+        0.3626
+      ],
+      "tail": [
+        -0.0106,
+        -0.1784,
+        0.5371
+      ]
+    },
+    {
+      "name": "spine_04",
+      "parent": "spine2",
+      "head": [
+        -0.0149,
+        -0.3158,
+        0.47
+      ],
+      "tail": [
+        -0.0149,
+        -0.3158,
+        0.5098
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": "spine_04",
+      "head": [
+        -0.0106,
+        -0.3416,
+        0.5
+      ],
+      "tail": [
+        -0.0106,
+        -0.3416,
+        0.5385
+      ]
+    },
+    {
+      "name": "clavicle.L",
+      "parent": "chest",
+      "head": [
+        0.028,
+        -0.2385,
+        0.47
+      ],
+      "tail": [
+        0.028,
+        -0.2385,
+        0.5731
+      ]
+    },
+    {
+      "name": "frontUpr.L",
+      "parent": "clavicle.L",
+      "head": [
+        0.0624,
+        -0.3072,
+        0.4012
+      ],
+      "tail": [
+        0.0624,
+        -0.3072,
+        0.513
+      ]
+    },
+    {
+      "name": "frontLwr.L",
+      "parent": "frontUpr.L",
+      "head": [
+        0.0667,
+        -0.2643,
+        0.2981
+      ],
+      "tail": [
+        0.0667,
+        -0.2643,
+        0.4443
+      ]
+    },
+    {
+      "name": "frontHorselink.L",
+      "parent": "frontLwr.L",
+      "head": [
+        0.0667,
+        -0.2686,
+        0.1521
+      ],
+      "tail": [
+        0.0667,
+        -0.2686,
+        0.2701
+      ]
+    },
+    {
+      "name": "frontFoot.L",
+      "parent": "frontHorselink.L",
+      "head": [
+        0.0624,
+        -0.29,
+        0.0361
+      ],
+      "tail": [
+        0.0624,
+        -0.29,
+        0.0653
+      ]
+    },
+    {
+      "name": "frontToe.L",
+      "parent": "frontFoot.L",
+      "head": [
+        0.0667,
+        -0.3029,
+        0.0104
+      ],
+      "tail": [
+        0.0667,
+        -0.3029,
+        0.0395
+      ]
+    },
+    {
+      "name": "clavicle.R",
+      "parent": "chest",
+      "head": [
+        -0.0536,
+        -0.2385,
+        0.47
+      ],
+      "tail": [
+        -0.0536,
+        -0.2385,
+        0.5718
+      ]
+    },
+    {
+      "name": "frontUpr.R",
+      "parent": "clavicle.R",
+      "head": [
+        -0.0923,
+        -0.3029,
+        0.4012
+      ],
+      "tail": [
+        -0.0923,
+        -0.3029,
+        0.5076
+      ]
+    },
+    {
+      "name": "frontLwr.R",
+      "parent": "frontUpr.R",
+      "head": [
+        -0.0965,
+        -0.2772,
+        0.2981
+      ],
+      "tail": [
+        -0.0965,
+        -0.2772,
+        0.4442
+      ]
+    },
+    {
+      "name": "frontHorselink.R",
+      "parent": "frontLwr.R",
+      "head": [
+        -0.0965,
+        -0.2772,
+        0.1521
+      ],
+      "tail": [
+        -0.0965,
+        -0.2772,
+        0.2701
+      ]
+    },
+    {
+      "name": "frontFoot.R",
+      "parent": "frontHorselink.R",
+      "head": [
+        -0.1008,
+        -0.2986,
+        0.0361
+      ],
+      "tail": [
+        -0.1008,
+        -0.2986,
+        0.0636
+      ]
+    },
+    {
+      "name": "frontToe.R",
+      "parent": "frontFoot.R",
+      "head": [
+        -0.1008,
+        -0.3158,
+        0.0147
+      ],
+      "tail": [
+        -0.1008,
+        -0.3158,
+        0.0422
+      ]
+    },
+    {
+      "name": "neck1",
+      "parent": "chest",
+      "head": [
+        -0.0106,
+        -0.3588,
+        0.5344
+      ],
+      "tail": [
+        -0.0106,
+        -0.3588,
+        0.6242
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck1",
+      "head": [
+        -0.002,
+        -0.4103,
+        0.6074
+      ],
+      "tail": [
+        -0.002,
+        -0.4103,
+        0.6731
+      ]
+    },
+    {
+      "name": "ear.L_01",
+      "parent": "head",
+      "head": [
+        0.0581,
+        -0.3802,
+        0.6117
+      ],
+      "tail": [
+        0.0581,
+        -0.3802,
+        0.6559
+      ]
+    },
+    {
+      "name": "ear.L",
+      "parent": "ear.L_01",
+      "head": [
+        0.0796,
+        -0.3802,
+        0.5731
+      ],
+      "tail": [
+        0.0796,
+        -0.3802,
+        0.6173
+      ]
+    },
+    {
+      "name": "ear.R_01",
+      "parent": "head",
+      "head": [
+        -0.0708,
+        -0.406,
+        0.6074
+      ],
+      "tail": [
+        -0.0708,
+        -0.406,
+        0.6512
+      ]
+    },
+    {
+      "name": "ear.R",
+      "parent": "ear.R_01",
+      "head": [
+        -0.0965,
+        -0.4146,
+        0.5731
+      ],
+      "tail": [
+        -0.0965,
+        -0.4146,
+        0.6169
+      ]
+    },
+    {
+      "name": "head_02",
+      "parent": "head",
+      "head": [
+        0.0538,
+        -0.406,
+        0.5731
+      ],
+      "tail": [
+        0.0538,
+        -0.406,
+        0.6175
+      ]
+    },
+    {
+      "name": "head_01",
+      "parent": "head_02",
+      "head": [
+        0.0753,
+        -0.4017,
+        0.5344
+      ],
+      "tail": [
+        0.0753,
+        -0.4017,
+        0.5788
+      ]
+    },
+    {
+      "name": "head_04",
+      "parent": "head",
+      "head": [
+        -0.0622,
+        -0.4189,
+        0.5688
+      ],
+      "tail": [
+        -0.0622,
+        -0.4189,
+        0.6146
+      ]
+    },
+    {
+      "name": "head_03",
+      "parent": "head_04",
+      "head": [
+        -0.0923,
+        -0.4232,
+        0.5344
+      ],
+      "tail": [
+        -0.0923,
+        -0.4232,
+        0.5803
+      ]
+    },
+    {
+      "name": "jaw_01",
+      "parent": "head",
+      "head": [
+        0.0151,
+        -0.4833,
+        0.5645
+      ],
+      "tail": [
+        0.0151,
+        -0.4833,
+        0.6111
+      ]
+    },
+    {
+      "name": "jaw",
+      "parent": "jaw_01",
+      "head": [
+        0.0194,
+        -0.5091,
+        0.5258
+      ],
+      "tail": [
+        0.0194,
+        -0.5091,
+        0.5725
+      ]
+    },
+    {
+      "name": "tail2",
+      "parent": "spine_07",
+      "head": [
+        0.0151,
+        0.2254,
+        0.4141
+      ],
+      "tail": [
+        0.0151,
+        0.2254,
+        0.5116
+      ]
+    },
+    {
+      "name": "tail3",
+      "parent": "tail2",
+      "head": [
+        0.0194,
+        0.2984,
+        0.3497
+      ],
+      "tail": [
+        0.0194,
+        0.2984,
+        0.4508
+      ]
+    },
+    {
+      "name": "tail4",
+      "parent": "tail3",
+      "head": [
+        0.0366,
+        0.3972,
+        0.3626
+      ],
+      "tail": [
+        0.0366,
+        0.3972,
+        0.4614
+      ]
+    },
+    {
+      "name": "tail_04",
+      "parent": "tail4",
+      "head": [
+        0.0624,
+        0.4917,
+        0.3755
+      ],
+      "tail": [
+        0.0624,
+        0.4917,
+        0.4743
+      ]
+    }
+  ],
+  "combined_glb": "quadruped_dog_golden.glb",
+  "combined_glb_kb": 175.1,
+  "animations": [
+    {
+      "name": "eat",
+      "file": "animations/eat.glb",
+      "frame_start": 0,
+      "frame_end": 100,
+      "duration_sec_24fps": 4.17,
+      "size_kb": 145.9
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 72,
+      "duration_sec_24fps": 3.0,
+      "size_kb": 145.9
+    },
+    {
+      "name": "run",
+      "file": "animations/run.glb",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38,
+      "size_kb": 145.9
+    },
+    {
+      "name": "sit",
+      "file": "animations/sit.glb",
+      "frame_start": 0,
+      "frame_end": 160,
+      "duration_sec_24fps": 6.67,
+      "size_kb": 145.9
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 145.9
+    }
+  ]
+}

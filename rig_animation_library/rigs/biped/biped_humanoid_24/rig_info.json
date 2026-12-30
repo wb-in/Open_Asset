@@ -1,0 +1,477 @@
+{
+  "rig_id": "biped_humanoid_24",
+  "group": "biped",
+  "description": "Standard 24-bone A-pose humanoid/monster rig (meter-scale normalized).",
+  "best_for": "Knights, rogues, goblins, orcs, trolls, skeletons, golems, vampires, zombies, demons, elves",
+  "source_repo": "Mitra123456/grab3d-archive",
+  "source_donor_slug": "goblin",
+  "matching_source_slugs_count": 86,
+  "matching_source_slugs": [
+    "alien",
+    "alien-grey",
+    "android",
+    "armored-knight",
+    "astronaut-in-spacesuit",
+    "baby-character",
+    "backrooms-entity",
+    "barbarian",
+    "beekeeper",
+    "boxer",
+    "business-woman",
+    "businessman",
+    "chef",
+    "chef-woman",
+    "child",
+    "christmas-elf",
+    "christmas-elf-girl",
+    "construction-worker",
+    "cyberpunk-character",
+    "cyborg",
+    "doctor",
+    "dragonkin",
+    "druid",
+    "dwarf",
+    "elderly-man",
+    "elderly-woman",
+    "elf",
+    "elf-toymaker",
+    "farmer",
+    "farmer-woman",
+    "female-athlete",
+    "female-knight",
+    "female-mechanic",
+    "female-pilot",
+    "female-soldier",
+    "firefighter",
+    "fisherman",
+    "goblin",
+    "guitarist",
+    "hiker",
+    "hooded-rogue",
+    "hoodie-teen",
+    "human-muscles",
+    "human-skeleton",
+    "judge",
+    "jungle-explorer",
+    "kid-in-snowsuit",
+    "king",
+    "krampus",
+    "kunoichi",
+    "leather-armor-warrior",
+    "man-base-character",
+    "man-in-t-shirt",
+    "mechanic",
+    "medieval-villager",
+    "mrs-claus",
+    "mummy",
+    "ninja",
+    "nurse",
+    "orc",
+    "pirate",
+    "plague-doctor",
+    "police-officer",
+    "queen",
+    "robot",
+    "santa-claus",
+    "santa-claus-workshop",
+    "sci-fi-soldier",
+    "scientist",
+    "skeleton-warrior",
+    "soldier",
+    "space-marine",
+    "steampunk-inventor",
+    "stone-golem",
+    "stylized-mannequin",
+    "stylized-zombie",
+    "teacher",
+    "teen-character",
+    "teen-girl",
+    "troll",
+    "vampire",
+    "werewolf",
+    "witch",
+    "woman-base-character",
+    "woman-in-sweater",
+    "yeti"
+  ],
+  "license": "CC0 1.0 Universal",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "original_armature_scale": 0.01,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.33,
+      -0.074,
+      0.027
+    ],
+    "max": [
+      0.325,
+      0.061,
+      1.078
+    ],
+    "size": [
+      0.655,
+      0.134,
+      1.051
+    ]
+  },
+  "bone_count": 24,
+  "bones": [
+    {
+      "name": "Hips",
+      "parent": null,
+      "head": [
+        -0.0024,
+        0.0176,
+        0.5728
+      ],
+      "tail": [
+        -0.0019,
+        0.0183,
+        0.6528
+      ]
+    },
+    {
+      "name": "LeftUpLeg",
+      "parent": "Hips",
+      "head": [
+        0.0653,
+        0.0176,
+        0.5165
+      ],
+      "tail": [
+        0.0973,
+        0.0001,
+        0.2913
+      ]
+    },
+    {
+      "name": "LeftLeg",
+      "parent": "LeftUpLeg",
+      "head": [
+        0.0973,
+        0.0001,
+        0.2913
+      ],
+      "tail": [
+        0.1163,
+        0.0303,
+        0.0944
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "parent": "LeftLeg",
+      "head": [
+        0.1163,
+        0.0303,
+        0.0944
+      ],
+      "tail": [
+        0.1503,
+        -0.0356,
+        0.027
+      ]
+    },
+    {
+      "name": "LeftToeBase",
+      "parent": "LeftFoot",
+      "head": [
+        0.1503,
+        -0.0356,
+        0.027
+      ],
+      "tail": [
+        0.1871,
+        -0.1066,
+        0.027
+      ]
+    },
+    {
+      "name": "RightUpLeg",
+      "parent": "Hips",
+      "head": [
+        -0.0685,
+        0.0176,
+        0.5174
+      ],
+      "tail": [
+        -0.0997,
+        0.0001,
+        0.2961
+      ]
+    },
+    {
+      "name": "RightLeg",
+      "parent": "RightUpLeg",
+      "head": [
+        -0.0997,
+        0.0001,
+        0.2961
+      ],
+      "tail": [
+        -0.121,
+        0.0268,
+        0.0944
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "parent": "RightLeg",
+      "head": [
+        -0.121,
+        0.0268,
+        0.0944
+      ],
+      "tail": [
+        -0.1525,
+        -0.0371,
+        0.0268
+      ]
+    },
+    {
+      "name": "RightToeBase",
+      "parent": "RightFoot",
+      "head": [
+        -0.1525,
+        -0.0371,
+        0.0268
+      ],
+      "tail": [
+        -0.1878,
+        -0.1089,
+        0.0268
+      ]
+    },
+    {
+      "name": "Spine02",
+      "parent": "Hips",
+      "head": [
+        -0.002,
+        0.0182,
+        0.6407
+      ],
+      "tail": [
+        -0.0016,
+        0.0189,
+        0.7087
+      ]
+    },
+    {
+      "name": "Spine01",
+      "parent": "Spine02",
+      "head": [
+        -0.0016,
+        0.0189,
+        0.7087
+      ],
+      "tail": [
+        -0.0012,
+        0.0195,
+        0.7787
+      ]
+    },
+    {
+      "name": "Spine",
+      "parent": "Spine01",
+      "head": [
+        -0.0012,
+        0.0195,
+        0.7787
+      ],
+      "tail": [
+        -0.0009,
+        0.0197,
+        0.8009
+      ]
+    },
+    {
+      "name": "LeftShoulder",
+      "parent": "Spine",
+      "head": [
+        0.0222,
+        0.0198,
+        0.7897
+      ],
+      "tail": [
+        0.1139,
+        0.0607,
+        0.7897
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "parent": "LeftShoulder",
+      "head": [
+        0.1139,
+        0.0607,
+        0.7897
+      ],
+      "tail": [
+        0.2065,
+        0.0515,
+        0.6734
+      ]
+    },
+    {
+      "name": "LeftForeArm",
+      "parent": "LeftArm",
+      "head": [
+        0.2065,
+        0.0515,
+        0.6734
+      ],
+      "tail": [
+        0.3248,
+        -0.0121,
+        0.571
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "parent": "LeftForeArm",
+      "head": [
+        0.3248,
+        -0.0121,
+        0.571
+      ],
+      "tail": [
+        0.356,
+        -0.0303,
+        0.4996
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "Spine",
+      "head": [
+        -0.0007,
+        0.0199,
+        0.8211
+      ],
+      "tail": [
+        -0.0,
+        0.0205,
+        0.8789
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "neck",
+      "head": [
+        -0.0,
+        0.0205,
+        0.8789
+      ],
+      "tail": [
+        0.0056,
+        -0.0345,
+        0.9783
+      ]
+    },
+    {
+      "name": "head_end",
+      "parent": "Head",
+      "head": [
+        0.0112,
+        0.0046,
+        1.0778
+      ],
+      "tail": [
+        0.0156,
+        -0.0017,
+        1.1574
+      ]
+    },
+    {
+      "name": "headfront",
+      "parent": "Head",
+      "head": [
+        -0.0,
+        -0.0736,
+        0.8789
+      ],
+      "tail": [
+        -0.0,
+        -0.1536,
+        0.8789
+      ]
+    },
+    {
+      "name": "RightShoulder",
+      "parent": "Spine",
+      "head": [
+        -0.0243,
+        0.0195,
+        0.7921
+      ],
+      "tail": [
+        -0.1187,
+        0.0409,
+        0.7921
+      ]
+    },
+    {
+      "name": "RightArm",
+      "parent": "RightShoulder",
+      "head": [
+        -0.1187,
+        0.0409,
+        0.7921
+      ],
+      "tail": [
+        -0.2183,
+        0.0485,
+        0.6687
+      ]
+    },
+    {
+      "name": "RightForeArm",
+      "parent": "RightArm",
+      "head": [
+        -0.2183,
+        0.0485,
+        0.6687
+      ],
+      "tail": [
+        -0.3299,
+        -0.017,
+        0.5642
+      ]
+    },
+    {
+      "name": "RightHand",
+      "parent": "RightForeArm",
+      "head": [
+        -0.3299,
+        -0.017,
+        0.5642
+      ],
+      "tail": [
+        -0.3582,
+        -0.0351,
+        0.4916
+      ]
+    }
+  ],
+  "combined_glb": "biped_humanoid_24.glb",
+  "combined_glb_kb": 41.4,
+  "animations": [
+    {
+      "name": "run",
+      "file": "animations/run.glb",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62,
+      "size_kb": 37.6
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 37.6
+    }
+  ]
+}
