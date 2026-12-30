@@ -1,0 +1,454 @@
+{
+  "pipeline": "assetqa",
+  "total_models": 41,
+  "meshaudit_total_errors": 0,
+  "items": [
+    {
+      "name": "250_wpn_vanguard_broadsword",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:41"
+      ],
+      "note": ""
+    },
+    {
+      "name": "251_wpn_tower_kite_shield",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "non_manifold_edges:4",
+        "colour_outlier:43"
+      ],
+      "note": ""
+    },
+    {
+      "name": "252_wpn_double_greataxe",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:50"
+      ],
+      "note": ""
+    },
+    {
+      "name": "253_wpn_astrolabe_staff",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:80"
+      ],
+      "note": ""
+    },
+    {
+      "name": "254_wpn_knight_halberd_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:37"
+      ],
+      "note": ""
+    },
+    {
+      "name": "255_wpn_flanged_war_mace_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:51",
+        "surface_spikes:7",
+        "colour_outlier:58"
+      ],
+      "note": ""
+    },
+    {
+      "name": "256_wpn_spiked_maul_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:29"
+      ],
+      "note": ""
+    },
+    {
+      "name": "257_wpn_recurve_bow_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:81"
+      ],
+      "note": ""
+    },
+    {
+      "name": "258_wpn_assassin_katar_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:52"
+      ],
+      "note": ""
+    },
+    {
+      "name": "259_wpn_oak_crossbow_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:10000",
+        "colour_outlier:61"
+      ],
+      "note": ""
+    },
+    {
+      "name": "260_wpn_sunburst_warhammer_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:16"
+      ],
+      "note": ""
+    },
+    {
+      "name": "261_wpn_bone_scythe_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:27"
+      ],
+      "note": ""
+    },
+    {
+      "name": "262_wpn_bastard_sword_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:4",
+        "low_uv_coverage:7500",
+        "colour_outlier:101"
+      ],
+      "note": ""
+    },
+    {
+      "name": "263_wpn_cleaver_greatsword_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:12"
+      ],
+      "note": ""
+    },
+    {
+      "name": "264_wpn_raider_handaxe_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:14"
+      ],
+      "note": ""
+    },
+    {
+      "name": "265_wpn_war_horn_hammer_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:72"
+      ],
+      "note": ""
+    },
+    {
+      "name": "266_wpn_curved_stiletto_4x2",
+      "status": "review_minor_defect",
+      "triangles": 7498,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7498",
+        "colour_outlier:50"
+      ],
+      "note": "Rescued from fused raw cardboard-wall plane; small narrow seam notch remains near upper blade tip."
+    },
+    {
+      "name": "267_wpn_parrying_dirk_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:22"
+      ],
+      "note": "Removed raw hallucinated blueprint-line needle on crossguard; clean across all 6 views."
+    },
+    {
+      "name": "268_wpn_raider_kukri_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:9"
+      ],
+      "note": ""
+    },
+    {
+      "name": "269_wpn_war_sickle_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:21"
+      ],
+      "note": ""
+    },
+    {
+      "name": "270_wpn_arrow_quiver_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:4",
+        "colour_outlier:46"
+      ],
+      "note": ""
+    },
+    {
+      "name": "271_wpn_elven_shortblade_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:22"
+      ],
+      "note": ""
+    },
+    {
+      "name": "272_wpn_trapper_hatchet_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:21"
+      ],
+      "note": ""
+    },
+    {
+      "name": "273_wpn_oak_wand_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:2"
+      ],
+      "note": ""
+    },
+    {
+      "name": "274_wpn_spellbook_grimoire_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:7"
+      ],
+      "note": ""
+    },
+    {
+      "name": "275_wpn_crystal_focus_rod_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:14"
+      ],
+      "note": ""
+    },
+    {
+      "name": "276_wpn_scholars_quarterstaff_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:4"
+      ],
+      "note": ""
+    },
+    {
+      "name": "277_wpn_winged_censer_mace_4x2",
+      "status": "review",
+      "triangles": 9999,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:28",
+        "colour_outlier:133"
+      ],
+      "note": ""
+    },
+    {
+      "name": "278_wpn_sacred_banner_spear_4x2",
+      "status": "review",
+      "triangles": 7499,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:5",
+        "low_uv_coverage:7499",
+        "colour_outlier:34"
+      ],
+      "note": ""
+    },
+    {
+      "name": "279_wpn_steel_buckler_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:160"
+      ],
+      "note": ""
+    },
+    {
+      "name": "280_wpn_dawnlight_greatsword_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:119"
+      ],
+      "note": ""
+    },
+    {
+      "name": "281_wpn_iron_bo_staff_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:14"
+      ],
+      "note": ""
+    },
+    {
+      "name": "282_wpn_bronze_gauntlet_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:10000",
+        "colour_outlier:26"
+      ],
+      "note": ""
+    },
+    {
+      "name": "283_wpn_wooden_tonfa_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "colour_outlier:6"
+      ],
+      "note": ""
+    },
+    {
+      "name": "284_wpn_crescent_monk_spade_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "surface_spikes:4",
+        "low_uv_coverage:7500",
+        "colour_outlier:31"
+      ],
+      "note": ""
+    },
+    {
+      "name": "285_wpn_rope_sai_4x2",
+      "status": "review",
+      "triangles": 7498,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7498",
+        "colour_outlier:16"
+      ],
+      "note": ""
+    },
+    {
+      "name": "286_wpn_iron_skull_staff_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:7500",
+        "colour_outlier:29"
+      ],
+      "note": ""
+    },
+    {
+      "name": "287_wpn_ritual_athame_4x2",
+      "status": "review",
+      "triangles": 7500,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:4",
+        "low_uv_coverage:7500",
+        "colour_outlier:23"
+      ],
+      "note": ""
+    },
+    {
+      "name": "288_wpn_caged_lantern_flail_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "surface_spikes:8",
+        "low_uv_coverage:10000",
+        "colour_outlier:78"
+      ],
+      "note": ""
+    },
+    {
+      "name": "289_wpn_spine_grimoire_4x2",
+      "status": "review",
+      "triangles": 10000,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "low_uv_coverage:10000",
+        "colour_outlier:27"
+      ],
+      "note": ""
+    },
+    {
+      "name": "290_env_forest_goddess_statue_4x2",
+      "status": "review",
+      "triangles": 23999,
+      "meshaudit_errors": 0,
+      "meshaudit_warnings": [
+        "open_edges:27",
+        "low_uv_coverage:23999",
+        "colour_outlier:105"
+      ],
+      "note": "Minor raw wisps near top arch edge preserved from source sculpt."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "287_wpn_ritual_athame_4x2",
+  "raw_tris": 76738,
+  "final_tris": 7500,
+  "reduction_pct": 90.23,
+  "size_bytes": 1618120,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 40.0,
+  "metal_pct": 27.4,
+  "elapsed_s": 14.7
+}

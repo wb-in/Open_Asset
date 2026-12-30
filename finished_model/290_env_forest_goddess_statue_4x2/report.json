@@ -1,0 +1,21 @@
+{
+  "name": "290_env_forest_goddess_statue_4x2",
+  "raw_tris": 413624,
+  "final_tris": 23999,
+  "reduction_pct": 94.2,
+  "size_bytes": 7792892,
+  "texture_res": 2048,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 43.8,
+  "metal_pct": 0.0,
+  "elapsed_s": 69.0
+}

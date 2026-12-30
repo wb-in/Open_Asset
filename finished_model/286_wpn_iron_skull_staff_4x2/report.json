@@ -1,0 +1,21 @@
+{
+  "name": "286_wpn_iron_skull_staff_4x2",
+  "raw_tris": 177404,
+  "final_tris": 7500,
+  "reduction_pct": 95.77,
+  "size_bytes": 2399040,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 63.2,
+  "metal_pct": 10.1,
+  "elapsed_s": 20.3
+}

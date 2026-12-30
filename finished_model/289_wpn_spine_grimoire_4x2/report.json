@@ -1,0 +1,21 @@
+{
+  "name": "289_wpn_spine_grimoire_4x2",
+  "raw_tris": 681924,
+  "final_tris": 10000,
+  "reduction_pct": 98.53,
+  "size_bytes": 2998100,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 73.5,
+  "metal_pct": 11.9,
+  "elapsed_s": 47.8
+}

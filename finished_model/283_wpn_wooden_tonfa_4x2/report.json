@@ -1,0 +1,21 @@
+{
+  "name": "283_wpn_wooden_tonfa_4x2",
+  "raw_tris": 195940,
+  "final_tris": 7500,
+  "reduction_pct": 96.17,
+  "size_bytes": 1998060,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 81.0,
+  "metal_pct": 6.0,
+  "elapsed_s": 22.4
+}

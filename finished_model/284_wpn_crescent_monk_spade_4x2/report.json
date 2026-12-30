@@ -1,0 +1,21 @@
+{
+  "name": "284_wpn_crescent_monk_spade_4x2",
+  "raw_tris": 58084,
+  "final_tris": 7500,
+  "reduction_pct": 87.09,
+  "size_bytes": 1380876,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 40.6,
+  "metal_pct": 65.3,
+  "elapsed_s": 14.2
+}

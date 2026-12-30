@@ -1,0 +1,21 @@
+{
+  "name": "288_wpn_caged_lantern_flail_4x2",
+  "raw_tris": 187094,
+  "final_tris": 10000,
+  "reduction_pct": 94.66,
+  "size_bytes": 2639624,
+  "texture_res": 1024,
+  "source_mode": "4x2_ortho_6view",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "axis_swapped": false,
+  "uv_coverage_pct": 62.8,
+  "metal_pct": 23.5,
+  "elapsed_s": 22.4
+}
