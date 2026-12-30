@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-30T06:19:24.606155+00:00",
-  "totalAssets": 284,
+  "updatedAtUtc": "2026-12-30T11:16:42.080198+00:00",
+  "totalAssets": 288,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -5408,6 +5408,35 @@
       "lastSyncedUtc": "2026-12-30T06:19:24.598244+00:00"
     },
     {
+      "id": "275_wpn_crystal_focus_rod_4x2",
+      "name": "275_wpn_crystal_focus_rod_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/275_wpn_crystal_focus_rod_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "275_wpn_crystal_focus_rod_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 77003,
+        "triangles": 154018,
+        "bytes": 2773112
+      },
+      "models": {
+        "275_wpn_crystal_focus_rod_4x2_hunyuan.glb": {
+          "filename": "275_wpn_crystal_focus_rod_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2773112,
+          "vertices": 77003,
+          "triangles": 154018
+        }
+      },
+      "lastSyncedUtc": "2026-12-30T11:16:42.072855+00:00"
+    },
+    {
       "id": "276_wpn_scholars_quarterstaff_4x2",
       "name": "276_wpn_scholars_quarterstaff_4x2",
       "owner": "Tamal Mitra",
@@ -5491,6 +5520,93 @@
         }
       },
       "lastSyncedUtc": "2026-12-30T06:19:24.598321+00:00"
+    },
+    {
+      "id": "281_wpn_iron_bo_staff_4x2",
+      "name": "281_wpn_iron_bo_staff_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/281_wpn_iron_bo_staff_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "281_wpn_iron_bo_staff_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 33406,
+        "triangles": 66808,
+        "bytes": 1203432
+      },
+      "models": {
+        "281_wpn_iron_bo_staff_4x2_hunyuan.glb": {
+          "filename": "281_wpn_iron_bo_staff_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 1203432,
+          "vertices": 33406,
+          "triangles": 66808
+        }
+      },
+      "lastSyncedUtc": "2026-12-30T11:16:42.072962+00:00"
+    },
+    {
+      "id": "285_wpn_rope_sai_4x2",
+      "name": "285_wpn_rope_sai_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/285_wpn_rope_sai_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "285_wpn_rope_sai_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 58443,
+        "triangles": 116882,
+        "bytes": 2104764
+      },
+      "models": {
+        "285_wpn_rope_sai_4x2_hunyuan.glb": {
+          "filename": "285_wpn_rope_sai_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 2104764,
+          "vertices": 58443,
+          "triangles": 116882
+        }
+      },
+      "lastSyncedUtc": "2026-12-30T11:16:42.073028+00:00"
+    },
+    {
+      "id": "289_wpn_spine_grimoire_4x2",
+      "name": "289_wpn_spine_grimoire_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/289_wpn_spine_grimoire_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "289_wpn_spine_grimoire_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 341556,
+        "triangles": 683112,
+        "bytes": 12296880
+      },
+      "models": {
+        "289_wpn_spine_grimoire_4x2_hunyuan.glb": {
+          "filename": "289_wpn_spine_grimoire_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12296880,
+          "vertices": 341556,
+          "triangles": 683112
+        }
+      },
+      "lastSyncedUtc": "2026-12-30T11:16:42.073073+00:00"
     },
     {
       "id": "28_steel_halberd",
