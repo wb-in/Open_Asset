@@ -1,0 +1,2106 @@
+{
+  "rig_id": "biped_m2m_human",
+  "group": "biped",
+  "description": "Mesh2Motion 66-bone humanoid rig with curated combat, melee, ranged, spell, NPC, zombie, locomotion, and emote clips.",
+  "best_for": "Knights, archers, mages, soldiers, NPCs, villagers, zombies, elves, dwarves, orcs, demons, androids",
+  "source_repo": "Mesh2Motion/mesh2motion-app & mesh2motion-assets",
+  "source_donor_slug": "human",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.9943,
+      -0.2857,
+      0.0
+    ],
+    "max": [
+      0.9943,
+      0.9181,
+      1.7078
+    ],
+    "size": [
+      1.9886,
+      1.2038,
+      1.7078
+    ]
+  },
+  "bone_count": 66,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        0.9181,
+        0.0
+      ]
+    },
+    {
+      "name": "pelvis",
+      "parent": "root",
+      "head": [
+        -0.0,
+        0.0501,
+        0.9167
+      ],
+      "tail": [
+        -0.0,
+        0.0241,
+        1.0174
+      ]
+    },
+    {
+      "name": "spine_01",
+      "parent": "pelvis",
+      "head": [
+        -0.0,
+        0.0241,
+        1.0174
+      ],
+      "tail": [
+        -0.0,
+        0.0089,
+        1.1405
+      ]
+    },
+    {
+      "name": "spine_02",
+      "parent": "spine_01",
+      "head": [
+        -0.0,
+        0.0089,
+        1.1405
+      ],
+      "tail": [
+        -0.0,
+        0.0134,
+        1.2817
+      ]
+    },
+    {
+      "name": "spine_03",
+      "parent": "spine_02",
+      "head": [
+        -0.0,
+        0.0134,
+        1.2817
+      ],
+      "tail": [
+        -0.0,
+        0.0489,
+        1.441
+      ]
+    },
+    {
+      "name": "clavicle_l",
+      "parent": "spine_03",
+      "head": [
+        0.0188,
+        -0.0629,
+        1.4248
+      ],
+      "tail": [
+        0.1737,
+        0.0652,
+        1.4457
+      ]
+    },
+    {
+      "name": "upperarm_l",
+      "parent": "clavicle_l",
+      "head": [
+        0.1737,
+        0.0652,
+        1.4457
+      ],
+      "tail": [
+        0.4702,
+        0.073,
+        1.4441
+      ]
+    },
+    {
+      "name": "lowerarm_l",
+      "parent": "upperarm_l",
+      "head": [
+        0.4702,
+        0.073,
+        1.4441
+      ],
+      "tail": [
+        0.7499,
+        0.0683,
+        1.4388
+      ]
+    },
+    {
+      "name": "hand_l",
+      "parent": "lowerarm_l",
+      "head": [
+        0.7499,
+        0.0683,
+        1.4388
+      ],
+      "tail": [
+        0.8,
+        0.0683,
+        1.4388
+      ]
+    },
+    {
+      "name": "index_01_l",
+      "parent": "hand_l",
+      "head": [
+        0.8515,
+        0.0188,
+        1.4351
+      ],
+      "tail": [
+        0.8897,
+        0.0121,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_02_l",
+      "parent": "index_01_l",
+      "head": [
+        0.8897,
+        0.0121,
+        1.4351
+      ],
+      "tail": [
+        0.919,
+        0.0064,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_03_l",
+      "parent": "index_02_l",
+      "head": [
+        0.919,
+        0.0064,
+        1.4351
+      ],
+      "tail": [
+        0.9426,
+        0.0012,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_04_leaf_l",
+      "parent": "index_03_l",
+      "head": [
+        0.9426,
+        0.0012,
+        1.4351
+      ],
+      "tail": [
+        0.9667,
+        0.0012,
+        1.4351
+      ]
+    },
+    {
+      "name": "middle_01_l",
+      "parent": "hand_l",
+      "head": [
+        0.8565,
+        0.0452,
+        1.4375
+      ],
+      "tail": [
+        0.8994,
+        0.0429,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_02_l",
+      "parent": "middle_01_l",
+      "head": [
+        0.8994,
+        0.0429,
+        1.4375
+      ],
+      "tail": [
+        0.9318,
+        0.041,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_03_l",
+      "parent": "middle_02_l",
+      "head": [
+        0.9318,
+        0.041,
+        1.4375
+      ],
+      "tail": [
+        0.963,
+        0.0377,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_04_leaf_l",
+      "parent": "middle_03_l",
+      "head": [
+        0.963,
+        0.0377,
+        1.4375
+      ],
+      "tail": [
+        0.9943,
+        0.0377,
+        1.4375
+      ]
+    },
+    {
+      "name": "pinky_01_l",
+      "parent": "hand_l",
+      "head": [
+        0.8495,
+        0.1,
+        1.4355
+      ],
+      "tail": [
+        0.8838,
+        0.1027,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_02_l",
+      "parent": "pinky_01_l",
+      "head": [
+        0.8838,
+        0.1027,
+        1.4355
+      ],
+      "tail": [
+        0.9112,
+        0.1056,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_03_l",
+      "parent": "pinky_02_l",
+      "head": [
+        0.9112,
+        0.1056,
+        1.4355
+      ],
+      "tail": [
+        0.9375,
+        0.1077,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_04_leaf_l",
+      "parent": "pinky_03_l",
+      "head": [
+        0.9375,
+        0.1077,
+        1.4355
+      ],
+      "tail": [
+        0.9639,
+        0.1077,
+        1.4355
+      ]
+    },
+    {
+      "name": "ring_01_l",
+      "parent": "hand_l",
+      "head": [
+        0.8543,
+        0.0748,
+        1.4372
+      ],
+      "tail": [
+        0.8936,
+        0.0762,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_02_l",
+      "parent": "ring_01_l",
+      "head": [
+        0.8936,
+        0.0762,
+        1.4372
+      ],
+      "tail": [
+        0.9242,
+        0.0761,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_03_l",
+      "parent": "ring_02_l",
+      "head": [
+        0.9242,
+        0.0761,
+        1.4372
+      ],
+      "tail": [
+        0.9542,
+        0.0757,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_04_leaf_l",
+      "parent": "ring_03_l",
+      "head": [
+        0.9542,
+        0.0757,
+        1.4372
+      ],
+      "tail": [
+        0.9842,
+        0.0757,
+        1.4372
+      ]
+    },
+    {
+      "name": "thumb_01_l",
+      "parent": "hand_l",
+      "head": [
+        0.7702,
+        0.0286,
+        1.416
+      ],
+      "tail": [
+        0.8026,
+        0.0012,
+        1.3968
+      ]
+    },
+    {
+      "name": "thumb_02_l",
+      "parent": "thumb_01_l",
+      "head": [
+        0.8026,
+        0.0012,
+        1.3968
+      ],
+      "tail": [
+        0.8384,
+        -0.0199,
+        1.3747
+      ]
+    },
+    {
+      "name": "thumb_03_l",
+      "parent": "thumb_02_l",
+      "head": [
+        0.8384,
+        -0.0199,
+        1.3747
+      ],
+      "tail": [
+        0.8651,
+        -0.033,
+        1.3564
+      ]
+    },
+    {
+      "name": "thumb_04_leaf_l",
+      "parent": "thumb_03_l",
+      "head": [
+        0.8651,
+        -0.033,
+        1.3564
+      ],
+      "tail": [
+        0.8938,
+        -0.044,
+        1.3401
+      ]
+    },
+    {
+      "name": "clavicle_r",
+      "parent": "spine_03",
+      "head": [
+        -0.0188,
+        -0.0629,
+        1.4248
+      ],
+      "tail": [
+        -0.1737,
+        0.0652,
+        1.4457
+      ]
+    },
+    {
+      "name": "upperarm_r",
+      "parent": "clavicle_r",
+      "head": [
+        -0.1737,
+        0.0652,
+        1.4457
+      ],
+      "tail": [
+        -0.4702,
+        0.073,
+        1.4441
+      ]
+    },
+    {
+      "name": "lowerarm_r",
+      "parent": "upperarm_r",
+      "head": [
+        -0.4702,
+        0.073,
+        1.4441
+      ],
+      "tail": [
+        -0.7499,
+        0.0683,
+        1.4388
+      ]
+    },
+    {
+      "name": "hand_r",
+      "parent": "lowerarm_r",
+      "head": [
+        -0.7499,
+        0.0683,
+        1.4388
+      ],
+      "tail": [
+        -0.8,
+        0.0683,
+        1.4388
+      ]
+    },
+    {
+      "name": "index_01_r",
+      "parent": "hand_r",
+      "head": [
+        -0.8515,
+        0.0188,
+        1.4351
+      ],
+      "tail": [
+        -0.8897,
+        0.0121,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_02_r",
+      "parent": "index_01_r",
+      "head": [
+        -0.8897,
+        0.0121,
+        1.4351
+      ],
+      "tail": [
+        -0.919,
+        0.0064,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_03_r",
+      "parent": "index_02_r",
+      "head": [
+        -0.919,
+        0.0064,
+        1.4351
+      ],
+      "tail": [
+        -0.9426,
+        0.0012,
+        1.4351
+      ]
+    },
+    {
+      "name": "index_04_leaf_r",
+      "parent": "index_03_r",
+      "head": [
+        -0.9426,
+        0.0012,
+        1.4351
+      ],
+      "tail": [
+        -0.9667,
+        0.0012,
+        1.4351
+      ]
+    },
+    {
+      "name": "middle_01_r",
+      "parent": "hand_r",
+      "head": [
+        -0.8565,
+        0.0452,
+        1.4375
+      ],
+      "tail": [
+        -0.8994,
+        0.0429,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_02_r",
+      "parent": "middle_01_r",
+      "head": [
+        -0.8994,
+        0.0429,
+        1.4375
+      ],
+      "tail": [
+        -0.9318,
+        0.041,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_03_r",
+      "parent": "middle_02_r",
+      "head": [
+        -0.9318,
+        0.041,
+        1.4375
+      ],
+      "tail": [
+        -0.963,
+        0.0377,
+        1.4375
+      ]
+    },
+    {
+      "name": "middle_04_leaf_r",
+      "parent": "middle_03_r",
+      "head": [
+        -0.963,
+        0.0377,
+        1.4375
+      ],
+      "tail": [
+        -0.9943,
+        0.0377,
+        1.4375
+      ]
+    },
+    {
+      "name": "pinky_01_r",
+      "parent": "hand_r",
+      "head": [
+        -0.8495,
+        0.1,
+        1.4355
+      ],
+      "tail": [
+        -0.8838,
+        0.1027,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_02_r",
+      "parent": "pinky_01_r",
+      "head": [
+        -0.8838,
+        0.1027,
+        1.4355
+      ],
+      "tail": [
+        -0.9112,
+        0.1056,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_03_r",
+      "parent": "pinky_02_r",
+      "head": [
+        -0.9112,
+        0.1056,
+        1.4355
+      ],
+      "tail": [
+        -0.9375,
+        0.1077,
+        1.4355
+      ]
+    },
+    {
+      "name": "pinky_04_leaf_r",
+      "parent": "pinky_03_r",
+      "head": [
+        -0.9375,
+        0.1077,
+        1.4355
+      ],
+      "tail": [
+        -0.9639,
+        0.1077,
+        1.4355
+      ]
+    },
+    {
+      "name": "ring_01_r",
+      "parent": "hand_r",
+      "head": [
+        -0.8543,
+        0.0748,
+        1.4372
+      ],
+      "tail": [
+        -0.8936,
+        0.0762,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_02_r",
+      "parent": "ring_01_r",
+      "head": [
+        -0.8936,
+        0.0762,
+        1.4372
+      ],
+      "tail": [
+        -0.9242,
+        0.0761,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_03_r",
+      "parent": "ring_02_r",
+      "head": [
+        -0.9242,
+        0.0761,
+        1.4372
+      ],
+      "tail": [
+        -0.9542,
+        0.0757,
+        1.4372
+      ]
+    },
+    {
+      "name": "ring_04_leaf_r",
+      "parent": "ring_03_r",
+      "head": [
+        -0.9542,
+        0.0757,
+        1.4372
+      ],
+      "tail": [
+        -0.9842,
+        0.0757,
+        1.4372
+      ]
+    },
+    {
+      "name": "thumb_01_r",
+      "parent": "hand_r",
+      "head": [
+        -0.7702,
+        0.0286,
+        1.416
+      ],
+      "tail": [
+        -0.8026,
+        0.0012,
+        1.3968
+      ]
+    },
+    {
+      "name": "thumb_02_r",
+      "parent": "thumb_01_r",
+      "head": [
+        -0.8026,
+        0.0012,
+        1.3968
+      ],
+      "tail": [
+        -0.8384,
+        -0.0199,
+        1.3747
+      ]
+    },
+    {
+      "name": "thumb_03_r",
+      "parent": "thumb_02_r",
+      "head": [
+        -0.8384,
+        -0.0199,
+        1.3747
+      ],
+      "tail": [
+        -0.8651,
+        -0.033,
+        1.3564
+      ]
+    },
+    {
+      "name": "thumb_04_leaf_r",
+      "parent": "thumb_03_r",
+      "head": [
+        -0.8651,
+        -0.033,
+        1.3564
+      ],
+      "tail": [
+        -0.8938,
+        -0.044,
+        1.3401
+      ]
+    },
+    {
+      "name": "neck_01",
+      "parent": "spine_03",
+      "head": [
+        -0.0,
+        0.0514,
+        1.4523
+      ],
+      "tail": [
+        -0.0,
+        -0.0114,
+        1.5685
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck_01",
+      "head": [
+        -0.0,
+        -0.0114,
+        1.5685
+      ],
+      "tail": [
+        -0.0,
+        -0.0175,
+        1.638
+      ]
+    },
+    {
+      "name": "head_leaf",
+      "parent": "head",
+      "head": [
+        -0.0,
+        -0.0175,
+        1.638
+      ],
+      "tail": [
+        -0.0,
+        -0.0169,
+        1.7078
+      ]
+    },
+    {
+      "name": "thigh_l",
+      "parent": "pelvis",
+      "head": [
+        0.089,
+        -0.0014,
+        0.9321
+      ],
+      "tail": [
+        0.089,
+        -0.0193,
+        0.5259
+      ]
+    },
+    {
+      "name": "calf_l",
+      "parent": "thigh_l",
+      "head": [
+        0.089,
+        -0.0193,
+        0.5259
+      ],
+      "tail": [
+        0.089,
+        0.0482,
+        0.098
+      ]
+    },
+    {
+      "name": "foot_l",
+      "parent": "calf_l",
+      "head": [
+        0.089,
+        0.0482,
+        0.098
+      ],
+      "tail": [
+        0.089,
+        -0.1132,
+        0.0152
+      ]
+    },
+    {
+      "name": "ball_l",
+      "parent": "foot_l",
+      "head": [
+        0.089,
+        -0.1132,
+        0.0152
+      ],
+      "tail": [
+        0.089,
+        -0.1994,
+        0.0116
+      ]
+    },
+    {
+      "name": "ball_leaf_l",
+      "parent": "ball_l",
+      "head": [
+        0.089,
+        -0.1994,
+        0.0116
+      ],
+      "tail": [
+        0.089,
+        -0.2857,
+        0.0128
+      ]
+    },
+    {
+      "name": "thigh_r",
+      "parent": "pelvis",
+      "head": [
+        -0.089,
+        -0.0014,
+        0.9321
+      ],
+      "tail": [
+        -0.089,
+        -0.0193,
+        0.5259
+      ]
+    },
+    {
+      "name": "calf_r",
+      "parent": "thigh_r",
+      "head": [
+        -0.089,
+        -0.0193,
+        0.5259
+      ],
+      "tail": [
+        -0.089,
+        0.0482,
+        0.098
+      ]
+    },
+    {
+      "name": "foot_r",
+      "parent": "calf_r",
+      "head": [
+        -0.089,
+        0.0482,
+        0.098
+      ],
+      "tail": [
+        -0.089,
+        -0.1132,
+        0.0152
+      ]
+    },
+    {
+      "name": "ball_r",
+      "parent": "foot_r",
+      "head": [
+        -0.089,
+        -0.1132,
+        0.0152
+      ],
+      "tail": [
+        -0.089,
+        -0.1994,
+        0.0116
+      ]
+    },
+    {
+      "name": "ball_leaf_r",
+      "parent": "ball_r",
+      "head": [
+        -0.089,
+        -0.1994,
+        0.0116
+      ],
+      "tail": [
+        -0.089,
+        -0.2857,
+        0.0128
+      ]
+    }
+  ],
+  "combined_glb": "biped_m2m_human.glb",
+  "combined_glb_kb": 8746.0,
+  "animations": [
+    {
+      "name": "angry",
+      "file": "animations/angry.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 72.7,
+      "moving_samplers": 20
+    },
+    {
+      "name": "clapping",
+      "file": "animations/clapping.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 77.6,
+      "moving_samplers": 19
+    },
+    {
+      "name": "climb_ladder",
+      "file": "animations/climb_ladder.glb",
+      "frame_start": 0,
+      "frame_end": 86,
+      "duration_sec_24fps": 3.58,
+      "size_kb": 139.5,
+      "moving_samplers": 54
+    },
+    {
+      "name": "crouch_idle",
+      "file": "animations/crouch_idle.glb",
+      "frame_start": 0,
+      "frame_end": 87,
+      "duration_sec_24fps": 3.62,
+      "size_kb": 124.4,
+      "moving_samplers": 42
+    },
+    {
+      "name": "crouch_walk",
+      "file": "animations/crouch_walk.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 82.0,
+      "moving_samplers": 16
+    },
+    {
+      "name": "dagger_stab",
+      "file": "animations/dagger_stab.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 83.9,
+      "moving_samplers": 32
+    },
+    {
+      "name": "death_a",
+      "file": "animations/death_a.glb",
+      "frame_start": 0,
+      "frame_end": 110,
+      "duration_sec_24fps": 4.58,
+      "size_kb": 151.2,
+      "moving_samplers": 49
+    },
+    {
+      "name": "death_b",
+      "file": "animations/death_b.glb",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0,
+      "size_kb": 100.7,
+      "moving_samplers": 46
+    },
+    {
+      "name": "death_c",
+      "file": "animations/death_c.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 108.2,
+      "moving_samplers": 44
+    },
+    {
+      "name": "death_d",
+      "file": "animations/death_d.glb",
+      "frame_start": 0,
+      "frame_end": 52,
+      "duration_sec_24fps": 2.17,
+      "size_kb": 107.5,
+      "moving_samplers": 50
+    },
+    {
+      "name": "defend",
+      "file": "animations/defend.glb",
+      "frame_start": 0,
+      "frame_end": 22,
+      "duration_sec_24fps": 0.92,
+      "size_kb": 73.2,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dizzy",
+      "file": "animations/dizzy.glb",
+      "frame_start": 0,
+      "frame_end": 57,
+      "duration_sec_24fps": 2.38,
+      "size_kb": 82.4,
+      "moving_samplers": 17
+    },
+    {
+      "name": "dodge_back",
+      "file": "animations/dodge_back.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 79.2,
+      "moving_samplers": 33
+    },
+    {
+      "name": "dodge_left",
+      "file": "animations/dodge_left.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 75.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "dodge_right",
+      "file": "animations/dodge_right.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 75.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "dual_wield_combo",
+      "file": "animations/dual_wield_combo.glb",
+      "frame_start": 0,
+      "frame_end": 53,
+      "duration_sec_24fps": 2.21,
+      "size_kb": 85.4,
+      "moving_samplers": 22
+    },
+    {
+      "name": "fighting_idle",
+      "file": "animations/fighting_idle.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 75.7,
+      "moving_samplers": 14
+    },
+    {
+      "name": "fighting_left_jab",
+      "file": "animations/fighting_left_jab.glb",
+      "frame_start": 0,
+      "frame_end": 21,
+      "duration_sec_24fps": 0.88,
+      "size_kb": 74.1,
+      "moving_samplers": 22
+    },
+    {
+      "name": "fighting_right_jab",
+      "file": "animations/fighting_right_jab.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 72.2,
+      "moving_samplers": 16
+    },
+    {
+      "name": "fishing_cast",
+      "file": "animations/fishing_cast.glb",
+      "frame_start": 0,
+      "frame_end": 70,
+      "duration_sec_24fps": 2.92,
+      "size_kb": 88.1,
+      "moving_samplers": 19
+    },
+    {
+      "name": "fishing_reel",
+      "file": "animations/fishing_reel.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 77.2,
+      "moving_samplers": 19
+    },
+    {
+      "name": "fixing_kneeling",
+      "file": "animations/fixing_kneeling.glb",
+      "frame_start": 0,
+      "frame_end": 155,
+      "duration_sec_24fps": 6.46,
+      "size_kb": 188.1,
+      "moving_samplers": 50
+    },
+    {
+      "name": "flying_forward",
+      "file": "animations/flying_forward.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 69.2,
+      "moving_samplers": 13
+    },
+    {
+      "name": "freefall",
+      "file": "animations/freefall.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 77.0,
+      "moving_samplers": 18
+    },
+    {
+      "name": "glide",
+      "file": "animations/glide.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 71.1,
+      "moving_samplers": 14
+    },
+    {
+      "name": "greeting",
+      "file": "animations/greeting.glb",
+      "frame_start": 0,
+      "frame_end": 118,
+      "duration_sec_24fps": 4.92,
+      "size_kb": 151.6,
+      "moving_samplers": 46
+    },
+    {
+      "name": "hammering",
+      "file": "animations/hammering.glb",
+      "frame_start": 0,
+      "frame_end": 23,
+      "duration_sec_24fps": 0.96,
+      "size_kb": 73.3,
+      "moving_samplers": 17
+    },
+    {
+      "name": "head_nod",
+      "file": "animations/head_nod.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 68.0,
+      "moving_samplers": 3
+    },
+    {
+      "name": "hit_chest",
+      "file": "animations/hit_chest.glb",
+      "frame_start": 0,
+      "frame_end": 9,
+      "duration_sec_24fps": 0.38,
+      "size_kb": 73.1,
+      "moving_samplers": 45
+    },
+    {
+      "name": "hit_head",
+      "file": "animations/hit_head.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 75.0,
+      "moving_samplers": 44
+    },
+    {
+      "name": "hit_knockback",
+      "file": "animations/hit_knockback.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 81.1,
+      "moving_samplers": 48
+    },
+    {
+      "name": "idle_a",
+      "file": "animations/idle_a.glb",
+      "frame_start": 0,
+      "frame_end": 74,
+      "duration_sec_24fps": 3.08,
+      "size_kb": 82.6,
+      "moving_samplers": 13
+    },
+    {
+      "name": "idle_foldarms",
+      "file": "animations/idle_foldarms.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 76.7,
+      "moving_samplers": 10
+    },
+    {
+      "name": "idle_hurt",
+      "file": "animations/idle_hurt.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 82.9,
+      "moving_samplers": 26
+    },
+    {
+      "name": "idle_listening",
+      "file": "animations/idle_listening.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 78.2,
+      "moving_samplers": 18
+    },
+    {
+      "name": "idle_shield",
+      "file": "animations/idle_shield.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 78.5,
+      "moving_samplers": 12
+    },
+    {
+      "name": "idle_subtle",
+      "file": "animations/idle_subtle.glb",
+      "frame_start": 0,
+      "frame_end": 61,
+      "duration_sec_24fps": 2.54,
+      "size_kb": 79.6,
+      "moving_samplers": 13
+    },
+    {
+      "name": "idle_sword",
+      "file": "animations/idle_sword.glb",
+      "frame_start": 0,
+      "frame_end": 49,
+      "duration_sec_24fps": 2.04,
+      "size_kb": 87.1,
+      "moving_samplers": 26
+    },
+    {
+      "name": "idle_talking",
+      "file": "animations/idle_talking.glb",
+      "frame_start": 0,
+      "frame_end": 87,
+      "duration_sec_24fps": 3.62,
+      "size_kb": 115.0,
+      "moving_samplers": 35
+    },
+    {
+      "name": "idle_torch",
+      "file": "animations/idle_torch.glb",
+      "frame_start": 0,
+      "frame_end": 37,
+      "duration_sec_24fps": 1.54,
+      "size_kb": 77.2,
+      "moving_samplers": 17
+    },
+    {
+      "name": "interact",
+      "file": "animations/interact.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 84.1,
+      "moving_samplers": 18
+    },
+    {
+      "name": "jog",
+      "file": "animations/jog.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 75.3,
+      "moving_samplers": 19
+    },
+    {
+      "name": "jump_2",
+      "file": "animations/jump_2.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 78.4,
+      "moving_samplers": 18
+    },
+    {
+      "name": "jump_air",
+      "file": "animations/jump_air.glb",
+      "frame_start": 0,
+      "frame_end": 74,
+      "duration_sec_24fps": 3.08,
+      "size_kb": 85.8,
+      "moving_samplers": 16
+    },
+    {
+      "name": "jump_attack",
+      "file": "animations/jump_attack.glb",
+      "frame_start": 0,
+      "frame_end": 58,
+      "duration_sec_24fps": 2.42,
+      "size_kb": 87.0,
+      "moving_samplers": 22
+    },
+    {
+      "name": "jump_land",
+      "file": "animations/jump_land.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 96.0,
+      "moving_samplers": 49
+    },
+    {
+      "name": "jump_running",
+      "file": "animations/jump_running.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 72.7,
+      "moving_samplers": 12
+    },
+    {
+      "name": "jump_start",
+      "file": "animations/jump_start.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 96.3,
+      "moving_samplers": 47
+    },
+    {
+      "name": "kick_front",
+      "file": "animations/kick_front.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 77.1,
+      "moving_samplers": 20
+    },
+    {
+      "name": "kick_roundhouse",
+      "file": "animations/kick_roundhouse.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 77.6,
+      "moving_samplers": 21
+    },
+    {
+      "name": "kick_side",
+      "file": "animations/kick_side.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 77.6,
+      "moving_samplers": 21
+    },
+    {
+      "name": "kneel",
+      "file": "animations/kneel.glb",
+      "frame_start": 0,
+      "frame_end": 70,
+      "duration_sec_24fps": 2.92,
+      "size_kb": 88.1,
+      "moving_samplers": 19
+    },
+    {
+      "name": "laytoidle",
+      "file": "animations/laytoidle.glb",
+      "frame_start": 0,
+      "frame_end": 37,
+      "duration_sec_24fps": 1.54,
+      "size_kb": 95.2,
+      "moving_samplers": 49
+    },
+    {
+      "name": "levitate_idle",
+      "file": "animations/levitate_idle.glb",
+      "frame_start": 0,
+      "frame_end": 46,
+      "duration_sec_24fps": 1.92,
+      "size_kb": 76.5,
+      "moving_samplers": 13
+    },
+    {
+      "name": "meditate",
+      "file": "animations/meditate.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 72.1,
+      "moving_samplers": 9
+    },
+    {
+      "name": "mining",
+      "file": "animations/mining.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 78.1,
+      "moving_samplers": 20
+    },
+    {
+      "name": "one_hand_slash_combo",
+      "file": "animations/one_hand_slash_combo.glb",
+      "frame_start": 0,
+      "frame_end": 42,
+      "duration_sec_24fps": 1.75,
+      "size_kb": 90.0,
+      "moving_samplers": 35
+    },
+    {
+      "name": "one_hand_weapon_idle",
+      "file": "animations/one_hand_weapon_idle.glb",
+      "frame_start": 0,
+      "frame_end": 62,
+      "duration_sec_24fps": 2.58,
+      "size_kb": 85.7,
+      "moving_samplers": 19
+    },
+    {
+      "name": "open_door",
+      "file": "animations/open_door.glb",
+      "frame_start": 0,
+      "frame_end": 109,
+      "duration_sec_24fps": 4.54,
+      "size_kb": 128.4,
+      "moving_samplers": 36
+    },
+    {
+      "name": "pick_up",
+      "file": "animations/pick_up.glb",
+      "frame_start": 0,
+      "frame_end": 56,
+      "duration_sec_24fps": 2.33,
+      "size_kb": 109.8,
+      "moving_samplers": 49
+    },
+    {
+      "name": "pistol_fire",
+      "file": "animations/pistol_fire.glb",
+      "frame_start": 0,
+      "frame_end": 23,
+      "duration_sec_24fps": 0.96,
+      "size_kb": 71.6,
+      "moving_samplers": 12
+    },
+    {
+      "name": "pistol_idle_aim",
+      "file": "animations/pistol_idle_aim.glb",
+      "frame_start": 0,
+      "frame_end": 46,
+      "duration_sec_24fps": 1.92,
+      "size_kb": 80.2,
+      "moving_samplers": 18
+    },
+    {
+      "name": "pistol_idle",
+      "file": "animations/pistol_idle.glb",
+      "frame_start": 0,
+      "frame_end": 49,
+      "duration_sec_24fps": 2.04,
+      "size_kb": 74.4,
+      "moving_samplers": 9
+    },
+    {
+      "name": "pistol_reload",
+      "file": "animations/pistol_reload.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 91.7,
+      "moving_samplers": 26
+    },
+    {
+      "name": "pistol_walk",
+      "file": "animations/pistol_walk.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 76.4,
+      "moving_samplers": 19
+    },
+    {
+      "name": "polearm_idle",
+      "file": "animations/polearm_idle.glb",
+      "frame_start": 0,
+      "frame_end": 62,
+      "duration_sec_24fps": 2.58,
+      "size_kb": 85.6,
+      "moving_samplers": 19
+    },
+    {
+      "name": "polearm_run",
+      "file": "animations/polearm_run.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 73.1,
+      "moving_samplers": 20
+    },
+    {
+      "name": "power_burst",
+      "file": "animations/power_burst.glb",
+      "frame_start": 0,
+      "frame_end": 101,
+      "duration_sec_24fps": 4.21,
+      "size_kb": 149.0,
+      "moving_samplers": 52
+    },
+    {
+      "name": "power_up",
+      "file": "animations/power_up.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 72.1,
+      "moving_samplers": 20
+    },
+    {
+      "name": "pray",
+      "file": "animations/pray.glb",
+      "frame_start": 0,
+      "frame_end": 95,
+      "duration_sec_24fps": 3.96,
+      "size_kb": 79.5,
+      "moving_samplers": 8
+    },
+    {
+      "name": "punch_cross",
+      "file": "animations/punch_cross.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 75.3,
+      "moving_samplers": 18
+    },
+    {
+      "name": "punch_jab",
+      "file": "animations/punch_jab.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 73.4,
+      "moving_samplers": 16
+    },
+    {
+      "name": "push",
+      "file": "animations/push.glb",
+      "frame_start": 0,
+      "frame_end": 79,
+      "duration_sec_24fps": 3.29,
+      "size_kb": 89.5,
+      "moving_samplers": 18
+    },
+    {
+      "name": "reject",
+      "file": "animations/reject.glb",
+      "frame_start": 0,
+      "frame_end": 89,
+      "duration_sec_24fps": 3.71,
+      "size_kb": 135.0,
+      "moving_samplers": 49
+    },
+    {
+      "name": "rifle_fire",
+      "file": "animations/rifle_fire.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 76.2,
+      "moving_samplers": 20
+    },
+    {
+      "name": "rifle_idle",
+      "file": "animations/rifle_idle.glb",
+      "frame_start": 0,
+      "frame_end": 46,
+      "duration_sec_24fps": 1.92,
+      "size_kb": 81.6,
+      "moving_samplers": 20
+    },
+    {
+      "name": "rifle_reload",
+      "file": "animations/rifle_reload.glb",
+      "frame_start": 0,
+      "frame_end": 65,
+      "duration_sec_24fps": 2.71,
+      "size_kb": 101.6,
+      "moving_samplers": 34
+    },
+    {
+      "name": "rifle_run",
+      "file": "animations/rifle_run.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 72.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "rifle_walk",
+      "file": "animations/rifle_walk.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 76.3,
+      "moving_samplers": 19
+    },
+    {
+      "name": "roll",
+      "file": "animations/roll.glb",
+      "frame_start": 0,
+      "frame_end": 44,
+      "duration_sec_24fps": 1.83,
+      "size_kb": 100.6,
+      "moving_samplers": 49
+    },
+    {
+      "name": "run_stealth",
+      "file": "animations/run_stealth.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 70.5,
+      "moving_samplers": 20
+    },
+    {
+      "name": "salute",
+      "file": "animations/salute.glb",
+      "frame_start": 0,
+      "frame_end": 105,
+      "duration_sec_24fps": 4.38,
+      "size_kb": 95.0,
+      "moving_samplers": 17
+    },
+    {
+      "name": "shield_dash_rm",
+      "file": "animations/shield_dash_rm.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 76.4,
+      "moving_samplers": 23
+    },
+    {
+      "name": "shield_oneshot",
+      "file": "animations/shield_oneshot.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 72.2,
+      "moving_samplers": 17
+    },
+    {
+      "name": "sit_ground_idle",
+      "file": "animations/sit_ground_idle.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 79.8,
+      "moving_samplers": 11
+    },
+    {
+      "name": "sitting_idle",
+      "file": "animations/sitting_idle.glb",
+      "frame_start": 0,
+      "frame_end": 49,
+      "duration_sec_24fps": 2.04,
+      "size_kb": 79.6,
+      "moving_samplers": 16
+    },
+    {
+      "name": "sitting_talking",
+      "file": "animations/sitting_talking.glb",
+      "frame_start": 0,
+      "frame_end": 87,
+      "duration_sec_24fps": 3.62,
+      "size_kb": 117.7,
+      "moving_samplers": 37
+    },
+    {
+      "name": "sleeping",
+      "file": "animations/sleeping.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 73.9,
+      "moving_samplers": 11
+    },
+    {
+      "name": "spear_throw",
+      "file": "animations/spear_throw.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 85.0,
+      "moving_samplers": 36
+    },
+    {
+      "name": "spear_thrust",
+      "file": "animations/spear_thrust.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 78.1,
+      "moving_samplers": 22
+    },
+    {
+      "name": "spell_simple_enter",
+      "file": "animations/spell_simple_enter.glb",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62,
+      "size_kb": 77.8,
+      "moving_samplers": 47
+    },
+    {
+      "name": "spell_simple_exit",
+      "file": "animations/spell_simple_exit.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 75.6,
+      "moving_samplers": 47
+    },
+    {
+      "name": "spell_simple_idle",
+      "file": "animations/spell_simple_idle.glb",
+      "frame_start": 0,
+      "frame_end": 63,
+      "duration_sec_24fps": 2.62,
+      "size_kb": 78.4,
+      "moving_samplers": 11
+    },
+    {
+      "name": "spell_simple_shoot",
+      "file": "animations/spell_simple_shoot.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 75.2,
+      "moving_samplers": 38
+    },
+    {
+      "name": "sprint",
+      "file": "animations/sprint.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 72.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "staff_combo",
+      "file": "animations/staff_combo.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 92.7,
+      "moving_samplers": 23
+    },
+    {
+      "name": "staff_spin",
+      "file": "animations/staff_spin.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 73.1,
+      "moving_samplers": 20
+    },
+    {
+      "name": "swim_fwd",
+      "file": "animations/swim_fwd.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 78.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "swim_idle",
+      "file": "animations/swim_idle.glb",
+      "frame_start": 0,
+      "frame_end": 99,
+      "duration_sec_24fps": 4.12,
+      "size_kb": 128.9,
+      "moving_samplers": 40
+    },
+    {
+      "name": "sword_attack_air_vertical",
+      "file": "animations/sword_attack_air_vertical.glb",
+      "frame_start": 0,
+      "frame_end": 116,
+      "duration_sec_24fps": 4.83,
+      "size_kb": 98.2,
+      "moving_samplers": 17
+    },
+    {
+      "name": "sword_attack",
+      "file": "animations/sword_attack.glb",
+      "frame_start": 0,
+      "frame_end": 45,
+      "duration_sec_24fps": 1.88,
+      "size_kb": 81.9,
+      "moving_samplers": 21
+    },
+    {
+      "name": "sword_block",
+      "file": "animations/sword_block.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 81.6,
+      "moving_samplers": 32
+    },
+    {
+      "name": "sword_regular_combo",
+      "file": "animations/sword_regular_combo.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 106.8,
+      "moving_samplers": 36
+    },
+    {
+      "name": "two_hand_blast",
+      "file": "animations/two_hand_blast.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 69.6,
+      "moving_samplers": 17
+    },
+    {
+      "name": "two_handed_horizontal_swing",
+      "file": "animations/two_handed_horizontal_swing.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 80.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "two_handed_overhead_slam",
+      "file": "animations/two_handed_overhead_slam.glb",
+      "frame_start": 0,
+      "frame_end": 43,
+      "duration_sec_24fps": 1.79,
+      "size_kb": 82.0,
+      "moving_samplers": 22
+    },
+    {
+      "name": "victory_fist_pump",
+      "file": "animations/victory_fist_pump.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 99.3,
+      "moving_samplers": 35
+    },
+    {
+      "name": "victory",
+      "file": "animations/victory.glb",
+      "frame_start": 0,
+      "frame_end": 44,
+      "duration_sec_24fps": 1.83,
+      "size_kb": 83.5,
+      "moving_samplers": 24
+    },
+    {
+      "name": "walk_backwards",
+      "file": "animations/walk_backwards.glb",
+      "frame_start": 0,
+      "frame_end": 23,
+      "duration_sec_24fps": 0.96,
+      "size_kb": 74.7,
+      "moving_samplers": 21
+    },
+    {
+      "name": "walk_carry",
+      "file": "animations/walk_carry.glb",
+      "frame_start": 0,
+      "frame_end": 47,
+      "duration_sec_24fps": 1.96,
+      "size_kb": 79.7,
+      "moving_samplers": 17
+    },
+    {
+      "name": "walk_cautious",
+      "file": "animations/walk_cautious.glb",
+      "frame_start": 0,
+      "frame_end": 43,
+      "duration_sec_24fps": 1.79,
+      "size_kb": 101.1,
+      "moving_samplers": 51
+    },
+    {
+      "name": "walk_happy",
+      "file": "animations/walk_happy.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 76.1,
+      "moving_samplers": 23
+    },
+    {
+      "name": "walk_injured",
+      "file": "animations/walk_injured.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 87.7,
+      "moving_samplers": 34
+    },
+    {
+      "name": "walk_large",
+      "file": "animations/walk_large.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 79.4,
+      "moving_samplers": 23
+    },
+    {
+      "name": "walk_stealth",
+      "file": "animations/walk_stealth.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 76.6,
+      "moving_samplers": 17
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 80.6,
+      "moving_samplers": 22
+    },
+    {
+      "name": "weapon_block",
+      "file": "animations/weapon_block.glb",
+      "frame_start": 0,
+      "frame_end": 45,
+      "duration_sec_24fps": 1.88,
+      "size_kb": 82.5,
+      "moving_samplers": 22
+    },
+    {
+      "name": "weapon_draw",
+      "file": "animations/weapon_draw.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 78.4,
+      "moving_samplers": 20
+    },
+    {
+      "name": "yes",
+      "file": "animations/yes.glb",
+      "frame_start": 0,
+      "frame_end": 59,
+      "duration_sec_24fps": 2.46,
+      "size_kb": 84.7,
+      "moving_samplers": 19
+    },
+    {
+      "name": "zombie_idle_2",
+      "file": "animations/zombie_idle_2.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 90.1,
+      "moving_samplers": 48
+    },
+    {
+      "name": "zombie_idle",
+      "file": "animations/zombie_idle.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 96.9,
+      "moving_samplers": 27
+    },
+    {
+      "name": "zombie_rise",
+      "file": "animations/zombie_rise.glb",
+      "frame_start": 0,
+      "frame_end": 90,
+      "duration_sec_24fps": 3.75,
+      "size_kb": 131.6,
+      "moving_samplers": 46
+    },
+    {
+      "name": "zombie_run",
+      "file": "animations/zombie_run.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 79.7,
+      "moving_samplers": 46
+    },
+    {
+      "name": "zombie_scratch",
+      "file": "animations/zombie_scratch.glb",
+      "frame_start": 0,
+      "frame_end": 42,
+      "duration_sec_24fps": 1.75,
+      "size_kb": 97.1,
+      "moving_samplers": 46
+    },
+    {
+      "name": "zombie_walk_2",
+      "file": "animations/zombie_walk_2.glb",
+      "frame_start": 0,
+      "frame_end": 69,
+      "duration_sec_24fps": 2.88,
+      "size_kb": 92.0,
+      "moving_samplers": 23
+    },
+    {
+      "name": "zombie_walk",
+      "file": "animations/zombie_walk.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 77.9,
+      "moving_samplers": 22
+    },
+    {
+      "name": "zombie_yell",
+      "file": "animations/zombie_yell.glb",
+      "frame_start": 0,
+      "frame_end": 88,
+      "duration_sec_24fps": 3.67,
+      "size_kb": 135.7,
+      "moving_samplers": 50
+    }
+  ],
+  "skipped_static_clips": [
+    "mount_idle"
+  ]
+}

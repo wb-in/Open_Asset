@@ -1,0 +1,1387 @@
+{
+  "rig_id": "biped_kaykit_skeleton",
+  "group": "biped",
+  "description": "KayKit 41-bone undead/skeleton rig with 95 live spawn/rise, combat, ranged, shield, and locomotion clips.",
+  "best_for": "Skeletons, zombies, liches, undead warriors, death knights, mummies",
+  "source_repo": "KayKit / Skeletons Character Pack 1.0",
+  "source_donor_slug": "skeleton_warrior.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.0137,
+      -0.8763,
+      0.0
+    ],
+    "max": [
+      1.0137,
+      0.8894,
+      1.4923
+    ],
+    "size": [
+      2.0274,
+      1.7657,
+      1.4923
+    ]
+  },
+  "bone_count": 41,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.3005
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "root",
+      "head": [
+        0.0,
+        0.0,
+        0.4057
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.5976
+      ]
+    },
+    {
+      "name": "spine",
+      "parent": "hips",
+      "head": [
+        0.0,
+        0.0,
+        0.5976
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        0.9726
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": "spine",
+      "head": [
+        0.0,
+        0.0,
+        0.9726
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.2235
+      ]
+    },
+    {
+      "name": "upperarm.l",
+      "parent": "chest",
+      "head": [
+        0.212,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        0.4535,
+        0.0139,
+        1.1068
+      ]
+    },
+    {
+      "name": "lowerarm.l",
+      "parent": "upperarm.l",
+      "head": [
+        0.4535,
+        0.0139,
+        1.1068
+      ],
+      "tail": [
+        0.7132,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "wrist.l",
+      "parent": "lowerarm.l",
+      "head": [
+        0.7132,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        0.787,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "hand.l",
+      "parent": "wrist.l",
+      "head": [
+        0.787,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        0.899,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "handslot.l",
+      "parent": "hand.l",
+      "head": [
+        0.8831,
+        -0.0,
+        1.0493
+      ],
+      "tail": [
+        0.8831,
+        -0.112,
+        1.0493
+      ]
+    },
+    {
+      "name": "upperarm.r",
+      "parent": "chest",
+      "head": [
+        -0.212,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        -0.4535,
+        0.0139,
+        1.1068
+      ]
+    },
+    {
+      "name": "lowerarm.r",
+      "parent": "upperarm.r",
+      "head": [
+        -0.4535,
+        0.0139,
+        1.1068
+      ],
+      "tail": [
+        -0.7132,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "wrist.r",
+      "parent": "lowerarm.r",
+      "head": [
+        -0.7132,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        -0.787,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "hand.r",
+      "parent": "wrist.r",
+      "head": [
+        -0.787,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        -0.899,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "handslot.r",
+      "parent": "hand.r",
+      "head": [
+        -0.8831,
+        -0.0,
+        1.0493
+      ],
+      "tail": [
+        -0.8831,
+        -0.112,
+        1.0493
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "chest",
+      "head": [
+        0.0,
+        0.0,
+        1.2414
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        1.4923
+      ]
+    },
+    {
+      "name": "upperleg.l",
+      "parent": "hips",
+      "head": [
+        0.1709,
+        0.0,
+        0.5193
+      ],
+      "tail": [
+        0.1709,
+        -0.0079,
+        0.2923
+      ]
+    },
+    {
+      "name": "lowerleg.l",
+      "parent": "upperleg.l",
+      "head": [
+        0.1709,
+        -0.0079,
+        0.2923
+      ],
+      "tail": [
+        0.1709,
+        0.0186,
+        0.1452
+      ]
+    },
+    {
+      "name": "foot.l",
+      "parent": "lowerleg.l",
+      "head": [
+        0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "toes.l",
+      "parent": "foot.l",
+      "head": [
+        0.1709,
+        -0.0964,
+        0.026
+      ],
+      "tail": [
+        0.1709,
+        -0.262,
+        0.026
+      ]
+    },
+    {
+      "name": "upperleg.r",
+      "parent": "hips",
+      "head": [
+        -0.1709,
+        0.0,
+        0.5193
+      ],
+      "tail": [
+        -0.1709,
+        -0.0079,
+        0.2923
+      ]
+    },
+    {
+      "name": "lowerleg.r",
+      "parent": "upperleg.r",
+      "head": [
+        -0.1709,
+        -0.0079,
+        0.2923
+      ],
+      "tail": [
+        -0.1709,
+        0.0186,
+        0.1452
+      ]
+    },
+    {
+      "name": "foot.r",
+      "parent": "lowerleg.r",
+      "head": [
+        -0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "toes.r",
+      "parent": "foot.r",
+      "head": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ],
+      "tail": [
+        -0.1709,
+        -0.262,
+        0.026
+      ]
+    },
+    {
+      "name": "kneeIK.l",
+      "parent": "root",
+      "head": [
+        0.1709,
+        -0.5758,
+        0.2923
+      ],
+      "tail": [
+        0.1709,
+        -0.8763,
+        0.2923
+      ]
+    },
+    {
+      "name": "control-toe-roll.l",
+      "parent": "root",
+      "head": [
+        0.1709,
+        -0.2458,
+        0.026
+      ],
+      "tail": [
+        0.1709,
+        0.117,
+        0.026
+      ]
+    },
+    {
+      "name": "control-heel-roll.l",
+      "parent": "control-toe-roll.l",
+      "head": [
+        0.1709,
+        0.117,
+        0.026
+      ],
+      "tail": [
+        0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "control-foot-roll.l",
+      "parent": "control-heel-roll.l",
+      "head": [
+        0.1709,
+        -0.0964,
+        0.026
+      ],
+      "tail": [
+        0.1709,
+        0.0186,
+        0.1452
+      ]
+    },
+    {
+      "name": "heelIK.l",
+      "parent": "control-foot-roll.l",
+      "head": [
+        0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        0.1709,
+        0.1842,
+        0.1452
+      ]
+    },
+    {
+      "name": "IK-foot.l",
+      "parent": "control-foot-roll.l",
+      "head": [
+        0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "IK-toe.l",
+      "parent": "control-heel-roll.l",
+      "head": [
+        0.1709,
+        0.117,
+        0.026
+      ],
+      "tail": [
+        0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "kneeIK.r",
+      "parent": "root",
+      "head": [
+        -0.1709,
+        -0.5758,
+        0.2923
+      ],
+      "tail": [
+        -0.1709,
+        -0.8763,
+        0.2923
+      ]
+    },
+    {
+      "name": "control-toe-roll.r",
+      "parent": "root",
+      "head": [
+        -0.1709,
+        -0.2458,
+        0.026
+      ],
+      "tail": [
+        -0.1709,
+        0.117,
+        0.026
+      ]
+    },
+    {
+      "name": "control-heel-roll.r",
+      "parent": "control-toe-roll.r",
+      "head": [
+        -0.1709,
+        0.117,
+        0.026
+      ],
+      "tail": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "control-foot-roll.r",
+      "parent": "control-heel-roll.r",
+      "head": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ],
+      "tail": [
+        -0.1709,
+        0.0186,
+        0.1452
+      ]
+    },
+    {
+      "name": "heelIK.r",
+      "parent": "control-foot-roll.r",
+      "head": [
+        -0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        -0.1709,
+        0.1842,
+        0.1452
+      ]
+    },
+    {
+      "name": "IK-foot.r",
+      "parent": "control-foot-roll.r",
+      "head": [
+        -0.1709,
+        0.0186,
+        0.1452
+      ],
+      "tail": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "IK-toe.r",
+      "parent": "control-heel-roll.r",
+      "head": [
+        -0.1709,
+        0.117,
+        0.026
+      ],
+      "tail": [
+        -0.1709,
+        -0.0964,
+        0.026
+      ]
+    },
+    {
+      "name": "elbowIK.l",
+      "parent": "root",
+      "head": [
+        0.4535,
+        0.5889,
+        1.1068
+      ],
+      "tail": [
+        0.4535,
+        0.8894,
+        1.1068
+      ]
+    },
+    {
+      "name": "handIK.l",
+      "parent": "root",
+      "head": [
+        0.7132,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        1.0137,
+        -0.0,
+        1.1068
+      ]
+    },
+    {
+      "name": "elbowIK.r",
+      "parent": "root",
+      "head": [
+        -0.4535,
+        0.5889,
+        1.1068
+      ],
+      "tail": [
+        -0.4535,
+        0.8894,
+        1.1068
+      ]
+    },
+    {
+      "name": "handIK.r",
+      "parent": "root",
+      "head": [
+        -0.7132,
+        -0.0,
+        1.1068
+      ],
+      "tail": [
+        -1.0137,
+        -0.0,
+        1.1068
+      ]
+    }
+  ],
+  "combined_glb": "biped_kaykit_skeleton.glb",
+  "combined_glb_kb": 3947.4,
+  "animations": [
+    {
+      "name": "1h_melee_attack_chop_rig",
+      "file": "animations/1h_melee_attack_chop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 49.8,
+      "moving_samplers": 25
+    },
+    {
+      "name": "1h_melee_attack_jump_chop_rig",
+      "file": "animations/1h_melee_attack_jump_chop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 56.8,
+      "moving_samplers": 36
+    },
+    {
+      "name": "1h_melee_attack_slice_diagonal_rig",
+      "file": "animations/1h_melee_attack_slice_diagonal_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 50.0,
+      "moving_samplers": 27
+    },
+    {
+      "name": "1h_melee_attack_slice_horizontal_rig",
+      "file": "animations/1h_melee_attack_slice_horizontal_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 49.2,
+      "moving_samplers": 23
+    },
+    {
+      "name": "1h_melee_attack_stab_rig",
+      "file": "animations/1h_melee_attack_stab_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 58.6,
+      "moving_samplers": 33
+    },
+    {
+      "name": "1h_ranged_aiming_rig",
+      "file": "animations/1h_ranged_aiming_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 53.4,
+      "moving_samplers": 36
+    },
+    {
+      "name": "1h_ranged_reload_rig",
+      "file": "animations/1h_ranged_reload_rig.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 52.3,
+      "moving_samplers": 29
+    },
+    {
+      "name": "1h_ranged_shoot_rig",
+      "file": "animations/1h_ranged_shoot_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 53.4,
+      "moving_samplers": 36
+    },
+    {
+      "name": "1h_ranged_shooting_rig",
+      "file": "animations/1h_ranged_shooting_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 52.5,
+      "moving_samplers": 21
+    },
+    {
+      "name": "2h_melee_attack_chop_rig",
+      "file": "animations/2h_melee_attack_chop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 59.2,
+      "moving_samplers": 33
+    },
+    {
+      "name": "2h_melee_attack_slice_rig",
+      "file": "animations/2h_melee_attack_slice_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 51.1,
+      "moving_samplers": 28
+    },
+    {
+      "name": "2h_melee_attack_spin_rig",
+      "file": "animations/2h_melee_attack_spin_rig.glb",
+      "frame_start": 0,
+      "frame_end": 58,
+      "duration_sec_24fps": 2.42,
+      "size_kb": 70.1,
+      "moving_samplers": 36
+    },
+    {
+      "name": "2h_melee_attack_spinning_rig",
+      "file": "animations/2h_melee_attack_spinning_rig.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 45.0,
+      "moving_samplers": 19
+    },
+    {
+      "name": "2h_melee_attack_stab_rig",
+      "file": "animations/2h_melee_attack_stab_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 58.0,
+      "moving_samplers": 32
+    },
+    {
+      "name": "2h_melee_idle_rig",
+      "file": "animations/2h_melee_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 48.3,
+      "moving_samplers": 21
+    },
+    {
+      "name": "2h_ranged_aiming_rig",
+      "file": "animations/2h_ranged_aiming_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 61.0,
+      "moving_samplers": 38
+    },
+    {
+      "name": "2h_ranged_reload_rig",
+      "file": "animations/2h_ranged_reload_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 49.9,
+      "moving_samplers": 17
+    },
+    {
+      "name": "2h_ranged_shoot_rig",
+      "file": "animations/2h_ranged_shoot_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 53.9,
+      "moving_samplers": 38
+    },
+    {
+      "name": "2h_ranged_shooting_rig",
+      "file": "animations/2h_ranged_shooting_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 49.3,
+      "moving_samplers": 24
+    },
+    {
+      "name": "block_attack_rig",
+      "file": "animations/block_attack_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 50.7,
+      "moving_samplers": 28
+    },
+    {
+      "name": "block_hit_rig",
+      "file": "animations/block_hit_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 48.7,
+      "moving_samplers": 22
+    },
+    {
+      "name": "block_rig",
+      "file": "animations/block_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 51.3,
+      "moving_samplers": 30
+    },
+    {
+      "name": "blocking_rig",
+      "file": "animations/blocking_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 47.7,
+      "moving_samplers": 19
+    },
+    {
+      "name": "cheer_rig",
+      "file": "animations/cheer_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 56.8,
+      "moving_samplers": 28
+    },
+    {
+      "name": "death_a_rig",
+      "file": "animations/death_a_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 50.7,
+      "moving_samplers": 38
+    },
+    {
+      "name": "death_b_rig",
+      "file": "animations/death_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 63,
+      "duration_sec_24fps": 2.62,
+      "size_kb": 78.9,
+      "moving_samplers": 43
+    },
+    {
+      "name": "death_c_skeletons_resurrect_rig",
+      "file": "animations/death_c_skeletons_resurrect_rig.glb",
+      "frame_start": 0,
+      "frame_end": 65,
+      "duration_sec_24fps": 2.71,
+      "size_kb": 77.6,
+      "moving_samplers": 41
+    },
+    {
+      "name": "death_c_skeletons_rig",
+      "file": "animations/death_c_skeletons_rig.glb",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0,
+      "size_kb": 67.6,
+      "moving_samplers": 40
+    },
+    {
+      "name": "dodge_backward_rig",
+      "file": "animations/dodge_backward_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 44.1,
+      "moving_samplers": 29
+    },
+    {
+      "name": "dodge_forward_rig",
+      "file": "animations/dodge_forward_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 44.8,
+      "moving_samplers": 35
+    },
+    {
+      "name": "dodge_left_rig",
+      "file": "animations/dodge_left_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 44.6,
+      "moving_samplers": 35
+    },
+    {
+      "name": "dodge_right_rig",
+      "file": "animations/dodge_right_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 44.6,
+      "moving_samplers": 34
+    },
+    {
+      "name": "dualwield_melee_attack_chop_rig",
+      "file": "animations/dualwield_melee_attack_chop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 30,
+      "duration_sec_24fps": 1.25,
+      "size_kb": 54.1,
+      "moving_samplers": 32
+    },
+    {
+      "name": "dualwield_melee_attack_slice_rig",
+      "file": "animations/dualwield_melee_attack_slice_rig.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 53.8,
+      "moving_samplers": 33
+    },
+    {
+      "name": "dualwield_melee_attack_stab_rig",
+      "file": "animations/dualwield_melee_attack_stab_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 57.3,
+      "moving_samplers": 30
+    },
+    {
+      "name": "hit_a_rig",
+      "file": "animations/hit_a_rig.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 45.7,
+      "moving_samplers": 23
+    },
+    {
+      "name": "hit_b_rig",
+      "file": "animations/hit_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 21,
+      "duration_sec_24fps": 0.88,
+      "size_kb": 47.7,
+      "moving_samplers": 25
+    },
+    {
+      "name": "idle_b_rig",
+      "file": "animations/idle_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 51,
+      "duration_sec_24fps": 2.12,
+      "size_kb": 56.7,
+      "moving_samplers": 21
+    },
+    {
+      "name": "idle_combat_rig",
+      "file": "animations/idle_combat_rig.glb",
+      "frame_start": 0,
+      "frame_end": 102,
+      "duration_sec_24fps": 4.25,
+      "size_kb": 73.1,
+      "moving_samplers": 21
+    },
+    {
+      "name": "idle_rig",
+      "file": "animations/idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 47.6,
+      "moving_samplers": 19
+    },
+    {
+      "name": "interact_rig",
+      "file": "animations/interact_rig.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 52.0,
+      "moving_samplers": 25
+    },
+    {
+      "name": "jump_full_long_rig",
+      "file": "animations/jump_full_long_rig.glb",
+      "frame_start": 0,
+      "frame_end": 56,
+      "duration_sec_24fps": 2.33,
+      "size_kb": 63.9,
+      "moving_samplers": 28
+    },
+    {
+      "name": "jump_full_short_rig",
+      "file": "animations/jump_full_short_rig.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 51.6,
+      "moving_samplers": 27
+    },
+    {
+      "name": "jump_idle_rig",
+      "file": "animations/jump_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 49.3,
+      "moving_samplers": 24
+    },
+    {
+      "name": "jump_land_rig",
+      "file": "animations/jump_land_rig.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 46.8,
+      "moving_samplers": 27
+    },
+    {
+      "name": "jump_start_rig",
+      "file": "animations/jump_start_rig.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 45.6,
+      "moving_samplers": 25
+    },
+    {
+      "name": "lie_down_rig",
+      "file": "animations/lie_down_rig.glb",
+      "frame_start": 0,
+      "frame_end": 72,
+      "duration_sec_24fps": 3.0,
+      "size_kb": 88.6,
+      "moving_samplers": 47
+    },
+    {
+      "name": "lie_idle_rig",
+      "file": "animations/lie_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 64,
+      "duration_sec_24fps": 2.67,
+      "size_kb": 55.4,
+      "moving_samplers": 15
+    },
+    {
+      "name": "lie_standup_rig",
+      "file": "animations/lie_standup_rig.glb",
+      "frame_start": 0,
+      "frame_end": 56,
+      "duration_sec_24fps": 2.33,
+      "size_kb": 77.9,
+      "moving_samplers": 47
+    },
+    {
+      "name": "pickup_rig",
+      "file": "animations/pickup_rig.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 52.5,
+      "moving_samplers": 26
+    },
+    {
+      "name": "running_a_rig",
+      "file": "animations/running_a_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 49.6,
+      "moving_samplers": 34
+    },
+    {
+      "name": "running_b_rig",
+      "file": "animations/running_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 52.0,
+      "moving_samplers": 33
+    },
+    {
+      "name": "running_c_rig",
+      "file": "animations/running_c_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 50.9,
+      "moving_samplers": 39
+    },
+    {
+      "name": "running_strafe_left_rig",
+      "file": "animations/running_strafe_left_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 49.4,
+      "moving_samplers": 33
+    },
+    {
+      "name": "running_strafe_right_rig",
+      "file": "animations/running_strafe_right_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 49.4,
+      "moving_samplers": 35
+    },
+    {
+      "name": "sit_chair_down_rig",
+      "file": "animations/sit_chair_down_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 51.2,
+      "moving_samplers": 40
+    },
+    {
+      "name": "sit_chair_idle_rig",
+      "file": "animations/sit_chair_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 86,
+      "duration_sec_24fps": 3.58,
+      "size_kb": 55.6,
+      "moving_samplers": 11
+    },
+    {
+      "name": "sit_chair_standup_rig",
+      "file": "animations/sit_chair_standup_rig.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 51.7,
+      "moving_samplers": 42
+    },
+    {
+      "name": "sit_floor_down_rig",
+      "file": "animations/sit_floor_down_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 54.7,
+      "moving_samplers": 42
+    },
+    {
+      "name": "sit_floor_idle_rig",
+      "file": "animations/sit_floor_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 96,
+      "duration_sec_24fps": 4.0,
+      "size_kb": 65.9,
+      "moving_samplers": 17
+    },
+    {
+      "name": "sit_floor_standup_rig",
+      "file": "animations/sit_floor_standup_rig.glb",
+      "frame_start": 0,
+      "frame_end": 27,
+      "duration_sec_24fps": 1.12,
+      "size_kb": 56.8,
+      "moving_samplers": 43
+    },
+    {
+      "name": "skeletons_awaken_floor_long_rig",
+      "file": "animations/skeletons_awaken_floor_long_rig.glb",
+      "frame_start": 0,
+      "frame_end": 92,
+      "duration_sec_24fps": 3.83,
+      "size_kb": 101.7,
+      "moving_samplers": 47
+    },
+    {
+      "name": "skeletons_awaken_floor_rig",
+      "file": "animations/skeletons_awaken_floor_rig.glb",
+      "frame_start": 0,
+      "frame_end": 55,
+      "duration_sec_24fps": 2.29,
+      "size_kb": 77.0,
+      "moving_samplers": 47
+    },
+    {
+      "name": "skeletons_awaken_standing_rig",
+      "file": "animations/skeletons_awaken_standing_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 53.3,
+      "moving_samplers": 39
+    },
+    {
+      "name": "spawn_air_rig",
+      "file": "animations/spawn_air_rig.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 88.8,
+      "moving_samplers": 122
+    },
+    {
+      "name": "spawn_ground_rig",
+      "file": "animations/spawn_ground_rig.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 87.7,
+      "moving_samplers": 119
+    },
+    {
+      "name": "spawn_ground_skeletons_rig",
+      "file": "animations/spawn_ground_skeletons_rig.glb",
+      "frame_start": 0,
+      "frame_end": 86,
+      "duration_sec_24fps": 3.58,
+      "size_kb": 85.6,
+      "moving_samplers": 37
+    },
+    {
+      "name": "spellcast_long_rig",
+      "file": "animations/spellcast_long_rig.glb",
+      "frame_start": 0,
+      "frame_end": 61,
+      "duration_sec_24fps": 2.54,
+      "size_kb": 68.6,
+      "moving_samplers": 32
+    },
+    {
+      "name": "spellcast_raise_rig",
+      "file": "animations/spellcast_raise_rig.glb",
+      "frame_start": 0,
+      "frame_end": 50,
+      "duration_sec_24fps": 2.08,
+      "size_kb": 61.8,
+      "moving_samplers": 29
+    },
+    {
+      "name": "spellcast_shoot_rig",
+      "file": "animations/spellcast_shoot_rig.glb",
+      "frame_start": 0,
+      "frame_end": 22,
+      "duration_sec_24fps": 0.92,
+      "size_kb": 49.7,
+      "moving_samplers": 29
+    },
+    {
+      "name": "spellcast_summon_rig",
+      "file": "animations/spellcast_summon_rig.glb",
+      "frame_start": 0,
+      "frame_end": 103,
+      "duration_sec_24fps": 4.29,
+      "size_kb": 89.9,
+      "moving_samplers": 33
+    },
+    {
+      "name": "spellcasting_rig",
+      "file": "animations/spellcasting_rig.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 44.6,
+      "moving_samplers": 18
+    },
+    {
+      "name": "taunt_longer_rig",
+      "file": "animations/taunt_longer_rig.glb",
+      "frame_start": 0,
+      "frame_end": 72,
+      "duration_sec_24fps": 3.0,
+      "size_kb": 80.5,
+      "moving_samplers": 39
+    },
+    {
+      "name": "taunt_rig",
+      "file": "animations/taunt_rig.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 52.7,
+      "moving_samplers": 36
+    },
+    {
+      "name": "throw_rig",
+      "file": "animations/throw_rig.glb",
+      "frame_start": 0,
+      "frame_end": 33,
+      "duration_sec_24fps": 1.38,
+      "size_kb": 56.9,
+      "moving_samplers": 36
+    },
+    {
+      "name": "unarmed_idle_rig",
+      "file": "animations/unarmed_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 47.2,
+      "moving_samplers": 18
+    },
+    {
+      "name": "unarmed_melee_attack_kick_rig",
+      "file": "animations/unarmed_melee_attack_kick_rig.glb",
+      "frame_start": 0,
+      "frame_end": 22,
+      "duration_sec_24fps": 0.92,
+      "size_kb": 50.4,
+      "moving_samplers": 33
+    },
+    {
+      "name": "unarmed_melee_attack_punch_a_rig",
+      "file": "animations/unarmed_melee_attack_punch_a_rig.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 54.7,
+      "moving_samplers": 28
+    },
+    {
+      "name": "unarmed_melee_attack_punch_b_rig",
+      "file": "animations/unarmed_melee_attack_punch_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 59.3,
+      "moving_samplers": 33
+    },
+    {
+      "name": "use_item_rig",
+      "file": "animations/use_item_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 53.0,
+      "moving_samplers": 22
+    },
+    {
+      "name": "walking_a_rig",
+      "file": "animations/walking_a_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 50.9,
+      "moving_samplers": 29
+    },
+    {
+      "name": "walking_b_rig",
+      "file": "animations/walking_b_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 50.7,
+      "moving_samplers": 28
+    },
+    {
+      "name": "walking_backwards_rig",
+      "file": "animations/walking_backwards_rig.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 50.6,
+      "moving_samplers": 29
+    },
+    {
+      "name": "walking_c_rig",
+      "file": "animations/walking_c_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 54.9,
+      "moving_samplers": 26
+    },
+    {
+      "name": "walking_d_skeletons_rig",
+      "file": "animations/walking_d_skeletons_rig.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 56.4,
+      "moving_samplers": 29
+    }
+  ],
+  "skipped_static_clips": [
+    "Death_A_Pose_Rig",
+    "Death_B_Pose_Rig",
+    "Death_C_Pose_Rig",
+    "Lie_Pose_Rig",
+    "Sit_Chair_Pose_Rig",
+    "Sit_Floor_Pose_Rig",
+    "Skeleton_Inactive_Standing_Pose_Rig",
+    "Skeletons_Inactive_Floor_Pose_Rig",
+    "T-Pose_Rig",
+    "Unarmed_Pose_Rig"
+  ]
+}

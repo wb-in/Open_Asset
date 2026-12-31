@@ -1,0 +1,455 @@
+{
+  "rig_id": "android_mint",
+  "group": "mech_robot",
+  "description": "mintdotgg 17-bone android robot rig with 20 clips including idle, walk, jog, jump, punch, kick, backflip, zombie walk.",
+  "best_for": "Androids, sleek robots, soldiers, humanoids",
+  "source_repo": "mintdotgg/free-animated-3d-characters",
+  "source_donor_slug": "android_robot.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.312,
+      -0.0216,
+      0.1162
+    ],
+    "max": [
+      0.311,
+      0.0649,
+      1.6929
+    ],
+    "size": [
+      0.623,
+      0.0865,
+      1.5767
+    ]
+  },
+  "bone_count": 17,
+  "bones": [
+    {
+      "name": "Hips",
+      "parent": null,
+      "head": [
+        0.0007,
+        0.0089,
+        0.9316
+      ],
+      "tail": [
+        0.0007,
+        0.0089,
+        1.0456
+      ]
+    },
+    {
+      "name": "Spine",
+      "parent": "Hips",
+      "head": [
+        0.0007,
+        0.0089,
+        1.0665
+      ],
+      "tail": [
+        0.0007,
+        0.0089,
+        1.2283
+      ]
+    },
+    {
+      "name": "Chest",
+      "parent": "Spine",
+      "head": [
+        0.0007,
+        0.0089,
+        1.2283
+      ],
+      "tail": [
+        0.0007,
+        0.0089,
+        1.4494
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest",
+      "head": [
+        0.0007,
+        0.0022,
+        1.4536
+      ],
+      "tail": [
+        0.0007,
+        0.0022,
+        1.5046
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        0.0007,
+        0.0022,
+        1.5046
+      ],
+      "tail": [
+        0.0007,
+        0.0022,
+        1.5555
+      ]
+    },
+    {
+      "name": "LeftUpperArm",
+      "parent": "Chest",
+      "head": [
+        0.1925,
+        0.0649,
+        1.323
+      ],
+      "tail": [
+        0.1925,
+        0.0649,
+        1.6891
+      ]
+    },
+    {
+      "name": "LeftLowerArm",
+      "parent": "LeftUpperArm",
+      "head": [
+        0.2811,
+        0.0412,
+        0.9685
+      ],
+      "tail": [
+        0.2811,
+        0.0412,
+        1.188
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "parent": "LeftLowerArm",
+      "head": [
+        0.311,
+        -0.0216,
+        0.7603
+      ],
+      "tail": [
+        0.311,
+        -0.0216,
+        0.9798
+      ]
+    },
+    {
+      "name": "RightUpperArm",
+      "parent": "Chest",
+      "head": [
+        -0.1911,
+        0.0648,
+        1.3248
+      ],
+      "tail": [
+        -0.1911,
+        0.0648,
+        1.6929
+      ]
+    },
+    {
+      "name": "RightLowerArm",
+      "parent": "RightUpperArm",
+      "head": [
+        -0.2814,
+        0.0418,
+        0.9686
+      ],
+      "tail": [
+        -0.2814,
+        0.0418,
+        1.1875
+      ]
+    },
+    {
+      "name": "RightHand",
+      "parent": "RightLowerArm",
+      "head": [
+        -0.312,
+        -0.0191,
+        0.7606
+      ],
+      "tail": [
+        -0.312,
+        -0.0191,
+        0.9795
+      ]
+    },
+    {
+      "name": "LeftUpperLeg",
+      "parent": "Hips",
+      "head": [
+        0.1096,
+        0.0003,
+        0.8991
+      ],
+      "tail": [
+        0.1096,
+        0.0003,
+        1.2902
+      ]
+    },
+    {
+      "name": "LeftLowerLeg",
+      "parent": "LeftUpperLeg",
+      "head": [
+        0.1141,
+        -0.001,
+        0.508
+      ],
+      "tail": [
+        0.1141,
+        -0.001,
+        0.902
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "parent": "LeftLowerLeg",
+      "head": [
+        0.1263,
+        0.0457,
+        0.1169
+      ],
+      "tail": [
+        0.1263,
+        0.0457,
+        0.5109
+      ]
+    },
+    {
+      "name": "RightUpperLeg",
+      "parent": "Hips",
+      "head": [
+        -0.1102,
+        0.0003,
+        0.8941
+      ],
+      "tail": [
+        -0.1102,
+        0.0003,
+        1.2831
+      ]
+    },
+    {
+      "name": "RightLowerLeg",
+      "parent": "RightUpperLeg",
+      "head": [
+        -0.1137,
+        -0.002,
+        0.5052
+      ],
+      "tail": [
+        -0.1137,
+        -0.002,
+        0.8972
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "parent": "RightLowerLeg",
+      "head": [
+        -0.1265,
+        0.0456,
+        0.1162
+      ],
+      "tail": [
+        -0.1265,
+        0.0456,
+        0.5083
+      ]
+    }
+  ],
+  "combined_glb": "android_mint.glb",
+  "combined_glb_kb": 540.1,
+  "animations": [
+    {
+      "name": "backflip_armature",
+      "file": "animations/backflip_armature.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 33.6,
+      "moving_samplers": 18
+    },
+    {
+      "name": "cheer_two_arms_armature",
+      "file": "animations/cheer_two_arms_armature.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 26.6,
+      "moving_samplers": 17
+    },
+    {
+      "name": "dab_armature",
+      "file": "animations/dab_armature.glb",
+      "frame_start": 0,
+      "frame_end": 46,
+      "duration_sec_24fps": 1.92,
+      "size_kb": 29.7,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dance_arm_pump_armature",
+      "file": "animations/dance_arm_pump_armature.glb",
+      "frame_start": 0,
+      "frame_end": 47,
+      "duration_sec_24fps": 1.96,
+      "size_kb": 29.7,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dance_body_roll_armature",
+      "file": "animations/dance_body_roll_armature.glb",
+      "frame_start": 0,
+      "frame_end": 154,
+      "duration_sec_24fps": 6.42,
+      "size_kb": 60.2,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dance_charleston_armature",
+      "file": "animations/dance_charleston_armature.glb",
+      "frame_start": 0,
+      "frame_end": 54,
+      "duration_sec_24fps": 2.25,
+      "size_kb": 31.9,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dance_reach_hip_armature",
+      "file": "animations/dance_reach_hip_armature.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 33.6,
+      "moving_samplers": 18
+    },
+    {
+      "name": "dance_simple_armature",
+      "file": "animations/dance_simple_armature.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 23.8,
+      "moving_samplers": 16
+    },
+    {
+      "name": "drumming_armature",
+      "file": "animations/drumming_armature.glb",
+      "frame_start": 0,
+      "frame_end": 96,
+      "duration_sec_24fps": 4.0,
+      "size_kb": 43.8,
+      "moving_samplers": 18
+    },
+    {
+      "name": "greeting_armature",
+      "file": "animations/greeting_armature.glb",
+      "frame_start": 0,
+      "frame_end": 118,
+      "duration_sec_24fps": 4.92,
+      "size_kb": 46.3,
+      "moving_samplers": 16
+    },
+    {
+      "name": "guitar_playing_armature",
+      "file": "animations/guitar_playing_armature.glb",
+      "frame_start": 0,
+      "frame_end": 95,
+      "duration_sec_24fps": 3.96,
+      "size_kb": 40.3,
+      "moving_samplers": 16
+    },
+    {
+      "name": "idle_a_armature",
+      "file": "animations/idle_a_armature.glb",
+      "frame_start": 0,
+      "frame_end": 74,
+      "duration_sec_24fps": 3.08,
+      "size_kb": 30.6,
+      "moving_samplers": 12
+    },
+    {
+      "name": "jog_armature",
+      "file": "animations/jog_armature.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 22.9,
+      "moving_samplers": 14
+    },
+    {
+      "name": "jump_2_armature",
+      "file": "animations/jump_2_armature.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 26.8,
+      "moving_samplers": 16
+    },
+    {
+      "name": "jumping_jacks_armature",
+      "file": "animations/jumping_jacks_armature.glb",
+      "frame_start": 0,
+      "frame_end": 30,
+      "duration_sec_24fps": 1.25,
+      "size_kb": 24.2,
+      "moving_samplers": 16
+    },
+    {
+      "name": "kick_roundhouse_armature",
+      "file": "animations/kick_roundhouse_armature.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 25.5,
+      "moving_samplers": 18
+    },
+    {
+      "name": "moonwalk_armature",
+      "file": "animations/moonwalk_armature.glb",
+      "frame_start": 0,
+      "frame_end": 23,
+      "duration_sec_24fps": 0.96,
+      "size_kb": 22.9,
+      "moving_samplers": 18
+    },
+    {
+      "name": "punch_cross_armature",
+      "file": "animations/punch_cross_armature.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 23.8,
+      "moving_samplers": 16
+    },
+    {
+      "name": "walk_armature",
+      "file": "animations/walk_armature.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 27.1,
+      "moving_samplers": 17
+    },
+    {
+      "name": "zombie_walk_armature",
+      "file": "animations/zombie_walk_armature.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 25.0,
+      "moving_samplers": 17
+    }
+  ],
+  "skipped_static_clips": []
+}

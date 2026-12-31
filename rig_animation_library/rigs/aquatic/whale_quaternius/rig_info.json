@@ -1,0 +1,228 @@
+{
+  "rig_id": "whale_quaternius",
+  "group": "aquatic",
+  "description": "Quaternius 13-bone whale swimming rig.",
+  "best_for": "Whales, leviathans, large aquatic beasts",
+  "source_repo": "Quaternius / fish_pack",
+  "source_donor_slug": "whale.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.6808,
+      -2.0007,
+      -1.5764
+    ],
+    "max": [
+      1.6129,
+      5.3566,
+      0.1239
+    ],
+    "size": [
+      3.2937,
+      7.3573,
+      1.7003
+    ]
+  },
+  "bone_count": 13,
+  "bones": [
+    {
+      "name": "Root",
+      "parent": null,
+      "head": [
+        0.0,
+        -0.0,
+        -0.5
+      ],
+      "tail": [
+        0.0,
+        -0.0,
+        -0.4838
+      ]
+    },
+    {
+      "name": "Spine1",
+      "parent": "Root",
+      "head": [
+        0.0024,
+        -1.5354,
+        0.0012
+      ],
+      "tail": [
+        0.0024,
+        -1.5207,
+        0.0015
+      ]
+    },
+    {
+      "name": "Spine2",
+      "parent": "Spine1",
+      "head": [
+        0.0024,
+        0.022,
+        0.0283
+      ],
+      "tail": [
+        0.0023,
+        0.0385,
+        0.0293
+      ]
+    },
+    {
+      "name": "Spine3",
+      "parent": "Spine2",
+      "head": [
+        -0.0076,
+        1.6746,
+        0.1239
+      ],
+      "tail": [
+        -0.0076,
+        1.6917,
+        0.1236
+      ]
+    },
+    {
+      "name": "Spine4",
+      "parent": "Spine3",
+      "head": [
+        -0.0076,
+        3.3903,
+        0.0904
+      ],
+      "tail": [
+        -0.0076,
+        3.4098,
+        0.0879
+      ]
+    },
+    {
+      "name": "Tail",
+      "parent": "Spine4",
+      "head": [
+        -0.0076,
+        5.337,
+        -0.1566
+      ],
+      "tail": [
+        -0.0076,
+        5.3566,
+        -0.1564
+      ]
+    },
+    {
+      "name": "TopFlipper.L",
+      "parent": "Spine1",
+      "head": [
+        1.0734,
+        -0.6477,
+        -0.8561
+      ],
+      "tail": [
+        1.0766,
+        -0.6439,
+        -0.8605
+      ]
+    },
+    {
+      "name": "MidFlipper.L",
+      "parent": "TopFlipper.L",
+      "head": [
+        1.3924,
+        -0.2635,
+        -1.2959
+      ],
+      "tail": [
+        1.3946,
+        -0.2608,
+        -1.2984
+      ]
+    },
+    {
+      "name": "BottomFlipper.L",
+      "parent": "MidFlipper.L",
+      "head": [
+        1.6115,
+        0.0039,
+        -1.5448
+      ],
+      "tail": [
+        1.6129,
+        0.0071,
+        -1.5472
+      ]
+    },
+    {
+      "name": "TopFlipper.R",
+      "parent": "Spine1",
+      "head": [
+        -0.9183,
+        -0.7363,
+        -0.826
+      ],
+      "tail": [
+        -0.9233,
+        -0.7322,
+        -0.831
+      ]
+    },
+    {
+      "name": "MidFlipper.R",
+      "parent": "TopFlipper.R",
+      "head": [
+        -1.4183,
+        -0.3197,
+        -1.3245
+      ],
+      "tail": [
+        -1.4209,
+        -0.3158,
+        -1.327
+      ]
+    },
+    {
+      "name": "BottomFlipper.R",
+      "parent": "MidFlipper.R",
+      "head": [
+        -1.6802,
+        0.0684,
+        -1.5733
+      ],
+      "tail": [
+        -1.6808,
+        0.0727,
+        -1.5764
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Root",
+      "head": [
+        0.0024,
+        -1.9846,
+        0.0525
+      ],
+      "tail": [
+        0.0024,
+        -2.0007,
+        0.054
+      ]
+    }
+  ],
+  "combined_glb": "whale_quaternius.glb",
+  "combined_glb_kb": 23.4,
+  "animations": [
+    {
+      "name": "swim_armature",
+      "file": "animations/swim_armature.glb",
+      "frame_start": 0,
+      "frame_end": 67,
+      "duration_sec_24fps": 2.79,
+      "size_kb": 23.5,
+      "moving_samplers": 9
+    }
+  ],
+  "skipped_static_clips": []
+}

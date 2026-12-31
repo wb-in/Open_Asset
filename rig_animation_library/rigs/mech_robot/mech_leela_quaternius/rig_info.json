@@ -1,0 +1,437 @@
+{
+  "rig_id": "mech_leela_quaternius",
+  "group": "mech_robot",
+  "description": "Quaternius 17-bone compact robot rig with 18 clips.",
+  "best_for": "Light robots, androids, compact automatons",
+  "source_repo": "Quaternius / mech_pack",
+  "source_donor_slug": "mech_leela.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.2034,
+      -5.9323,
+      -0.0656
+    ],
+    "max": [
+      0.9884,
+      0.9216,
+      4.5929
+    ],
+    "size": [
+      2.1918,
+      6.8539,
+      4.6585
+    ]
+  },
+  "bone_count": 17,
+  "bones": [
+    {
+      "name": "Body",
+      "parent": null,
+      "head": [
+        -0.0171,
+        -0.9066,
+        2.6939
+      ],
+      "tail": [
+        0.0103,
+        -0.6294,
+        3.4312
+      ]
+    },
+    {
+      "name": "Torso",
+      "parent": "Body",
+      "head": [
+        0.0067,
+        -0.1991,
+        2.3474
+      ],
+      "tail": [
+        0.0295,
+        0.0269,
+        2.9722
+      ]
+    },
+    {
+      "name": "Chest",
+      "parent": "Torso",
+      "head": [
+        0.0295,
+        0.0269,
+        2.9722
+      ],
+      "tail": [
+        0.0468,
+        0.1879,
+        3.4625
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest",
+      "head": [
+        0.0468,
+        0.1879,
+        3.4625
+      ],
+      "tail": [
+        0.06,
+        0.2196,
+        4.0344
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        0.06,
+        0.2196,
+        4.0344
+      ],
+      "tail": [
+        0.066,
+        0.0922,
+        4.5929
+      ]
+    },
+    {
+      "name": "UpperLeg.L",
+      "parent": "Body",
+      "head": [
+        0.9884,
+        0.1272,
+        2.6563
+      ],
+      "tail": [
+        0.9194,
+        -1.0547,
+        1.8253
+      ]
+    },
+    {
+      "name": "MidLeg.L",
+      "parent": "UpperLeg.L",
+      "head": [
+        0.9194,
+        -1.0547,
+        1.8253
+      ],
+      "tail": [
+        0.9725,
+        0.482,
+        1.1388
+      ]
+    },
+    {
+      "name": "LowerLeg.L",
+      "parent": "MidLeg.L",
+      "head": [
+        0.9725,
+        0.482,
+        1.1388
+      ],
+      "tail": [
+        0.886,
+        -0.9776,
+        0.0538
+      ]
+    },
+    {
+      "name": "FootBack.L",
+      "parent": "LowerLeg.L",
+      "head": [
+        0.886,
+        -0.9776,
+        0.0538
+      ],
+      "tail": [
+        0.9631,
+        0.8376,
+        -0.0656
+      ]
+    },
+    {
+      "name": "UpperLeg.R",
+      "parent": "Body",
+      "head": [
+        -0.9291,
+        0.2111,
+        2.696
+      ],
+      "tail": [
+        -0.9981,
+        -0.9707,
+        1.8651
+      ]
+    },
+    {
+      "name": "MidLeg.R",
+      "parent": "UpperLeg.R",
+      "head": [
+        -0.9981,
+        -0.9707,
+        1.8651
+      ],
+      "tail": [
+        -0.9451,
+        0.566,
+        1.1786
+      ]
+    },
+    {
+      "name": "LowerLeg.R",
+      "parent": "MidLeg.R",
+      "head": [
+        -0.9451,
+        0.566,
+        1.1786
+      ],
+      "tail": [
+        -1.0315,
+        -0.8936,
+        0.0936
+      ]
+    },
+    {
+      "name": "FootBack.R",
+      "parent": "LowerLeg.R",
+      "head": [
+        -1.0315,
+        -0.8936,
+        0.0936
+      ],
+      "tail": [
+        -0.9545,
+        0.9216,
+        -0.0258
+      ]
+    },
+    {
+      "name": "PoleTarget.L",
+      "parent": "Body",
+      "head": [
+        0.7141,
+        -5.9323,
+        2.2298
+      ],
+      "tail": [
+        0.7316,
+        -5.9057,
+        3.0173
+      ]
+    },
+    {
+      "name": "PoleTarget.R",
+      "parent": "Body",
+      "head": [
+        -1.2034,
+        -5.8483,
+        2.2695
+      ],
+      "tail": [
+        -1.1859,
+        -5.8217,
+        3.0571
+      ]
+    },
+    {
+      "name": "Foot.L",
+      "parent": null,
+      "head": [
+        0.9599,
+        -0.8578,
+        0.0953
+      ],
+      "tail": [
+        0.9599,
+        -2.1487,
+        0.0953
+      ]
+    },
+    {
+      "name": "Foot.R",
+      "parent": null,
+      "head": [
+        -0.9599,
+        -0.8578,
+        0.0953
+      ],
+      "tail": [
+        -0.9599,
+        -2.1487,
+        0.0953
+      ]
+    }
+  ],
+  "combined_glb": "mech_leela_quaternius.glb",
+  "combined_glb_kb": 332.5,
+  "animations": [
+    {
+      "name": "dance_robotarmature",
+      "file": "animations/dance_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 23.0,
+      "moving_samplers": 15
+    },
+    {
+      "name": "death_robotarmature",
+      "file": "animations/death_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 43,
+      "duration_sec_24fps": 1.79,
+      "size_kb": 27.4,
+      "moving_samplers": 15
+    },
+    {
+      "name": "hello_robotarmature",
+      "file": "animations/hello_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 45,
+      "duration_sec_24fps": 1.88,
+      "size_kb": 25.4,
+      "moving_samplers": 11
+    },
+    {
+      "name": "hitrecieve_1_robotarmature",
+      "file": "animations/hitrecieve_1_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 20.4,
+      "moving_samplers": 13
+    },
+    {
+      "name": "hitrecieve_2_robotarmature",
+      "file": "animations/hitrecieve_2_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 20.4,
+      "moving_samplers": 13
+    },
+    {
+      "name": "idle_robotarmature",
+      "file": "animations/idle_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 100,
+      "duration_sec_24fps": 4.17,
+      "size_kb": 34.9,
+      "moving_samplers": 11
+    },
+    {
+      "name": "jump_robotarmature",
+      "file": "animations/jump_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 26,
+      "duration_sec_24fps": 1.08,
+      "size_kb": 24.3,
+      "moving_samplers": 17
+    },
+    {
+      "name": "kick_robotarmature",
+      "file": "animations/kick_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 21.1,
+      "moving_samplers": 13
+    },
+    {
+      "name": "no_robotarmature",
+      "file": "animations/no_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 42,
+      "duration_sec_24fps": 1.75,
+      "size_kb": 24.2,
+      "moving_samplers": 10
+    },
+    {
+      "name": "pickup_robotarmature",
+      "file": "animations/pickup_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 42,
+      "duration_sec_24fps": 1.75,
+      "size_kb": 24.2,
+      "moving_samplers": 10
+    },
+    {
+      "name": "punch_robotarmature",
+      "file": "animations/punch_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 17,
+      "duration_sec_24fps": 0.71,
+      "size_kb": 20.2,
+      "moving_samplers": 10
+    },
+    {
+      "name": "run_robotarmature",
+      "file": "animations/run_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 24.0,
+      "moving_samplers": 17
+    },
+    {
+      "name": "run_tall_robotarmature",
+      "file": "animations/run_tall_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 24.0,
+      "moving_samplers": 17
+    },
+    {
+      "name": "shoot_robotarmature",
+      "file": "animations/shoot_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62,
+      "size_kb": 20.0,
+      "moving_samplers": 10
+    },
+    {
+      "name": "swordslash_robotarmature",
+      "file": "animations/swordslash_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 20.7,
+      "moving_samplers": 11
+    },
+    {
+      "name": "walk_robotarmature",
+      "file": "animations/walk_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 24.0,
+      "moving_samplers": 17
+    },
+    {
+      "name": "walk_tall_robotarmature",
+      "file": "animations/walk_tall_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 24.0,
+      "moving_samplers": 17
+    },
+    {
+      "name": "yes_robotarmature",
+      "file": "animations/yes_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 42,
+      "duration_sec_24fps": 1.75,
+      "size_kb": 24.2,
+      "moving_samplers": 10
+    }
+  ],
+  "skipped_static_clips": []
+}

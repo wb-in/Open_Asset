@@ -1,892 +1,578 @@
 {
-  "validator": "Khronos gltf-validator",
-  "total_glbs": 126,
+  "checked_combined_rigs": 57,
   "total_errors": 0,
   "total_warnings": 0,
-  "total_infos": 126,
-  "all_valid": true,
-  "files": [
+  "total_dead_clips": 0,
+  "rigs": [
     {
-      "file": "rigs/biped/biped_humanoid_24/animations/run.glb",
+      "rig_id": "frog_quaternius",
+      "group": "amphibian",
+      "file": "rigs/amphibian/frog_quaternius/frog_quaternius.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 4,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_humanoid_24/animations/walk.glb",
+      "rig_id": "dolphin_quaternius",
+      "group": "aquatic",
+      "file": "rigs/aquatic/dolphin_quaternius/dolphin_quaternius.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 1,
+      "dead_clips": []
     },
     {
+      "rig_id": "fish_clownfish_quaternius",
+      "group": "aquatic",
+      "file": "rigs/aquatic/fish_clownfish_quaternius/fish_clownfish_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "manta_ray_quaternius",
+      "group": "aquatic",
+      "file": "rigs/aquatic/manta_ray_quaternius/manta_ray_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 1,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "shark_m2m",
+      "group": "aquatic",
+      "file": "rigs/aquatic/shark_m2m/shark_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "whale_quaternius",
+      "group": "aquatic",
+      "file": "rigs/aquatic/whale_quaternius/whale_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 1,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "biped_humanoid_24",
+      "group": "biped",
       "file": "rigs/biped/biped_humanoid_24/biped_humanoid_24.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 2,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_humanoid_54/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/biped/biped_humanoid_54/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "biped_humanoid_54",
+      "group": "biped",
       "file": "rigs/biped/biped_humanoid_54/biped_humanoid_54.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 2,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_villager_19/animations/idle.glb",
+      "rig_id": "biped_kaykit_adventurer",
+      "group": "biped",
+      "file": "rigs/biped/biped_kaykit_adventurer/biped_kaykit_adventurer.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 69,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_villager_19/animations/jump.glb",
+      "rig_id": "biped_kaykit_skeleton",
+      "group": "biped",
+      "file": "rigs/biped/biped_kaykit_skeleton/biped_kaykit_skeleton.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 85,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_villager_19/animations/run.glb",
+      "rig_id": "biped_knight_quaternius",
+      "group": "biped",
+      "file": "rigs/biped/biped_knight_quaternius/biped_knight_quaternius.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 12,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_villager_19/animations/walk.glb",
+      "rig_id": "biped_m2m_human",
+      "group": "biped",
+      "file": "rigs/biped/biped_m2m_human/biped_m2m_human.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 127,
+      "dead_clips": []
     },
     {
-      "file": "rigs/biped/biped_villager_19/animations/wave.glb",
+      "rig_id": "biped_quaternius_ual",
+      "group": "biped",
+      "file": "rigs/biped/biped_quaternius_ual/biped_quaternius_ual.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 42,
+      "dead_clips": []
     },
     {
+      "rig_id": "biped_villager_19",
+      "group": "biped",
       "file": "rigs/biped/biped_villager_19/biped_villager_19.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_alpaca/animations/alert.glb",
+      "rig_id": "bird_m2m",
+      "group": "bird",
+      "file": "rigs/bird/bird_m2m/bird_m2m.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 8,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_alpaca/animations/idle-chew.glb",
+      "rig_id": "dragon_m2m",
+      "group": "dragon",
+      "file": "rigs/dragon/dragon_m2m/dragon_m2m.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 11,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_alpaca/animations/idle.glb",
+      "rig_id": "wasp_quaternius",
+      "group": "insect",
+      "file": "rigs/insect/wasp_quaternius/wasp_quaternius.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 3,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_alpaca/animations/run.glb",
+      "rig_id": "android_mint",
+      "group": "mech_robot",
+      "file": "rigs/mech_robot/android_mint/android_mint.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 20,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_alpaca/animations/walk.glb",
+      "rig_id": "mech_george_quaternius",
+      "group": "mech_robot",
+      "file": "rigs/mech_robot/mech_george_quaternius/mech_george_quaternius.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 20,
+      "dead_clips": []
     },
     {
+      "rig_id": "mech_leela_quaternius",
+      "group": "mech_robot",
+      "file": "rigs/mech_robot/mech_leela_quaternius/mech_leela_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 18,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "bull_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/bull_quaternius/bull_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 12,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "deer_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/deer_quaternius/deer_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 13,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "fox_m2m",
+      "group": "quadruped",
+      "file": "rigs/quadruped/fox_m2m/fox_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 20,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "fox_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/fox_quaternius/fox_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 12,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "horse_m2m",
+      "group": "quadruped",
+      "file": "rigs/quadruped/horse_m2m/horse_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 13,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "horse_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/horse_quaternius/horse_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 13,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "quadruped_alpaca",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_alpaca/quadruped_alpaca.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_badger/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_badger/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_badger/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_badger/animations/stretch.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_badger/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_badger",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_badger/quadruped_badger.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_bear/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_bear/animations/lie-down.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_bear/animations/roar.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_bear/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_bear/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_bear",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_bear/quadruped_bear.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_beaver/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_beaver/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_beaver/animations/sit.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_beaver/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_beaver/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_beaver",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_beaver/quadruped_beaver.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_boar/animations/death.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_boar/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_boar/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_boar/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_boar/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_boar",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_boar/quadruped_boar.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_camel/animations/alert.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_camel/animations/idle-chew.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_camel/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_camel/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_camel/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_camel",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_camel/quadruped_camel.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_cat/animations/act-cute.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_cat/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_cat/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_cat/animations/sleep.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_cat/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_cat",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_cat/quadruped_cat.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/eat.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/wag-tail.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_dog_dachshund",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_dog_dachshund/quadruped_dog_dachshund.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_dog_golden/animations/eat.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_golden/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_golden/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_golden/animations/sit.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_golden/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_dog_golden",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_dog_golden/quadruped_dog_golden.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_dog_labrador/animations/eat.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_labrador/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_labrador/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_labrador/animations/wag-tail.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_dog_labrador/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_dog_labrador",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_dog_labrador/quadruped_dog_labrador.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_hamster/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hamster/animations/look-around.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hamster/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hamster/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hamster/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_hamster",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_hamster/quadruped_hamster.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_horse/animations/canter.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_horse/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_horse/animations/jump.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_horse/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_horse/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_horse",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_horse/quadruped_horse.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_hyena/animations/alert.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hyena/animations/death.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hyena/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hyena/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_hyena/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_hyena",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_hyena/quadruped_hyena.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_jaguar/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_jaguar/animations/lie-down.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_jaguar/animations/pounce.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_jaguar/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_jaguar/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_jaguar",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_jaguar/quadruped_jaguar.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_otter/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_otter/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_otter/animations/sit.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_otter/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_otter/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_otter",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_otter/quadruped_otter.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_porcupine/animations/cower.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_porcupine/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_porcupine/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_porcupine/animations/sniff.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_porcupine/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_porcupine",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_porcupine/quadruped_porcupine.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_snow_leopard/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_snow_leopard/animations/pounce.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_snow_leopard/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_snow_leopard/animations/sit.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_snow_leopard/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_snow_leopard",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_snow_leopard/quadruped_snow_leopard.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_stag/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_stag/animations/jump.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_stag/animations/look-around.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_stag/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_stag/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_stag",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_stag/quadruped_stag.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     },
     {
-      "file": "rigs/quadruped/quadruped_wolf/animations/death.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_wolf/animations/howl.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_wolf/animations/idle.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_wolf/animations/run.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
-      "file": "rigs/quadruped/quadruped_wolf/animations/walk.glb",
-      "errors": 0,
-      "warnings": 0,
-      "infos": 1,
-      "valid": true
-    },
-    {
+      "rig_id": "quadruped_wolf",
+      "group": "quadruped",
       "file": "rigs/quadruped/quadruped_wolf/quadruped_wolf.glb",
       "errors": 0,
       "warnings": 0,
-      "infos": 1,
-      "valid": true
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "rat_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/rat_quaternius/rat_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "wolf_quaternius",
+      "group": "quadruped",
+      "file": "rigs/quadruped/wolf_quaternius/wolf_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 12,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "apatosaurus_quaternius",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/apatosaurus_quaternius/apatosaurus_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "kaiju_m2m",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/kaiju_m2m/kaiju_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 9,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "stegosaurus_quaternius",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/stegosaurus_quaternius/stegosaurus_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "trex_quaternius",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/trex_quaternius/trex_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "triceratops_quaternius",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/triceratops_quaternius/triceratops_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "velociraptor_quaternius",
+      "group": "reptile_dino",
+      "file": "rigs/reptile_dino/velociraptor_quaternius/velociraptor_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 6,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "snake_m2m",
+      "group": "serpent",
+      "file": "rigs/serpent/snake_m2m/snake_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 7,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "snake_quaternius",
+      "group": "serpent",
+      "file": "rigs/serpent/snake_quaternius/snake_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 4,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "spider_m2m",
+      "group": "spider",
+      "file": "rigs/spider/spider_m2m/spider_m2m.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 10,
+      "dead_clips": []
+    },
+    {
+      "rig_id": "spider_quaternius",
+      "group": "spider",
+      "file": "rigs/spider/spider_quaternius/spider_quaternius.glb",
+      "errors": 0,
+      "warnings": 0,
+      "extensions_used": [],
+      "combined_clips": 5,
+      "dead_clips": []
     }
   ]
 }

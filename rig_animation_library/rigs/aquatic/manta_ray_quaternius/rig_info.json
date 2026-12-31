@@ -1,0 +1,228 @@
+{
+  "rig_id": "manta_ray_quaternius",
+  "group": "aquatic",
+  "description": "Quaternius 13-bone manta ray gliding/swim rig.",
+  "best_for": "Manta rays, stingrays, gliding aquatic creatures",
+  "source_repo": "Quaternius / fish_pack",
+  "source_donor_slug": "manta_ray.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -3.1458,
+      -1.204,
+      -0.5
+    ],
+    "max": [
+      2.7016,
+      6.2826,
+      0.1239
+    ],
+    "size": [
+      5.8474,
+      7.4865,
+      0.6239
+    ]
+  },
+  "bone_count": 13,
+  "bones": [
+    {
+      "name": "Root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.7968,
+        -0.5
+      ],
+      "tail": [
+        0.0,
+        0.7968,
+        -0.4838
+      ]
+    },
+    {
+      "name": "Spine1",
+      "parent": "Root",
+      "head": [
+        0.0024,
+        -0.7387,
+        0.0012
+      ],
+      "tail": [
+        0.0024,
+        -0.7231,
+        0.0015
+      ]
+    },
+    {
+      "name": "Spine2",
+      "parent": "Spine1",
+      "head": [
+        0.0024,
+        0.8187,
+        0.0283
+      ],
+      "tail": [
+        0.0023,
+        0.8353,
+        0.0293
+      ]
+    },
+    {
+      "name": "Spine3",
+      "parent": "Spine2",
+      "head": [
+        -0.0076,
+        2.4713,
+        0.1239
+      ],
+      "tail": [
+        -0.0076,
+        2.4885,
+        0.1236
+      ]
+    },
+    {
+      "name": "Spine4",
+      "parent": "Spine3",
+      "head": [
+        -0.0076,
+        4.1871,
+        0.0904
+      ],
+      "tail": [
+        -0.0076,
+        4.2078,
+        0.0898
+      ]
+    },
+    {
+      "name": "Tail",
+      "parent": "Spine4",
+      "head": [
+        -0.0076,
+        6.2618,
+        0.0284
+      ],
+      "tail": [
+        -0.0076,
+        6.2826,
+        0.0283
+      ]
+    },
+    {
+      "name": "TopFlipper.L",
+      "parent": "Spine1",
+      "head": [
+        0.8616,
+        0.5819,
+        0.0155
+      ],
+      "tail": [
+        0.8728,
+        0.5841,
+        0.0148
+      ]
+    },
+    {
+      "name": "MidFlipper.L",
+      "parent": "TopFlipper.L",
+      "head": [
+        1.9811,
+        0.8005,
+        -0.046
+      ],
+      "tail": [
+        1.9882,
+        0.802,
+        -0.0457
+      ]
+    },
+    {
+      "name": "BottomFlipper.L",
+      "parent": "MidFlipper.L",
+      "head": [
+        2.6949,
+        0.9556,
+        -0.0152
+      ],
+      "tail": [
+        2.7016,
+        0.9584,
+        -0.0155
+      ]
+    },
+    {
+      "name": "TopFlipper.R",
+      "parent": "Spine1",
+      "head": [
+        -1.0016,
+        0.5779,
+        -0.0574
+      ],
+      "tail": [
+        -1.0137,
+        0.5779,
+        -0.0576
+      ]
+    },
+    {
+      "name": "MidFlipper.R",
+      "parent": "TopFlipper.R",
+      "head": [
+        -2.2132,
+        0.5747,
+        -0.077
+      ],
+      "tail": [
+        -2.2224,
+        0.5796,
+        -0.0767
+      ]
+    },
+    {
+      "name": "BottomFlipper.R",
+      "parent": "MidFlipper.R",
+      "head": [
+        -3.1369,
+        1.0618,
+        -0.0476
+      ],
+      "tail": [
+        -3.1458,
+        1.0671,
+        -0.0479
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Root",
+      "head": [
+        0.0024,
+        -1.1878,
+        0.0525
+      ],
+      "tail": [
+        0.0024,
+        -1.204,
+        0.0529
+      ]
+    }
+  ],
+  "combined_glb": "manta_ray_quaternius.glb",
+  "combined_glb_kb": 30.0,
+  "animations": [
+    {
+      "name": "swim_armature",
+      "file": "animations/swim_armature.glb",
+      "frame_start": 0,
+      "frame_end": 101,
+      "duration_sec_24fps": 4.21,
+      "size_kb": 30.0,
+      "moving_samplers": 10
+    }
+  ],
+  "skipped_static_clips": []
+}

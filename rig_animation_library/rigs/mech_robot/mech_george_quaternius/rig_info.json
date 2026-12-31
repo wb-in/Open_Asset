@@ -1,0 +1,875 @@
+{
+  "rig_id": "mech_george_quaternius",
+  "group": "mech_robot",
+  "description": "Quaternius 47-bone mech robot rig with 20 clips including walk, run, kick, punch, death, hit, jump, dance.",
+  "best_for": "Heavy mechs, loader mechs, war golems, combat bots",
+  "source_repo": "Quaternius / mech_pack",
+  "source_donor_slug": "mech_george.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -3.6025,
+      -5.9323,
+      -0.0656
+    ],
+    "max": [
+      3.7411,
+      0.9216,
+      5.2939
+    ],
+    "size": [
+      7.3436,
+      6.8539,
+      5.3595
+    ]
+  },
+  "bone_count": 47,
+  "bones": [
+    {
+      "name": "Body",
+      "parent": null,
+      "head": [
+        -0.0171,
+        -0.9066,
+        2.6939
+      ],
+      "tail": [
+        0.0103,
+        -0.6294,
+        3.4312
+      ]
+    },
+    {
+      "name": "Torso",
+      "parent": "Body",
+      "head": [
+        0.0067,
+        -0.1991,
+        2.3474
+      ],
+      "tail": [
+        0.0455,
+        0.1935,
+        3.3916
+      ]
+    },
+    {
+      "name": "Chest",
+      "parent": "Torso",
+      "head": [
+        0.0455,
+        0.1935,
+        3.3916
+      ],
+      "tail": [
+        0.0687,
+        0.2127,
+        4.4693
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest",
+      "head": [
+        0.0687,
+        0.2127,
+        4.4693
+      ],
+      "tail": [
+        0.0717,
+        0.1058,
+        4.8391
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        0.0723,
+        0.0832,
+        4.9173
+      ],
+      "tail": [
+        0.0766,
+        0.003,
+        5.2939
+      ]
+    },
+    {
+      "name": "Shoulder.L",
+      "parent": "Neck",
+      "head": [
+        0.4374,
+        0.1835,
+        4.5764
+      ],
+      "tail": [
+        0.7809,
+        0.176,
+        4.7867
+      ]
+    },
+    {
+      "name": "UpperArm.L",
+      "parent": "Shoulder.L",
+      "head": [
+        0.7809,
+        0.176,
+        4.7867
+      ],
+      "tail": [
+        1.9414,
+        0.1249,
+        4.7553
+      ]
+    },
+    {
+      "name": "LowerArm.L",
+      "parent": "UpperArm.L",
+      "head": [
+        1.9414,
+        0.1249,
+        4.7553
+      ],
+      "tail": [
+        3.0195,
+        0.0715,
+        4.5559
+      ]
+    },
+    {
+      "name": "PalmP.L",
+      "parent": "LowerArm.L",
+      "head": [
+        3.0195,
+        0.0715,
+        4.5559
+      ],
+      "tail": [
+        3.2068,
+        0.2207,
+        4.5467
+      ]
+    },
+    {
+      "name": "Pinky1.L",
+      "parent": "PalmP.L",
+      "head": [
+        3.2068,
+        0.2207,
+        4.5467
+      ],
+      "tail": [
+        3.3981,
+        0.2813,
+        4.5167
+      ]
+    },
+    {
+      "name": "Pinky2.L",
+      "parent": "Pinky1.L",
+      "head": [
+        3.3981,
+        0.2813,
+        4.5167
+      ],
+      "tail": [
+        3.5748,
+        0.3242,
+        4.4269
+      ]
+    },
+    {
+      "name": "PalmR.L",
+      "parent": "LowerArm.L",
+      "head": [
+        3.0195,
+        0.0715,
+        4.5559
+      ],
+      "tail": [
+        3.2496,
+        0.082,
+        4.5505
+      ]
+    },
+    {
+      "name": "Ring1.L",
+      "parent": "PalmR.L",
+      "head": [
+        3.2496,
+        0.082,
+        4.5505
+      ],
+      "tail": [
+        3.5043,
+        0.0673,
+        4.5234
+      ]
+    },
+    {
+      "name": "Ring2.L",
+      "parent": "Ring1.L",
+      "head": [
+        3.5043,
+        0.0673,
+        4.5234
+      ],
+      "tail": [
+        3.7411,
+        0.0487,
+        4.4265
+      ]
+    },
+    {
+      "name": "PalmI.L",
+      "parent": "LowerArm.L",
+      "head": [
+        3.0195,
+        0.0715,
+        4.5559
+      ],
+      "tail": [
+        3.2174,
+        -0.0561,
+        4.5558
+      ]
+    },
+    {
+      "name": "Index1.L",
+      "parent": "PalmI.L",
+      "head": [
+        3.2174,
+        -0.0561,
+        4.5558
+      ],
+      "tail": [
+        3.3968,
+        -0.1435,
+        4.5317
+      ]
+    },
+    {
+      "name": "Index2.L",
+      "parent": "Index1.L",
+      "head": [
+        3.3968,
+        -0.1435,
+        4.5317
+      ],
+      "tail": [
+        3.5646,
+        -0.2186,
+        4.4505
+      ]
+    },
+    {
+      "name": "PalmT.L",
+      "parent": "LowerArm.L",
+      "head": [
+        3.0195,
+        0.0715,
+        4.5559
+      ],
+      "tail": [
+        2.9924,
+        -0.1211,
+        4.563
+      ]
+    },
+    {
+      "name": "Thumb1.L",
+      "parent": "PalmT.L",
+      "head": [
+        2.9924,
+        -0.1211,
+        4.563
+      ],
+      "tail": [
+        3.056,
+        -0.2514,
+        4.5469
+      ]
+    },
+    {
+      "name": "Thumb2.L",
+      "parent": "Thumb1.L",
+      "head": [
+        3.056,
+        -0.2514,
+        4.5468
+      ],
+      "tail": [
+        3.1698,
+        -0.3255,
+        4.4936
+      ]
+    },
+    {
+      "name": "Shoulder.R",
+      "parent": "Neck",
+      "head": [
+        -0.2963,
+        0.2156,
+        4.5916
+      ],
+      "tail": [
+        -0.6301,
+        0.2378,
+        4.816
+      ]
+    },
+    {
+      "name": "UpperArm.R",
+      "parent": "Shoulder.R",
+      "head": [
+        -0.6301,
+        0.2378,
+        4.816
+      ],
+      "tail": [
+        -1.791,
+        0.2884,
+        4.8327
+      ]
+    },
+    {
+      "name": "LowerArm.R",
+      "parent": "UpperArm.R",
+      "head": [
+        -1.791,
+        0.2884,
+        4.8327
+      ],
+      "tail": [
+        -2.877,
+        0.3298,
+        4.6782
+      ]
+    },
+    {
+      "name": "PalmP.R",
+      "parent": "LowerArm.R",
+      "head": [
+        -2.877,
+        0.3298,
+        4.6782
+      ],
+      "tail": [
+        -3.0507,
+        0.4947,
+        4.6765
+      ]
+    },
+    {
+      "name": "Pinky1.R",
+      "parent": "PalmP.R",
+      "head": [
+        -3.0507,
+        0.4947,
+        4.6765
+      ],
+      "tail": [
+        -3.2371,
+        0.5719,
+        4.6544
+      ]
+    },
+    {
+      "name": "Pinky2.R",
+      "parent": "Pinky1.R",
+      "head": [
+        -3.2371,
+        0.5719,
+        4.6544
+      ],
+      "tail": [
+        -3.413,
+        0.6302,
+        4.5718
+      ]
+    },
+    {
+      "name": "PalmR.R",
+      "parent": "LowerArm.R",
+      "head": [
+        -2.877,
+        0.3298,
+        4.6782
+      ],
+      "tail": [
+        -3.1053,
+        0.3604,
+        4.6823
+      ]
+    },
+    {
+      "name": "Ring1.R",
+      "parent": "PalmR.R",
+      "head": [
+        -3.1053,
+        0.3604,
+        4.6823
+      ],
+      "tail": [
+        -3.3612,
+        0.368,
+        4.6658
+      ]
+    },
+    {
+      "name": "Ring2.R",
+      "parent": "Ring1.R",
+      "head": [
+        -3.3612,
+        0.368,
+        4.6658
+      ],
+      "tail": [
+        -3.6025,
+        0.3704,
+        4.5788
+      ]
+    },
+    {
+      "name": "PalmI.R",
+      "parent": "LowerArm.R",
+      "head": [
+        -2.877,
+        0.3298,
+        4.6782
+      ],
+      "tail": [
+        -3.0851,
+        0.2199,
+        4.6866
+      ]
+    },
+    {
+      "name": "Index1.R",
+      "parent": "PalmI.R",
+      "head": [
+        -3.0851,
+        0.2199,
+        4.6866
+      ],
+      "tail": [
+        -3.2723,
+        0.1487,
+        4.67
+      ]
+    },
+    {
+      "name": "Index2.R",
+      "parent": "Index1.R",
+      "head": [
+        -3.2723,
+        0.1487,
+        4.67
+      ],
+      "tail": [
+        -3.4492,
+        0.0886,
+        4.596
+      ]
+    },
+    {
+      "name": "PalmT.R",
+      "parent": "LowerArm.R",
+      "head": [
+        -2.877,
+        0.3298,
+        4.6782
+      ],
+      "tail": [
+        -2.8665,
+        0.1355,
+        4.6846
+      ]
+    },
+    {
+      "name": "Thumb1.R",
+      "parent": "PalmT.R",
+      "head": [
+        -2.8665,
+        0.1355,
+        4.6846
+      ],
+      "tail": [
+        -2.9419,
+        0.0113,
+        4.6713
+      ]
+    },
+    {
+      "name": "Thumb2.R",
+      "parent": "Thumb1.R",
+      "head": [
+        -2.9419,
+        0.0113,
+        4.6713
+      ],
+      "tail": [
+        -3.0639,
+        -0.0525,
+        4.6229
+      ]
+    },
+    {
+      "name": "UpperLeg.L",
+      "parent": "Body",
+      "head": [
+        0.9884,
+        0.1272,
+        2.6563
+      ],
+      "tail": [
+        0.9194,
+        -1.0547,
+        1.8253
+      ]
+    },
+    {
+      "name": "MidLeg.L",
+      "parent": "UpperLeg.L",
+      "head": [
+        0.9194,
+        -1.0547,
+        1.8253
+      ],
+      "tail": [
+        0.9725,
+        0.482,
+        1.1388
+      ]
+    },
+    {
+      "name": "LowerLeg.L",
+      "parent": "MidLeg.L",
+      "head": [
+        0.9725,
+        0.482,
+        1.1388
+      ],
+      "tail": [
+        0.886,
+        -0.9776,
+        0.0538
+      ]
+    },
+    {
+      "name": "FootBack.L",
+      "parent": "LowerLeg.L",
+      "head": [
+        0.886,
+        -0.9776,
+        0.0538
+      ],
+      "tail": [
+        0.9631,
+        0.8376,
+        -0.0656
+      ]
+    },
+    {
+      "name": "UpperLeg.R",
+      "parent": "Body",
+      "head": [
+        -0.9291,
+        0.2111,
+        2.696
+      ],
+      "tail": [
+        -0.9981,
+        -0.9707,
+        1.8651
+      ]
+    },
+    {
+      "name": "MidLeg.R",
+      "parent": "UpperLeg.R",
+      "head": [
+        -0.9981,
+        -0.9707,
+        1.8651
+      ],
+      "tail": [
+        -0.9451,
+        0.566,
+        1.1786
+      ]
+    },
+    {
+      "name": "LowerLeg.R",
+      "parent": "MidLeg.R",
+      "head": [
+        -0.9451,
+        0.566,
+        1.1786
+      ],
+      "tail": [
+        -1.0315,
+        -0.8936,
+        0.0936
+      ]
+    },
+    {
+      "name": "FootBack.R",
+      "parent": "LowerLeg.R",
+      "head": [
+        -1.0315,
+        -0.8936,
+        0.0936
+      ],
+      "tail": [
+        -0.9545,
+        0.9216,
+        -0.0258
+      ]
+    },
+    {
+      "name": "PoleTarget.L",
+      "parent": "Body",
+      "head": [
+        0.7141,
+        -5.9323,
+        2.2298
+      ],
+      "tail": [
+        0.7316,
+        -5.9057,
+        3.0173
+      ]
+    },
+    {
+      "name": "PoleTarget.R",
+      "parent": "Body",
+      "head": [
+        -1.2034,
+        -5.8483,
+        2.2695
+      ],
+      "tail": [
+        -1.1859,
+        -5.8217,
+        3.0571
+      ]
+    },
+    {
+      "name": "Foot.L",
+      "parent": null,
+      "head": [
+        0.9599,
+        -0.8578,
+        0.0953
+      ],
+      "tail": [
+        0.9599,
+        -2.1487,
+        0.0953
+      ]
+    },
+    {
+      "name": "Foot.R",
+      "parent": null,
+      "head": [
+        -0.9599,
+        -0.8578,
+        0.0953
+      ],
+      "tail": [
+        -0.9599,
+        -2.1487,
+        0.0953
+      ]
+    }
+  ],
+  "combined_glb": "mech_george_quaternius.glb",
+  "combined_glb_kb": 812.9,
+  "animations": [
+    {
+      "name": "dance_robotarmature",
+      "file": "animations/dance_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 54.4,
+      "moving_samplers": 23
+    },
+    {
+      "name": "death_robotarmature",
+      "file": "animations/death_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 57.7,
+      "moving_samplers": 19
+    },
+    {
+      "name": "hello_robotarmature",
+      "file": "animations/hello_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 59.5,
+      "moving_samplers": 21
+    },
+    {
+      "name": "hitrecieve_1_robotarmature",
+      "file": "animations/hitrecieve_1_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 11,
+      "duration_sec_24fps": 0.46,
+      "size_kb": 50.5,
+      "moving_samplers": 17
+    },
+    {
+      "name": "hitrecieve_2_robotarmature",
+      "file": "animations/hitrecieve_2_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 11,
+      "duration_sec_24fps": 0.46,
+      "size_kb": 50.5,
+      "moving_samplers": 17
+    },
+    {
+      "name": "idle_robotarmature",
+      "file": "animations/idle_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 64.1,
+      "moving_samplers": 13
+    },
+    {
+      "name": "jump_robotarmature",
+      "file": "animations/jump_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 21,
+      "duration_sec_24fps": 0.88,
+      "size_kb": 54.2,
+      "moving_samplers": 21
+    },
+    {
+      "name": "kick_robotarmature",
+      "file": "animations/kick_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 50.5,
+      "moving_samplers": 13
+    },
+    {
+      "name": "no_robotarmature",
+      "file": "animations/no_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 54.1,
+      "moving_samplers": 12
+    },
+    {
+      "name": "pickup_robotarmature",
+      "file": "animations/pickup_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 56.6,
+      "moving_samplers": 17
+    },
+    {
+      "name": "punch_robotarmature",
+      "file": "animations/punch_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 50.5,
+      "moving_samplers": 13
+    },
+    {
+      "name": "run_holding_robotarmature",
+      "file": "animations/run_holding_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 53.4,
+      "moving_samplers": 19
+    },
+    {
+      "name": "run_robotarmature",
+      "file": "animations/run_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 54.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "run_tall_robotarmature",
+      "file": "animations/run_tall_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 54.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "shoot_robotarmature",
+      "file": "animations/shoot_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 48.6,
+      "moving_samplers": 4
+    },
+    {
+      "name": "swordslash_robotarmature",
+      "file": "animations/swordslash_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 50.7,
+      "moving_samplers": 13
+    },
+    {
+      "name": "walk_holding_robotarmature",
+      "file": "animations/walk_holding_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 53.1,
+      "moving_samplers": 18
+    },
+    {
+      "name": "walk_robotarmature",
+      "file": "animations/walk_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 54.0,
+      "moving_samplers": 21
+    },
+    {
+      "name": "walk_tall_robotarmature",
+      "file": "animations/walk_tall_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 54.1,
+      "moving_samplers": 21
+    },
+    {
+      "name": "yes_robotarmature",
+      "file": "animations/yes_robotarmature.glb",
+      "frame_start": 0,
+      "frame_end": 34,
+      "duration_sec_24fps": 1.42,
+      "size_kb": 54.1,
+      "moving_samplers": 12
+    }
+  ],
+  "skipped_static_clips": []
+}

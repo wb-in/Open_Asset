@@ -1,0 +1,465 @@
+{
+  "rig_id": "frog_quaternius",
+  "group": "amphibian",
+  "description": "Quaternius 28-bone frog rig with attack, death, idle, jump.",
+  "best_for": "Frogs, toads, frogfolk, swamp amphibians",
+  "source_repo": "Quaternius / easy_enemies_pack",
+  "source_donor_slug": "frog.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.3182,
+      -4.0241,
+      -0.0488
+    ],
+    "max": [
+      1.3311,
+      1.4018,
+      1.7424
+    ],
+    "size": [
+      2.6493,
+      5.4259,
+      1.7911
+    ]
+  },
+  "bone_count": 28,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0115,
+        -0.0,
+        -0.0488
+      ],
+      "tail": [
+        0.0115,
+        -0.0,
+        -0.0352
+      ]
+    },
+    {
+      "name": "Body",
+      "parent": "root",
+      "head": [
+        0.0137,
+        0.0073,
+        1.7341
+      ],
+      "tail": [
+        0.0137,
+        0.0073,
+        1.7424
+      ]
+    },
+    {
+      "name": "FrontLeg.L",
+      "parent": "Body",
+      "head": [
+        0.4454,
+        -0.5357,
+        1.0144
+      ],
+      "tail": [
+        0.4537,
+        -0.5357,
+        1.0144
+      ]
+    },
+    {
+      "name": "FrontUpLeg.L",
+      "parent": "FrontLeg.L",
+      "head": [
+        0.6655,
+        -0.5357,
+        1.0144
+      ],
+      "tail": [
+        0.6696,
+        -0.5309,
+        1.0079
+      ]
+    },
+    {
+      "name": "FrontLowLeg.L",
+      "parent": "FrontUpLeg.L",
+      "head": [
+        1.0737,
+        -0.0563,
+        0.3615
+      ],
+      "tail": [
+        1.0737,
+        -0.0644,
+        0.3573
+      ]
+    },
+    {
+      "name": "Back",
+      "parent": "Body",
+      "head": [
+        0.0002,
+        1.1186,
+        0.4362
+      ],
+      "tail": [
+        0.0002,
+        1.1116,
+        0.4407
+      ]
+    },
+    {
+      "name": "Shoulders",
+      "parent": "Body",
+      "head": [
+        -0.0171,
+        -0.4382,
+        1.0402
+      ],
+      "tail": [
+        -0.0165,
+        -0.4462,
+        1.0418
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Shoulders",
+      "head": [
+        0.0002,
+        -0.6672,
+        1.0864
+      ],
+      "tail": [
+        0.0002,
+        -0.6754,
+        1.0879
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        0.0002,
+        -0.9511,
+        1.1369
+      ],
+      "tail": [
+        0.0002,
+        -0.9593,
+        1.1356
+      ]
+    },
+    {
+      "name": "Hips",
+      "parent": "Body",
+      "head": [
+        0.0002,
+        0.7191,
+        0.6912
+      ],
+      "tail": [
+        0.0002,
+        0.7136,
+        0.6926
+      ]
+    },
+    {
+      "name": "Torso",
+      "parent": "Hips",
+      "head": [
+        0.0002,
+        0.1763,
+        0.8298
+      ],
+      "tail": [
+        0.0001,
+        0.171,
+        0.8315
+      ]
+    },
+    {
+      "name": "BackHip.L",
+      "parent": "Body",
+      "head": [
+        0.2932,
+        1.0187,
+        0.4774
+      ],
+      "tail": [
+        0.3015,
+        1.0187,
+        0.4779
+      ]
+    },
+    {
+      "name": "BackLeg.L",
+      "parent": "BackHip.L",
+      "head": [
+        0.5189,
+        1.0187,
+        0.4906
+      ],
+      "tail": [
+        0.5243,
+        1.0116,
+        0.4889
+      ]
+    },
+    {
+      "name": "BackUpLeg.L",
+      "parent": "BackLeg.L",
+      "head": [
+        1.0576,
+        0.3077,
+        0.3146
+      ],
+      "tail": [
+        1.0561,
+        0.3187,
+        0.312
+      ]
+    },
+    {
+      "name": "BackLowLeg.L",
+      "parent": "BackUpLeg.L",
+      "head": [
+        0.911,
+        1.4018,
+        0.0557
+      ],
+      "tail": [
+        0.9152,
+        1.3913,
+        0.0551
+      ]
+    },
+    {
+      "name": "FrontLeg.L.001",
+      "parent": "Body",
+      "head": [
+        -0.4325,
+        -0.5357,
+        1.0144
+      ],
+      "tail": [
+        -0.4408,
+        -0.5357,
+        1.0144
+      ]
+    },
+    {
+      "name": "FrontUpLeg.R",
+      "parent": "FrontLeg.L.001",
+      "head": [
+        -0.6526,
+        -0.5357,
+        1.0144
+      ],
+      "tail": [
+        -0.6567,
+        -0.5309,
+        1.0079
+      ]
+    },
+    {
+      "name": "FrontLowLeg.R",
+      "parent": "FrontUpLeg.R",
+      "head": [
+        -1.0608,
+        -0.0563,
+        0.3615
+      ],
+      "tail": [
+        -1.0608,
+        -0.0644,
+        0.3573
+      ]
+    },
+    {
+      "name": "BackHip.R",
+      "parent": "Body",
+      "head": [
+        -0.2803,
+        1.0187,
+        0.4774
+      ],
+      "tail": [
+        -0.2886,
+        1.0187,
+        0.4779
+      ]
+    },
+    {
+      "name": "BackLeg.R",
+      "parent": "BackHip.R",
+      "head": [
+        -0.5061,
+        1.0187,
+        0.4906
+      ],
+      "tail": [
+        -0.5114,
+        1.0116,
+        0.4889
+      ]
+    },
+    {
+      "name": "BackUpLeg.R",
+      "parent": "BackLeg.R",
+      "head": [
+        -1.0447,
+        0.3077,
+        0.3146
+      ],
+      "tail": [
+        -1.0432,
+        0.3187,
+        0.312
+      ]
+    },
+    {
+      "name": "BackLowLeg.R",
+      "parent": "BackUpLeg.R",
+      "head": [
+        -0.8981,
+        1.4018,
+        0.0557
+      ],
+      "tail": [
+        -0.9023,
+        1.3913,
+        0.0551
+      ]
+    },
+    {
+      "name": "PoleTarget.L",
+      "parent": "Body",
+      "head": [
+        1.1737,
+        -4.0241,
+        0.3321
+      ],
+      "tail": [
+        1.1737,
+        -4.0241,
+        0.3404
+      ]
+    },
+    {
+      "name": "PoleTarget.R",
+      "parent": "Body",
+      "head": [
+        -1.1438,
+        -4.0241,
+        0.3321
+      ],
+      "tail": [
+        -1.1438,
+        -4.0241,
+        0.3404
+      ]
+    },
+    {
+      "name": "FrontFoot.L",
+      "parent": "root",
+      "head": [
+        1.0701,
+        -0.8481,
+        -0.0459
+      ],
+      "tail": [
+        1.0701,
+        -0.8616,
+        -0.0459
+      ]
+    },
+    {
+      "name": "BackFoot.L",
+      "parent": "root",
+      "head": [
+        1.326,
+        0.4216,
+        -0.0033
+      ],
+      "tail": [
+        1.3311,
+        0.409,
+        -0.0033
+      ]
+    },
+    {
+      "name": "FrontFoot.R",
+      "parent": "root",
+      "head": [
+        -1.0572,
+        -0.8481,
+        -0.0459
+      ],
+      "tail": [
+        -1.0572,
+        -0.8616,
+        -0.0459
+      ]
+    },
+    {
+      "name": "BackFoot.R",
+      "parent": "root",
+      "head": [
+        -1.3131,
+        0.4216,
+        -0.0033
+      ],
+      "tail": [
+        -1.3182,
+        0.409,
+        -0.0033
+      ]
+    }
+  ],
+  "combined_glb": "frog_quaternius.glb",
+  "combined_glb_kb": 126.5,
+  "animations": [
+    {
+      "name": "frog_attack_frogarmature",
+      "file": "animations/frog_attack_frogarmature.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 34.0,
+      "moving_samplers": 19
+    },
+    {
+      "name": "frog_death_frogarmature",
+      "file": "animations/frog_death_frogarmature.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 36.9,
+      "moving_samplers": 28
+    },
+    {
+      "name": "frog_idle_frogarmature",
+      "file": "animations/frog_idle_frogarmature.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 46.1,
+      "moving_samplers": 19
+    },
+    {
+      "name": "frog_jump_frogarmature",
+      "file": "animations/frog_jump_frogarmature.glb",
+      "frame_start": 0,
+      "frame_end": 21,
+      "duration_sec_24fps": 0.88,
+      "size_kb": 35.8,
+      "moving_samplers": 23
+    }
+  ],
+  "skipped_static_clips": []
+}

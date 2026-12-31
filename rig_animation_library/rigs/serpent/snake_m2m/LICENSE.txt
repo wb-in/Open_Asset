@@ -1,0 +1,10 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+Source: Mesh2Motion (https://github.com/Mesh2Motion/mesh2motion-assets & mesh2motion-app)
+License: Creative Commons Zero v1.0 Universal (CC0 1.0)
+URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+To the extent possible under law, the author(s) have dedicated all copyright
+and related and neighboring rights to these skeletons and animation assets to
+the public domain worldwide. Free for personal, educational, and commercial use
+without attribution required (crediting Mesh2Motion is appreciated).

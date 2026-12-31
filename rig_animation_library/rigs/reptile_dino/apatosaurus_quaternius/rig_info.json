@@ -1,0 +1,497 @@
+{
+  "rig_id": "apatosaurus_quaternius",
+  "group": "reptile_dino",
+  "description": "Quaternius 29-bone Apatosaurus rig with attack, death, idle, jump, run, walk.",
+  "best_for": "Sauropods, long-neck creatures, giant quadrupeds",
+  "source_repo": "Quaternius / dinosaurs_pack",
+  "source_donor_slug": "apatosaurus.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -2.6578,
+      -16.0666,
+      -5.5885
+    ],
+    "max": [
+      2.6578,
+      25.7517,
+      7.745
+    ],
+    "size": [
+      5.3156,
+      41.8183,
+      13.3335
+    ]
+  },
+  "bone_count": 29,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        -0.0,
+        3.1267,
+        -5.5885
+      ],
+      "tail": [
+        -0.0,
+        3.1267,
+        -5.5747
+      ]
+    },
+    {
+      "name": "Body",
+      "parent": "root",
+      "head": [
+        0.0924,
+        3.2317,
+        7.7296
+      ],
+      "tail": [
+        0.0924,
+        3.2317,
+        7.745
+      ]
+    },
+    {
+      "name": "BackLeg.R",
+      "parent": "Body",
+      "head": [
+        -0.5511,
+        5.1399,
+        1.8198
+      ],
+      "tail": [
+        -0.5581,
+        5.1399,
+        1.8198
+      ]
+    },
+    {
+      "name": "BackUpLeg.R",
+      "parent": "BackLeg.R",
+      "head": [
+        -2.6578,
+        5.1399,
+        1.8198
+      ],
+      "tail": [
+        -2.6566,
+        5.1383,
+        1.8092
+      ]
+    },
+    {
+      "name": "BackLowLeg.R",
+      "parent": "BackUpLeg.R",
+      "head": [
+        -2.2961,
+        4.6389,
+        -1.3538
+      ],
+      "tail": [
+        -2.2961,
+        4.6435,
+        -1.3635
+      ]
+    },
+    {
+      "name": "BackLeg.L",
+      "parent": "Body",
+      "head": [
+        0.5511,
+        5.1399,
+        1.8198
+      ],
+      "tail": [
+        0.5581,
+        5.1399,
+        1.8198
+      ]
+    },
+    {
+      "name": "BackUpLeg.L",
+      "parent": "BackLeg.L",
+      "head": [
+        2.6578,
+        5.1399,
+        1.8198
+      ],
+      "tail": [
+        2.6566,
+        5.1383,
+        1.8092
+      ]
+    },
+    {
+      "name": "BackLowLeg.L",
+      "parent": "BackUpLeg.L",
+      "head": [
+        2.2961,
+        4.6389,
+        -1.3538
+      ],
+      "tail": [
+        2.2961,
+        4.6435,
+        -1.3635
+      ]
+    },
+    {
+      "name": "Back",
+      "parent": "Body",
+      "head": [
+        -0.0044,
+        5.73,
+        2.8453
+      ],
+      "tail": [
+        -0.0044,
+        5.7359,
+        2.8445
+      ]
+    },
+    {
+      "name": "Tail1",
+      "parent": "Back",
+      "head": [
+        -0.0044,
+        7.4823,
+        2.616
+      ],
+      "tail": [
+        -0.0044,
+        7.4922,
+        2.6048
+      ]
+    },
+    {
+      "name": "Tail2",
+      "parent": "Tail1",
+      "head": [
+        -0.0044,
+        10.4628,
+        -0.745
+      ],
+      "tail": [
+        -0.0044,
+        10.4774,
+        -0.7551
+      ]
+    },
+    {
+      "name": "Tail3",
+      "parent": "Tail2",
+      "head": [
+        -0.0044,
+        14.8617,
+        -3.7723
+      ],
+      "tail": [
+        -0.0044,
+        14.8811,
+        -3.7747
+      ]
+    },
+    {
+      "name": "Tail4",
+      "parent": "Tail3",
+      "head": [
+        -0.0044,
+        20.6918,
+        -4.489
+      ],
+      "tail": [
+        -0.0044,
+        20.7087,
+        -4.4885
+      ]
+    },
+    {
+      "name": "Tail5",
+      "parent": "Tail4",
+      "head": [
+        -0.0044,
+        25.7353,
+        -4.3452
+      ],
+      "tail": [
+        -0.0044,
+        25.7517,
+        -4.3417
+      ]
+    },
+    {
+      "name": "Hips",
+      "parent": "Body",
+      "head": [
+        -0.0044,
+        5.3032,
+        3.5883
+      ],
+      "tail": [
+        -0.0044,
+        5.2962,
+        3.5867
+      ]
+    },
+    {
+      "name": "Torso",
+      "parent": "Hips",
+      "head": [
+        -0.0044,
+        3.2125,
+        3.101
+      ],
+      "tail": [
+        -0.0048,
+        3.1997,
+        3.0989
+      ]
+    },
+    {
+      "name": "Shoulders",
+      "parent": "Torso",
+      "head": [
+        -0.1285,
+        -0.606,
+        2.4722
+      ],
+      "tail": [
+        -0.1271,
+        -0.6373,
+        2.4588
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Shoulders",
+      "head": [
+        -0.0044,
+        -10.7544,
+        3.5038
+      ],
+      "tail": [
+        -0.0044,
+        -10.772,
+        3.5099
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        -0.0044,
+        -16.0481,
+        5.3301
+      ],
+      "tail": [
+        -0.0045,
+        -16.0666,
+        5.3275
+      ]
+    },
+    {
+      "name": "FrontLeg.R",
+      "parent": "Body",
+      "head": [
+        -0.2534,
+        -2.0058,
+        0.0605
+      ],
+      "tail": [
+        -0.2688,
+        -2.0058,
+        0.0605
+      ]
+    },
+    {
+      "name": "FrontUpLeg.R",
+      "parent": "FrontLeg.R",
+      "head": [
+        -1.222,
+        -2.0058,
+        0.0605
+      ],
+      "tail": [
+        -1.2215,
+        -2.0028,
+        0.0504
+      ]
+    },
+    {
+      "name": "FrontLowLeg.R",
+      "parent": "FrontUpLeg.R",
+      "head": [
+        -1.0557,
+        -1.1028,
+        -2.9868
+      ],
+      "tail": [
+        -1.0557,
+        -1.1052,
+        -2.9972
+      ]
+    },
+    {
+      "name": "FrontLeg.L",
+      "parent": "Body",
+      "head": [
+        0.2534,
+        -2.0058,
+        0.0605
+      ],
+      "tail": [
+        0.2688,
+        -2.0058,
+        0.0605
+      ]
+    },
+    {
+      "name": "FrontUpLeg.L",
+      "parent": "FrontLeg.L",
+      "head": [
+        1.222,
+        -2.0058,
+        0.0605
+      ],
+      "tail": [
+        1.2215,
+        -2.0028,
+        0.0504
+      ]
+    },
+    {
+      "name": "FrontLowLeg.L",
+      "parent": "FrontUpLeg.L",
+      "head": [
+        1.0557,
+        -1.1028,
+        -2.9868
+      ],
+      "tail": [
+        1.0557,
+        -1.1052,
+        -2.9972
+      ]
+    },
+    {
+      "name": "BackFoot.R",
+      "parent": "root",
+      "head": [
+        -2.308,
+        6.5682,
+        -5.33
+      ],
+      "tail": [
+        -2.308,
+        6.5544,
+        -5.33
+      ]
+    },
+    {
+      "name": "BackFoot.L",
+      "parent": "root",
+      "head": [
+        2.308,
+        6.5682,
+        -5.33
+      ],
+      "tail": [
+        2.308,
+        6.5544,
+        -5.33
+      ]
+    },
+    {
+      "name": "FrontFoot.R",
+      "parent": "root",
+      "head": [
+        -1.0612,
+        -1.5928,
+        -5.33
+      ],
+      "tail": [
+        -1.0612,
+        -1.6066,
+        -5.33
+      ]
+    },
+    {
+      "name": "FrontFoot.L",
+      "parent": "root",
+      "head": [
+        1.0612,
+        -1.5928,
+        -5.33
+      ],
+      "tail": [
+        1.0612,
+        -1.6066,
+        -5.33
+      ]
+    }
+  ],
+  "combined_glb": "apatosaurus_quaternius.glb",
+  "combined_glb_kb": 275.2,
+  "animations": [
+    {
+      "name": "apatosaurus_attack_armature",
+      "file": "animations/apatosaurus_attack_armature.glb",
+      "frame_start": 0,
+      "frame_end": 45,
+      "duration_sec_24fps": 1.88,
+      "size_kb": 47.0,
+      "moving_samplers": 25
+    },
+    {
+      "name": "apatosaurus_idle_armature",
+      "file": "animations/apatosaurus_idle_armature.glb",
+      "frame_start": 0,
+      "frame_end": 102,
+      "duration_sec_24fps": 4.25,
+      "size_kb": 52.5,
+      "moving_samplers": 13
+    },
+    {
+      "name": "apatosaurus_jump_armature",
+      "file": "animations/apatosaurus_jump_armature.glb",
+      "frame_start": 0,
+      "frame_end": 44,
+      "duration_sec_24fps": 1.83,
+      "size_kb": 48.3,
+      "moving_samplers": 28
+    },
+    {
+      "name": "apatosaurus_run_armature",
+      "file": "animations/apatosaurus_run_armature.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 44.9,
+      "moving_samplers": 29
+    },
+    {
+      "name": "apatosaurus_walk_armature",
+      "file": "animations/apatosaurus_walk_armature.glb",
+      "frame_start": 0,
+      "frame_end": 125,
+      "duration_sec_24fps": 5.21,
+      "size_kb": 81.1,
+      "moving_samplers": 28
+    },
+    {
+      "name": "stegosaurus_death_armature",
+      "file": "animations/stegosaurus_death_armature.glb",
+      "frame_start": 0,
+      "frame_end": 38,
+      "duration_sec_24fps": 1.58,
+      "size_kb": 47.3,
+      "moving_samplers": 31
+    }
+  ],
+  "skipped_static_clips": []
+}

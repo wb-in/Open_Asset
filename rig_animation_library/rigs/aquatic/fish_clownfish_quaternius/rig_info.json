@@ -1,0 +1,175 @@
+{
+  "rig_id": "fish_clownfish_quaternius",
+  "group": "aquatic",
+  "description": "Quaternius 6-bone fish rig with attack, death, out_of_water, swim_fast, swim_impulse, swim_normal.",
+  "best_for": "Koi, carp, goldfish, reef fish, small fish",
+  "source_repo": "Quaternius / cute_fish_pack",
+  "source_donor_slug": "clownfish.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.0,
+      -1.6677,
+      -0.0106
+    ],
+    "max": [
+      -0.0,
+      2.5956,
+      0.0
+    ],
+    "size": [
+      0.0,
+      4.2633,
+      0.0106
+    ]
+  },
+  "bone_count": 6,
+  "bones": [
+    {
+      "name": "Main1",
+      "parent": null,
+      "head": [
+        -0.0,
+        -1.6677,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        -1.6541,
+        0.0
+      ]
+    },
+    {
+      "name": "Main2",
+      "parent": "Main1",
+      "head": [
+        -0.0,
+        -0.3076,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        -0.2982,
+        0.0
+      ]
+    },
+    {
+      "name": "Main3",
+      "parent": "Main2",
+      "head": [
+        -0.0,
+        0.632,
+        -0.0
+      ],
+      "tail": [
+        -0.0,
+        0.6389,
+        -0.0
+      ]
+    },
+    {
+      "name": "Main4",
+      "parent": "Main3",
+      "head": [
+        -0.0,
+        1.3246,
+        -0.0
+      ],
+      "tail": [
+        -0.0,
+        1.3313,
+        -0.0001
+      ]
+    },
+    {
+      "name": "Main5",
+      "parent": "Main4",
+      "head": [
+        -0.0,
+        1.9904,
+        -0.0106
+      ],
+      "tail": [
+        -0.0,
+        1.9964,
+        -0.0106
+      ]
+    },
+    {
+      "name": "Main6",
+      "parent": "Main5",
+      "head": [
+        -0.0,
+        2.5896,
+        -0.0106
+      ],
+      "tail": [
+        -0.0,
+        2.5956,
+        -0.0106
+      ]
+    }
+  ],
+  "combined_glb": "fish_clownfish_quaternius.glb",
+  "combined_glb_kb": 52.3,
+  "animations": [
+    {
+      "name": "attack_fish_armature",
+      "file": "animations/attack_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62,
+      "size_kb": 8.4,
+      "moving_samplers": 7
+    },
+    {
+      "name": "death_fish_armature",
+      "file": "animations/death_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 72,
+      "duration_sec_24fps": 3.0,
+      "size_kb": 13.8,
+      "moving_samplers": 6
+    },
+    {
+      "name": "out_of_water_fish_armature",
+      "file": "animations/out_of_water_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 10.8,
+      "moving_samplers": 7
+    },
+    {
+      "name": "swimming_fast_fish_armature",
+      "file": "animations/swimming_fast_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 25,
+      "duration_sec_24fps": 1.04,
+      "size_kb": 9.2,
+      "moving_samplers": 6
+    },
+    {
+      "name": "swimming_impulse_fish_armature",
+      "file": "animations/swimming_impulse_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 9.6,
+      "moving_samplers": 6
+    },
+    {
+      "name": "swimming_normal_fish_armature",
+      "file": "animations/swimming_normal_fish_armature.glb",
+      "frame_start": 0,
+      "frame_end": 55,
+      "duration_sec_24fps": 2.29,
+      "size_kb": 12.2,
+      "moving_samplers": 6
+    }
+  ],
+  "skipped_static_clips": []
+}

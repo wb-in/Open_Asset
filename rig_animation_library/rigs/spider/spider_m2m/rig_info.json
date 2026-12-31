@@ -1,0 +1,911 @@
+{
+  "rig_id": "spider_m2m",
+  "group": "spider",
+  "description": "Mesh2Motion 56-bone 8-leg spider rig with walk, jump, attack, bite, threat display, eating, hit, idle, death.",
+  "best_for": "Spiders, arachnids, beetles, scarabs, sentry spider tanks, crabs",
+  "source_repo": "Mesh2Motion/mesh2motion-app & mesh2motion-assets",
+  "source_donor_slug": "spider",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.9328,
+      -1.8284,
+      -0.0
+    ],
+    "max": [
+      1.9328,
+      1.2223,
+      0.6756
+    ],
+    "size": [
+      3.8655,
+      3.0507,
+      0.6756
+    ]
+  },
+  "bone_count": 56,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        0.203,
+        -0.0
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "root",
+      "head": [
+        0.0,
+        0.1723,
+        0.1072
+      ],
+      "tail": [
+        -0.0,
+        0.1189,
+        0.1064
+      ]
+    },
+    {
+      "name": "spine_1",
+      "parent": "hips",
+      "head": [
+        -0.0,
+        0.0306,
+        0.105
+      ],
+      "tail": [
+        -0.0,
+        -0.0996,
+        0.1089
+      ]
+    },
+    {
+      "name": "legs_anchor_l",
+      "parent": "spine_1",
+      "head": [
+        0.0,
+        -0.0996,
+        0.1089
+      ],
+      "tail": [
+        0.0739,
+        -0.1004,
+        0.1089
+      ]
+    },
+    {
+      "name": "legs_anchor_1_l",
+      "parent": "legs_anchor_l",
+      "head": [
+        0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        0.1472,
+        -0.1973,
+        0.1322
+      ]
+    },
+    {
+      "name": "leg_a_1_l",
+      "parent": "legs_anchor_1_l",
+      "head": [
+        0.1472,
+        -0.1973,
+        0.1322
+      ],
+      "tail": [
+        0.353,
+        -0.5532,
+        0.6756
+      ]
+    },
+    {
+      "name": "leg_a_2_l",
+      "parent": "leg_a_1_l",
+      "head": [
+        0.353,
+        -0.5532,
+        0.6756
+      ],
+      "tail": [
+        0.6238,
+        -1.1158,
+        0.4753
+      ]
+    },
+    {
+      "name": "leg_a_3_l",
+      "parent": "leg_a_2_l",
+      "head": [
+        0.6238,
+        -1.1158,
+        0.4753
+      ],
+      "tail": [
+        0.7593,
+        -1.3648,
+        0.0099
+      ]
+    },
+    {
+      "name": "leg_a_tip_l",
+      "parent": "leg_a_3_l",
+      "head": [
+        0.7593,
+        -1.3648,
+        0.0099
+      ],
+      "tail": [
+        1.0457,
+        -1.8284,
+        0.0099
+      ]
+    },
+    {
+      "name": "legs_anchor_2_l",
+      "parent": "legs_anchor_l",
+      "head": [
+        0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        0.1475,
+        -0.0874,
+        0.1157
+      ]
+    },
+    {
+      "name": "leg_b_1_l",
+      "parent": "legs_anchor_2_l",
+      "head": [
+        0.1475,
+        -0.0874,
+        0.1157
+      ],
+      "tail": [
+        0.6463,
+        -0.3287,
+        0.396
+      ]
+    },
+    {
+      "name": "leg_b_2_l",
+      "parent": "leg_b_1_l",
+      "head": [
+        0.6463,
+        -0.3287,
+        0.396
+      ],
+      "tail": [
+        1.0442,
+        -0.6899,
+        0.2724
+      ]
+    },
+    {
+      "name": "leg_b_3_l",
+      "parent": "leg_b_2_l",
+      "head": [
+        1.0442,
+        -0.6899,
+        0.2724
+      ],
+      "tail": [
+        1.3035,
+        -0.9847,
+        0.0031
+      ]
+    },
+    {
+      "name": "leg_b_tip_l",
+      "parent": "leg_b_3_l",
+      "head": [
+        1.3035,
+        -0.9847,
+        0.0031
+      ],
+      "tail": [
+        1.6326,
+        -1.3287,
+        0.0031
+      ]
+    },
+    {
+      "name": "legs_anchor_3_l",
+      "parent": "legs_anchor_l",
+      "head": [
+        0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        0.1224,
+        -0.0118,
+        0.1304
+      ]
+    },
+    {
+      "name": "leg_c_1_l",
+      "parent": "legs_anchor_3_l",
+      "head": [
+        0.1224,
+        -0.0118,
+        0.1304
+      ],
+      "tail": [
+        0.6387,
+        0.0102,
+        0.4358
+      ]
+    },
+    {
+      "name": "leg_c_2_l",
+      "parent": "leg_c_1_l",
+      "head": [
+        0.6387,
+        0.0102,
+        0.4358
+      ],
+      "tail": [
+        1.1407,
+        -0.0461,
+        0.3006
+      ]
+    },
+    {
+      "name": "leg_c_3_l",
+      "parent": "leg_c_2_l",
+      "head": [
+        1.1407,
+        -0.0461,
+        0.3006
+      ],
+      "tail": [
+        1.4806,
+        -0.0904,
+        0.0058
+      ]
+    },
+    {
+      "name": "leg_c_tip_l",
+      "parent": "leg_c_3_l",
+      "head": [
+        1.4806,
+        -0.0904,
+        0.0058
+      ],
+      "tail": [
+        1.9328,
+        -0.0904,
+        0.0058
+      ]
+    },
+    {
+      "name": "legs_anchor_4_l",
+      "parent": "legs_anchor_l",
+      "head": [
+        0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        0.1088,
+        0.0616,
+        0.1207
+      ]
+    },
+    {
+      "name": "leg_d_1_l",
+      "parent": "legs_anchor_4_l",
+      "head": [
+        0.1088,
+        0.0616,
+        0.1207
+      ],
+      "tail": [
+        0.5627,
+        0.273,
+        0.6271
+      ]
+    },
+    {
+      "name": "leg_d_2_l",
+      "parent": "leg_d_1_l",
+      "head": [
+        0.5627,
+        0.273,
+        0.6271
+      ],
+      "tail": [
+        0.934,
+        0.5285,
+        0.5535
+      ]
+    },
+    {
+      "name": "leg_d_3_l",
+      "parent": "leg_d_2_l",
+      "head": [
+        0.934,
+        0.5285,
+        0.5535
+      ],
+      "tail": [
+        1.2147,
+        0.7716,
+        0.009
+      ]
+    },
+    {
+      "name": "leg_d_tip_l",
+      "parent": "leg_d_3_l",
+      "head": [
+        1.2147,
+        0.7716,
+        0.009
+      ],
+      "tail": [
+        1.6955,
+        1.2223,
+        0.009
+      ]
+    },
+    {
+      "name": "legs_anchor_r",
+      "parent": "spine_1",
+      "head": [
+        -0.0,
+        -0.0996,
+        0.1089
+      ],
+      "tail": [
+        -0.0739,
+        -0.1004,
+        0.1089
+      ]
+    },
+    {
+      "name": "legs_anchor_1_r",
+      "parent": "legs_anchor_r",
+      "head": [
+        -0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        -0.1472,
+        -0.1973,
+        0.1322
+      ]
+    },
+    {
+      "name": "leg_a_1_r",
+      "parent": "legs_anchor_1_r",
+      "head": [
+        -0.1472,
+        -0.1973,
+        0.1322
+      ],
+      "tail": [
+        -0.353,
+        -0.5532,
+        0.6756
+      ]
+    },
+    {
+      "name": "leg_a_2_r",
+      "parent": "leg_a_1_r",
+      "head": [
+        -0.353,
+        -0.5532,
+        0.6756
+      ],
+      "tail": [
+        -0.6238,
+        -1.1158,
+        0.4753
+      ]
+    },
+    {
+      "name": "leg_a_3_r",
+      "parent": "leg_a_2_r",
+      "head": [
+        -0.6238,
+        -1.1158,
+        0.4753
+      ],
+      "tail": [
+        -0.7593,
+        -1.3648,
+        0.0099
+      ]
+    },
+    {
+      "name": "leg_a_tip_r",
+      "parent": "leg_a_3_r",
+      "head": [
+        -0.7593,
+        -1.3648,
+        0.0099
+      ],
+      "tail": [
+        -1.0457,
+        -1.8284,
+        0.0099
+      ]
+    },
+    {
+      "name": "legs_anchor_2_r",
+      "parent": "legs_anchor_r",
+      "head": [
+        -0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        -0.1475,
+        -0.0874,
+        0.1157
+      ]
+    },
+    {
+      "name": "leg_b_1_r",
+      "parent": "legs_anchor_2_r",
+      "head": [
+        -0.1475,
+        -0.0874,
+        0.1157
+      ],
+      "tail": [
+        -0.6463,
+        -0.3287,
+        0.396
+      ]
+    },
+    {
+      "name": "leg_b_2_r",
+      "parent": "leg_b_1_r",
+      "head": [
+        -0.6463,
+        -0.3287,
+        0.396
+      ],
+      "tail": [
+        -1.0442,
+        -0.6899,
+        0.2724
+      ]
+    },
+    {
+      "name": "leg_b_3_r",
+      "parent": "leg_b_2_r",
+      "head": [
+        -1.0442,
+        -0.6899,
+        0.2724
+      ],
+      "tail": [
+        -1.3035,
+        -0.9847,
+        0.0031
+      ]
+    },
+    {
+      "name": "leg_b_tip_r",
+      "parent": "leg_b_3_r",
+      "head": [
+        -1.3035,
+        -0.9847,
+        0.0031
+      ],
+      "tail": [
+        -1.6326,
+        -1.3287,
+        0.0031
+      ]
+    },
+    {
+      "name": "legs_anchor_3_r",
+      "parent": "legs_anchor_r",
+      "head": [
+        -0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        -0.1224,
+        -0.0118,
+        0.1304
+      ]
+    },
+    {
+      "name": "leg_c_1_r",
+      "parent": "legs_anchor_3_r",
+      "head": [
+        -0.1224,
+        -0.0118,
+        0.1304
+      ],
+      "tail": [
+        -0.6387,
+        0.0102,
+        0.4358
+      ]
+    },
+    {
+      "name": "leg_c_2_r",
+      "parent": "leg_c_1_r",
+      "head": [
+        -0.6387,
+        0.0102,
+        0.4358
+      ],
+      "tail": [
+        -1.1407,
+        -0.0461,
+        0.3006
+      ]
+    },
+    {
+      "name": "leg_c_3_r",
+      "parent": "leg_c_2_r",
+      "head": [
+        -1.1407,
+        -0.0461,
+        0.3006
+      ],
+      "tail": [
+        -1.4806,
+        -0.0904,
+        0.0058
+      ]
+    },
+    {
+      "name": "leg_c_tip_r",
+      "parent": "leg_c_3_r",
+      "head": [
+        -1.4806,
+        -0.0904,
+        0.0058
+      ],
+      "tail": [
+        -1.9328,
+        -0.0904,
+        0.0058
+      ]
+    },
+    {
+      "name": "legs_anchor_4_r",
+      "parent": "legs_anchor_r",
+      "head": [
+        -0.0739,
+        -0.1004,
+        0.1089
+      ],
+      "tail": [
+        -0.1088,
+        0.0616,
+        0.1207
+      ]
+    },
+    {
+      "name": "leg_d_1_r",
+      "parent": "legs_anchor_4_r",
+      "head": [
+        -0.1088,
+        0.0616,
+        0.1207
+      ],
+      "tail": [
+        -0.5627,
+        0.273,
+        0.6271
+      ]
+    },
+    {
+      "name": "leg_d_2_r",
+      "parent": "leg_d_1_r",
+      "head": [
+        -0.5627,
+        0.273,
+        0.6271
+      ],
+      "tail": [
+        -0.934,
+        0.5285,
+        0.5535
+      ]
+    },
+    {
+      "name": "leg_d_3_r",
+      "parent": "leg_d_2_r",
+      "head": [
+        -0.934,
+        0.5285,
+        0.5535
+      ],
+      "tail": [
+        -1.2147,
+        0.7716,
+        0.009
+      ]
+    },
+    {
+      "name": "leg_d_tip_r",
+      "parent": "leg_d_3_r",
+      "head": [
+        -1.2147,
+        0.7716,
+        0.009
+      ],
+      "tail": [
+        -1.6955,
+        1.2223,
+        0.009
+      ]
+    },
+    {
+      "name": "spine_2",
+      "parent": "spine_1",
+      "head": [
+        -0.0,
+        -0.0996,
+        0.1089
+      ],
+      "tail": [
+        -0.0,
+        -0.2336,
+        0.1136
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "spine_2",
+      "head": [
+        -0.0,
+        -0.2336,
+        0.1136
+      ],
+      "tail": [
+        -0.0,
+        -0.3571,
+        0.1328
+      ]
+    },
+    {
+      "name": "head_tip",
+      "parent": "head",
+      "head": [
+        -0.0,
+        -0.3571,
+        0.1328
+      ],
+      "tail": [
+        -0.0,
+        -0.4821,
+        0.1328
+      ]
+    },
+    {
+      "name": "teeth_l",
+      "parent": "head",
+      "head": [
+        0.0756,
+        -0.3865,
+        0.1237
+      ],
+      "tail": [
+        0.0502,
+        -0.4687,
+        0.0945
+      ]
+    },
+    {
+      "name": "teeth_tip_l",
+      "parent": "teeth_l",
+      "head": [
+        0.0502,
+        -0.4687,
+        0.0945
+      ],
+      "tail": [
+        0.0209,
+        -0.5546,
+        0.0945
+      ]
+    },
+    {
+      "name": "teeth_r",
+      "parent": "head",
+      "head": [
+        -0.0756,
+        -0.3865,
+        0.1237
+      ],
+      "tail": [
+        -0.0502,
+        -0.4687,
+        0.0945
+      ]
+    },
+    {
+      "name": "teeth_tip_r",
+      "parent": "teeth_r",
+      "head": [
+        -0.0502,
+        -0.4687,
+        0.0945
+      ],
+      "tail": [
+        -0.0209,
+        -0.5546,
+        0.0945
+      ]
+    },
+    {
+      "name": "tail_1",
+      "parent": "hips",
+      "head": [
+        -0.0,
+        0.2257,
+        0.1074
+      ],
+      "tail": [
+        0.0,
+        0.3765,
+        0.123
+      ]
+    },
+    {
+      "name": "tail_2",
+      "parent": "tail_1",
+      "head": [
+        0.0,
+        0.3765,
+        0.123
+      ],
+      "tail": [
+        0.0,
+        0.5017,
+        0.1482
+      ]
+    },
+    {
+      "name": "tail_3",
+      "parent": "tail_2",
+      "head": [
+        0.0,
+        0.5017,
+        0.1482
+      ],
+      "tail": [
+        0.0,
+        0.7706,
+        0.1724
+      ]
+    },
+    {
+      "name": "tail_tip",
+      "parent": "tail_3",
+      "head": [
+        0.0,
+        0.7706,
+        0.1724
+      ],
+      "tail": [
+        0.0,
+        1.039,
+        0.2
+      ]
+    }
+  ],
+  "combined_glb": "spider_m2m.glb",
+  "combined_glb_kb": 613.9,
+  "animations": [
+    {
+      "name": "attack",
+      "file": "animations/attack.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 71.5,
+      "moving_samplers": 33
+    },
+    {
+      "name": "bite",
+      "file": "animations/bite.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 71.2,
+      "moving_samplers": 32
+    },
+    {
+      "name": "death_2",
+      "file": "animations/death_2.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 72.6,
+      "moving_samplers": 35
+    },
+    {
+      "name": "death",
+      "file": "animations/death.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 72.1,
+      "moving_samplers": 28
+    },
+    {
+      "name": "eating",
+      "file": "animations/eating.glb",
+      "frame_start": 0,
+      "frame_end": 53,
+      "duration_sec_24fps": 2.21,
+      "size_kb": 83.2,
+      "moving_samplers": 32
+    },
+    {
+      "name": "hit",
+      "file": "animations/hit.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 63.8,
+      "moving_samplers": 29
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 77,
+      "duration_sec_24fps": 3.21,
+      "size_kb": 97.7,
+      "moving_samplers": 34
+    },
+    {
+      "name": "jump",
+      "file": "animations/jump.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 72.0,
+      "moving_samplers": 31
+    },
+    {
+      "name": "threat_display",
+      "file": "animations/threat_display.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 92.3,
+      "moving_samplers": 32
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 66.7,
+      "moving_samplers": 27
+    }
+  ],
+  "skipped_static_clips": []
+}

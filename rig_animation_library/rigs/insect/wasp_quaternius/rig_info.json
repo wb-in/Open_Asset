@@ -1,0 +1,470 @@
+{
+  "rig_id": "wasp_quaternius",
+  "group": "insect",
+  "description": "Quaternius 29-bone flying insect rig with attack, death, flying.",
+  "best_for": "Wasps, bees, hornets, beetles, scarabs, flying insects",
+  "source_repo": "Quaternius / easy_enemies_pack",
+  "source_donor_slug": "wasp.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.5919,
+      -0.3993,
+      0.0
+    ],
+    "max": [
+      1.043,
+      0.3953,
+      2.9211
+    ],
+    "size": [
+      1.6349,
+      0.7945,
+      2.9211
+    ]
+  },
+  "bone_count": 29,
+  "bones": [
+    {
+      "name": "Root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        0.0,
+        0.0052
+      ]
+    },
+    {
+      "name": "Body",
+      "parent": "Root",
+      "head": [
+        0.2034,
+        0.0,
+        0.4824
+      ],
+      "tail": [
+        0.2034,
+        0.0,
+        0.504
+      ]
+    },
+    {
+      "name": "Thorax",
+      "parent": "Body",
+      "head": [
+        0.3281,
+        0.0331,
+        2.6379
+      ],
+      "tail": [
+        0.3321,
+        0.0331,
+        2.6399
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Thorax",
+      "head": [
+        0.7208,
+        0.0331,
+        2.8375
+      ],
+      "tail": [
+        0.7257,
+        0.0331,
+        2.8388
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        1.0387,
+        0.0331,
+        2.9198
+      ],
+      "tail": [
+        1.043,
+        0.0331,
+        2.9171
+      ]
+    },
+    {
+      "name": "Wing.R",
+      "parent": "Neck",
+      "head": [
+        0.3247,
+        -0.2729,
+        2.9189
+      ],
+      "tail": [
+        0.3207,
+        -0.2752,
+        2.921
+      ]
+    },
+    {
+      "name": "Wing.L",
+      "parent": "Neck",
+      "head": [
+        0.3247,
+        0.3739,
+        2.9189
+      ],
+      "tail": [
+        0.3206,
+        0.3759,
+        2.9211
+      ]
+    },
+    {
+      "name": "Abdomen",
+      "parent": "Neck",
+      "head": [
+        0.1609,
+        0.0465,
+        2.3272
+      ],
+      "tail": [
+        0.1564,
+        0.0465,
+        2.3231
+      ]
+    },
+    {
+      "name": "Abdomen2",
+      "parent": "Abdomen",
+      "head": [
+        -0.2834,
+        0.0465,
+        1.9195
+      ],
+      "tail": [
+        -0.2865,
+        0.0465,
+        1.9129
+      ]
+    },
+    {
+      "name": "Abdomen3",
+      "parent": "Abdomen2",
+      "head": [
+        -0.5919,
+        0.0465,
+        1.2595
+      ],
+      "tail": [
+        -0.5883,
+        0.0465,
+        1.2528
+      ]
+    },
+    {
+      "name": "Sting",
+      "parent": "Abdomen3",
+      "head": [
+        -0.2276,
+        0.0465,
+        0.5857
+      ],
+      "tail": [
+        -0.2217,
+        0.0465,
+        0.5808
+      ]
+    },
+    {
+      "name": "BottomLeg1.R",
+      "parent": "Thorax",
+      "head": [
+        0.3516,
+        -0.1128,
+        2.3132
+      ],
+      "tail": [
+        0.3515,
+        -0.1152,
+        2.3096
+      ]
+    },
+    {
+      "name": "BottomLeg2.R",
+      "parent": "BottomLeg1.R",
+      "head": [
+        0.3466,
+        -0.2589,
+        2.0882
+      ],
+      "tail": [
+        0.3491,
+        -0.2605,
+        2.0849
+      ]
+    },
+    {
+      "name": "BottomLeg3.R",
+      "parent": "BottomLeg2.R",
+      "head": [
+        0.5576,
+        -0.3986,
+        1.8092
+      ],
+      "tail": [
+        0.5561,
+        -0.3993,
+        1.8051
+      ]
+    },
+    {
+      "name": "MidLeg1.R",
+      "parent": "Thorax",
+      "head": [
+        0.4937,
+        -0.2939,
+        2.3262
+      ],
+      "tail": [
+        0.495,
+        -0.294,
+        2.322
+      ]
+    },
+    {
+      "name": "MidLeg2.R",
+      "parent": "MidLeg1.R",
+      "head": [
+        0.5624,
+        -0.3005,
+        2.1084
+      ],
+      "tail": [
+        0.5666,
+        -0.301,
+        2.1072
+      ]
+    },
+    {
+      "name": "MidLeg3.R",
+      "parent": "MidLeg2.R",
+      "head": [
+        0.8124,
+        -0.3344,
+        2.0351
+      ],
+      "tail": [
+        0.8134,
+        -0.3353,
+        2.0309
+      ]
+    },
+    {
+      "name": "TopLeg1.R",
+      "parent": "Thorax",
+      "head": [
+        0.667,
+        -0.3148,
+        2.5049
+      ],
+      "tail": [
+        0.6686,
+        -0.3156,
+        2.5009
+      ]
+    },
+    {
+      "name": "TopLeg2.R",
+      "parent": "TopLeg1.R",
+      "head": [
+        0.7395,
+        -0.349,
+        2.3186
+      ],
+      "tail": [
+        0.7439,
+        -0.3488,
+        2.3181
+      ]
+    },
+    {
+      "name": "TopLeg3.R",
+      "parent": "TopLeg2.R",
+      "head": [
+        0.9855,
+        -0.3376,
+        2.2893
+      ],
+      "tail": [
+        0.9868,
+        -0.3381,
+        2.2851
+      ]
+    },
+    {
+      "name": "BottomLeg1.L",
+      "parent": "Thorax",
+      "head": [
+        0.3245,
+        0.1936,
+        2.3052
+      ],
+      "tail": [
+        0.3247,
+        0.1947,
+        2.301
+      ]
+    },
+    {
+      "name": "BottomLeg2.L",
+      "parent": "BottomLeg1.L",
+      "head": [
+        0.3331,
+        0.2405,
+        2.1243
+      ],
+      "tail": [
+        0.3355,
+        0.2422,
+        2.1211
+      ]
+    },
+    {
+      "name": "BottomLeg3.L",
+      "parent": "BottomLeg2.L",
+      "head": [
+        0.5559,
+        0.3948,
+        1.8329
+      ],
+      "tail": [
+        0.5545,
+        0.3953,
+        1.8288
+      ]
+    },
+    {
+      "name": "MidLeg1.L",
+      "parent": "Thorax",
+      "head": [
+        0.4779,
+        0.2323,
+        2.4582
+      ],
+      "tail": [
+        0.4787,
+        0.2329,
+        2.4539
+      ]
+    },
+    {
+      "name": "MidLeg2.L",
+      "parent": "MidLeg1.L",
+      "head": [
+        0.5366,
+        0.2784,
+        2.164
+      ],
+      "tail": [
+        0.5402,
+        0.2796,
+        2.1619
+      ]
+    },
+    {
+      "name": "MidLeg3.L",
+      "parent": "MidLeg2.L",
+      "head": [
+        0.7824,
+        0.3626,
+        2.0216
+      ],
+      "tail": [
+        0.7835,
+        0.3634,
+        2.0174
+      ]
+    },
+    {
+      "name": "TopLeg1.L",
+      "parent": "Thorax",
+      "head": [
+        0.5935,
+        0.1982,
+        2.526
+      ],
+      "tail": [
+        0.5962,
+        0.2003,
+        2.5233
+      ]
+    },
+    {
+      "name": "TopLeg2.L",
+      "parent": "TopLeg1.L",
+      "head": [
+        0.7771,
+        0.3353,
+        2.3446
+      ],
+      "tail": [
+        0.7814,
+        0.3357,
+        2.3437
+      ]
+    },
+    {
+      "name": "TopLeg3.L",
+      "parent": "TopLeg2.L",
+      "head": [
+        0.9695,
+        0.3518,
+        2.3081
+      ],
+      "tail": [
+        0.9708,
+        0.3522,
+        2.3039
+      ]
+    }
+  ],
+  "combined_glb": "wasp_quaternius.glb",
+  "combined_glb_kb": 91.4,
+  "animations": [
+    {
+      "name": "wasp_attack_wasparmature",
+      "file": "animations/wasp_attack_wasparmature.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 34.3,
+      "moving_samplers": 16
+    },
+    {
+      "name": "wasp_death_wasparmature",
+      "file": "animations/wasp_death_wasparmature.glb",
+      "frame_start": 0,
+      "frame_end": 18,
+      "duration_sec_24fps": 0.75,
+      "size_kb": 36.2,
+      "moving_samplers": 24
+    },
+    {
+      "name": "wasp_flying_wasparmature",
+      "file": "animations/wasp_flying_wasparmature.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 39.3,
+      "moving_samplers": 17
+    }
+  ],
+  "skipped_static_clips": []
+}

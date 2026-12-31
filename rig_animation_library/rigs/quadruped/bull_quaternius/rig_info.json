@@ -1,0 +1,733 @@
+{
+  "rig_id": "bull_quaternius",
+  "group": "quadruped",
+  "description": "Quaternius 42-bone bull rig with 12 clips including headbutt, kick, death, eating, gallop, idle.",
+  "best_for": "Bulls, boars, oxen, armored beasts, rhinos",
+  "source_repo": "Quaternius / animals_pack",
+  "source_donor_slug": "bull.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.6115,
+      -5.207,
+      0.1196
+    ],
+    "max": [
+      0.6115,
+      2.9208,
+      4.1262
+    ],
+    "size": [
+      1.2229,
+      8.1277,
+      4.0066
+    ]
+  },
+  "bone_count": 42,
+  "bones": [
+    {
+      "name": "Body",
+      "parent": null,
+      "head": [
+        0.0,
+        -0.0017,
+        0.9121
+      ],
+      "tail": [
+        0.0,
+        -0.0017,
+        0.9503
+      ]
+    },
+    {
+      "name": "Back",
+      "parent": "Body",
+      "head": [
+        0.0,
+        2.2924,
+        3.9759
+      ],
+      "tail": [
+        0.0,
+        2.2852,
+        3.973
+      ]
+    },
+    {
+      "name": "Torso",
+      "parent": "Back",
+      "head": [
+        0.0,
+        1.5765,
+        3.6888
+      ],
+      "tail": [
+        0.0,
+        1.5617,
+        3.6822
+      ]
+    },
+    {
+      "name": "Torso2",
+      "parent": "Torso",
+      "head": [
+        0.0,
+        0.0994,
+        3.0229
+      ],
+      "tail": [
+        0.0,
+        0.0901,
+        3.0228
+      ]
+    },
+    {
+      "name": "Torso3",
+      "parent": "Torso2",
+      "head": [
+        0.0,
+        -0.8309,
+        3.0139
+      ],
+      "tail": [
+        0.0,
+        -0.8414,
+        3.0142
+      ]
+    },
+    {
+      "name": "Neck1",
+      "parent": "Torso3",
+      "head": [
+        -0.0,
+        -1.8857,
+        3.0467
+      ],
+      "tail": [
+        -0.0,
+        -1.8909,
+        3.0497
+      ]
+    },
+    {
+      "name": "Neck2",
+      "parent": "Neck1",
+      "head": [
+        -0.0,
+        -2.4085,
+        3.341
+      ],
+      "tail": [
+        -0.0,
+        -2.4154,
+        3.3432
+      ]
+    },
+    {
+      "name": "Neck3",
+      "parent": "Neck2",
+      "head": [
+        -0.0,
+        -3.1006,
+        3.5516
+      ],
+      "tail": [
+        -0.0,
+        -3.1094,
+        3.5546
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck3",
+      "head": [
+        -0.0,
+        -3.9831,
+        3.8519
+      ],
+      "tail": [
+        -0.0,
+        -3.9899,
+        3.8455
+      ]
+    },
+    {
+      "name": "FrontShoulder.L",
+      "parent": "Torso2",
+      "head": [
+        0.4134,
+        -1.9268,
+        2.5344
+      ],
+      "tail": [
+        0.4227,
+        -1.9268,
+        2.5356
+      ]
+    },
+    {
+      "name": "FrontUpperLeg.L",
+      "parent": "FrontShoulder.L",
+      "head": [
+        0.6115,
+        -1.9268,
+        2.5605
+      ],
+      "tail": [
+        0.6115,
+        -1.9277,
+        2.5467
+      ]
+    },
+    {
+      "name": "FrontLowerLeg.L",
+      "parent": "FrontUpperLeg.L",
+      "head": [
+        0.6115,
+        -2.0127,
+        1.1785
+      ],
+      "tail": [
+        0.6115,
+        -2.011,
+        1.1647
+      ]
+    },
+    {
+      "name": "FrontShoulder.R",
+      "parent": "Torso2",
+      "head": [
+        -0.4134,
+        -1.9268,
+        2.5344
+      ],
+      "tail": [
+        -0.4227,
+        -1.9268,
+        2.5356
+      ]
+    },
+    {
+      "name": "FrontUpperLeg.R",
+      "parent": "FrontShoulder.R",
+      "head": [
+        -0.6115,
+        -1.9268,
+        2.5605
+      ],
+      "tail": [
+        -0.6115,
+        -1.9277,
+        2.5467
+      ]
+    },
+    {
+      "name": "FrontLowerLeg.R",
+      "parent": "FrontUpperLeg.R",
+      "head": [
+        -0.6115,
+        -2.0127,
+        1.1785
+      ],
+      "tail": [
+        -0.6115,
+        -2.011,
+        1.1647
+      ]
+    },
+    {
+      "name": "BackShoulder.L",
+      "parent": "Back",
+      "head": [
+        0.2398,
+        1.948,
+        3.1601
+      ],
+      "tail": [
+        0.2475,
+        1.948,
+        3.1607
+      ]
+    },
+    {
+      "name": "BackLeg.L",
+      "parent": "BackShoulder.L",
+      "head": [
+        0.5699,
+        1.948,
+        3.1861
+      ],
+      "tail": [
+        0.5699,
+        1.9449,
+        3.1763
+      ]
+    },
+    {
+      "name": "BackUpperLeg.L",
+      "parent": "BackLeg.L",
+      "head": [
+        0.5699,
+        1.6431,
+        2.2021
+      ],
+      "tail": [
+        0.5699,
+        1.6521,
+        2.1933
+      ]
+    },
+    {
+      "name": "BackLowerLeg.L",
+      "parent": "BackUpperLeg.L",
+      "head": [
+        0.5699,
+        2.5374,
+        1.3253
+      ],
+      "tail": [
+        0.5699,
+        2.5356,
+        1.3129
+      ]
+    },
+    {
+      "name": "BackShoulder.R",
+      "parent": "Back",
+      "head": [
+        -0.2398,
+        1.948,
+        3.1601
+      ],
+      "tail": [
+        -0.2475,
+        1.948,
+        3.1607
+      ]
+    },
+    {
+      "name": "BackLeg.R",
+      "parent": "BackShoulder.R",
+      "head": [
+        -0.5699,
+        1.948,
+        3.1861
+      ],
+      "tail": [
+        -0.5699,
+        1.9449,
+        3.1763
+      ]
+    },
+    {
+      "name": "BackUpperLeg.R",
+      "parent": "BackLeg.R",
+      "head": [
+        -0.5699,
+        1.6431,
+        2.2021
+      ],
+      "tail": [
+        -0.5699,
+        1.6521,
+        2.1933
+      ]
+    },
+    {
+      "name": "BackLowerLeg.R",
+      "parent": "BackUpperLeg.R",
+      "head": [
+        -0.5699,
+        2.5374,
+        1.3253
+      ],
+      "tail": [
+        -0.5699,
+        2.5356,
+        1.3129
+      ]
+    },
+    {
+      "name": "Tail1",
+      "parent": "Back",
+      "head": [
+        0.0,
+        2.2924,
+        3.9759
+      ],
+      "tail": [
+        0.0,
+        2.2991,
+        3.9797
+      ]
+    },
+    {
+      "name": "Tail2",
+      "parent": "Tail1",
+      "head": [
+        0.0,
+        2.5636,
+        4.1262
+      ],
+      "tail": [
+        0.0,
+        2.5698,
+        4.1217
+      ]
+    },
+    {
+      "name": "Tail3",
+      "parent": "Tail2",
+      "head": [
+        0.0,
+        2.784,
+        3.9638
+      ],
+      "tail": [
+        0.0,
+        2.7854,
+        3.9597
+      ]
+    },
+    {
+      "name": "Tail4",
+      "parent": "Tail3",
+      "head": [
+        0.0,
+        2.9208,
+        3.5593
+      ],
+      "tail": [
+        0.0,
+        2.9205,
+        3.5551
+      ]
+    },
+    {
+      "name": "Tail5",
+      "parent": "Tail4",
+      "head": [
+        0.0,
+        2.8982,
+        3.2483
+      ],
+      "tail": [
+        0.0,
+        2.898,
+        3.244
+      ]
+    },
+    {
+      "name": "Tail6",
+      "parent": "Tail5",
+      "head": [
+        0.0,
+        2.8866,
+        2.9028
+      ],
+      "tail": [
+        0.0,
+        2.8868,
+        2.8979
+      ]
+    },
+    {
+      "name": "Tail7",
+      "parent": "Tail6",
+      "head": [
+        0.0,
+        2.9031,
+        2.4144
+      ],
+      "tail": [
+        0.0,
+        2.9034,
+        2.4095
+      ]
+    },
+    {
+      "name": "PoleTargetBack.L",
+      "parent": "Body",
+      "head": [
+        0.611,
+        -5.207,
+        0.901
+      ],
+      "tail": [
+        0.611,
+        -5.207,
+        0.9393
+      ]
+    },
+    {
+      "name": "PoleTarget.L",
+      "parent": "Body",
+      "head": [
+        0.6115,
+        -4.6509,
+        0.9048
+      ],
+      "tail": [
+        0.6115,
+        -4.6509,
+        0.9431
+      ]
+    },
+    {
+      "name": "PoleTargetBack.R",
+      "parent": "Body",
+      "head": [
+        -0.611,
+        -5.207,
+        0.901
+      ],
+      "tail": [
+        -0.611,
+        -5.207,
+        0.9393
+      ]
+    },
+    {
+      "name": "PoleTarget.R",
+      "parent": "Body",
+      "head": [
+        -0.6115,
+        -4.6509,
+        0.9048
+      ],
+      "tail": [
+        -0.6115,
+        -4.6509,
+        0.9431
+      ]
+    },
+    {
+      "name": "IKBackLeg.L",
+      "parent": null,
+      "head": [
+        0.5699,
+        2.4059,
+        0.3936
+      ],
+      "tail": [
+        0.5699,
+        2.3967,
+        0.3703
+      ]
+    },
+    {
+      "name": "FFB.L",
+      "parent": "IKBackLeg.L",
+      "head": [
+        0.5699,
+        2.3071,
+        0.1433
+      ],
+      "tail": [
+        0.5699,
+        2.2988,
+        0.1196
+      ]
+    },
+    {
+      "name": "IKFrontLeg.L",
+      "parent": null,
+      "head": [
+        0.6115,
+        -1.9186,
+        0.3936
+      ],
+      "tail": [
+        0.6115,
+        -1.9261,
+        0.3745
+      ]
+    },
+    {
+      "name": "FF.L",
+      "parent": "IKFrontLeg.L",
+      "head": [
+        0.6115,
+        -2.0174,
+        0.1433
+      ],
+      "tail": [
+        0.6115,
+        -2.0242,
+        0.1239
+      ]
+    },
+    {
+      "name": "IKBackLeg.R",
+      "parent": null,
+      "head": [
+        -0.5699,
+        2.4059,
+        0.3936
+      ],
+      "tail": [
+        -0.5699,
+        2.3967,
+        0.3703
+      ]
+    },
+    {
+      "name": "FFB.R",
+      "parent": "IKBackLeg.R",
+      "head": [
+        -0.5699,
+        2.3071,
+        0.1433
+      ],
+      "tail": [
+        -0.5699,
+        2.2988,
+        0.1196
+      ]
+    },
+    {
+      "name": "IKFrontLeg.R",
+      "parent": null,
+      "head": [
+        -0.6115,
+        -1.9186,
+        0.3936
+      ],
+      "tail": [
+        -0.6115,
+        -1.9261,
+        0.3745
+      ]
+    },
+    {
+      "name": "FF.R",
+      "parent": "IKFrontLeg.R",
+      "head": [
+        -0.6115,
+        -2.0174,
+        0.1433
+      ],
+      "tail": [
+        -0.6115,
+        -2.0242,
+        0.1239
+      ]
+    }
+  ],
+  "combined_glb": "bull_quaternius.glb",
+  "combined_glb_kb": 617.7,
+  "animations": [
+    {
+      "name": "attack_headbutt_animalarmature",
+      "file": "animations/attack_headbutt_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 52.0,
+      "moving_samplers": 24
+    },
+    {
+      "name": "attack_kick_animalarmature",
+      "file": "animations/attack_kick_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 53.9,
+      "moving_samplers": 31
+    },
+    {
+      "name": "death_animalarmature",
+      "file": "animations/death_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 55.0,
+      "moving_samplers": 34
+    },
+    {
+      "name": "eating_animalarmature",
+      "file": "animations/eating_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 144,
+      "duration_sec_24fps": 6.0,
+      "size_kb": 93.6,
+      "moving_samplers": 23
+    },
+    {
+      "name": "gallop_animalarmature",
+      "file": "animations/gallop_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 14,
+      "duration_sec_24fps": 0.58,
+      "size_kb": 50.0,
+      "moving_samplers": 36
+    },
+    {
+      "name": "gallop_jump_animalarmature",
+      "file": "animations/gallop_jump_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 62.4,
+      "moving_samplers": 39
+    },
+    {
+      "name": "idle_2_animalarmature",
+      "file": "animations/idle_2_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 73.4,
+      "moving_samplers": 25
+    },
+    {
+      "name": "idle_animalarmature",
+      "file": "animations/idle_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 73.4,
+      "moving_samplers": 25
+    },
+    {
+      "name": "idle_headlow_animalarmature",
+      "file": "animations/idle_headlow_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 74.3,
+      "moving_samplers": 26
+    },
+    {
+      "name": "idle_hitreact_left_animalarmature",
+      "file": "animations/idle_hitreact_left_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 48.3,
+      "moving_samplers": 23
+    },
+    {
+      "name": "jump_toidle_animalarmature",
+      "file": "animations/jump_toidle_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 41,
+      "duration_sec_24fps": 1.71,
+      "size_kb": 65.8,
+      "moving_samplers": 39
+    },
+    {
+      "name": "walk_animalarmature",
+      "file": "animations/walk_animalarmature.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 57.2,
+      "moving_samplers": 35
+    }
+  ],
+  "skipped_static_clips": []
+}

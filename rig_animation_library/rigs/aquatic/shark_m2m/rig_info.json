@@ -1,0 +1,553 @@
+{
+  "rig_id": "shark_m2m",
+  "group": "aquatic",
+  "description": "Mesh2Motion 33-bone swimming aquatic rig with horizontal/vertical swim, bite, idle, hit, dead floating.",
+  "best_for": "Sharks, fish, koi, whales, dolphins, sea serpents, swimming creatures",
+  "source_repo": "Mesh2Motion/mesh2motion-app & mesh2motion-assets",
+  "source_donor_slug": "shark",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.4022,
+      -2.5354,
+      -0.966
+    ],
+    "max": [
+      1.4022,
+      3.5652,
+      0.2637
+    ],
+    "size": [
+      2.8044,
+      6.1006,
+      1.2297
+    ]
+  },
+  "bone_count": 33,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.55,
+        0.0
+      ]
+    },
+    {
+      "name": "pelvis",
+      "parent": "root",
+      "head": [
+        0.0,
+        -0.5372,
+        0.1181
+      ],
+      "tail": [
+        0.0,
+        -0.4177,
+        0.1152
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "pelvis",
+      "head": [
+        0.0,
+        -0.5543,
+        0.2364
+      ],
+      "tail": [
+        -0.0,
+        -0.7444,
+        0.2637
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "head": [
+        -0.0,
+        -0.7444,
+        0.2637
+      ],
+      "tail": [
+        0.0,
+        -1.6438,
+        0.1931
+      ]
+    },
+    {
+      "name": "head_tip",
+      "parent": "head",
+      "head": [
+        0.0,
+        -1.6438,
+        0.1931
+      ],
+      "tail": [
+        0.0,
+        -2.5354,
+        0.0566
+      ]
+    },
+    {
+      "name": "mouth_base",
+      "parent": "neck",
+      "head": [
+        0.0,
+        -0.7444,
+        0.2637
+      ],
+      "tail": [
+        0.0,
+        -0.8513,
+        -0.0732
+      ]
+    },
+    {
+      "name": "mouth_1",
+      "parent": "mouth_base",
+      "head": [
+        0.0,
+        -0.8513,
+        -0.0732
+      ],
+      "tail": [
+        0.0,
+        -1.3096,
+        -0.5649
+      ]
+    },
+    {
+      "name": "mouth_tip",
+      "parent": "mouth_1",
+      "head": [
+        0.0,
+        -1.3096,
+        -0.5649
+      ],
+      "tail": [
+        0.0,
+        -1.8608,
+        -0.9496
+      ]
+    },
+    {
+      "name": "tail_1",
+      "parent": "pelvis",
+      "head": [
+        0.0,
+        -0.2084,
+        0.1102
+      ],
+      "tail": [
+        0.0,
+        0.1529,
+        0.0993
+      ]
+    },
+    {
+      "name": "front_fin_0_l",
+      "parent": "tail_1",
+      "head": [
+        -0.0,
+        0.1529,
+        0.0993
+      ],
+      "tail": [
+        0.4714,
+        0.0797,
+        -0.3272
+      ]
+    },
+    {
+      "name": "front_fin_1_l",
+      "parent": "front_fin_0_l",
+      "head": [
+        0.4714,
+        0.0797,
+        -0.3272
+      ],
+      "tail": [
+        0.7335,
+        0.1188,
+        -0.4602
+      ]
+    },
+    {
+      "name": "front_fin_2_l",
+      "parent": "front_fin_1_l",
+      "head": [
+        0.7335,
+        0.1188,
+        -0.4602
+      ],
+      "tail": [
+        1.0778,
+        0.1853,
+        -0.6988
+      ]
+    },
+    {
+      "name": "front_fin_tip_l",
+      "parent": "front_fin_2_l",
+      "head": [
+        1.0778,
+        0.1853,
+        -0.6988
+      ],
+      "tail": [
+        1.4022,
+        0.2428,
+        -0.966
+      ]
+    },
+    {
+      "name": "front_fin_0_r",
+      "parent": "tail_1",
+      "head": [
+        0.0,
+        0.1529,
+        0.0993
+      ],
+      "tail": [
+        -0.4714,
+        0.0797,
+        -0.3272
+      ]
+    },
+    {
+      "name": "front_fin_1_r",
+      "parent": "front_fin_0_r",
+      "head": [
+        -0.4714,
+        0.0797,
+        -0.3272
+      ],
+      "tail": [
+        -0.7335,
+        0.1188,
+        -0.4602
+      ]
+    },
+    {
+      "name": "front_fin_2_r",
+      "parent": "front_fin_1_r",
+      "head": [
+        -0.7335,
+        0.1188,
+        -0.4602
+      ],
+      "tail": [
+        -1.0778,
+        0.1853,
+        -0.6988
+      ]
+    },
+    {
+      "name": "front_fin_tip_r",
+      "parent": "front_fin_2_r",
+      "head": [
+        -1.0778,
+        0.1853,
+        -0.6988
+      ],
+      "tail": [
+        -1.4022,
+        0.2428,
+        -0.966
+      ]
+    },
+    {
+      "name": "tail_2",
+      "parent": "tail_1",
+      "head": [
+        0.0,
+        0.1529,
+        0.0993
+      ],
+      "tail": [
+        0.0,
+        0.6338,
+        0.0776
+      ]
+    },
+    {
+      "name": "tail_3",
+      "parent": "tail_2",
+      "head": [
+        0.0,
+        0.6338,
+        0.0776
+      ],
+      "tail": [
+        0.0042,
+        1.1704,
+        0.0585
+      ]
+    },
+    {
+      "name": "tail_4",
+      "parent": "tail_3",
+      "head": [
+        0.0042,
+        1.1704,
+        0.0585
+      ],
+      "tail": [
+        -0.0,
+        1.6092,
+        0.0286
+      ]
+    },
+    {
+      "name": "back_fin_0_l",
+      "parent": "tail_4",
+      "head": [
+        0.0,
+        1.6092,
+        0.0286
+      ],
+      "tail": [
+        0.2991,
+        1.8075,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_1_l",
+      "parent": "back_fin_0_l",
+      "head": [
+        0.2991,
+        1.8075,
+        -0.2094
+      ],
+      "tail": [
+        0.451,
+        1.8327,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_2_l",
+      "parent": "back_fin_1_l",
+      "head": [
+        0.451,
+        1.8327,
+        -0.2094
+      ],
+      "tail": [
+        0.6124,
+        1.8553,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_tip_l",
+      "parent": "back_fin_2_l",
+      "head": [
+        0.6124,
+        1.8553,
+        -0.2094
+      ],
+      "tail": [
+        0.7749,
+        1.8673,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_0_r",
+      "parent": "tail_4",
+      "head": [
+        0.0,
+        1.6092,
+        0.0286
+      ],
+      "tail": [
+        -0.2991,
+        1.8075,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_1_r",
+      "parent": "back_fin_0_r",
+      "head": [
+        -0.2991,
+        1.8075,
+        -0.2094
+      ],
+      "tail": [
+        -0.451,
+        1.8327,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_2_r",
+      "parent": "back_fin_1_r",
+      "head": [
+        -0.451,
+        1.8327,
+        -0.2094
+      ],
+      "tail": [
+        -0.6124,
+        1.8553,
+        -0.2094
+      ]
+    },
+    {
+      "name": "back_fin_tip_r",
+      "parent": "back_fin_2_r",
+      "head": [
+        -0.6124,
+        1.8553,
+        -0.2094
+      ],
+      "tail": [
+        -0.7749,
+        1.8673,
+        -0.2094
+      ]
+    },
+    {
+      "name": "tail_5",
+      "parent": "tail_4",
+      "head": [
+        -0.0,
+        1.6092,
+        0.0286
+      ],
+      "tail": [
+        -0.0,
+        2.0983,
+        0.0042
+      ]
+    },
+    {
+      "name": "tail_6",
+      "parent": "tail_5",
+      "head": [
+        -0.0,
+        2.0983,
+        0.0042
+      ],
+      "tail": [
+        -0.0,
+        2.5792,
+        -0.023
+      ]
+    },
+    {
+      "name": "tail_7",
+      "parent": "tail_6",
+      "head": [
+        -0.0,
+        2.5792,
+        -0.023
+      ],
+      "tail": [
+        -0.0,
+        2.8699,
+        -0.0447
+      ]
+    },
+    {
+      "name": "tail_8",
+      "parent": "tail_7",
+      "head": [
+        -0.0,
+        2.8699,
+        -0.0447
+      ],
+      "tail": [
+        -0.0,
+        3.2177,
+        -0.0529
+      ]
+    },
+    {
+      "name": "tail_tip",
+      "parent": "tail_8",
+      "head": [
+        -0.0,
+        3.2177,
+        -0.0529
+      ],
+      "tail": [
+        -0.0,
+        3.5652,
+        -0.0685
+      ]
+    }
+  ],
+  "combined_glb": "shark_m2m.glb",
+  "combined_glb_kb": 219.4,
+  "animations": [
+    {
+      "name": "bite",
+      "file": "animations/bite.glb",
+      "frame_start": 0,
+      "frame_end": 71,
+      "duration_sec_24fps": 2.96,
+      "size_kb": 48.1,
+      "moving_samplers": 13
+    },
+    {
+      "name": "dead_floating",
+      "file": "animations/dead_floating.glb",
+      "frame_start": 0,
+      "frame_end": 79,
+      "duration_sec_24fps": 3.29,
+      "size_kb": 46.0,
+      "moving_samplers": 10
+    },
+    {
+      "name": "hit",
+      "file": "animations/hit.glb",
+      "frame_start": 0,
+      "frame_end": 19,
+      "duration_sec_24fps": 0.79,
+      "size_kb": 37.2,
+      "moving_samplers": 12
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 43.8,
+      "moving_samplers": 11
+    },
+    {
+      "name": "swim_horizontal",
+      "file": "animations/swim_horizontal.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 40.1,
+      "moving_samplers": 13
+    },
+    {
+      "name": "swim_vertical",
+      "file": "animations/swim_vertical.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 53.6,
+      "moving_samplers": 16
+    }
+  ],
+  "skipped_static_clips": []
+}

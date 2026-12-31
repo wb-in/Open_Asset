@@ -1,0 +1,879 @@
+{
+  "rig_id": "bird_m2m",
+  "group": "bird",
+  "description": "Mesh2Motion 55-bone bird rig with flap, glide, take-off, land, hop, walk, idle, death.",
+  "best_for": "Eagles, crows, finches, cranes, owls, phoenixes, hawks, seagulls",
+  "source_repo": "Mesh2Motion/mesh2motion-app & mesh2motion-assets",
+  "source_donor_slug": "bird",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -1.6602,
+      -1.1233,
+      -0.0003
+    ],
+    "max": [
+      1.6602,
+      0.9526,
+      0.6899
+    ],
+    "size": [
+      3.3204,
+      2.076,
+      0.6902
+    ]
+  },
+  "bone_count": 55,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        -0.0,
+        -0.0013,
+        -0.0003
+      ],
+      "tail": [
+        0.0,
+        0.5084,
+        -0.0003
+      ]
+    },
+    {
+      "name": "hips",
+      "parent": "root",
+      "head": [
+        -0.0,
+        0.0835,
+        0.5023
+      ],
+      "tail": [
+        -0.0001,
+        -0.0006,
+        0.4919
+      ]
+    },
+    {
+      "name": "spine_0",
+      "parent": "hips",
+      "head": [
+        -0.0002,
+        -0.0592,
+        0.4847
+      ],
+      "tail": [
+        0.0048,
+        -0.2584,
+        0.4824
+      ]
+    },
+    {
+      "name": "spine_1",
+      "parent": "spine_0",
+      "head": [
+        0.0048,
+        -0.2584,
+        0.4824
+      ],
+      "tail": [
+        0.0048,
+        -0.379,
+        0.4922
+      ]
+    },
+    {
+      "name": "spine_2",
+      "parent": "spine_1",
+      "head": [
+        0.0049,
+        -0.4206,
+        0.4955
+      ],
+      "tail": [
+        0.0049,
+        -0.5411,
+        0.5212
+      ]
+    },
+    {
+      "name": "spine_3",
+      "parent": "spine_2",
+      "head": [
+        0.0049,
+        -0.5411,
+        0.5212
+      ],
+      "tail": [
+        0.0049,
+        -0.6885,
+        0.5718
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "spine_3",
+      "head": [
+        0.0049,
+        -0.6885,
+        0.5718
+      ],
+      "tail": [
+        0.0049,
+        -0.8493,
+        0.5596
+      ]
+    },
+    {
+      "name": "mouth_upper",
+      "parent": "head",
+      "head": [
+        0.0049,
+        -0.8493,
+        0.5596
+      ],
+      "tail": [
+        0.0049,
+        -0.9297,
+        0.5444
+      ]
+    },
+    {
+      "name": "mouth_lower",
+      "parent": "mouth_upper",
+      "head": [
+        0.0049,
+        -0.8722,
+        0.4811
+      ],
+      "tail": [
+        0.0049,
+        -0.9999,
+        0.4362
+      ]
+    },
+    {
+      "name": "mouth_lower_tip",
+      "parent": "mouth_lower",
+      "head": [
+        0.0049,
+        -0.9999,
+        0.4362
+      ],
+      "tail": [
+        0.0049,
+        -1.1233,
+        0.3807
+      ]
+    },
+    {
+      "name": "mouth_upper_tip",
+      "parent": "mouth_upper",
+      "head": [
+        0.0049,
+        -1.0356,
+        0.5244
+      ],
+      "tail": [
+        0.0049,
+        -1.1166,
+        0.5131
+      ]
+    },
+    {
+      "name": "wing_1_L",
+      "parent": "spine_1",
+      "head": [
+        0.1039,
+        -0.324,
+        0.4594
+      ],
+      "tail": [
+        0.3914,
+        -0.2252,
+        0.6581
+      ]
+    },
+    {
+      "name": "wing_2_L",
+      "parent": "wing_1_L",
+      "head": [
+        0.3914,
+        -0.2252,
+        0.6581
+      ],
+      "tail": [
+        0.5317,
+        -0.2549,
+        0.668
+      ]
+    },
+    {
+      "name": "wing_3_L",
+      "parent": "wing_2_L",
+      "head": [
+        0.6255,
+        -0.2748,
+        0.6747
+      ],
+      "tail": [
+        0.744,
+        -0.2238,
+        0.6711
+      ]
+    },
+    {
+      "name": "wing_4_L",
+      "parent": "wing_3_L",
+      "head": [
+        1.108,
+        -0.0671,
+        0.6601
+      ],
+      "tail": [
+        1.1996,
+        0.0,
+        0.6468
+      ]
+    },
+    {
+      "name": "wing_5_L",
+      "parent": "wing_4_L",
+      "head": [
+        1.3308,
+        0.0961,
+        0.6277
+      ],
+      "tail": [
+        1.4117,
+        0.1723,
+        0.6179
+      ]
+    },
+    {
+      "name": "wing_feather_4_1_L",
+      "parent": "wing_5_L",
+      "head": [
+        1.2538,
+        0.1633,
+        0.6725
+      ],
+      "tail": [
+        1.1679,
+        0.3138,
+        0.6709
+      ]
+    },
+    {
+      "name": "wing_feather_4_2_L",
+      "parent": "wing_feather_4_1_L",
+      "head": [
+        1.1679,
+        0.3138,
+        0.6709
+      ],
+      "tail": [
+        1.1083,
+        0.4766,
+        0.6709
+      ]
+    },
+    {
+      "name": "wing_tip_L",
+      "parent": "wing_5_L",
+      "head": [
+        1.5748,
+        0.3259,
+        0.5982
+      ],
+      "tail": [
+        1.6602,
+        0.396,
+        0.5827
+      ]
+    },
+    {
+      "name": "wing_feather_3_1_L",
+      "parent": "wing_4_L",
+      "head": [
+        1.0397,
+        0.0245,
+        0.6642
+      ],
+      "tail": [
+        0.9312,
+        0.185,
+        0.6626
+      ]
+    },
+    {
+      "name": "wing_feather_3_2_L",
+      "parent": "wing_feather_3_1_L",
+      "head": [
+        0.9312,
+        0.185,
+        0.6626
+      ],
+      "tail": [
+        0.8108,
+        0.3369,
+        0.6626
+      ]
+    },
+    {
+      "name": "wing_feather_2_1_L",
+      "parent": "wing_3_L",
+      "head": [
+        0.6032,
+        -0.1486,
+        0.6899
+      ],
+      "tail": [
+        0.6332,
+        0.1067,
+        0.6894
+      ]
+    },
+    {
+      "name": "wing_feather_2_2_L",
+      "parent": "wing_feather_2_1_L",
+      "head": [
+        0.6332,
+        0.1067,
+        0.6894
+      ],
+      "tail": [
+        0.6808,
+        0.3593,
+        0.6894
+      ]
+    },
+    {
+      "name": "wing_feather_1_1_L",
+      "parent": "wing_2_L",
+      "head": [
+        0.3311,
+        -0.0946,
+        0.6581
+      ],
+      "tail": [
+        0.3475,
+        0.1702,
+        0.6581
+      ]
+    },
+    {
+      "name": "wing_feather_1_2_L",
+      "parent": "wing_feather_1_1_L",
+      "head": [
+        0.3475,
+        0.1702,
+        0.6581
+      ],
+      "tail": [
+        0.3392,
+        0.4354,
+        0.6581
+      ]
+    },
+    {
+      "name": "wing_1_R",
+      "parent": "spine_1",
+      "head": [
+        -0.1039,
+        -0.324,
+        0.4594
+      ],
+      "tail": [
+        -0.3914,
+        -0.2252,
+        0.6581
+      ]
+    },
+    {
+      "name": "wing_2_R",
+      "parent": "wing_1_R",
+      "head": [
+        -0.3914,
+        -0.2252,
+        0.6581
+      ],
+      "tail": [
+        -0.5317,
+        -0.2549,
+        0.668
+      ]
+    },
+    {
+      "name": "wing_3_R",
+      "parent": "wing_2_R",
+      "head": [
+        -0.6255,
+        -0.2748,
+        0.6747
+      ],
+      "tail": [
+        -0.7439,
+        -0.2236,
+        0.6711
+      ]
+    },
+    {
+      "name": "wing_4_R",
+      "parent": "wing_3_R",
+      "head": [
+        -1.109,
+        -0.0659,
+        0.6601
+      ],
+      "tail": [
+        -1.2002,
+        0.001,
+        0.6468
+      ]
+    },
+    {
+      "name": "wing_5_R",
+      "parent": "wing_4_R",
+      "head": [
+        -1.3317,
+        0.0974,
+        0.6277
+      ],
+      "tail": [
+        -1.4126,
+        0.1734,
+        0.6179
+      ]
+    },
+    {
+      "name": "wing_feather_4_1_R",
+      "parent": "wing_5_R",
+      "head": [
+        -1.2538,
+        0.1633,
+        0.6725
+      ],
+      "tail": [
+        -1.1679,
+        0.3138,
+        0.6709
+      ]
+    },
+    {
+      "name": "wing_feather_4_2_R",
+      "parent": "wing_feather_4_1_R",
+      "head": [
+        -1.1679,
+        0.3138,
+        0.6709
+      ],
+      "tail": [
+        -1.1083,
+        0.4766,
+        0.6709
+      ]
+    },
+    {
+      "name": "wing_tip_R",
+      "parent": "wing_5_R",
+      "head": [
+        -1.5748,
+        0.3259,
+        0.5982
+      ],
+      "tail": [
+        -1.6602,
+        0.3959,
+        0.5827
+      ]
+    },
+    {
+      "name": "wing_feather_3_1_R",
+      "parent": "wing_4_R",
+      "head": [
+        -1.0397,
+        0.0245,
+        0.6642
+      ],
+      "tail": [
+        -0.9312,
+        0.185,
+        0.6626
+      ]
+    },
+    {
+      "name": "wing_feather_3_2_R",
+      "parent": "wing_feather_3_1_R",
+      "head": [
+        -0.9312,
+        0.185,
+        0.6626
+      ],
+      "tail": [
+        -0.8108,
+        0.3369,
+        0.6626
+      ]
+    },
+    {
+      "name": "wing_feather_2_1_R",
+      "parent": "wing_3_R",
+      "head": [
+        -0.6032,
+        -0.1486,
+        0.6899
+      ],
+      "tail": [
+        -0.6332,
+        0.1067,
+        0.6894
+      ]
+    },
+    {
+      "name": "wing_feather_2_2_R",
+      "parent": "wing_feather_2_1_R",
+      "head": [
+        -0.6332,
+        0.1067,
+        0.6894
+      ],
+      "tail": [
+        -0.6808,
+        0.3593,
+        0.6894
+      ]
+    },
+    {
+      "name": "wing_feather_1_1_R",
+      "parent": "wing_2_R",
+      "head": [
+        -0.3311,
+        -0.0946,
+        0.6581
+      ],
+      "tail": [
+        -0.3475,
+        0.1702,
+        0.6581
+      ]
+    },
+    {
+      "name": "wing_feather_1_2_R",
+      "parent": "wing_feather_1_1_R",
+      "head": [
+        -0.3475,
+        0.1702,
+        0.6581
+      ],
+      "tail": [
+        -0.3392,
+        0.4354,
+        0.6581
+      ]
+    },
+    {
+      "name": "tail_1",
+      "parent": "hips",
+      "head": [
+        -0.0,
+        0.2634,
+        0.5265
+      ],
+      "tail": [
+        -0.0,
+        0.4232,
+        0.5619
+      ]
+    },
+    {
+      "name": "tail_2",
+      "parent": "tail_1",
+      "head": [
+        -0.0,
+        0.4232,
+        0.5619
+      ],
+      "tail": [
+        -0.0,
+        0.5986,
+        0.5862
+      ]
+    },
+    {
+      "name": "tail_3",
+      "parent": "tail_2",
+      "head": [
+        -0.0,
+        0.5986,
+        0.5862
+      ],
+      "tail": [
+        -0.0,
+        0.7756,
+        0.5785
+      ]
+    },
+    {
+      "name": "tail_tip",
+      "parent": "tail_3",
+      "head": [
+        -0.0,
+        0.7756,
+        0.5785
+      ],
+      "tail": [
+        0.0,
+        0.9526,
+        0.5774
+      ]
+    },
+    {
+      "name": "UpperLeg_L",
+      "parent": "hips",
+      "head": [
+        0.016,
+        0.1428,
+        0.444
+      ],
+      "tail": [
+        0.1158,
+        0.0825,
+        0.3992
+      ]
+    },
+    {
+      "name": "LowerLeg_L",
+      "parent": "UpperLeg_L",
+      "head": [
+        0.1158,
+        0.0825,
+        0.3992
+      ],
+      "tail": [
+        0.0857,
+        0.1983,
+        0.2303
+      ]
+    },
+    {
+      "name": "AnkleLeg_L",
+      "parent": "LowerLeg_L",
+      "head": [
+        0.0857,
+        0.1983,
+        0.2303
+      ],
+      "tail": [
+        0.0857,
+        0.0634,
+        0.0285
+      ]
+    },
+    {
+      "name": "Foot_L",
+      "parent": "AnkleLeg_L",
+      "head": [
+        0.0857,
+        0.0634,
+        0.0285
+      ],
+      "tail": [
+        0.0857,
+        -0.0526,
+        0.021
+      ]
+    },
+    {
+      "name": "Toes_L",
+      "parent": "Foot_L",
+      "head": [
+        0.0857,
+        -0.0526,
+        0.021
+      ],
+      "tail": [
+        0.0857,
+        -0.1589,
+        0.0164
+      ]
+    },
+    {
+      "name": "Toes_tip_L",
+      "parent": "Toes_L",
+      "head": [
+        0.0857,
+        -0.1589,
+        0.0164
+      ],
+      "tail": [
+        0.0857,
+        -0.2653,
+        0.0146
+      ]
+    },
+    {
+      "name": "UpperLeg_R",
+      "parent": "hips",
+      "head": [
+        -0.016,
+        0.1428,
+        0.444
+      ],
+      "tail": [
+        -0.1158,
+        0.0825,
+        0.3992
+      ]
+    },
+    {
+      "name": "LowerLeg_R",
+      "parent": "UpperLeg_R",
+      "head": [
+        -0.1158,
+        0.0825,
+        0.3992
+      ],
+      "tail": [
+        -0.0857,
+        0.1983,
+        0.2303
+      ]
+    },
+    {
+      "name": "AnkleLeg_R",
+      "parent": "LowerLeg_R",
+      "head": [
+        -0.0857,
+        0.1983,
+        0.2303
+      ],
+      "tail": [
+        -0.0857,
+        0.0634,
+        0.0285
+      ]
+    },
+    {
+      "name": "Foot_R",
+      "parent": "AnkleLeg_R",
+      "head": [
+        -0.0857,
+        0.0634,
+        0.0285
+      ],
+      "tail": [
+        -0.0857,
+        -0.0526,
+        0.021
+      ]
+    },
+    {
+      "name": "Toes_R",
+      "parent": "Foot_R",
+      "head": [
+        -0.0857,
+        -0.0526,
+        0.021
+      ],
+      "tail": [
+        -0.0857,
+        -0.1589,
+        0.0164
+      ]
+    },
+    {
+      "name": "Toes_tip_R",
+      "parent": "Toes_R",
+      "head": [
+        -0.0857,
+        -0.1589,
+        0.0164
+      ],
+      "tail": [
+        -0.0857,
+        -0.2652,
+        0.0132
+      ]
+    }
+  ],
+  "combined_glb": "bird_m2m.glb",
+  "combined_glb_kb": 417.4,
+  "animations": [
+    {
+      "name": "death",
+      "file": "animations/death.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 76.6,
+      "moving_samplers": 33
+    },
+    {
+      "name": "flap",
+      "file": "animations/flap.glb",
+      "frame_start": 0,
+      "frame_end": 13,
+      "duration_sec_24fps": 0.54,
+      "size_kb": 60.9,
+      "moving_samplers": 24
+    },
+    {
+      "name": "glide",
+      "file": "animations/glide.glb",
+      "frame_start": 0,
+      "frame_end": 13,
+      "duration_sec_24fps": 0.54,
+      "size_kb": 59.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "hop",
+      "file": "animations/hop.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 65.7,
+      "moving_samplers": 32
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 28,
+      "duration_sec_24fps": 1.17,
+      "size_kb": 59.7,
+      "moving_samplers": 8
+    },
+    {
+      "name": "land",
+      "file": "animations/land.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 78.4,
+      "moving_samplers": 36
+    },
+    {
+      "name": "take_off",
+      "file": "animations/take_off.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 73.9,
+      "moving_samplers": 36
+    },
+    {
+      "name": "walk",
+      "file": "animations/walk.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 58.6,
+      "moving_samplers": 16
+    }
+  ],
+  "skipped_static_clips": []
+}

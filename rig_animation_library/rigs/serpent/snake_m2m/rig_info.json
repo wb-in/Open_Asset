@@ -1,0 +1,492 @@
+{
+  "rig_id": "snake_m2m",
+  "group": "serpent",
+  "description": "Mesh2Motion 28-bone serpentine rig with sidewinding, coiled, bite, dance, idle, hit, death.",
+  "best_for": "Snakes, worms, sand worms, eels, tentacle hydras, serpents",
+  "source_repo": "Mesh2Motion/mesh2motion-app & mesh2motion-assets",
+  "source_donor_slug": "snake",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.0,
+      -0.3206,
+      -0.0667
+    ],
+    "max": [
+      0.0,
+      3.8696,
+      0.1314
+    ],
+    "size": [
+      0.0,
+      4.1901,
+      0.1981
+    ]
+  },
+  "bone_count": 28,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        -0.0,
+        0.1589,
+        0.0
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "root",
+      "head": [
+        -0.0,
+        -0.0893,
+        0.1314
+      ],
+      "tail": [
+        -0.0,
+        -0.1018,
+        0.1293
+      ]
+    },
+    {
+      "name": "head_tip",
+      "parent": "head",
+      "head": [
+        -0.0,
+        -0.217,
+        0.1098
+      ],
+      "tail": [
+        -0.0,
+        -0.2296,
+        0.1095
+      ]
+    },
+    {
+      "name": "mouth_extension",
+      "parent": "head",
+      "head": [
+        0.0,
+        -0.0773,
+        0.1131
+      ],
+      "tail": [
+        0.0,
+        -0.0923,
+        0.0289
+      ]
+    },
+    {
+      "name": "mouth",
+      "parent": "mouth_extension",
+      "head": [
+        0.0,
+        -0.0923,
+        0.0289
+      ],
+      "tail": [
+        0.0,
+        -0.2048,
+        -0.0229
+      ]
+    },
+    {
+      "name": "mouth_tip",
+      "parent": "mouth",
+      "head": [
+        0.0,
+        -0.2048,
+        -0.0229
+      ],
+      "tail": [
+        0.0,
+        -0.3206,
+        -0.0667
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "head",
+      "head": [
+        0.0,
+        -0.0769,
+        0.1294
+      ],
+      "tail": [
+        0.0,
+        -0.0169,
+        0.0875
+      ]
+    },
+    {
+      "name": "tail01",
+      "parent": "neck",
+      "head": [
+        0.0,
+        -0.0169,
+        0.0875
+      ],
+      "tail": [
+        0.0,
+        0.16,
+        0.0856
+      ]
+    },
+    {
+      "name": "tail02",
+      "parent": "tail01",
+      "head": [
+        0.0,
+        0.16,
+        0.0856
+      ],
+      "tail": [
+        0.0,
+        0.353,
+        0.0796
+      ]
+    },
+    {
+      "name": "tail03",
+      "parent": "tail02",
+      "head": [
+        0.0,
+        0.353,
+        0.0796
+      ],
+      "tail": [
+        0.0,
+        0.5389,
+        0.0778
+      ]
+    },
+    {
+      "name": "tail04",
+      "parent": "tail03",
+      "head": [
+        0.0,
+        0.5389,
+        0.0778
+      ],
+      "tail": [
+        0.0,
+        0.7222,
+        0.0778
+      ]
+    },
+    {
+      "name": "tail05",
+      "parent": "tail04",
+      "head": [
+        0.0,
+        0.7222,
+        0.0778
+      ],
+      "tail": [
+        0.0,
+        0.9083,
+        0.0731
+      ]
+    },
+    {
+      "name": "tail06",
+      "parent": "tail05",
+      "head": [
+        0.0,
+        0.9083,
+        0.0731
+      ],
+      "tail": [
+        0.0,
+        1.0892,
+        0.0686
+      ]
+    },
+    {
+      "name": "tail07",
+      "parent": "tail06",
+      "head": [
+        0.0,
+        1.0892,
+        0.0686
+      ],
+      "tail": [
+        0.0,
+        1.2641,
+        0.0664
+      ]
+    },
+    {
+      "name": "tail08",
+      "parent": "tail07",
+      "head": [
+        0.0,
+        1.2641,
+        0.0664
+      ],
+      "tail": [
+        0.0,
+        1.4574,
+        0.0643
+      ]
+    },
+    {
+      "name": "tail09",
+      "parent": "tail08",
+      "head": [
+        0.0,
+        1.4574,
+        0.0643
+      ],
+      "tail": [
+        0.0,
+        1.6366,
+        0.0666
+      ]
+    },
+    {
+      "name": "tail10",
+      "parent": "tail09",
+      "head": [
+        0.0,
+        1.6366,
+        0.0666
+      ],
+      "tail": [
+        0.0,
+        1.8207,
+        0.0664
+      ]
+    },
+    {
+      "name": "tail11",
+      "parent": "tail10",
+      "head": [
+        0.0,
+        1.8207,
+        0.0664
+      ],
+      "tail": [
+        0.0,
+        2.0116,
+        0.0584
+      ]
+    },
+    {
+      "name": "tail12",
+      "parent": "tail11",
+      "head": [
+        0.0,
+        2.0116,
+        0.0584
+      ],
+      "tail": [
+        0.0,
+        2.1955,
+        0.069
+      ]
+    },
+    {
+      "name": "tail13",
+      "parent": "tail12",
+      "head": [
+        0.0,
+        2.1955,
+        0.069
+      ],
+      "tail": [
+        0.0,
+        2.3795,
+        0.0688
+      ]
+    },
+    {
+      "name": "tail14",
+      "parent": "tail13",
+      "head": [
+        0.0,
+        2.3795,
+        0.0688
+      ],
+      "tail": [
+        0.0,
+        2.5647,
+        0.0698
+      ]
+    },
+    {
+      "name": "tail15",
+      "parent": "tail14",
+      "head": [
+        0.0,
+        2.5647,
+        0.0698
+      ],
+      "tail": [
+        0.0,
+        2.7438,
+        0.069
+      ]
+    },
+    {
+      "name": "tail16",
+      "parent": "tail15",
+      "head": [
+        0.0,
+        2.7438,
+        0.069
+      ],
+      "tail": [
+        0.0,
+        2.9279,
+        0.0688
+      ]
+    },
+    {
+      "name": "tail17",
+      "parent": "tail16",
+      "head": [
+        0.0,
+        2.9279,
+        0.0688
+      ],
+      "tail": [
+        0.0,
+        3.1214,
+        0.0713
+      ]
+    },
+    {
+      "name": "tail18",
+      "parent": "tail17",
+      "head": [
+        0.0,
+        3.1214,
+        0.0713
+      ],
+      "tail": [
+        0.0,
+        3.3074,
+        0.0706
+      ]
+    },
+    {
+      "name": "tail19",
+      "parent": "tail18",
+      "head": [
+        0.0,
+        3.3074,
+        0.0706
+      ],
+      "tail": [
+        0.0,
+        3.4687,
+        0.0674
+      ]
+    },
+    {
+      "name": "tail20",
+      "parent": "tail19",
+      "head": [
+        0.0,
+        3.4687,
+        0.0674
+      ],
+      "tail": [
+        0.0,
+        3.6676,
+        0.0329
+      ]
+    },
+    {
+      "name": "tail_tip",
+      "parent": "tail20",
+      "head": [
+        0.0,
+        3.6676,
+        0.0329
+      ],
+      "tail": [
+        0.0,
+        3.8696,
+        0.0305
+      ]
+    }
+  ],
+  "combined_glb": "snake_m2m.glb",
+  "combined_glb_kb": 251.4,
+  "animations": [
+    {
+      "name": "bite",
+      "file": "animations/bite.glb",
+      "frame_start": 0,
+      "frame_end": 29,
+      "duration_sec_24fps": 1.21,
+      "size_kb": 38.7,
+      "moving_samplers": 23
+    },
+    {
+      "name": "coiled",
+      "file": "animations/coiled.glb",
+      "frame_start": 0,
+      "frame_end": 39,
+      "duration_sec_24fps": 1.62,
+      "size_kb": 42.3,
+      "moving_samplers": 23
+    },
+    {
+      "name": "dance",
+      "file": "animations/dance.glb",
+      "frame_start": 0,
+      "frame_end": 47,
+      "duration_sec_24fps": 1.96,
+      "size_kb": 45.2,
+      "moving_samplers": 23
+    },
+    {
+      "name": "death",
+      "file": "animations/death.glb",
+      "frame_start": 0,
+      "frame_end": 54,
+      "duration_sec_24fps": 2.25,
+      "size_kb": 47.7,
+      "moving_samplers": 23
+    },
+    {
+      "name": "hit",
+      "file": "animations/hit.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 36.5,
+      "moving_samplers": 22
+    },
+    {
+      "name": "idle",
+      "file": "animations/idle.glb",
+      "frame_start": 0,
+      "frame_end": 54,
+      "duration_sec_24fps": 2.25,
+      "size_kb": 47.7,
+      "moving_samplers": 23
+    },
+    {
+      "name": "sidewinding",
+      "file": "animations/sidewinding.glb",
+      "frame_start": 0,
+      "frame_end": 44,
+      "duration_sec_24fps": 1.83,
+      "size_kb": 43.5,
+      "moving_samplers": 22
+    }
+  ],
+  "skipped_static_clips": []
+}

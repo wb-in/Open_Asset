@@ -1,0 +1,1162 @@
+{
+  "rig_id": "biped_quaternius_ual",
+  "group": "biped",
+  "description": "Quaternius 53-bone Universal Animation Library (Godot standard) with 45+ live clips.",
+  "best_for": "Universal NPCs, adventurers, soldiers, fighters, Godot/Unity humanoids",
+  "source_repo": "J-Ponzo / Quaternius Universal Animation Library",
+  "source_donor_slug": "AnimationLibrary_Godot_Standard.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "coordinate_system": "glTF Y-up (+Z forward in glTF / -Y forward in Blender)",
+  "meter_scale_baked": true,
+  "rest_joint_bounds_blender_m": {
+    "min": [
+      -0.9706,
+      -0.2865,
+      0.0
+    ],
+    "max": [
+      0.9706,
+      0.9181,
+      1.6512
+    ],
+    "size": [
+      1.9412,
+      1.2046,
+      1.6512
+    ]
+  },
+  "bone_count": 53,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.9181,
+        0.0
+      ]
+    },
+    {
+      "name": "DEF-hips",
+      "parent": "root",
+      "head": [
+        0.0,
+        0.0501,
+        0.9167
+      ],
+      "tail": [
+        -0.0,
+        0.0241,
+        1.0174
+      ]
+    },
+    {
+      "name": "DEF-spine.001",
+      "parent": "DEF-hips",
+      "head": [
+        0.0,
+        0.0156,
+        1.0505
+      ],
+      "tail": [
+        0.0,
+        0.0004,
+        1.1736
+      ]
+    },
+    {
+      "name": "DEF-spine.002",
+      "parent": "DEF-spine.001",
+      "head": [
+        0.0,
+        0.0004,
+        1.1736
+      ],
+      "tail": [
+        0.0,
+        0.0049,
+        1.3148
+      ]
+    },
+    {
+      "name": "DEF-spine.003",
+      "parent": "DEF-spine.002",
+      "head": [
+        0.0,
+        0.0049,
+        1.3148
+      ],
+      "tail": [
+        -0.0,
+        0.0102,
+        1.478
+      ]
+    },
+    {
+      "name": "DEF-neck",
+      "parent": "DEF-spine.003",
+      "head": [
+        -0.0,
+        0.0105,
+        1.4876
+      ],
+      "tail": [
+        -0.0,
+        -0.0051,
+        1.5687
+      ]
+    },
+    {
+      "name": "DEF-head",
+      "parent": "DEF-neck",
+      "head": [
+        -0.0,
+        -0.0051,
+        1.5687
+      ],
+      "tail": [
+        -0.0,
+        -0.0078,
+        1.6512
+      ]
+    },
+    {
+      "name": "DEF-shoulder.L",
+      "parent": "DEF-spine.003",
+      "head": [
+        0.0188,
+        -0.0714,
+        1.4579
+      ],
+      "tail": [
+        0.2095,
+        0.0409,
+        1.4578
+      ]
+    },
+    {
+      "name": "DEF-upper_arm.L",
+      "parent": "DEF-shoulder.L",
+      "head": [
+        0.1919,
+        0.0654,
+        1.4408
+      ],
+      "tail": [
+        0.4663,
+        0.0701,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-forearm.L",
+      "parent": "DEF-upper_arm.L",
+      "head": [
+        0.4663,
+        0.0701,
+        1.4408
+      ],
+      "tail": [
+        0.7389,
+        0.0654,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-hand.L",
+      "parent": "DEF-forearm.L",
+      "head": [
+        0.7389,
+        0.0654,
+        1.4408
+      ],
+      "tail": [
+        0.7878,
+        0.0654,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-f_index.01.L",
+      "parent": "DEF-hand.L",
+      "head": [
+        0.8588,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        0.8995,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_index.02.L",
+      "parent": "DEF-f_index.01.L",
+      "head": [
+        0.8995,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        0.9343,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_index.03.L",
+      "parent": "DEF-f_index.02.L",
+      "head": [
+        0.9343,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        0.9691,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_middle.01.L",
+      "parent": "DEF-hand.L",
+      "head": [
+        0.8605,
+        0.0602,
+        1.4412
+      ],
+      "tail": [
+        0.9028,
+        0.0622,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_middle.02.L",
+      "parent": "DEF-f_middle.01.L",
+      "head": [
+        0.9028,
+        0.0622,
+        1.4412
+      ],
+      "tail": [
+        0.9367,
+        0.0637,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_middle.03.L",
+      "parent": "DEF-f_middle.02.L",
+      "head": [
+        0.9367,
+        0.0637,
+        1.4412
+      ],
+      "tail": [
+        0.9706,
+        0.0653,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.01.L",
+      "parent": "DEF-hand.L",
+      "head": [
+        0.8466,
+        0.1062,
+        1.4392
+      ],
+      "tail": [
+        0.8868,
+        0.1089,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.02.L",
+      "parent": "DEF-f_pinky.01.L",
+      "head": [
+        0.8868,
+        0.1089,
+        1.4392
+      ],
+      "tail": [
+        0.9144,
+        0.1108,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.03.L",
+      "parent": "DEF-f_pinky.02.L",
+      "head": [
+        0.9144,
+        0.1108,
+        1.4392
+      ],
+      "tail": [
+        0.942,
+        0.1127,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_ring.01.L",
+      "parent": "DEF-hand.L",
+      "head": [
+        0.858,
+        0.0825,
+        1.4409
+      ],
+      "tail": [
+        0.8973,
+        0.0839,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-f_ring.02.L",
+      "parent": "DEF-f_ring.01.L",
+      "head": [
+        0.8973,
+        0.0839,
+        1.4409
+      ],
+      "tail": [
+        0.9282,
+        0.085,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-f_ring.03.L",
+      "parent": "DEF-f_ring.02.L",
+      "head": [
+        0.9282,
+        0.085,
+        1.4409
+      ],
+      "tail": [
+        0.9591,
+        0.0862,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-thumb.01.L",
+      "parent": "DEF-hand.L",
+      "head": [
+        0.7662,
+        0.0318,
+        1.418
+      ],
+      "tail": [
+        0.8004,
+        0.0141,
+        1.3988
+      ]
+    },
+    {
+      "name": "DEF-thumb.02.L",
+      "parent": "DEF-thumb.01.L",
+      "head": [
+        0.8004,
+        0.0141,
+        1.3988
+      ],
+      "tail": [
+        0.8394,
+        -0.0061,
+        1.3769
+      ]
+    },
+    {
+      "name": "DEF-thumb.03.L",
+      "parent": "DEF-thumb.02.L",
+      "head": [
+        0.8394,
+        -0.0061,
+        1.3769
+      ],
+      "tail": [
+        0.8784,
+        -0.0263,
+        1.355
+      ]
+    },
+    {
+      "name": "DEF-shoulder.R",
+      "parent": "DEF-spine.003",
+      "head": [
+        -0.0188,
+        -0.0714,
+        1.4579
+      ],
+      "tail": [
+        -0.2095,
+        0.0409,
+        1.4578
+      ]
+    },
+    {
+      "name": "DEF-upper_arm.R",
+      "parent": "DEF-shoulder.R",
+      "head": [
+        -0.1919,
+        0.0654,
+        1.4408
+      ],
+      "tail": [
+        -0.4663,
+        0.0701,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-forearm.R",
+      "parent": "DEF-upper_arm.R",
+      "head": [
+        -0.4663,
+        0.0701,
+        1.4408
+      ],
+      "tail": [
+        -0.7389,
+        0.0654,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-hand.R",
+      "parent": "DEF-forearm.R",
+      "head": [
+        -0.7389,
+        0.0654,
+        1.4408
+      ],
+      "tail": [
+        -0.7878,
+        0.0654,
+        1.4408
+      ]
+    },
+    {
+      "name": "DEF-f_index.01.R",
+      "parent": "DEF-hand.R",
+      "head": [
+        -0.8588,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        -0.8995,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_index.02.R",
+      "parent": "DEF-f_index.01.R",
+      "head": [
+        -0.8995,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        -0.9343,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_index.03.R",
+      "parent": "DEF-f_index.02.R",
+      "head": [
+        -0.9343,
+        0.0345,
+        1.4388
+      ],
+      "tail": [
+        -0.9691,
+        0.0345,
+        1.4388
+      ]
+    },
+    {
+      "name": "DEF-f_middle.01.R",
+      "parent": "DEF-hand.R",
+      "head": [
+        -0.8605,
+        0.0602,
+        1.4412
+      ],
+      "tail": [
+        -0.9028,
+        0.0622,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_middle.02.R",
+      "parent": "DEF-f_middle.01.R",
+      "head": [
+        -0.9028,
+        0.0622,
+        1.4412
+      ],
+      "tail": [
+        -0.9367,
+        0.0637,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_middle.03.R",
+      "parent": "DEF-f_middle.02.R",
+      "head": [
+        -0.9367,
+        0.0637,
+        1.4412
+      ],
+      "tail": [
+        -0.9706,
+        0.0653,
+        1.4412
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.01.R",
+      "parent": "DEF-hand.R",
+      "head": [
+        -0.8466,
+        0.1062,
+        1.4392
+      ],
+      "tail": [
+        -0.8868,
+        0.1089,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.02.R",
+      "parent": "DEF-f_pinky.01.R",
+      "head": [
+        -0.8868,
+        0.1089,
+        1.4392
+      ],
+      "tail": [
+        -0.9144,
+        0.1108,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_pinky.03.R",
+      "parent": "DEF-f_pinky.02.R",
+      "head": [
+        -0.9144,
+        0.1108,
+        1.4392
+      ],
+      "tail": [
+        -0.942,
+        0.1127,
+        1.4392
+      ]
+    },
+    {
+      "name": "DEF-f_ring.01.R",
+      "parent": "DEF-hand.R",
+      "head": [
+        -0.858,
+        0.0825,
+        1.4409
+      ],
+      "tail": [
+        -0.8973,
+        0.0839,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-f_ring.02.R",
+      "parent": "DEF-f_ring.01.R",
+      "head": [
+        -0.8973,
+        0.0839,
+        1.4409
+      ],
+      "tail": [
+        -0.9282,
+        0.085,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-f_ring.03.R",
+      "parent": "DEF-f_ring.02.R",
+      "head": [
+        -0.9282,
+        0.085,
+        1.4409
+      ],
+      "tail": [
+        -0.9591,
+        0.0862,
+        1.4409
+      ]
+    },
+    {
+      "name": "DEF-thumb.01.R",
+      "parent": "DEF-hand.R",
+      "head": [
+        -0.7662,
+        0.0318,
+        1.418
+      ],
+      "tail": [
+        -0.8004,
+        0.0141,
+        1.3988
+      ]
+    },
+    {
+      "name": "DEF-thumb.02.R",
+      "parent": "DEF-thumb.01.R",
+      "head": [
+        -0.8004,
+        0.0141,
+        1.3988
+      ],
+      "tail": [
+        -0.8394,
+        -0.0061,
+        1.3769
+      ]
+    },
+    {
+      "name": "DEF-thumb.03.R",
+      "parent": "DEF-thumb.02.R",
+      "head": [
+        -0.8394,
+        -0.0061,
+        1.3769
+      ],
+      "tail": [
+        -0.8784,
+        -0.0263,
+        1.355
+      ]
+    },
+    {
+      "name": "DEF-thigh.L",
+      "parent": "DEF-hips",
+      "head": [
+        0.089,
+        -0.0014,
+        0.9321
+      ],
+      "tail": [
+        0.089,
+        0.0014,
+        0.5318
+      ]
+    },
+    {
+      "name": "DEF-shin.L",
+      "parent": "DEF-thigh.L",
+      "head": [
+        0.089,
+        0.0014,
+        0.5318
+      ],
+      "tail": [
+        0.089,
+        0.0358,
+        0.1037
+      ]
+    },
+    {
+      "name": "DEF-foot.L",
+      "parent": "DEF-shin.L",
+      "head": [
+        0.089,
+        0.0358,
+        0.1037
+      ],
+      "tail": [
+        0.089,
+        -0.1132,
+        0.0152
+      ]
+    },
+    {
+      "name": "DEF-toe.L",
+      "parent": "DEF-foot.L",
+      "head": [
+        0.089,
+        -0.1132,
+        0.0152
+      ],
+      "tail": [
+        0.089,
+        -0.2865,
+        0.0152
+      ]
+    },
+    {
+      "name": "DEF-thigh.R",
+      "parent": "DEF-hips",
+      "head": [
+        -0.089,
+        -0.0014,
+        0.9321
+      ],
+      "tail": [
+        -0.089,
+        0.0014,
+        0.5318
+      ]
+    },
+    {
+      "name": "DEF-shin.R",
+      "parent": "DEF-thigh.R",
+      "head": [
+        -0.089,
+        0.0014,
+        0.5318
+      ],
+      "tail": [
+        -0.089,
+        0.0358,
+        0.1037
+      ]
+    },
+    {
+      "name": "DEF-foot.R",
+      "parent": "DEF-shin.R",
+      "head": [
+        -0.089,
+        0.0358,
+        0.1037
+      ],
+      "tail": [
+        -0.089,
+        -0.1132,
+        0.0152
+      ]
+    },
+    {
+      "name": "DEF-toe.R",
+      "parent": "DEF-foot.R",
+      "head": [
+        -0.089,
+        -0.1132,
+        0.0152
+      ],
+      "tail": [
+        -0.089,
+        -0.2865,
+        0.0152
+      ]
+    }
+  ],
+  "combined_glb": "biped_quaternius_ual.glb",
+  "combined_glb_kb": 2414.2,
+  "animations": [
+    {
+      "name": "crouch_fwd_loop_rig",
+      "file": "animations/crouch_fwd_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0,
+      "size_kb": 67.3,
+      "moving_samplers": 18
+    },
+    {
+      "name": "crouch_idle_loop_rig",
+      "file": "animations/crouch_idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 70,
+      "duration_sec_24fps": 2.92,
+      "size_kb": 103.0,
+      "moving_samplers": 45
+    },
+    {
+      "name": "dance_loop_rig",
+      "file": "animations/dance_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 61.2,
+      "moving_samplers": 20
+    },
+    {
+      "name": "death01_rig",
+      "file": "animations/death01_rig.glb",
+      "frame_start": 0,
+      "frame_end": 57,
+      "duration_sec_24fps": 2.38,
+      "size_kb": 99.1,
+      "moving_samplers": 51
+    },
+    {
+      "name": "driving_loop_rig",
+      "file": "animations/driving_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 60.9,
+      "moving_samplers": 11
+    },
+    {
+      "name": "fixing_kneeling_rig",
+      "file": "animations/fixing_kneeling_rig.glb",
+      "frame_start": 0,
+      "frame_end": 124,
+      "duration_sec_24fps": 5.17,
+      "size_kb": 152.6,
+      "moving_samplers": 51
+    },
+    {
+      "name": "hit_chest_rig",
+      "file": "animations/hit_chest_rig.glb",
+      "frame_start": 0,
+      "frame_end": 8,
+      "duration_sec_24fps": 0.33,
+      "size_kb": 59.3,
+      "moving_samplers": 46
+    },
+    {
+      "name": "hit_head_rig",
+      "file": "animations/hit_head_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 60.6,
+      "moving_samplers": 45
+    },
+    {
+      "name": "idle_loop_rig",
+      "file": "animations/idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 70.9,
+      "moving_samplers": 18
+    },
+    {
+      "name": "idle_talking_loop_rig",
+      "file": "animations/idle_talking_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 70,
+      "duration_sec_24fps": 2.92,
+      "size_kb": 99.8,
+      "moving_samplers": 42
+    },
+    {
+      "name": "idle_torch_loop_rig",
+      "file": "animations/idle_torch_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 30,
+      "duration_sec_24fps": 1.25,
+      "size_kb": 62.9,
+      "moving_samplers": 19
+    },
+    {
+      "name": "interact_rig",
+      "file": "animations/interact_rig.glb",
+      "frame_start": 0,
+      "frame_end": 48,
+      "duration_sec_24fps": 2.0,
+      "size_kb": 68.8,
+      "moving_samplers": 20
+    },
+    {
+      "name": "jog_fwd_loop_rig",
+      "file": "animations/jog_fwd_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 22,
+      "duration_sec_24fps": 0.92,
+      "size_kb": 60.8,
+      "moving_samplers": 20
+    },
+    {
+      "name": "jump_land_rig",
+      "file": "animations/jump_land_rig.glb",
+      "frame_start": 0,
+      "frame_end": 30,
+      "duration_sec_24fps": 1.25,
+      "size_kb": 77.1,
+      "moving_samplers": 50
+    },
+    {
+      "name": "jump_loop_rig",
+      "file": "animations/jump_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 60,
+      "duration_sec_24fps": 2.5,
+      "size_kb": 69.7,
+      "moving_samplers": 17
+    },
+    {
+      "name": "jump_start_rig",
+      "file": "animations/jump_start_rig.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 77.7,
+      "moving_samplers": 48
+    },
+    {
+      "name": "pickup_table_rig",
+      "file": "animations/pickup_table_rig.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 63.0,
+      "moving_samplers": 30
+    },
+    {
+      "name": "pistol_idle_loop_rig",
+      "file": "animations/pistol_idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 60.3,
+      "moving_samplers": 10
+    },
+    {
+      "name": "pistol_reload_rig",
+      "file": "animations/pistol_reload_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 75.5,
+      "moving_samplers": 35
+    },
+    {
+      "name": "pistol_shoot_rig",
+      "file": "animations/pistol_shoot_rig.glb",
+      "frame_start": 0,
+      "frame_end": 15,
+      "duration_sec_24fps": 0.62,
+      "size_kb": 55.8,
+      "moving_samplers": 8
+    },
+    {
+      "name": "punch_cross_rig",
+      "file": "animations/punch_cross_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 60.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "punch_enter_rig",
+      "file": "animations/punch_enter_rig.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 59.9,
+      "moving_samplers": 19
+    },
+    {
+      "name": "punch_jab_rig",
+      "file": "animations/punch_jab_rig.glb",
+      "frame_start": 0,
+      "frame_end": 20,
+      "duration_sec_24fps": 0.83,
+      "size_kb": 59.3,
+      "moving_samplers": 17
+    },
+    {
+      "name": "push_loop_rig",
+      "file": "animations/push_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 64,
+      "duration_sec_24fps": 2.67,
+      "size_kb": 72.8,
+      "moving_samplers": 19
+    },
+    {
+      "name": "roll_rig",
+      "file": "animations/roll_rig.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 81.0,
+      "moving_samplers": 50
+    },
+    {
+      "name": "roll_rm_rig",
+      "file": "animations/roll_rm_rig.glb",
+      "frame_start": 0,
+      "frame_end": 35,
+      "duration_sec_24fps": 1.46,
+      "size_kb": 81.4,
+      "moving_samplers": 51
+    },
+    {
+      "name": "sitting_enter_rig",
+      "file": "animations/sitting_enter_rig.glb",
+      "frame_start": 0,
+      "frame_end": 31,
+      "duration_sec_24fps": 1.29,
+      "size_kb": 77.4,
+      "moving_samplers": 49
+    },
+    {
+      "name": "sitting_exit_rig",
+      "file": "animations/sitting_exit_rig.glb",
+      "frame_start": 0,
+      "frame_end": 24,
+      "duration_sec_24fps": 1.0,
+      "size_kb": 72.0,
+      "moving_samplers": 49
+    },
+    {
+      "name": "sitting_idle_loop_rig",
+      "file": "animations/sitting_idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 70.2,
+      "moving_samplers": 26
+    },
+    {
+      "name": "sitting_talking_loop_rig",
+      "file": "animations/sitting_talking_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 70,
+      "duration_sec_24fps": 2.92,
+      "size_kb": 96.8,
+      "moving_samplers": 39
+    },
+    {
+      "name": "spell_simple_enter_rig",
+      "file": "animations/spell_simple_enter_rig.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 62.6,
+      "moving_samplers": 48
+    },
+    {
+      "name": "spell_simple_exit_rig",
+      "file": "animations/spell_simple_exit_rig.glb",
+      "frame_start": 0,
+      "frame_end": 10,
+      "duration_sec_24fps": 0.42,
+      "size_kb": 61.1,
+      "moving_samplers": 48
+    },
+    {
+      "name": "spell_simple_idle_loop_rig",
+      "file": "animations/spell_simple_idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 50,
+      "duration_sec_24fps": 2.08,
+      "size_kb": 68.1,
+      "moving_samplers": 18
+    },
+    {
+      "name": "spell_simple_shoot_rig",
+      "file": "animations/spell_simple_shoot_rig.glb",
+      "frame_start": 0,
+      "frame_end": 12,
+      "duration_sec_24fps": 0.5,
+      "size_kb": 60.8,
+      "moving_samplers": 39
+    },
+    {
+      "name": "sprint_loop_rig",
+      "file": "animations/sprint_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 16,
+      "duration_sec_24fps": 0.67,
+      "size_kb": 58.8,
+      "moving_samplers": 20
+    },
+    {
+      "name": "swim_fwd_loop_rig",
+      "file": "animations/swim_fwd_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 63.8,
+      "moving_samplers": 20
+    },
+    {
+      "name": "swim_idle_loop_rig",
+      "file": "animations/swim_idle_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 80,
+      "duration_sec_24fps": 3.33,
+      "size_kb": 108.6,
+      "moving_samplers": 44
+    },
+    {
+      "name": "sword_attack_rig",
+      "file": "animations/sword_attack_rig.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 66.3,
+      "moving_samplers": 22
+    },
+    {
+      "name": "sword_attack_rm_rig",
+      "file": "animations/sword_attack_rm_rig.glb",
+      "frame_start": 0,
+      "frame_end": 36,
+      "duration_sec_24fps": 1.5,
+      "size_kb": 66.8,
+      "moving_samplers": 23
+    },
+    {
+      "name": "sword_idle_rig",
+      "file": "animations/sword_idle_rig.glb",
+      "frame_start": 0,
+      "frame_end": 40,
+      "duration_sec_24fps": 1.67,
+      "size_kb": 72.6,
+      "moving_samplers": 30
+    },
+    {
+      "name": "walk_formal_loop_rig",
+      "file": "animations/walk_formal_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 63.8,
+      "moving_samplers": 20
+    },
+    {
+      "name": "walk_loop_rig",
+      "file": "animations/walk_loop_rig.glb",
+      "frame_start": 0,
+      "frame_end": 32,
+      "duration_sec_24fps": 1.33,
+      "size_kb": 64.7,
+      "moving_samplers": 22
+    }
+  ],
+  "skipped_static_clips": [
+    "A_TPose_Rig",
+    "Pistol_Aim_Down_Rig",
+    "Pistol_Aim_Neutral_Rig",
+    "Pistol_Aim_Up_Rig"
+  ]
+}
