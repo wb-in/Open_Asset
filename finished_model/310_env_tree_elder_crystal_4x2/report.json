@@ -1,0 +1,34 @@
+{
+  "name": "310_env_tree_elder_crystal_4x2",
+  "raw_tris": 831144,
+  "final_tris": 13478,
+  "reduction_pct": 98.38,
+  "size_bytes": 4054696,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "crystal_tree",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": true,
+  "side_ious": {
+    "front": 0.875,
+    "back": 0.881,
+    "left": 0.828,
+    "right": 0.823
+  },
+  "uv_coverage_pct": 53.9,
+  "metal_pct": 0.0,
+  "has_emissive": true,
+  "floor_faces_stripped": 2267,
+  "tiny_faces_stripped": 21,
+  "elapsed_s": 78.2,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
