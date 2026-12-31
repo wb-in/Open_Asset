@@ -1,0 +1,29 @@
+{
+  "id": "329_env_rock_cliff_overhang_4x2",
+  "name": "329_env_rock_cliff_overhang_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/329_env_rock_cliff_overhang_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "329_env_rock_cliff_overhang_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 345148,
+    "triangles": 690292,
+    "bytes": 12426144
+  },
+  "models": {
+    "329_env_rock_cliff_overhang_4x2_hunyuan.glb": {
+      "filename": "329_env_rock_cliff_overhang_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12426144,
+      "vertices": 345148,
+      "triangles": 690292
+    }
+  },
+  "lastSyncedUtc": "2026-12-31T02:37:12.223185+00:00"
+}

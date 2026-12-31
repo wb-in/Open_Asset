@@ -4,8 +4,8 @@
   "sourceRepo": "wb-in/Hy_3d",
   "engine": "Hunyuan3D-2mv-Turbo",
   "license": "Proprietary \u2014 All Rights Reserved",
-  "updatedAtUtc": "2026-12-31T00:34:28.454113+00:00",
-  "totalAssets": 315,
+  "updatedAtUtc": "2026-12-31T02:37:12.231784+00:00",
+  "totalAssets": 341,
   "assets": [
     {
       "id": "01_goblin_raider",
@@ -6042,6 +6042,35 @@
       "lastSyncedUtc": "2026-12-31T00:34:28.442405+00:00"
     },
     {
+      "id": "292_env_tree_silver_birch_4x2",
+      "name": "292_env_tree_silver_birch_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/292_env_tree_silver_birch_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "292_env_tree_silver_birch_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 583460,
+        "triangles": 1169868,
+        "bytes": 21040800
+      },
+      "models": {
+        "292_env_tree_silver_birch_4x2_hunyuan.glb": {
+          "filename": "292_env_tree_silver_birch_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 21040800,
+          "vertices": 583460,
+          "triangles": 1169868
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222040+00:00"
+    },
+    {
       "id": "293_env_tree_autumn_maple_4x2",
       "name": "293_env_tree_autumn_maple_4x2",
       "owner": "Tamal Mitra",
@@ -6127,6 +6156,35 @@
         }
       },
       "lastSyncedUtc": "2026-12-31T00:34:28.442694+00:00"
+    },
+    {
+      "id": "296_env_tree_golden_larch_4x2",
+      "name": "296_env_tree_golden_larch_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/296_env_tree_golden_larch_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "296_env_tree_golden_larch_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 531119,
+        "triangles": 1064780,
+        "bytes": 19151656
+      },
+      "models": {
+        "296_env_tree_golden_larch_4x2_hunyuan.glb": {
+          "filename": "296_env_tree_golden_larch_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 19151656,
+          "vertices": 531119,
+          "triangles": 1064780
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222187+00:00"
     },
     {
       "id": "297_env_tree_tall_pine_4x2",
@@ -6243,6 +6301,35 @@
       "lastSyncedUtc": "2026-12-28T09:55:54.332199+00:00"
     },
     {
+      "id": "300_env_tree_cypress_spire_4x2",
+      "name": "300_env_tree_cypress_spire_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/300_env_tree_cypress_spire_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "300_env_tree_cypress_spire_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 93602,
+        "triangles": 187212,
+        "bytes": 3370632
+      },
+      "models": {
+        "300_env_tree_cypress_spire_4x2_hunyuan.glb": {
+          "filename": "300_env_tree_cypress_spire_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 3370632,
+          "vertices": 93602,
+          "triangles": 187212
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222248+00:00"
+    },
+    {
       "id": "301_env_tree_coconut_palm_4x2",
       "name": "301_env_tree_coconut_palm_4x2",
       "owner": "Tamal Mitra",
@@ -6330,6 +6417,35 @@
       "lastSyncedUtc": "2026-12-31T00:34:28.443080+00:00"
     },
     {
+      "id": "304_env_tree_swamp_mangrove_4x2",
+      "name": "304_env_tree_swamp_mangrove_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/304_env_tree_swamp_mangrove_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "304_env_tree_swamp_mangrove_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 695155,
+        "triangles": 1393162,
+        "bytes": 25060672
+      },
+      "models": {
+        "304_env_tree_swamp_mangrove_4x2_hunyuan.glb": {
+          "filename": "304_env_tree_swamp_mangrove_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 25060672,
+          "vertices": 695155,
+          "triangles": 1393162
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222298+00:00"
+    },
+    {
       "id": "305_env_tree_bamboo_cluster_4x2",
       "name": "305_env_tree_bamboo_cluster_4x2",
       "owner": "Tamal Mitra",
@@ -6359,6 +6475,35 @@
       "lastSyncedUtc": "2026-12-31T00:34:28.443141+00:00"
     },
     {
+      "id": "306_env_tree_dead_gnarled_4x2",
+      "name": "306_env_tree_dead_gnarled_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/306_env_tree_dead_gnarled_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "306_env_tree_dead_gnarled_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 147206,
+        "triangles": 294394,
+        "bytes": 5300060
+      },
+      "models": {
+        "306_env_tree_dead_gnarled_4x2_hunyuan.glb": {
+          "filename": "306_env_tree_dead_gnarled_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 5300060,
+          "vertices": 147206,
+          "triangles": 294394
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222339+00:00"
+    },
+    {
       "id": "307_env_tree_charred_ash_4x2",
       "name": "307_env_tree_charred_ash_4x2",
       "owner": "Tamal Mitra",
@@ -6386,6 +6531,35 @@
         }
       },
       "lastSyncedUtc": "2026-12-31T00:34:28.443191+00:00"
+    },
+    {
+      "id": "308_env_tree_twisted_bonsai_4x2",
+      "name": "308_env_tree_twisted_bonsai_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/308_env_tree_twisted_bonsai_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "308_env_tree_twisted_bonsai_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 309277,
+        "triangles": 618574,
+        "bytes": 11135076
+      },
+      "models": {
+        "308_env_tree_twisted_bonsai_4x2_hunyuan.glb": {
+          "filename": "308_env_tree_twisted_bonsai_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 11135076,
+          "vertices": 309277,
+          "triangles": 618574
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222380+00:00"
     },
     {
       "id": "309_env_tree_mushroom_canopy_4x2",
@@ -6444,6 +6618,93 @@
       "lastSyncedUtc": "2026-12-28T09:55:54.336842+00:00"
     },
     {
+      "id": "310_env_tree_elder_crystal_4x2",
+      "name": "310_env_tree_elder_crystal_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/310_env_tree_elder_crystal_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "310_env_tree_elder_crystal_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 415538,
+        "triangles": 831144,
+        "bytes": 14961048
+      },
+      "models": {
+        "310_env_tree_elder_crystal_4x2_hunyuan.glb": {
+          "filename": "310_env_tree_elder_crystal_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14961048,
+          "vertices": 415538,
+          "triangles": 831144
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222418+00:00"
+    },
+    {
+      "id": "311_env_rock_granite_boulder_4x2",
+      "name": "311_env_rock_granite_boulder_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/311_env_rock_granite_boulder_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "311_env_rock_granite_boulder_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 483925,
+        "triangles": 967782,
+        "bytes": 17421352
+      },
+      "models": {
+        "311_env_rock_granite_boulder_4x2_hunyuan.glb": {
+          "filename": "311_env_rock_granite_boulder_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 17421352,
+          "vertices": 483925,
+          "triangles": 967782
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222460+00:00"
+    },
+    {
+      "id": "312_env_rock_mossy_boulder_4x2",
+      "name": "312_env_rock_mossy_boulder_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/312_env_rock_mossy_boulder_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "312_env_rock_mossy_boulder_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 417090,
+        "triangles": 834196,
+        "bytes": 15016300
+      },
+      "models": {
+        "312_env_rock_mossy_boulder_4x2_hunyuan.glb": {
+          "filename": "312_env_rock_mossy_boulder_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 15016300,
+          "vertices": 417090,
+          "triangles": 834196
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222566+00:00"
+    },
+    {
       "id": "313_env_rock_snow_boulder_4x2",
       "name": "313_env_rock_snow_boulder_4x2",
       "owner": "Tamal Mitra",
@@ -6473,6 +6734,180 @@
       "lastSyncedUtc": "2026-12-31T00:34:28.443297+00:00"
     },
     {
+      "id": "314_env_rock_sandstone_mesa_4x2",
+      "name": "314_env_rock_sandstone_mesa_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/314_env_rock_sandstone_mesa_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "314_env_rock_sandstone_mesa_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 402573,
+        "triangles": 805142,
+        "bytes": 14493444
+      },
+      "models": {
+        "314_env_rock_sandstone_mesa_4x2_hunyuan.glb": {
+          "filename": "314_env_rock_sandstone_mesa_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14493444,
+          "vertices": 402573,
+          "triangles": 805142
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222611+00:00"
+    },
+    {
+      "id": "315_env_rock_volcanic_basalt_4x2",
+      "name": "315_env_rock_volcanic_basalt_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/315_env_rock_volcanic_basalt_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "315_env_rock_volcanic_basalt_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 402689,
+        "triangles": 805374,
+        "bytes": 14497620
+      },
+      "models": {
+        "315_env_rock_volcanic_basalt_4x2_hunyuan.glb": {
+          "filename": "315_env_rock_volcanic_basalt_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14497620,
+          "vertices": 402689,
+          "triangles": 805374
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222650+00:00"
+    },
+    {
+      "id": "316_env_rock_river_cobble_cluster_4x2",
+      "name": "316_env_rock_river_cobble_cluster_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/316_env_rock_river_cobble_cluster_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "316_env_rock_river_cobble_cluster_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 390255,
+        "triangles": 780506,
+        "bytes": 14049996
+      },
+      "models": {
+        "316_env_rock_river_cobble_cluster_4x2_hunyuan.glb": {
+          "filename": "316_env_rock_river_cobble_cluster_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14049996,
+          "vertices": 390255,
+          "triangles": 780506
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222689+00:00"
+    },
+    {
+      "id": "317_env_rock_limestone_slab_4x2",
+      "name": "317_env_rock_limestone_slab_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/317_env_rock_limestone_slab_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "317_env_rock_limestone_slab_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 410450,
+        "triangles": 820900,
+        "bytes": 14777064
+      },
+      "models": {
+        "317_env_rock_limestone_slab_4x2_hunyuan.glb": {
+          "filename": "317_env_rock_limestone_slab_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 14777064,
+          "vertices": 410450,
+          "triangles": 820900
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222728+00:00"
+    },
+    {
+      "id": "318_env_rock_slate_layered_4x2",
+      "name": "318_env_rock_slate_layered_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/318_env_rock_slate_layered_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "318_env_rock_slate_layered_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 473637,
+        "triangles": 947270,
+        "bytes": 17051752
+      },
+      "models": {
+        "318_env_rock_slate_layered_4x2_hunyuan.glb": {
+          "filename": "318_env_rock_slate_layered_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 17051752,
+          "vertices": 473637,
+          "triangles": 947270
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222787+00:00"
+    },
+    {
+      "id": "319_env_rock_cliff_pillar_4x2",
+      "name": "319_env_rock_cliff_pillar_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/319_env_rock_cliff_pillar_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "319_env_rock_cliff_pillar_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 174134,
+        "triangles": 348264,
+        "bytes": 6269640
+      },
+      "models": {
+        "319_env_rock_cliff_pillar_4x2_hunyuan.glb": {
+          "filename": "319_env_rock_cliff_pillar_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 6269640,
+          "vertices": 174134,
+          "triangles": 348264
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222823+00:00"
+    },
+    {
       "id": "31_rune_spellbook",
       "name": "31_rune_spellbook",
       "owner": "Tamal Mitra",
@@ -6500,6 +6935,296 @@
       "lastSyncedUtc": "2026-12-28T09:55:54.354989+00:00"
     },
     {
+      "id": "320_env_rock_natural_arch_4x2",
+      "name": "320_env_rock_natural_arch_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/320_env_rock_natural_arch_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "320_env_rock_natural_arch_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 213924,
+        "triangles": 427844,
+        "bytes": 7702080
+      },
+      "models": {
+        "320_env_rock_natural_arch_4x2_hunyuan.glb": {
+          "filename": "320_env_rock_natural_arch_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7702080,
+          "vertices": 213924,
+          "triangles": 427844
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222860+00:00"
+    },
+    {
+      "id": "321_env_rock_basalt_columns_4x2",
+      "name": "321_env_rock_basalt_columns_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/321_env_rock_basalt_columns_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "321_env_rock_basalt_columns_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 484293,
+        "triangles": 968586,
+        "bytes": 17435416
+      },
+      "models": {
+        "321_env_rock_basalt_columns_4x2_hunyuan.glb": {
+          "filename": "321_env_rock_basalt_columns_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 17435416,
+          "vertices": 484293,
+          "triangles": 968586
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222895+00:00"
+    },
+    {
+      "id": "322_env_rock_balancing_cairn_4x2",
+      "name": "322_env_rock_balancing_cairn_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/322_env_rock_balancing_cairn_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "322_env_rock_balancing_cairn_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 526309,
+        "triangles": 1052614,
+        "bytes": 18947944
+      },
+      "models": {
+        "322_env_rock_balancing_cairn_4x2_hunyuan.glb": {
+          "filename": "322_env_rock_balancing_cairn_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 18947944,
+          "vertices": 526309,
+          "triangles": 1052614
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222931+00:00"
+    },
+    {
+      "id": "323_env_rock_crystal_vein_4x2",
+      "name": "323_env_rock_crystal_vein_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/323_env_rock_crystal_vein_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "323_env_rock_crystal_vein_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 477374,
+        "triangles": 954744,
+        "bytes": 17186284
+      },
+      "models": {
+        "323_env_rock_crystal_vein_4x2_hunyuan.glb": {
+          "filename": "323_env_rock_crystal_vein_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 17186284,
+          "vertices": 477374,
+          "triangles": 954744
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.222971+00:00"
+    },
+    {
+      "id": "324_env_rock_ore_iron_node_4x2",
+      "name": "324_env_rock_ore_iron_node_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/324_env_rock_ore_iron_node_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "324_env_rock_ore_iron_node_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 442494,
+        "triangles": 884984,
+        "bytes": 15930600
+      },
+      "models": {
+        "324_env_rock_ore_iron_node_4x2_hunyuan.glb": {
+          "filename": "324_env_rock_ore_iron_node_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 15930600,
+          "vertices": 442494,
+          "triangles": 884984
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223007+00:00"
+    },
+    {
+      "id": "325_env_rock_standing_menhir_4x2",
+      "name": "325_env_rock_standing_menhir_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/325_env_rock_standing_menhir_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "325_env_rock_standing_menhir_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 223404,
+        "triangles": 446804,
+        "bytes": 8043360
+      },
+      "models": {
+        "325_env_rock_standing_menhir_4x2_hunyuan.glb": {
+          "filename": "325_env_rock_standing_menhir_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 8043360,
+          "vertices": 223404,
+          "triangles": 446804
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223042+00:00"
+    },
+    {
+      "id": "326_env_rock_glacial_ice_4x2",
+      "name": "326_env_rock_glacial_ice_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/326_env_rock_glacial_ice_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "326_env_rock_glacial_ice_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 444404,
+        "triangles": 888804,
+        "bytes": 15999364
+      },
+      "models": {
+        "326_env_rock_glacial_ice_4x2_hunyuan.glb": {
+          "filename": "326_env_rock_glacial_ice_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 15999364,
+          "vertices": 444404,
+          "triangles": 888804
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223080+00:00"
+    },
+    {
+      "id": "327_env_wood_hollow_stump_4x2",
+      "name": "327_env_wood_hollow_stump_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/327_env_wood_hollow_stump_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "327_env_wood_hollow_stump_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 293679,
+        "triangles": 587354,
+        "bytes": 10573260
+      },
+      "models": {
+        "327_env_wood_hollow_stump_4x2_hunyuan.glb": {
+          "filename": "327_env_wood_hollow_stump_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 10573260,
+          "vertices": 293679,
+          "triangles": 587354
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223118+00:00"
+    },
+    {
+      "id": "328_env_wood_mossy_log_4x2",
+      "name": "328_env_wood_mossy_log_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/328_env_wood_mossy_log_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "328_env_wood_mossy_log_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 214253,
+        "triangles": 428494,
+        "bytes": 7713828
+      },
+      "models": {
+        "328_env_wood_mossy_log_4x2_hunyuan.glb": {
+          "filename": "328_env_wood_mossy_log_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 7713828,
+          "vertices": 214253,
+          "triangles": 428494
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223151+00:00"
+    },
+    {
+      "id": "329_env_rock_cliff_overhang_4x2",
+      "name": "329_env_rock_cliff_overhang_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/329_env_rock_cliff_overhang_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "329_env_rock_cliff_overhang_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 345148,
+        "triangles": 690292,
+        "bytes": 12426144
+      },
+      "models": {
+        "329_env_rock_cliff_overhang_4x2_hunyuan.glb": {
+          "filename": "329_env_rock_cliff_overhang_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 12426144,
+          "vertices": 345148,
+          "triangles": 690292
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223185+00:00"
+    },
+    {
       "id": "32_tavern_lantern",
       "name": "32_tavern_lantern",
       "owner": "Tamal Mitra",
@@ -6525,6 +7250,35 @@
         }
       },
       "lastSyncedUtc": "2026-12-28T09:55:54.379089+00:00"
+    },
+    {
+      "id": "330_env_rock_coastal_seastack_4x2",
+      "name": "330_env_rock_coastal_seastack_4x2",
+      "owner": "Tamal Mitra",
+      "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+      "sourceRepo": "wb-in/Hy_3d",
+      "vaultFolder": "hy3d_assets/330_env_rock_coastal_seastack_4x2",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sourceFile": "source.png",
+      "previewFile": "preview.jpg",
+      "primaryModel": "330_env_rock_coastal_seastack_4x2_hunyuan.glb",
+      "previewStats": {
+        "vertices": 446093,
+        "triangles": 892182,
+        "bytes": 16060168
+      },
+      "models": {
+        "330_env_rock_coastal_seastack_4x2_hunyuan.glb": {
+          "filename": "330_env_rock_coastal_seastack_4x2_hunyuan.glb",
+          "engine": "Hunyuan3D-2mv-Turbo",
+          "textured": false,
+          "sizeBytes": 16060168,
+          "vertices": 446093,
+          "triangles": 892182
+        }
+      },
+      "lastSyncedUtc": "2026-12-31T02:37:12.223222+00:00"
     },
     {
       "id": "33_health_potion",
