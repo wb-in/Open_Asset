@@ -1,0 +1,34 @@
+{
+  "name": "330_env_rock_coastal_seastack_4x2",
+  "raw_tris": 892182,
+  "final_tris": 6499,
+  "reduction_pct": 99.27,
+  "size_bytes": 1960896,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "rock",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": false,
+  "side_ious": {
+    "front": 0.706,
+    "back": 0.768,
+    "left": 0.706,
+    "right": 0.589
+  },
+  "uv_coverage_pct": 48.0,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 24160,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 64.9,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}

@@ -1,0 +1,34 @@
+{
+  "name": "326_env_rock_glacial_ice_4x2",
+  "raw_tris": 888804,
+  "final_tris": 8500,
+  "reduction_pct": 99.04,
+  "size_bytes": 2093632,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "ice",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": true,
+  "side_ious": {
+    "front": 0.889,
+    "back": 0.893,
+    "left": 0.865,
+    "right": 0.831
+  },
+  "uv_coverage_pct": 57.9,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 73.3,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
