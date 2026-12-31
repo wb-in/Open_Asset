@@ -1,0 +1,34 @@
+{
+  "name": "325_env_rock_standing_menhir_4x2",
+  "raw_tris": 446804,
+  "final_tris": 6500,
+  "reduction_pct": 98.55,
+  "size_bytes": 1366064,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "rock",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": false,
+  "side_ious": {
+    "front": 0.895,
+    "back": 0.896,
+    "left": 0.901,
+    "right": 0.91
+  },
+  "uv_coverage_pct": 66.2,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 41.8,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
