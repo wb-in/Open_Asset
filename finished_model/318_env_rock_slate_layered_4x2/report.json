@@ -1,0 +1,34 @@
+{
+  "name": "318_env_rock_slate_layered_4x2",
+  "raw_tris": 947270,
+  "final_tris": 8500,
+  "reduction_pct": 99.1,
+  "size_bytes": 2212296,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "rock",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": true,
+  "side_ious": {
+    "front": 0.925,
+    "back": 0.928,
+    "left": 0.843,
+    "right": 0.874
+  },
+  "uv_coverage_pct": 46.3,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 76.3,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
