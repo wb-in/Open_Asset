@@ -3,7 +3,7 @@
   "raw_tris": 1010670,
   "final_tris": 13500,
   "reduction_pct": 98.66,
-  "size_bytes": 1614004,
+  "size_bytes": 1548128,
   "texture_res": 1024,
   "source_mode": "multiview_4x2_6view",
   "mat_kind": "tree",
@@ -18,17 +18,17 @@
   "aligned_yaw_deg": 0.0,
   "swap_lr": true,
   "side_ious": {
-    "front": 0.871,
-    "back": 0.859,
-    "left": 0.821,
-    "right": 0.853
+    "front": 0.872,
+    "back": 0.86,
+    "left": 0.822,
+    "right": 0.854
   },
-  "uv_coverage_pct": 66.0,
+  "uv_coverage_pct": 48.2,
   "metal_pct": 0.0,
   "has_emissive": false,
-  "floor_faces_stripped": 0,
+  "floor_faces_stripped": 30053,
   "tiny_faces_stripped": 0,
-  "elapsed_s": 60.5,
+  "elapsed_s": 40.7,
   "gltf_validator_errors": 0,
   "gltf_validator_warnings": 1
 }

@@ -1,9 +1,9 @@
 {
   "name": "316_env_rock_river_cobble_cluster_4x2",
   "raw_tris": 780506,
-  "final_tris": 6500,
+  "final_tris": 6499,
   "reduction_pct": 99.17,
-  "size_bytes": 1603812,
+  "size_bytes": 1529120,
   "texture_res": 1024,
   "source_mode": "multiview_4x2_6view",
   "mat_kind": "rock",
@@ -19,16 +19,16 @@
   "swap_lr": true,
   "side_ious": {
     "front": 0.957,
-    "back": 0.956,
+    "back": 0.957,
     "left": 0.921,
-    "right": 0.905
+    "right": 0.904
   },
-  "uv_coverage_pct": 53.8,
+  "uv_coverage_pct": 42.2,
   "metal_pct": 0.0,
   "has_emissive": false,
-  "floor_faces_stripped": 0,
+  "floor_faces_stripped": 13572,
   "tiny_faces_stripped": 0,
-  "elapsed_s": 69.9,
+  "elapsed_s": 51.0,
   "gltf_validator_errors": 0,
   "gltf_validator_warnings": 1
 }
