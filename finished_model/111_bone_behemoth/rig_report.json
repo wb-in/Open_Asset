@@ -1,0 +1,30 @@
+{
+  "model": "111_bone_behemoth",
+  "rig_used": "rigs/quadruped/bull_quaternius/bull_quaternius.glb",
+  "mode": "quad",
+  "yaw_deg": -90.0,
+  "uniform_scale": 0.28172,
+  "bone_count": 42,
+  "vertex_count": 15857,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "attack_headbutt_animalarmature_bull_quaternius",
+    "attack_kick_animalarmature_bull_quaternius",
+    "death_animalarmature_bull_quaternius",
+    "eating_animalarmature_bull_quaternius",
+    "gallop_animalarmature_bull_quaternius",
+    "gallop_jump_animalarmature_bull_quaternius",
+    "idle_2_animalarmature_bull_quaternius",
+    "idle_animalarmature_bull_quaternius",
+    "idle_headlow_animalarmature_bull_quaternius",
+    "idle_hitreact_left_animalarmature_bull_quaternius",
+    "jump_toidle_animalarmature_bull_quaternius",
+    "walk_animalarmature_bull_quaternius"
+  ],
+  "live_animations": 12,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.18,
+  "license": "CC0 1.0 Universal rig & animations"
+}

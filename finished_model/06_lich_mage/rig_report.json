@@ -1,0 +1,29 @@
+{
+  "model": "06_lich_mage",
+  "rig_used": "rigs/biped/biped_kaykit_skeleton/biped_kaykit_skeleton.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.75588,
+  "bone_count": 41,
+  "vertex_count": 16068,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "cheer_rig_biped_kaykit_skeleton",
+    "death_a_rig_biped_kaykit_skeleton",
+    "hit_a_rig_biped_kaykit_skeleton",
+    "idle_b_rig_biped_kaykit_skeleton",
+    "idle_combat_rig_biped_kaykit_skeleton",
+    "idle_rig_biped_kaykit_skeleton",
+    "running_a_rig_biped_kaykit_skeleton",
+    "spawn_air_rig_biped_kaykit_skeleton",
+    "spellcast_raise_rig_biped_kaykit_skeleton",
+    "spellcast_shoot_rig_biped_kaykit_skeleton",
+    "walking_a_rig_biped_kaykit_skeleton"
+  ],
+  "live_animations": 11,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.01,
+  "license": "CC0 1.0 Universal rig & animations"
+}

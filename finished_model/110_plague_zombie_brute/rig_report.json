@@ -1,0 +1,28 @@
+{
+  "model": "110_plague_zombie_brute",
+  "rig_used": "rigs/biped/biped_m2m_human/biped_m2m_human.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 1.14795,
+  "bone_count": 66,
+  "vertex_count": 10620,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "death_a_biped_m2m_human",
+    "hit_chest_biped_m2m_human",
+    "zombie_idle_2_biped_m2m_human",
+    "zombie_idle_biped_m2m_human",
+    "zombie_rise_biped_m2m_human",
+    "zombie_run_biped_m2m_human",
+    "zombie_scratch_biped_m2m_human",
+    "zombie_walk_2_biped_m2m_human",
+    "zombie_walk_biped_m2m_human",
+    "zombie_yell_biped_m2m_human"
+  ],
+  "live_animations": 10,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.44,
+  "license": "CC0 1.0 Universal rig & animations"
+}

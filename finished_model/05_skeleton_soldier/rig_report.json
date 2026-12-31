@@ -1,0 +1,31 @@
+{
+  "model": "05_skeleton_soldier",
+  "rig_used": "rigs/biped/biped_kaykit_skeleton/biped_kaykit_skeleton.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.75699,
+  "bone_count": 41,
+  "vertex_count": 12834,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "1h_melee_attack_chop_rig_biped_kaykit_skeleton",
+    "2h_melee_attack_chop_rig_biped_kaykit_skeleton",
+    "death_a_rig_biped_kaykit_skeleton",
+    "hit_a_rig_biped_kaykit_skeleton",
+    "idle_b_rig_biped_kaykit_skeleton",
+    "idle_combat_rig_biped_kaykit_skeleton",
+    "idle_rig_biped_kaykit_skeleton",
+    "running_a_rig_biped_kaykit_skeleton",
+    "spawn_ground_rig_biped_kaykit_skeleton",
+    "spawn_ground_skeletons_rig_biped_kaykit_skeleton",
+    "taunt_longer_rig_biped_kaykit_skeleton",
+    "taunt_rig_biped_kaykit_skeleton",
+    "walking_a_rig_biped_kaykit_skeleton"
+  ],
+  "live_animations": 13,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.36,
+  "license": "CC0 1.0 Universal rig & animations"
+}

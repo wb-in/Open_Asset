@@ -1,0 +1,28 @@
+{
+  "model": "113_high_elf_archer",
+  "rig_used": "rigs/biped/biped_kaykit_adventurer/biped_kaykit_adventurer.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 1.51394,
+  "bone_count": 41,
+  "vertex_count": 9830,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "1h_melee_attack_chop_rig_biped_kaykit_adventurer",
+    "2h_ranged_shoot_rig_biped_kaykit_adventurer",
+    "cheer_rig_biped_kaykit_adventurer",
+    "death_a_rig_biped_kaykit_adventurer",
+    "dodge_backward_rig_biped_kaykit_adventurer",
+    "hit_a_rig_biped_kaykit_adventurer",
+    "idle_rig_biped_kaykit_adventurer",
+    "jump_full_short_rig_biped_kaykit_adventurer",
+    "running_a_rig_biped_kaykit_adventurer",
+    "walking_a_rig_biped_kaykit_adventurer"
+  ],
+  "live_animations": 10,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.13,
+  "license": "CC0 1.0 Universal rig & animations"
+}

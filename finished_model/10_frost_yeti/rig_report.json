@@ -1,0 +1,28 @@
+{
+  "model": "10_frost_yeti",
+  "rig_used": "rigs/biped/biped_m2m_human/biped_m2m_human.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.57472,
+  "bone_count": 66,
+  "vertex_count": 15935,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "angry_biped_m2m_human",
+    "death_a_biped_m2m_human",
+    "hit_chest_biped_m2m_human",
+    "idle_a_biped_m2m_human",
+    "jog_biped_m2m_human",
+    "kick_front_biped_m2m_human",
+    "power_burst_biped_m2m_human",
+    "punch_cross_biped_m2m_human",
+    "two_handed_overhead_slam_biped_m2m_human",
+    "walk_large_biped_m2m_human"
+  ],
+  "live_animations": 10,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.88,
+  "license": "CC0 1.0 Universal rig & animations"
+}
