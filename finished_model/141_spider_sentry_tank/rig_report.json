@@ -1,0 +1,23 @@
+{
+  "model": "141_spider_sentry_tank",
+  "rig_used": "rigs/spider/spider_quaternius/spider_quaternius.glb",
+  "mode": "wide",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.23672,
+  "bone_count": 39,
+  "vertex_count": 11877,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "spider_attack_spiderarmature_spider_quaternius",
+    "spider_death_spiderarmature_spider_quaternius",
+    "spider_idle_spiderarmature_spider_quaternius",
+    "spider_jump_spiderarmature_spider_quaternius",
+    "spider_walk_spiderarmature_spider_quaternius"
+  ],
+  "live_animations": 5,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 1.92,
+  "license": "CC0 1.0 Universal rig & animations"
+}

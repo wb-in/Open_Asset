@@ -1,0 +1,32 @@
+{
+  "model": "138_industrial_loader_mech",
+  "rig_used": "rigs/mech_robot/mech_george_quaternius/mech_george_quaternius.glb",
+  "mode": "biped",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.38651,
+  "bone_count": 47,
+  "vertex_count": 14625,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "dance_robotarmature_mech_george_quaternius",
+    "death_robotarmature_mech_george_quaternius",
+    "hello_robotarmature_mech_george_quaternius",
+    "hitrecieve_1_robotarmature_mech_george_quaternius",
+    "idle_robotarmature_mech_george_quaternius",
+    "jump_robotarmature_mech_george_quaternius",
+    "kick_robotarmature_mech_george_quaternius",
+    "punch_robotarmature_mech_george_quaternius",
+    "run_holding_robotarmature_mech_george_quaternius",
+    "run_robotarmature_mech_george_quaternius",
+    "run_tall_robotarmature_mech_george_quaternius",
+    "walk_holding_robotarmature_mech_george_quaternius",
+    "walk_robotarmature_mech_george_quaternius",
+    "walk_tall_robotarmature_mech_george_quaternius"
+  ],
+  "live_animations": 14,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.13,
+  "license": "CC0 1.0 Universal rig & animations"
+}

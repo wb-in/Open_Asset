@@ -1,0 +1,24 @@
+{
+  "model": "197_golden_carp_koi",
+  "rig_used": "rigs/aquatic/shark_m2m/shark_m2m.glb",
+  "mode": "quad",
+  "yaw_deg": 45.0,
+  "uniform_scale": 0.98548,
+  "bone_count": 33,
+  "vertex_count": 6654,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "bite_shark_m2m",
+    "dead_floating_shark_m2m",
+    "hit_shark_m2m",
+    "idle_shark_m2m",
+    "swim_horizontal_shark_m2m",
+    "swim_vertical_shark_m2m"
+  ],
+  "live_animations": 6,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.04,
+  "license": "CC0 1.0 Universal rig & animations"
+}

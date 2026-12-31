@@ -1,0 +1,27 @@
+{
+  "model": "18_desert_camel",
+  "rig_used": "rigs/quadruped/horse_m2m/horse_m2m.glb",
+  "mode": "quad",
+  "yaw_deg": 90.0,
+  "uniform_scale": 0.33975,
+  "bone_count": 56,
+  "vertex_count": 11055,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "death_horse_m2m",
+    "eating_horse_m2m",
+    "headbut_horse_m2m",
+    "idle_horse_m2m",
+    "kick_horse_m2m",
+    "rear_horse_m2m",
+    "run_horse_m2m",
+    "trot_horse_m2m",
+    "walk_horse_m2m"
+  ],
+  "live_animations": 9,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 3.87,
+  "license": "CC0 1.0 Universal rig & animations"
+}

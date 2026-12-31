@@ -1,0 +1,22 @@
+{
+  "model": "196_emerald_swamp_frog",
+  "rig_used": "rigs/amphibian/frog_quaternius/frog_quaternius.glb",
+  "mode": "wide",
+  "yaw_deg": 30.0,
+  "uniform_scale": 0.32133,
+  "bone_count": 28,
+  "vertex_count": 7237,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "frog_attack_frogarmature_frog_quaternius",
+    "frog_death_frogarmature_frog_quaternius",
+    "frog_idle_frogarmature_frog_quaternius",
+    "frog_jump_frogarmature_frog_quaternius"
+  ],
+  "live_animations": 4,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 1.68,
+  "license": "CC0 1.0 Universal rig & animations"
+}

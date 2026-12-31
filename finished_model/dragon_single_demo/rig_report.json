@@ -1,0 +1,29 @@
+{
+  "model": "dragon_single_demo",
+  "rig_used": "rigs/dragon/dragon_m2m/dragon_m2m.glb",
+  "mode": "wing",
+  "yaw_deg": 90.0,
+  "uniform_scale": 0.20031,
+  "bone_count": 99,
+  "vertex_count": 13498,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "attack_dragon_m2m",
+    "death_dragon_m2m",
+    "fire_breath_dragon_m2m",
+    "fly_flap_dragon_m2m",
+    "fly_glide_dragon_m2m",
+    "hurt_dragon_m2m",
+    "idle_dragon_m2m",
+    "land_dragon_m2m",
+    "roar_dragon_m2m",
+    "take_off_dragon_m2m",
+    "walk_dragon_m2m"
+  ],
+  "live_animations": 11,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.69,
+  "license": "CC0 1.0 Universal rig & animations"
+}

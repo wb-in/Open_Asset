@@ -1,0 +1,26 @@
+{
+  "model": "24_golden_phoenix_owl",
+  "rig_used": "rigs/bird/bird_m2m/bird_m2m.glb",
+  "mode": "wing",
+  "yaw_deg": 0.0,
+  "uniform_scale": 0.44884,
+  "bone_count": 55,
+  "vertex_count": 13259,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "death_bird_m2m",
+    "flap_bird_m2m",
+    "glide_bird_m2m",
+    "hop_bird_m2m",
+    "idle_bird_m2m",
+    "land_bird_m2m",
+    "take_off_bird_m2m",
+    "walk_bird_m2m"
+  ],
+  "live_animations": 8,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.12,
+  "license": "CC0 1.0 Universal rig & animations"
+}

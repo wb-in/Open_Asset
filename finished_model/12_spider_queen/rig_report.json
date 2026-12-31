@@ -1,0 +1,27 @@
+{
+  "model": "12_spider_queen",
+  "rig_used": "rigs/spider/spider_m2m/spider_m2m.glb",
+  "mode": "wide",
+  "yaw_deg": 90.0,
+  "uniform_scale": 0.30428,
+  "bone_count": 56,
+  "vertex_count": 12336,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "attack_spider_m2m",
+    "bite_spider_m2m",
+    "death_2_spider_m2m",
+    "death_spider_m2m",
+    "hit_spider_m2m",
+    "idle_spider_m2m",
+    "jump_spider_m2m",
+    "threat_display_spider_m2m",
+    "walk_spider_m2m"
+  ],
+  "live_animations": 9,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 4.01,
+  "license": "CC0 1.0 Universal rig & animations"
+}

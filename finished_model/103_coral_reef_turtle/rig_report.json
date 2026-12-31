@@ -1,0 +1,21 @@
+{
+  "model": "103_coral_reef_turtle",
+  "rig_used": "rigs/amphibian/frog_quaternius/frog_quaternius.glb",
+  "mode": "rigid_shell_turtle",
+  "yaw_deg": 60.0,
+  "uniform_scale": 0.29716,
+  "bone_count": 28,
+  "vertex_count": 12399,
+  "shell_bone": "Body",
+  "animations_exported": [
+    "frog_attack_frogarmature_frog_quaternius",
+    "frog_death_frogarmature_frog_quaternius",
+    "frog_idle_frogarmature_frog_quaternius",
+    "frog_jump_frogarmature_frog_quaternius"
+  ],
+  "live_animations": 4,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 1.91,
+  "license": "CC0 1.0 Universal rig & animations"
+}

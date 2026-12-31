@@ -1,0 +1,29 @@
+{
+  "model": "104_shadow_panther",
+  "rig_used": "rigs/quadruped/fox_m2m/fox_m2m.glb",
+  "mode": "quad",
+  "yaw_deg": 90.0,
+  "uniform_scale": 0.54729,
+  "bone_count": 53,
+  "vertex_count": 7266,
+  "heat_ok": true,
+  "nearest_fallback_verts": 0,
+  "animations_exported": [
+    "bite_fox_m2m",
+    "death_fox_m2m",
+    "idle_alert_fox_m2m",
+    "idle_fox_m2m",
+    "jump_fox_m2m",
+    "run_fox_m2m",
+    "sit_fox_m2m",
+    "sleep_fox_m2m",
+    "sneak_fox_m2m",
+    "trot_fox_m2m",
+    "walk_fox_m2m"
+  ],
+  "live_animations": 11,
+  "dead_animations": [],
+  "gltf_validator_errors": 0,
+  "rigged_glb_mb": 2.28,
+  "license": "CC0 1.0 Universal rig & animations"
+}
