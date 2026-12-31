@@ -1,0 +1,29 @@
+{
+  "id": "295_env_tree_cherry_blossom_4x2",
+  "name": "295_env_tree_cherry_blossom_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/295_env_tree_cherry_blossom_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "295_env_tree_cherry_blossom_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 418234,
+    "triangles": 837335,
+    "bytes": 15067696
+  },
+  "models": {
+    "295_env_tree_cherry_blossom_4x2_hunyuan.glb": {
+      "filename": "295_env_tree_cherry_blossom_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 15067696,
+      "vertices": 418234,
+      "triangles": 837335
+    }
+  },
+  "lastSyncedUtc": "2026-12-31T00:34:28.442694+00:00"
+}

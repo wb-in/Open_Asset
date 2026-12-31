@@ -1,0 +1,29 @@
+{
+  "id": "297_env_tree_tall_pine_4x2",
+  "name": "297_env_tree_tall_pine_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/297_env_tree_tall_pine_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "297_env_tree_tall_pine_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 377513,
+    "triangles": 756560,
+    "bytes": 13609740
+  },
+  "models": {
+    "297_env_tree_tall_pine_4x2_hunyuan.glb": {
+      "filename": "297_env_tree_tall_pine_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 13609740,
+      "vertices": 377513,
+      "triangles": 756560
+    }
+  },
+  "lastSyncedUtc": "2026-12-31T00:34:28.442785+00:00"
+}

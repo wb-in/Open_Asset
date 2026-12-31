@@ -1,0 +1,29 @@
+{
+  "id": "299_env_tree_giant_redwood_4x2",
+  "name": "299_env_tree_giant_redwood_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/299_env_tree_giant_redwood_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "299_env_tree_giant_redwood_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 527348,
+    "triangles": 1055740,
+    "bytes": 18997920
+  },
+  "models": {
+    "299_env_tree_giant_redwood_4x2_hunyuan.glb": {
+      "filename": "299_env_tree_giant_redwood_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 18997920,
+      "vertices": 527348,
+      "triangles": 1055740
+    }
+  },
+  "lastSyncedUtc": "2026-12-31T00:34:28.442900+00:00"
+}

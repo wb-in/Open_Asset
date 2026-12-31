@@ -1,0 +1,29 @@
+{
+  "id": "301_env_tree_coconut_palm_4x2",
+  "name": "301_env_tree_coconut_palm_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/301_env_tree_coconut_palm_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "301_env_tree_coconut_palm_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 349744,
+    "triangles": 699615,
+    "bytes": 12593172
+  },
+  "models": {
+    "301_env_tree_coconut_palm_4x2_hunyuan.glb": {
+      "filename": "301_env_tree_coconut_palm_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 12593172,
+      "vertices": 349744,
+      "triangles": 699615
+    }
+  },
+  "lastSyncedUtc": "2026-12-31T00:34:28.442960+00:00"
+}
