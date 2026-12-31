@@ -1,0 +1,34 @@
+{
+  "name": "308_env_tree_twisted_bonsai_4x2",
+  "raw_tris": 618574,
+  "final_tris": 13499,
+  "reduction_pct": 97.82,
+  "size_bytes": 2802288,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "tree",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": true,
+  "side_ious": {
+    "front": 0.849,
+    "back": 0.765,
+    "left": 0.61,
+    "right": 0.751
+  },
+  "uv_coverage_pct": 51.3,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 57.5,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}

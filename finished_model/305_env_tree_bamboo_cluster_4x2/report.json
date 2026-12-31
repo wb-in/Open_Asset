@@ -1,0 +1,34 @@
+{
+  "name": "305_env_tree_bamboo_cluster_4x2",
+  "raw_tris": 840398,
+  "final_tris": 13500,
+  "reduction_pct": 98.39,
+  "size_bytes": 4222140,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "tree",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": true,
+  "side_ious": {
+    "front": 0.778,
+    "back": 0.78,
+    "left": 0.658,
+    "right": 0.637
+  },
+  "uv_coverage_pct": 31.1,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 75.8,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
