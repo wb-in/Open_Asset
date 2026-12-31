@@ -1,0 +1,34 @@
+{
+  "name": "301_env_tree_coconut_palm_4x2",
+  "raw_tris": 699615,
+  "final_tris": 13499,
+  "reduction_pct": 98.07,
+  "size_bytes": 2948052,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "tree",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": false,
+  "side_ious": {
+    "front": 0.783,
+    "back": 0.78,
+    "left": 0.582,
+    "right": 0.545
+  },
+  "uv_coverage_pct": 48.8,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 56.9,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}

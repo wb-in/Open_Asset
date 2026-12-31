@@ -1,0 +1,34 @@
+{
+  "name": "299_env_tree_giant_redwood_4x2",
+  "raw_tris": 1055740,
+  "final_tris": 13500,
+  "reduction_pct": 98.72,
+  "size_bytes": 4107040,
+  "texture_res": 1024,
+  "source_mode": "multiview_4x2_6view",
+  "mat_kind": "wood",
+  "views_projected": [
+    "back",
+    "bottom",
+    "front",
+    "left",
+    "right",
+    "top"
+  ],
+  "aligned_yaw_deg": 0.0,
+  "swap_lr": false,
+  "side_ious": {
+    "front": 0.876,
+    "back": 0.849,
+    "left": 0.799,
+    "right": 0.778
+  },
+  "uv_coverage_pct": 27.6,
+  "metal_pct": 0.0,
+  "has_emissive": false,
+  "floor_faces_stripped": 0,
+  "tiny_faces_stripped": 0,
+  "elapsed_s": 73.7,
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1
+}
