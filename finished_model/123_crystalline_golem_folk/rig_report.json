@@ -1,0 +1,22 @@
+{
+  "target": "123_crystalline_golem_folk",
+  "rig_id": "biped_humanoid_54",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "animations": [
+    "run",
+    "walk"
+  ],
+  "bone_count": 54,
+  "rigged_glb_mb": 2.56,
+  "max_vertex_displacement_m": {
+    "walk": 0.815,
+    "run": 1.221,
+    "walk_mid": 0.885
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean 54-bone hero walk and run stride."
+}

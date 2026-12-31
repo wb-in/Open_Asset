@@ -1,0 +1,2266 @@
+{
+  "export_mode": "POSE + NLA_TRACKS",
+  "fix_note": "Rebuilt all 22 rigs and 104 standalone clips after fixing REST-pose / ACTIONS export bug that previously baked constant 2-keyframe rest poses.",
+  "total_glbs": 126,
+  "live_glbs": 126,
+  "dead_glbs": 0,
+  "dead_files": [],
+  "files": [
+    {
+      "file": "rigs/biped/biped_humanoid_24/animations/run.glb",
+      "bytes": 30536,
+      "animation_count": 1,
+      "total_moving_samplers": 23,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 72,
+          "moving_samplers": 23,
+          "max_delta": 1.9972
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_humanoid_24/animations/walk.glb",
+      "bytes": 33848,
+      "animation_count": 1,
+      "total_moving_samplers": 23,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 72,
+          "moving_samplers": 23,
+          "max_delta": 1.9946
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_humanoid_24/biped_humanoid_24.glb",
+      "bytes": 56812,
+      "animation_count": 2,
+      "total_moving_samplers": 46,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 72,
+          "moving_samplers": 23,
+          "max_delta": 1.9972
+        },
+        {
+          "name": "walk",
+          "samplers": 72,
+          "moving_samplers": 23,
+          "max_delta": 1.9946
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_humanoid_54/animations/run.glb",
+      "bytes": 62412,
+      "animation_count": 1,
+      "total_moving_samplers": 24,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 162,
+          "moving_samplers": 24,
+          "max_delta": 0.6708
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_humanoid_54/animations/walk.glb",
+      "bytes": 65940,
+      "animation_count": 1,
+      "total_moving_samplers": 24,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 162,
+          "moving_samplers": 24,
+          "max_delta": 0.4279
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_humanoid_54/biped_humanoid_54.glb",
+      "bytes": 111264,
+      "animation_count": 2,
+      "total_moving_samplers": 48,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 162,
+          "moving_samplers": 24,
+          "max_delta": 0.6708
+        },
+        {
+          "name": "walk",
+          "samplers": 162,
+          "moving_samplers": 24,
+          "max_delta": 0.4279
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/animations/idle.glb",
+      "bytes": 31808,
+      "animation_count": 1,
+      "total_moving_samplers": 16,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 57,
+          "moving_samplers": 16,
+          "max_delta": 0.0384
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/animations/jump.glb",
+      "bytes": 24228,
+      "animation_count": 1,
+      "total_moving_samplers": 11,
+      "animations": [
+        {
+          "name": "jump",
+          "samplers": 57,
+          "moving_samplers": 11,
+          "max_delta": 0.6644
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/animations/run.glb",
+      "bytes": 23136,
+      "animation_count": 1,
+      "total_moving_samplers": 14,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 57,
+          "moving_samplers": 14,
+          "max_delta": 1.9945
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/animations/walk.glb",
+      "bytes": 24900,
+      "animation_count": 1,
+      "total_moving_samplers": 14,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 57,
+          "moving_samplers": 14,
+          "max_delta": 0.3682
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/animations/wave.glb",
+      "bytes": 24080,
+      "animation_count": 1,
+      "total_moving_samplers": 7,
+      "animations": [
+        {
+          "name": "wave",
+          "samplers": 57,
+          "moving_samplers": 7,
+          "max_delta": 0.425
+        }
+      ]
+    },
+    {
+      "file": "rigs/biped/biped_villager_19/biped_villager_19.glb",
+      "bytes": 105728,
+      "animation_count": 5,
+      "total_moving_samplers": 62,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 57,
+          "moving_samplers": 16,
+          "max_delta": 0.0384
+        },
+        {
+          "name": "jump",
+          "samplers": 57,
+          "moving_samplers": 11,
+          "max_delta": 0.6644
+        },
+        {
+          "name": "run",
+          "samplers": 57,
+          "moving_samplers": 14,
+          "max_delta": 1.9945
+        },
+        {
+          "name": "walk",
+          "samplers": 57,
+          "moving_samplers": 14,
+          "max_delta": 0.3682
+        },
+        {
+          "name": "wave",
+          "samplers": 57,
+          "moving_samplers": 7,
+          "max_delta": 0.425
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/animations/alert.glb",
+      "bytes": 174808,
+      "animation_count": 1,
+      "total_moving_samplers": 50,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.726
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/animations/idle-chew.glb",
+      "bytes": 158676,
+      "animation_count": 1,
+      "total_moving_samplers": 50,
+      "animations": [
+        {
+          "name": "idle-chew",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.7243
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/animations/idle.glb",
+      "bytes": 97136,
+      "animation_count": 1,
+      "total_moving_samplers": 49,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 213,
+          "moving_samplers": 49,
+          "max_delta": 0.2097
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/animations/run.glb",
+      "bytes": 72968,
+      "animation_count": 1,
+      "total_moving_samplers": 50,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.9063
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/animations/walk.glb",
+      "bytes": 78444,
+      "animation_count": 1,
+      "total_moving_samplers": 50,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.8316
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_alpaca/quadruped_alpaca.glb",
+      "bytes": 526820,
+      "animation_count": 5,
+      "total_moving_samplers": 249,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.726
+        },
+        {
+          "name": "idle-chew",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.7243
+        },
+        {
+          "name": "idle",
+          "samplers": 213,
+          "moving_samplers": 49,
+          "max_delta": 0.2097
+        },
+        {
+          "name": "run",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.9063
+        },
+        {
+          "name": "walk",
+          "samplers": 213,
+          "moving_samplers": 50,
+          "max_delta": 0.8316
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/animations/idle.glb",
+      "bytes": 58484,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.1879
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/animations/run.glb",
+      "bytes": 41508,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.4277
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/animations/sniff.glb",
+      "bytes": 82408,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.7558
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/animations/stretch.glb",
+      "bytes": 84632,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "stretch",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.8107
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/animations/walk.glb",
+      "bytes": 45264,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.6582
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_badger/quadruped_badger.glb",
+      "bytes": 279560,
+      "animation_count": 5,
+      "total_moving_samplers": 170,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.1879
+        },
+        {
+          "name": "run",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.4277
+        },
+        {
+          "name": "sniff",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.7558
+        },
+        {
+          "name": "stretch",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.8107
+        },
+        {
+          "name": "walk",
+          "samplers": 117,
+          "moving_samplers": 34,
+          "max_delta": 0.6582
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/animations/idle.glb",
+      "bytes": 65548,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 123,
+          "moving_samplers": 34,
+          "max_delta": 0.2383
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/animations/lie-down.glb",
+      "bytes": 86360,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "lie-down",
+          "samplers": 123,
+          "moving_samplers": 33,
+          "max_delta": 0.1748
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/animations/roar.glb",
+      "bytes": 61856,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "roar",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.1933
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/animations/run.glb",
+      "bytes": 44392,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.6069
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/animations/walk.glb",
+      "bytes": 48256,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.6343
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_bear/quadruped_bear.glb",
+      "bytes": 268680,
+      "animation_count": 5,
+      "total_moving_samplers": 172,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 123,
+          "moving_samplers": 34,
+          "max_delta": 0.2383
+        },
+        {
+          "name": "lie-down",
+          "samplers": 123,
+          "moving_samplers": 33,
+          "max_delta": 0.1748
+        },
+        {
+          "name": "roar",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.1933
+        },
+        {
+          "name": "run",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.6069
+        },
+        {
+          "name": "walk",
+          "samplers": 123,
+          "moving_samplers": 35,
+          "max_delta": 0.6343
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/animations/idle.glb",
+      "bytes": 69416,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.132
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/animations/run.glb",
+      "bytes": 49452,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.6759
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/animations/sit.glb",
+      "bytes": 64184,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "sit",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.1146
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/animations/sniff.glb",
+      "bytes": 97584,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.5023
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/animations/walk.glb",
+      "bytes": 53884,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.5203
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_beaver/quadruped_beaver.glb",
+      "bytes": 287872,
+      "animation_count": 5,
+      "total_moving_samplers": 200,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.132
+        },
+        {
+          "name": "run",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.6759
+        },
+        {
+          "name": "sit",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.1146
+        },
+        {
+          "name": "sniff",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.5023
+        },
+        {
+          "name": "walk",
+          "samplers": 132,
+          "moving_samplers": 40,
+          "max_delta": 0.5203
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/animations/death.glb",
+      "bytes": 54404,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "death",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 1.083
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/animations/idle.glb",
+      "bytes": 58112,
+      "animation_count": 1,
+      "total_moving_samplers": 32,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 117,
+          "moving_samplers": 32,
+          "max_delta": 0.081
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/animations/run.glb",
+      "bytes": 42580,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.4631
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/animations/sniff.glb",
+      "bytes": 84688,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.7044
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/animations/walk.glb",
+      "bytes": 46444,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.544
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_boar/quadruped_boar.glb",
+      "bytes": 249716,
+      "animation_count": 5,
+      "total_moving_samplers": 172,
+      "animations": [
+        {
+          "name": "death",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 1.083
+        },
+        {
+          "name": "idle",
+          "samplers": 117,
+          "moving_samplers": 32,
+          "max_delta": 0.081
+        },
+        {
+          "name": "run",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.4631
+        },
+        {
+          "name": "sniff",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.7044
+        },
+        {
+          "name": "walk",
+          "samplers": 117,
+          "moving_samplers": 35,
+          "max_delta": 0.544
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/animations/alert.glb",
+      "bytes": 147924,
+      "animation_count": 1,
+      "total_moving_samplers": 39,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 198,
+          "moving_samplers": 39,
+          "max_delta": 0.3496
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/animations/idle-chew.glb",
+      "bytes": 135328,
+      "animation_count": 1,
+      "total_moving_samplers": 39,
+      "animations": [
+        {
+          "name": "idle-chew",
+          "samplers": 198,
+          "moving_samplers": 39,
+          "max_delta": 0.411
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/animations/idle.glb",
+      "bytes": 87296,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 198,
+          "moving_samplers": 38,
+          "max_delta": 0.0897
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/animations/run.glb",
+      "bytes": 68744,
+      "animation_count": 1,
+      "total_moving_samplers": 41,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 198,
+          "moving_samplers": 41,
+          "max_delta": 0.5351
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/animations/walk.glb",
+      "bytes": 73216,
+      "animation_count": 1,
+      "total_moving_samplers": 41,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 198,
+          "moving_samplers": 41,
+          "max_delta": 0.7173
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_camel/quadruped_camel.glb",
+      "bytes": 454484,
+      "animation_count": 5,
+      "total_moving_samplers": 198,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 198,
+          "moving_samplers": 39,
+          "max_delta": 0.3496
+        },
+        {
+          "name": "idle-chew",
+          "samplers": 198,
+          "moving_samplers": 39,
+          "max_delta": 0.411
+        },
+        {
+          "name": "idle",
+          "samplers": 198,
+          "moving_samplers": 38,
+          "max_delta": 0.0897
+        },
+        {
+          "name": "run",
+          "samplers": 198,
+          "moving_samplers": 41,
+          "max_delta": 0.5351
+        },
+        {
+          "name": "walk",
+          "samplers": 198,
+          "moving_samplers": 41,
+          "max_delta": 0.7173
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/animations/act-cute.glb",
+      "bytes": 159636,
+      "animation_count": 1,
+      "total_moving_samplers": 42,
+      "animations": [
+        {
+          "name": "act-cute",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.6984
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/animations/idle.glb",
+      "bytes": 77532,
+      "animation_count": 1,
+      "total_moving_samplers": 42,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.4954
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/animations/run.glb",
+      "bytes": 57880,
+      "animation_count": 1,
+      "total_moving_samplers": 42,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.5648
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/animations/sleep.glb",
+      "bytes": 77064,
+      "animation_count": 1,
+      "total_moving_samplers": 41,
+      "animations": [
+        {
+          "name": "sleep",
+          "samplers": 165,
+          "moving_samplers": 41,
+          "max_delta": 0.1395
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/animations/walk.glb",
+      "bytes": 62504,
+      "animation_count": 1,
+      "total_moving_samplers": 42,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.6609
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_cat/quadruped_cat.glb",
+      "bytes": 387664,
+      "animation_count": 5,
+      "total_moving_samplers": 209,
+      "animations": [
+        {
+          "name": "act-cute",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.6984
+        },
+        {
+          "name": "idle",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.4954
+        },
+        {
+          "name": "run",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.5648
+        },
+        {
+          "name": "sleep",
+          "samplers": 165,
+          "moving_samplers": 41,
+          "max_delta": 0.1395
+        },
+        {
+          "name": "walk",
+          "samplers": 165,
+          "moving_samplers": 42,
+          "max_delta": 0.6609
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/eat.glb",
+      "bytes": 131904,
+      "animation_count": 1,
+      "total_moving_samplers": 49,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 168,
+          "moving_samplers": 49,
+          "max_delta": 0.736
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/idle.glb",
+      "bytes": 81416,
+      "animation_count": 1,
+      "total_moving_samplers": 46,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 168,
+          "moving_samplers": 46,
+          "max_delta": 0.2442
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/run.glb",
+      "bytes": 60308,
+      "animation_count": 1,
+      "total_moving_samplers": 49,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 168,
+          "moving_samplers": 49,
+          "max_delta": 0.6082
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/wag-tail.glb",
+      "bytes": 81416,
+      "animation_count": 1,
+      "total_moving_samplers": 46,
+      "animations": [
+        {
+          "name": "wag-tail",
+          "samplers": 168,
+          "moving_samplers": 46,
+          "max_delta": 0.2379
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/animations/walk.glb",
+      "bytes": 65716,
+      "animation_count": 1,
+      "total_moving_samplers": 48,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 168,
+          "moving_samplers": 48,
+          "max_delta": 0.6917
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_dachshund/quadruped_dog_dachshund.glb",
+      "bytes": 370632,
+      "animation_count": 5,
+      "total_moving_samplers": 238,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 168,
+          "moving_samplers": 49,
+          "max_delta": 0.736
+        },
+        {
+          "name": "idle",
+          "samplers": 168,
+          "moving_samplers": 46,
+          "max_delta": 0.2442
+        },
+        {
+          "name": "run",
+          "samplers": 168,
+          "moving_samplers": 49,
+          "max_delta": 0.6082
+        },
+        {
+          "name": "wag-tail",
+          "samplers": 168,
+          "moving_samplers": 46,
+          "max_delta": 0.2379
+        },
+        {
+          "name": "walk",
+          "samplers": 168,
+          "moving_samplers": 48,
+          "max_delta": 0.6917
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/animations/eat.glb",
+      "bytes": 104168,
+      "animation_count": 1,
+      "total_moving_samplers": 37,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5685
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/animations/idle.glb",
+      "bytes": 87532,
+      "animation_count": 1,
+      "total_moving_samplers": 37,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.4642
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/animations/run.glb",
+      "bytes": 50080,
+      "animation_count": 1,
+      "total_moving_samplers": 37,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5119
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/animations/sit.glb",
+      "bytes": 139656,
+      "animation_count": 1,
+      "total_moving_samplers": 37,
+      "animations": [
+        {
+          "name": "sit",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.7972
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/animations/walk.glb",
+      "bytes": 54148,
+      "animation_count": 1,
+      "total_moving_samplers": 37,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5177
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_golden/quadruped_dog_golden.glb",
+      "bytes": 391004,
+      "animation_count": 5,
+      "total_moving_samplers": 185,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5685
+        },
+        {
+          "name": "idle",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.4642
+        },
+        {
+          "name": "run",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5119
+        },
+        {
+          "name": "sit",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.7972
+        },
+        {
+          "name": "walk",
+          "samplers": 138,
+          "moving_samplers": 37,
+          "max_delta": 0.5177
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/animations/eat.glb",
+      "bytes": 73024,
+      "animation_count": 1,
+      "total_moving_samplers": 27,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.5709
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/animations/idle.glb",
+      "bytes": 95500,
+      "animation_count": 1,
+      "total_moving_samplers": 27,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.3181
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/animations/run.glb",
+      "bytes": 33552,
+      "animation_count": 1,
+      "total_moving_samplers": 27,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.4722
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/animations/wag-tail.glb",
+      "bytes": 46164,
+      "animation_count": 1,
+      "total_moving_samplers": 27,
+      "animations": [
+        {
+          "name": "wag-tail",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.2333
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/animations/walk.glb",
+      "bytes": 36528,
+      "animation_count": 1,
+      "total_moving_samplers": 27,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.5095
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_dog_labrador/quadruped_dog_labrador.glb",
+      "bytes": 253868,
+      "animation_count": 5,
+      "total_moving_samplers": 135,
+      "animations": [
+        {
+          "name": "eat",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.5709
+        },
+        {
+          "name": "idle",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.3181
+        },
+        {
+          "name": "run",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.4722
+        },
+        {
+          "name": "wag-tail",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.2333
+        },
+        {
+          "name": "walk",
+          "samplers": 90,
+          "moving_samplers": 27,
+          "max_delta": 0.5095
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/animations/idle.glb",
+      "bytes": 52416,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 138,
+          "moving_samplers": 34,
+          "max_delta": 0.0211
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/animations/look-around.glb",
+      "bytes": 79884,
+      "animation_count": 1,
+      "total_moving_samplers": 35,
+      "animations": [
+        {
+          "name": "look-around",
+          "samplers": 138,
+          "moving_samplers": 35,
+          "max_delta": 0.5666
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/animations/run.glb",
+      "bytes": 49160,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 138,
+          "moving_samplers": 38,
+          "max_delta": 0.607
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/animations/sniff.glb",
+      "bytes": 83232,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 138,
+          "moving_samplers": 34,
+          "max_delta": 0.2465
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/animations/walk.glb",
+      "bytes": 53368,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 138,
+          "moving_samplers": 38,
+          "max_delta": 0.6353
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hamster/quadruped_hamster.glb",
+      "bytes": 276684,
+      "animation_count": 5,
+      "total_moving_samplers": 179,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 138,
+          "moving_samplers": 34,
+          "max_delta": 0.0211
+        },
+        {
+          "name": "look-around",
+          "samplers": 138,
+          "moving_samplers": 35,
+          "max_delta": 0.5666
+        },
+        {
+          "name": "run",
+          "samplers": 138,
+          "moving_samplers": 38,
+          "max_delta": 0.607
+        },
+        {
+          "name": "sniff",
+          "samplers": 138,
+          "moving_samplers": 34,
+          "max_delta": 0.2465
+        },
+        {
+          "name": "walk",
+          "samplers": 138,
+          "moving_samplers": 38,
+          "max_delta": 0.6353
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/animations/canter.glb",
+      "bytes": 61640,
+      "animation_count": 1,
+      "total_moving_samplers": 47,
+      "animations": [
+        {
+          "name": "canter",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.4333
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/animations/idle.glb",
+      "bytes": 85652,
+      "animation_count": 1,
+      "total_moving_samplers": 46,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 159,
+          "moving_samplers": 46,
+          "max_delta": 0.0882
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/animations/jump.glb",
+      "bytes": 61640,
+      "animation_count": 1,
+      "total_moving_samplers": 47,
+      "animations": [
+        {
+          "name": "jump",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.79
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/animations/run.glb",
+      "bytes": 57076,
+      "animation_count": 1,
+      "total_moving_samplers": 47,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.4215
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/animations/walk.glb",
+      "bytes": 62288,
+      "animation_count": 1,
+      "total_moving_samplers": 47,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.7187
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_horse/quadruped_horse.glb",
+      "bytes": 280508,
+      "animation_count": 5,
+      "total_moving_samplers": 234,
+      "animations": [
+        {
+          "name": "canter",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.4333
+        },
+        {
+          "name": "idle",
+          "samplers": 159,
+          "moving_samplers": 46,
+          "max_delta": 0.0882
+        },
+        {
+          "name": "jump",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.79
+        },
+        {
+          "name": "run",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.4215
+        },
+        {
+          "name": "walk",
+          "samplers": 159,
+          "moving_samplers": 47,
+          "max_delta": 0.7187
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/animations/alert.glb",
+      "bytes": 85176,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.5556
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/animations/death.glb",
+      "bytes": 58932,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "death",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.8663
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/animations/idle.glb",
+      "bytes": 64948,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.1191
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/animations/run.glb",
+      "bytes": 46088,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.6739
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/animations/walk.glb",
+      "bytes": 50288,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.7201
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_hyena/quadruped_hyena.glb",
+      "bytes": 268328,
+      "animation_count": 5,
+      "total_moving_samplers": 190,
+      "animations": [
+        {
+          "name": "alert",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.5556
+        },
+        {
+          "name": "death",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.8663
+        },
+        {
+          "name": "idle",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.1191
+        },
+        {
+          "name": "run",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.6739
+        },
+        {
+          "name": "walk",
+          "samplers": 129,
+          "moving_samplers": 38,
+          "max_delta": 0.7201
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/animations/idle.glb",
+      "bytes": 72856,
+      "animation_count": 1,
+      "total_moving_samplers": 39,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 135,
+          "moving_samplers": 39,
+          "max_delta": 0.2522
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/animations/lie-down.glb",
+      "bytes": 96876,
+      "animation_count": 1,
+      "total_moving_samplers": 38,
+      "animations": [
+        {
+          "name": "lie-down",
+          "samplers": 135,
+          "moving_samplers": 38,
+          "max_delta": 0.0452
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/animations/pounce.glb",
+      "bytes": 94208,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "pounce",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 2.9579
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/animations/run.glb",
+      "bytes": 48572,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 0.5019
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/animations/walk.glb",
+      "bytes": 52996,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 0.5324
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_jaguar/quadruped_jaguar.glb",
+      "bytes": 325528,
+      "animation_count": 5,
+      "total_moving_samplers": 197,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 135,
+          "moving_samplers": 39,
+          "max_delta": 0.2522
+        },
+        {
+          "name": "lie-down",
+          "samplers": 135,
+          "moving_samplers": 38,
+          "max_delta": 0.0452
+        },
+        {
+          "name": "pounce",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 2.9579
+        },
+        {
+          "name": "run",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 0.5019
+        },
+        {
+          "name": "walk",
+          "samplers": 135,
+          "moving_samplers": 40,
+          "max_delta": 0.5324
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/animations/idle.glb",
+      "bytes": 51564,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.1823
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/animations/run.glb",
+      "bytes": 37092,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7966
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/animations/sit.glb",
+      "bytes": 47784,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "sit",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.162
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/animations/sniff.glb",
+      "bytes": 71964,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7532
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/animations/walk.glb",
+      "bytes": 40284,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7074
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_otter/quadruped_otter.glb",
+      "bytes": 216200,
+      "animation_count": 5,
+      "total_moving_samplers": 145,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.1823
+        },
+        {
+          "name": "run",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7966
+        },
+        {
+          "name": "sit",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.162
+        },
+        {
+          "name": "sniff",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7532
+        },
+        {
+          "name": "walk",
+          "samplers": 102,
+          "moving_samplers": 29,
+          "max_delta": 0.7074
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/animations/cower.glb",
+      "bytes": 54192,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "cower",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.7045
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/animations/idle.glb",
+      "bytes": 50504,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.14
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/animations/run.glb",
+      "bytes": 36028,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.9773
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/animations/sniff.glb",
+      "bytes": 70904,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "sniff",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.639
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/animations/walk.glb",
+      "bytes": 39236,
+      "animation_count": 1,
+      "total_moving_samplers": 29,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.7247
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_porcupine/quadruped_porcupine.glb",
+      "bytes": 216752,
+      "animation_count": 5,
+      "total_moving_samplers": 145,
+      "animations": [
+        {
+          "name": "cower",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.7045
+        },
+        {
+          "name": "idle",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.14
+        },
+        {
+          "name": "run",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.9773
+        },
+        {
+          "name": "sniff",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.639
+        },
+        {
+          "name": "walk",
+          "samplers": 96,
+          "moving_samplers": 29,
+          "max_delta": 0.7247
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/animations/idle.glb",
+      "bytes": 66724,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.1881
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/animations/pounce.glb",
+      "bytes": 54764,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "pounce",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 1.1133
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/animations/run.glb",
+      "bytes": 45420,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.6457
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/animations/sit.glb",
+      "bytes": 65964,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "sit",
+          "samplers": 126,
+          "moving_samplers": 33,
+          "max_delta": 0.1068
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/animations/walk.glb",
+      "bytes": 49160,
+      "animation_count": 1,
+      "total_moving_samplers": 34,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.7102
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_snow_leopard/quadruped_snow_leopard.glb",
+      "bytes": 241652,
+      "animation_count": 5,
+      "total_moving_samplers": 169,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.1881
+        },
+        {
+          "name": "pounce",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 1.1133
+        },
+        {
+          "name": "run",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.6457
+        },
+        {
+          "name": "sit",
+          "samplers": 126,
+          "moving_samplers": 33,
+          "max_delta": 0.1068
+        },
+        {
+          "name": "walk",
+          "samplers": 126,
+          "moving_samplers": 34,
+          "max_delta": 0.7102
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/animations/idle.glb",
+      "bytes": 86196,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.1992
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/animations/jump.glb",
+      "bytes": 55372,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "jump",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 1.3685
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/animations/look-around.glb",
+      "bytes": 104140,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "look-around",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.9554
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/animations/run.glb",
+      "bytes": 50824,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.7847
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/animations/walk.glb",
+      "bytes": 55228,
+      "animation_count": 1,
+      "total_moving_samplers": 40,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.7925
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_stag/quadruped_stag.glb",
+      "bytes": 311228,
+      "animation_count": 5,
+      "total_moving_samplers": 200,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.1992
+        },
+        {
+          "name": "jump",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 1.3685
+        },
+        {
+          "name": "look-around",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.9554
+        },
+        {
+          "name": "run",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.7847
+        },
+        {
+          "name": "walk",
+          "samplers": 144,
+          "moving_samplers": 40,
+          "max_delta": 0.7925
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/animations/death.glb",
+      "bytes": 47736,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "death",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 1.4516
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/animations/howl.glb",
+      "bytes": 95308,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "howl",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 1.1322
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/animations/idle.glb",
+      "bytes": 52984,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "idle",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.1296
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/animations/run.glb",
+      "bytes": 36588,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "run",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.5929
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/animations/walk.glb",
+      "bytes": 40244,
+      "animation_count": 1,
+      "total_moving_samplers": 33,
+      "animations": [
+        {
+          "name": "walk",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.7113
+        }
+      ]
+    },
+    {
+      "file": "rigs/quadruped/quadruped_wolf/quadruped_wolf.glb",
+      "bytes": 244696,
+      "animation_count": 5,
+      "total_moving_samplers": 165,
+      "animations": [
+        {
+          "name": "death",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 1.4516
+        },
+        {
+          "name": "howl",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 1.1322
+        },
+        {
+          "name": "idle",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.1296
+        },
+        {
+          "name": "run",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.5929
+        },
+        {
+          "name": "walk",
+          "samplers": 102,
+          "moving_samplers": 33,
+          "max_delta": 0.7113
+        }
+      ]
+    }
+  ]
+}

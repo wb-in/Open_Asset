@@ -1,0 +1,25 @@
+{
+  "target": "241_alpha_forest_stag",
+  "rig_id": "quadruped_stag",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "idle",
+    "jump",
+    "look-around",
+    "run",
+    "walk"
+  ],
+  "bone_count": 48,
+  "rigged_glb_mb": 4.88,
+  "max_vertex_displacement_m": {
+    "walk": 0.216,
+    "run": 0.476,
+    "jump": 0.968
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean walk, gallop, and leaping jump; antlers remain intact."
+}

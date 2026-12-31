@@ -1,0 +1,25 @@
+{
+  "target": "107_hellhound_beast",
+  "rig_id": "quadruped_hyena",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "alert",
+    "death",
+    "idle",
+    "run",
+    "walk"
+  ],
+  "bone_count": 43,
+  "rigged_glb_mb": 2.48,
+  "max_vertex_displacement_m": {
+    "walk": 0.72,
+    "run": 1.359,
+    "alert": 0.971
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean facing, back flames follow spine cleanly across walk/run/alert."
+}

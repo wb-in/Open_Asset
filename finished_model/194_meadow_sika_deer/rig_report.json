@@ -1,0 +1,25 @@
+{
+  "target": "194_meadow_sika_deer",
+  "rig_id": "quadruped_stag",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "idle",
+    "jump",
+    "look-around",
+    "run",
+    "walk"
+  ],
+  "bone_count": 48,
+  "rigged_glb_mb": 2.2,
+  "max_vertex_displacement_m": {
+    "walk": 0.547,
+    "run": 0.854,
+    "jump": 2.453
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed_with_minor_notes",
+  "qa_notes": "Smooth walk/gallop; jump leaps straight upward (~2.45m arc) partially above the fixed rest-pose ortho preview frame."
+}

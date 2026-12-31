@@ -1,0 +1,25 @@
+{
+  "target": "242_armored_tusked_boar",
+  "rig_id": "quadruped_boar",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "death",
+    "idle",
+    "run",
+    "sniff",
+    "walk"
+  ],
+  "bone_count": 39,
+  "rigged_glb_mb": 5.32,
+  "max_vertex_displacement_m": {
+    "walk": 0.271,
+    "run": 0.504,
+    "sniff": 0.411
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean heavy trot walk, bounding run, and head-down sniff; 5 non-unit normals fixed."
+}

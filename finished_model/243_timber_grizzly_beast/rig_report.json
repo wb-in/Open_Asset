@@ -1,0 +1,25 @@
+{
+  "target": "243_timber_grizzly_beast",
+  "rig_id": "quadruped_bear",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "idle",
+    "lie-down",
+    "roar",
+    "run",
+    "walk"
+  ],
+  "bone_count": 41,
+  "rigged_glb_mb": 5.36,
+  "max_vertex_displacement_m": {
+    "walk": 0.255,
+    "run": 0.598,
+    "roar": 0.606
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean heavy bear stride, leaping run, and lunging roar; 1 non-unit normal fixed."
+}

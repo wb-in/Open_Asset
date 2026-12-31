@@ -1,0 +1,22 @@
+{
+  "target": "120_bearfolk_paladin",
+  "rig_id": "biped_humanoid_24",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "animations": [
+    "run",
+    "walk"
+  ],
+  "bone_count": 24,
+  "rigged_glb_mb": 2.02,
+  "max_vertex_displacement_m": {
+    "walk": 0.731,
+    "run": 1.116,
+    "walk_mid": 0.732
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed_with_minor_notes",
+  "qa_notes": "Clean legs/torso walk and run; arms swing tightly inward in front of wide armored chest (inherited from narrower goblin donor clips)."
+}

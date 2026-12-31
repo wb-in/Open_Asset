@@ -1,0 +1,22 @@
+{
+  "target": "126_dark_elf_assassin",
+  "rig_id": "biped_humanoid_24",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "animations": [
+    "run",
+    "walk"
+  ],
+  "bone_count": 24,
+  "rigged_glb_mb": 2.2,
+  "max_vertex_displacement_m": {
+    "walk": 0.592,
+    "run": 1.149,
+    "walk_mid": 0.527
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed_with_minor_notes",
+  "qa_notes": "Clean walk and run stride; cape and daggers follow hips/legs smoothly with minor cape clipping at peak run swing."
+}

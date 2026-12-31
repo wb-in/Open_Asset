@@ -1,0 +1,22 @@
+{
+  "target": "248_hq_arcane_war_golem_mv_sheet",
+  "rig_id": "biped_humanoid_24",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "animations": [
+    "run",
+    "walk"
+  ],
+  "bone_count": 24,
+  "rigged_glb_mb": 13.24,
+  "max_vertex_displacement_m": {
+    "walk": 0.74,
+    "run": 1.15,
+    "walk_mid": 0.678
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed_with_minor_notes",
+  "qa_notes": "Clean mechanical walk and run stride; forearms swing slightly inward across wide armored chest (inherited from narrower goblin donor clips)."
+}

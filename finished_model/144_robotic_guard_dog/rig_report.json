@@ -1,0 +1,25 @@
+{
+  "target": "144_robotic_guard_dog",
+  "rig_id": "quadruped_dog_labrador",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "quad",
+  "animations": [
+    "eat",
+    "idle",
+    "run",
+    "wag-tail",
+    "walk"
+  ],
+  "bone_count": 30,
+  "rigged_glb_mb": 2.53,
+  "max_vertex_displacement_m": {
+    "walk": 0.616,
+    "run": 1.209,
+    "wag-tail": 0.406
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean robo-dog stride, gallop, and head/tail wag-tail motion."
+}

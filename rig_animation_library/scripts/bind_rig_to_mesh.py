@@ -165,17 +165,32 @@ bpy.ops.object.vertex_group_limit_total(group_select_mode='ALL', limit=4)
 bpy.ops.object.vertex_group_normalize_all(group_select_mode='ALL', lock_active=False)
 bpy.ops.object.mode_set(mode='OBJECT')
 
-if arm.animation_data:
-    for tr in list(arm.animation_data.nla_tracks):
-        arm.animation_data.nla_tracks.remove(tr)
-    arm.animation_data.action = None
 arm.data.pose_position = 'POSE'
+bpy.context.view_layer.update()
+if not arm.animation_data:
+    arm.animation_data_create()
+for tr in list(arm.animation_data.nla_tracks):
+    arm.animation_data.nla_tracks.remove(tr)
+arm.animation_data.action = None
+for a in sorted(bpy.data.actions, key=lambda x: x.name):
+    tr = arm.animation_data.nla_tracks.new()
+    tr.name = a.name
+    st = tr.strips.new(a.name, int(round(a.frame_range[0])), a)
+    st.name = a.name
 
 os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
 bpy.ops.export_scene.gltf(
     filepath=args.out, export_format='GLB',
-    export_animations=True, export_animation_mode='ACTIONS',
-    export_nla_strips=False, export_yup=True, export_skins=True,
+    export_animations=True, export_animation_mode='NLA_TRACKS',
+    export_yup=True, export_skins=True,
     export_def_bones=False, export_tangents=True,
 )
+# Hard post-export motion verification: fail fast if any clip flattened!
+_b = open(args.out, "rb").read()
+_jl = struct.unpack_from("<I", _b, 12)[0]
+_j = json.loads(_b[20:20+_jl].decode("utf-8"))
+_accs = _j.get("accessors", [])
+_mot = {a.get("name","?"): sum(1 for s in a.get("samplers",[]) if _accs[s["output"]].get("count",0) > 2) for a in _j.get("animations",[])}
+assert _mot and all(v > 0 for v in _mot.values()), f"DEAD ANIM IN {args.out}: {_mot}"
+print(f"MOTION_OK {os.path.basename(args.out)} -> {_mot}")
 print(f"EXPORTED {args.out} (proxy_heat={pw} verts)")

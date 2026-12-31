@@ -1,0 +1,25 @@
+{
+  "target": "124_cyborg_mercenary",
+  "rig_id": "biped_villager_19",
+  "source_rig_library": "rig_animation_library",
+  "rig_license": "CC0 1.0 Universal",
+  "mode": "biped",
+  "animations": [
+    "idle",
+    "jump",
+    "run",
+    "walk",
+    "wave"
+  ],
+  "bone_count": 19,
+  "rigged_glb_mb": 2.29,
+  "max_vertex_displacement_m": {
+    "walk": 0.401,
+    "run": 0.436,
+    "wave": 1.28
+  },
+  "gltf_validator_errors": 0,
+  "gltf_validator_warnings": 1,
+  "visual_qa": "passed",
+  "qa_notes": "Clean walk, run, and full right-arm wave with zero spikes or stretching."
+}
