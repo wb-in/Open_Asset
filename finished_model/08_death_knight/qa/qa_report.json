@@ -1,0 +1,18 @@
+{
+  "model": "08_death_knight_rigged_v2",
+  "clip_inspected": "walking_a_rig_biped_kaykit_skeleton_biped_kaykit_skeleton",
+  "bone_count": 41,
+  "joints_outside_bbox": 13,
+  "max_joint_to_mesh_dist_ratio": 0.4294,
+  "vertex_count": 11476,
+  "unweighted_verts": 0,
+  "verts_over_4_influences": 0,
+  "max_vertex_displacement_m": 0.3427,
+  "edge_stretch_p99": 2.114,
+  "edge_stretch_max": 8.218,
+  "min_floor_drift_m": 0.0,
+  "max_floor_drift_m": 0.0,
+  "total_clips": 11,
+  "dead_clips": [],
+  "gltf_validator_errors": 0
+}

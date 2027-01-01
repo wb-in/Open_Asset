@@ -1,5 +1,11 @@
 # Open_Asset
 
+> **🤖 AI Agents — Read First:** Before modifying any 3D model, texture, rig, or animation in this repo, read **[`AGENTS.md`](./AGENTS.md)** and **[`AGENT_NOTES.md`](./AGENT_NOTES.md)**, install the CPU-first toolchain via **[`tools/install_3d_tools.sh`](./tools/install_3d_tools.sh)**, and verify every rig with **`tools/inspect_rig_qa.py`** (X-ray bone overlay + 8-frame filmstrip + MP4/GIF) and **`tools/inspect_mesh_texture_qa.py`** (`trimesh` + `xatlas`).
+>
+> **🦴 Rig & Animation Library:** [`rig_animation_library/`](./rig_animation_library/) — **57 unique CC0 rigs** & **704 live standalone clips** across 11 body plans.
+
+
+
 > **Proprietary & Private 3D Asset Vault — © 2026 Tamal Mitra. All Rights Reserved.**
 >
 > This repository is **NOT open source**. See [`LICENSE`](./LICENSE) and [`COPYRIGHT.md`](./COPYRIGHT.md).

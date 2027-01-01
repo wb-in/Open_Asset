@@ -1,0 +1,75 @@
+{
+  "file": "dragon_single_demo_finished.glb",
+  "file_mb": 3.18,
+  "vertices": 13498,
+  "faces": 15000,
+  "watertight": false,
+  "winding_consistent": true,
+  "boundary_edges": 10218,
+  "non_manifold_edges": 0,
+  "likely_pedestal_base": false,
+  "bounds_size": [
+    1.0005,
+    0.6756,
+    0.9691
+  ],
+  "existing_uv": {
+    "has_uv": true,
+    "uv_occupancy_pct": 21.79,
+    "uv_area_sum_pct": 13.36,
+    "estimated_overlap_pct": 0.0,
+    "out_of_bounds": false
+  },
+  "xatlas_reunwrap_test": {
+    "faces": 15000,
+    "uv_verts": 15361,
+    "uv_occupancy_pct": 68.46,
+    "uv_area_sum_pct": 58.54999923706055,
+    "estimated_overlap_pct": 0.0,
+    "out_of_bounds": false
+  },
+  "textures": [
+    {
+      "baseColorTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "metallicRoughnessTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "normalTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "occlusionTexture": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "gltf_info": {
+    "embedded_images": 3,
+    "materials": 1,
+    "material_features": [
+      {
+        "name": "M_dragon_single_demo_PBR",
+        "base_color_tex": true,
+        "mr_tex": true,
+        "normal_tex": true,
+        "ao_tex": true,
+        "emissive_tex": false
+      }
+    ],
+    "skins": 0,
+    "joint_count": 0,
+    "animation_count": 0,
+    "animations": []
+  }
+}

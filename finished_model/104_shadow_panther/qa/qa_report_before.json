@@ -1,0 +1,18 @@
+{
+  "model": "104_shadow_panther_rigged",
+  "clip_inspected": "walk_fox_m2m_fox_m2m",
+  "bone_count": 53,
+  "joints_outside_bbox": 0,
+  "max_joint_to_mesh_dist_ratio": 0.2164,
+  "vertex_count": 7281,
+  "unweighted_verts": 0,
+  "verts_over_4_influences": 0,
+  "max_vertex_displacement_m": 0.4298,
+  "edge_stretch_p99": 1.797,
+  "edge_stretch_max": 4.64,
+  "min_floor_drift_m": -0.1076,
+  "max_floor_drift_m": -0.0129,
+  "total_clips": 11,
+  "dead_clips": [],
+  "gltf_validator_errors": 0
+}

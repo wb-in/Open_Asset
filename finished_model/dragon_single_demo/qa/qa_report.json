@@ -1,0 +1,18 @@
+{
+  "model": "dragon_single_demo_rigged_v2",
+  "clip_inspected": "walk_dragon_m2m_dragon_m2m",
+  "bone_count": 99,
+  "joints_outside_bbox": 11,
+  "max_joint_to_mesh_dist_ratio": 0.481,
+  "vertex_count": 13542,
+  "unweighted_verts": 0,
+  "verts_over_4_influences": 0,
+  "max_vertex_displacement_m": 0.4054,
+  "edge_stretch_p99": 1.643,
+  "edge_stretch_max": 3.048,
+  "min_floor_drift_m": -0.0084,
+  "max_floor_drift_m": 0.0013,
+  "total_clips": 11,
+  "dead_clips": [],
+  "gltf_validator_errors": 0
+}
