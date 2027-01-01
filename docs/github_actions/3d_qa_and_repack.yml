@@ -54,7 +54,8 @@ jobs:
       models: ${{ steps.list.outputs.models }}
       max_parallel: ${{ steps.list.outputs.max_parallel }}
     steps:
-      - name: Sparse checkout finished_model list
+      - name: Sparse checkout finished_model list (only when models=all)
+        if: inputs.models == 'all'
         uses: actions/checkout@v4
         with:
           sparse-checkout: |
@@ -79,9 +80,6 @@ jobs:
               ])
           else:
               models = [m.strip() for m in raw.split(",") if m.strip()]
-              missing = [m for m in models if not os.path.isdir(os.path.join("finished_model", m))]
-              if missing:
-                  raise SystemExit(f"Missing finished_model folders: {missing}")
           if not models:
               raise SystemExit("No target models found.")
           max_par = max(1, min(20, int(os.environ.get("INPUT_MAX_PAR", "4"))))
@@ -91,9 +89,63 @@ jobs:
               f.write(f"max_parallel={max_par}\n")
           PY
 
+  prepare-tools:
+    name: Warm shared Blender/3D tools cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Sparse checkout tools installer
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+          sparse-checkout-cone-mode: true
+          filter: blob:none
+
+      - name: Restore tools cache
+        id: cache-tools
+        uses: actions/cache@v4
+        with:
+          path: /tmp/tools
+          key: 3d-tools-blender42-gv310-pymeshlab-v2
+
+      - name: Download & install Blender 4.2.23, gltf_validator & Python 3D libs (once)
+        if: steps.cache-tools.outputs.cache-hit != 'true'
+        env:
+          TOOLS_DIR: /tmp/tools
+        run: |
+          mkdir -p "$TOOLS_DIR/libs" "$TOOLS_DIR/gltf_validator"
+          # Fetch Blender once with retry + User-Agent (avoids parallel 403 rate limits)
+          if [ ! -f "$TOOLS_DIR/blender/blender" ]; then
+            curl -fSL --retry 5 --retry-delay 5 --retry-all-errors \
+              -A "Mozilla/5.0 (X11; Linux x86_64) OpenAssetCI/1.0" \
+              -o "$TOOLS_DIR/blender.tar.xz" \
+              "https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz"
+            tar -xf "$TOOLS_DIR/blender.tar.xz" -C "$TOOLS_DIR"
+            mv "$TOOLS_DIR"/blender-4.2* "$TOOLS_DIR/blender"
+            rm -f "$TOOLS_DIR/blender.tar.xz"
+          fi
+          # Fetch Khronos gltf_validator once
+          if [ ! -f "$TOOLS_DIR/gltf_validator/gltf_validator" ]; then
+            curl -fSL --retry 5 --retry-delay 3 --retry-all-errors \
+              -o "$TOOLS_DIR/gv.tar.xz" \
+              "https://github.com/KhronosGroup/glTF-Validator/releases/download/2.0.0-dev.3.10/gltf_validator-2.0.0-dev.3.10-linux64.tar.xz"
+            tar -xf "$TOOLS_DIR/gv.tar.xz" -C "$TOOLS_DIR/gltf_validator"
+            rm -f "$TOOLS_DIR/gv.tar.xz"
+            GV=$(find "$TOOLS_DIR/gltf_validator" -type f -name gltf_validator | head -n 1)
+            if [ "$GV" != "$TOOLS_DIR/gltf_validator/gltf_validator" ]; then
+              cp "$GV" "$TOOLS_DIR/gltf_validator/gltf_validator"
+            fi
+            chmod +x "$TOOLS_DIR/gltf_validator/gltf_validator"
+          fi
+          # Install Python 3D packages (including pymeshlab) into Blender's Python 3.11
+          BPY="$TOOLS_DIR/blender/4.2/python/bin/python3.11"
+          "$BPY" -m pip install -q --no-warn-script-location \
+            pillow scipy trimesh opencv-python-headless xatlas pymeshlab
+
   process-model:
     name: "QA ${{ matrix.model }}"
-    needs: plan
+    needs: [plan, prepare-tools]
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
@@ -119,22 +171,14 @@ jobs:
             libsm6 libice6 libxi6 libxkbcommon0 libxrender1 libxxf86vm1 libxfixes3 \
             ffmpeg
 
-      - name: Cache Blender 4.2 + gltf_validator + Python 3D packages
-        id: cache-tools
-        uses: actions/cache@v4
+      - name: Restore shared Blender 4.2 + gltf_validator + Python 3D cache
+        uses: actions/cache/restore@v4
         with:
           path: /tmp/tools
-          key: 3d-tools-blender42-gv310-pymeshlab-v1
+          key: 3d-tools-blender42-gv310-pymeshlab-v2
+          fail-on-cache-miss: true
 
-      - name: Install Blender 4.2.23 LTS, gltf_validator & Python 3D libs
-        if: steps.cache-tools.outputs.cache-hit != 'true'
-        env:
-          TOOLS_DIR: /tmp/tools
-        run: |
-          bash tools/install_3d_tools.sh
-          /tmp/tools/blender/4.2/python/bin/python3.11 -m pip install -q --no-warn-script-location pymeshlab
-
-      - name: Run software-GL + Mesh/UV + Rig QA pipeline
+      - name: Run software-GL + PyMeshLab + Mesh/UV + Rig QA pipeline
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
           GALLIUM_DRIVER: llvmpipe
@@ -148,7 +192,7 @@ jobs:
           if [ "${{ inputs.run_xatlas }}" = "true" ]; then XA_FLAG="--run-xatlas"; fi
           if [ "${{ inputs.run_rig_qa }}" = "true" ]; then RIG_FLAG="--run-rig-qa"; fi
           xvfb-run -a -s "-screen 0 1280x720x24" \
-            python3 tools/ci_model_runner.py \
+            /tmp/tools/blender/4.2/python/bin/python3.11 tools/ci_model_runner.py \
               --model "${{ matrix.model }}" \
               --repo-root "$PWD" \
               --out-dir "$PWD/out_qa" \
