@@ -1,0 +1,268 @@
+name: Parallel 3D QA & Software-GL Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Comma-separated folder names in finished_model/ (or 'all')"
+        required: true
+        default: "08_death_knight,104_shadow_panther,dragon_single_demo"
+        type: string
+      max_parallel:
+        description: "Parallel runners (each gets 4 CPU + 16 GB RAM on public repo)"
+        required: false
+        default: "4"
+        type: string
+      run_pymeshlab:
+        description: "Test pymeshlab OpenGL filters via Mesa llvmpipe + xvfb-run"
+        required: false
+        default: true
+        type: boolean
+      run_xatlas:
+        description: "Run mesh & xatlas UV occupancy QA"
+        required: false
+        default: true
+        type: boolean
+      run_rig_qa:
+        description: "Render X-ray bones, filmstrip, MP4/GIF & motion metrics"
+        required: false
+        default: true
+        type: boolean
+      frames:
+        description: "Animation frames to render per model"
+        required: false
+        default: "12"
+        type: string
+      commit_results:
+        description: "Commit merged QA outputs to finished_model/<model>/qa_ci/ (never touches original GLBs)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 3d-qa-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    name: Build parallel model matrix
+    runs-on: ubuntu-latest
+    outputs:
+      models: ${{ steps.list.outputs.models }}
+      max_parallel: ${{ steps.list.outputs.max_parallel }}
+    steps:
+      - name: Sparse checkout finished_model list
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            finished_model
+          sparse-checkout-cone-mode: true
+          filter: blob:none
+
+      - id: list
+        name: Resolve target models
+        shell: bash
+        env:
+          INPUT_MODELS: ${{ inputs.models }}
+          INPUT_MAX_PAR: ${{ inputs.max_parallel }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          raw = os.environ["INPUT_MODELS"].strip()
+          if raw.lower() == "all":
+              models = sorted([
+                  d for d in os.listdir("finished_model")
+                  if os.path.isfile(os.path.join("finished_model", d, f"{d}_rigged.glb"))
+              ])
+          else:
+              models = [m.strip() for m in raw.split(",") if m.strip()]
+              missing = [m for m in models if not os.path.isdir(os.path.join("finished_model", m))]
+              if missing:
+                  raise SystemExit(f"Missing finished_model folders: {missing}")
+          if not models:
+              raise SystemExit("No target models found.")
+          max_par = max(1, min(20, int(os.environ.get("INPUT_MAX_PAR", "4"))))
+          print("Models:", models, "max_parallel:", max_par)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"models={json.dumps(models)}\n")
+              f.write(f"max_parallel={max_par}\n")
+          PY
+
+  process-model:
+    name: "QA ${{ matrix.model }}"
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(needs.plan.outputs.max_parallel) }}
+      matrix:
+        model: ${{ fromJSON(needs.plan.outputs.models) }}
+    steps:
+      - name: Sparse checkout tools + single model
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            finished_model/${{ matrix.model }}
+          sparse-checkout-cone-mode: true
+          filter: blob:none
+
+      - name: Install Mesa llvmpipe (software OpenGL) + Xvfb + ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            xvfb mesa-utils libgl1-mesa-dri libegl1 libglu1-mesa \
+            libsm6 libice6 libxi6 libxkbcommon0 libxrender1 libxxf86vm1 libxfixes3 \
+            ffmpeg
+
+      - name: Cache Blender 4.2 + gltf_validator + Python 3D packages
+        id: cache-tools
+        uses: actions/cache@v4
+        with:
+          path: /tmp/tools
+          key: 3d-tools-blender42-gv310-pymeshlab-v1
+
+      - name: Install Blender 4.2.23 LTS, gltf_validator & Python 3D libs
+        if: steps.cache-tools.outputs.cache-hit != 'true'
+        env:
+          TOOLS_DIR: /tmp/tools
+        run: |
+          bash tools/install_3d_tools.sh
+          /tmp/tools/blender/4.2/python/bin/python3.11 -m pip install -q --no-warn-script-location pymeshlab
+
+      - name: Run software-GL + Mesh/UV + Rig QA pipeline
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          GALLIUM_DRIVER: llvmpipe
+          MESA_GL_VERSION_OVERRIDE: "4.5"
+        run: |
+          mkdir -p out_qa
+          PYM_FLAG=""
+          XA_FLAG=""
+          RIG_FLAG=""
+          if [ "${{ inputs.run_pymeshlab }}" = "true" ]; then PYM_FLAG="--run-pymeshlab"; fi
+          if [ "${{ inputs.run_xatlas }}" = "true" ]; then XA_FLAG="--run-xatlas"; fi
+          if [ "${{ inputs.run_rig_qa }}" = "true" ]; then RIG_FLAG="--run-rig-qa"; fi
+          xvfb-run -a -s "-screen 0 1280x720x24" \
+            python3 tools/ci_model_runner.py \
+              --model "${{ matrix.model }}" \
+              --repo-root "$PWD" \
+              --out-dir "$PWD/out_qa" \
+              --tools-dir /tmp/tools \
+              --frames "${{ inputs.frames }}" \
+              $PYM_FLAG $XA_FLAG $RIG_FLAG
+
+      - name: Upload per-model QA artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-result-${{ matrix.model }}
+          path: out_qa/
+          if-no-files-found: warn
+          retention-days: 14
+
+  merge-and-commit:
+    name: Merge artifacts & optionally commit
+    needs: process-model
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download all parallel model artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: collected_qa
+          pattern: qa-result-*
+
+      - name: Build benchmark summary report
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+
+          root = "collected_qa"
+          rows = []
+          if os.path.isdir(root):
+              for d in sorted(os.listdir(root)):
+                  p = os.path.join(root, d, "ci_summary.json")
+                  if os.path.isfile(p):
+                      rows.append(json.load(open(p)))
+
+          lines = [
+              "# Parallel GitHub Actions 3D QA Summary",
+              "",
+              "| Model | Status | Time | GL Renderer | PyMeshLab GL | UV Before → `xatlas` | `jout` | `st99` / `stMax` | `zDrift` (m) | Errs |",
+              "|---|---|---:|---|---|---|---:|---|---|---:|",
+          ]
+          for r in rows:
+              pm = r.get("steps", {}).get("pymeshlab", {})
+              pm_str = f"OK ({pm.get('before_faces')}→{pm.get('after_decimate_faces')})" if pm.get("opengl_decimation_ok") else (f"FAIL" if pm else "skip")
+              xa = r.get("steps", {}).get("xatlas_qa", {})
+              xa_str = f"{xa.get('uv_before_pct')}% → {xa.get('uv_xatlas_pct')}%" if xa.get("uv_xatlas_pct") is not None else "skip"
+              rq = r.get("steps", {}).get("rig_qa", {})
+              jout = f"{rq.get('joints_outside_bbox')}/{rq.get('bone_count')}" if rq.get("bone_count") else "skip"
+              st = f"{rq.get('edge_stretch_p99')} / {rq.get('edge_stretch_max')}" if rq.get("edge_stretch_p99") is not None else "skip"
+              zd = f"({rq.get('min_floor_drift_m')}, {rq.get('max_floor_drift_m')})" if rq.get("min_floor_drift_m") is not None else "skip"
+              errs = rq.get("gltf_validator_errors", "-")
+              gl = (r.get("glx_info") or [r.get("gl_renderer", "?")])[0].replace("OpenGL renderer string:", "").strip()
+              lines.append(
+                  f"| `{r['model']}` | {r['status']} | {r.get('total_elapsed_s', '?')}s | `{gl}` | {pm_str} | {xa_str} | {jout} | {st} | {zd} | {errs} |"
+              )
+
+          md = "\n".join(lines) + "\n"
+          print(md)
+          os.makedirs("summary_out", exist_ok=True)
+          with open("summary_out/CI_BENCHMARK_SUMMARY.md", "w") as f:
+              f.write(md)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(md)
+          PY
+
+      - name: Upload merged benchmark summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-benchmark-summary
+          path: summary_out/CI_BENCHMARK_SUMMARY.md
+          retention-days: 30
+
+      - name: Safe single-job checkout (isolated path, sparse)
+        if: inputs.commit_results == true
+        uses: actions/checkout@v4
+        with:
+          path: repo_push
+          fetch-depth: 1
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            docs
+          sparse-checkout-cone-mode: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Copy artifacts into finished_model/<model>/qa_ci/ and push once
+        if: inputs.commit_results == true
+        run: |
+          mkdir -p repo_push/docs
+          cp summary_out/CI_BENCHMARK_SUMMARY.md repo_push/docs/CI_BENCHMARK_SUMMARY.md
+          PATHS=("docs/CI_BENCHMARK_SUMMARY.md")
+          for d in collected_qa/qa-result-*; do
+            [ -d "$d" ] || continue
+            m="$(basename "$d" | sed 's/^qa-result-//')"
+            git -C repo_push sparse-checkout add "finished_model/${m}/qa_ci" || true
+            mkdir -p "repo_push/finished_model/${m}/qa_ci"
+            cp -r "$d"/* "repo_push/finished_model/${m}/qa_ci/"
+            PATHS+=("finished_model/${m}/qa_ci")
+          done
+          git -C repo_push config user.name "github-actions[bot]"
+          git -C repo_push config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C repo_push add --sparse "${PATHS[@]}"
+          if git -C repo_push diff --cached --quiet; then
+            echo "No QA output changes to commit."
+            exit 0
+          fi
+          git -C repo_push commit -m "Update CI 3D QA outputs (parallel Mesa llvmpipe matrix) [skip ci]"
+          git -C repo_push push origin main
