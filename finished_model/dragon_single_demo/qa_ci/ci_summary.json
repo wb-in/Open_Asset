@@ -7,14 +7,19 @@
   "rigged_glb_exists": true,
   "steps": {
     "pymeshlab": {
-      "available": false,
+      "available": true,
       "opengl_decimation_ok": false,
-      "error": "import_failed: No module named 'pymeshlab'",
-      "elapsed_s": 0.0
+      "before_faces": 15000,
+      "boundary_edges": 10218,
+      "non_manifold_edges": 0,
+      "connected_components": 1010,
+      "surface_area": 1.3698,
+      "after_decimate_faces": 15000,
+      "elapsed_s": 0.96
     },
     "xatlas_qa": {
       "rc": 0,
-      "elapsed_s": 1.6,
+      "elapsed_s": 1.9,
       "faces": 15000,
       "non_manifold_edges": 0,
       "pedestal": false,
@@ -24,7 +29,7 @@
     },
     "rig_qa": {
       "rc": 0,
-      "elapsed_s": 2.92,
+      "elapsed_s": 3.93,
       "bone_count": 99,
       "joints_outside_bbox": 10,
       "max_joint_to_mesh_dist_ratio": 0.4572,
@@ -42,5 +47,5 @@
     "OpenGL renderer string: llvmpipe (LLVM 22.1.2, 256 bits)",
     "OpenGL version string: 4.5 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1"
   ],
-  "total_elapsed_s": 5.14
+  "total_elapsed_s": 7.95
 }

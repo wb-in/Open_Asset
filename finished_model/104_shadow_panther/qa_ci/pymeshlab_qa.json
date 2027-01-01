@@ -1,0 +1,11 @@
+{
+  "available": true,
+  "opengl_decimation_ok": false,
+  "before_faces": 10000,
+  "boundary_edges": 4130,
+  "non_manifold_edges": 0,
+  "connected_components": 241,
+  "surface_area": 4.5386,
+  "after_decimate_faces": 10000,
+  "elapsed_s": 0.56
+}

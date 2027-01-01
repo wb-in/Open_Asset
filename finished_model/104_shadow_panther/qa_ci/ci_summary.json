@@ -1,0 +1,51 @@
+{
+  "model": "104_shadow_panther",
+  "status": "ok",
+  "cpu_count": 4,
+  "gl_renderer": "llvmpipe",
+  "finished_glb_exists": true,
+  "rigged_glb_exists": true,
+  "steps": {
+    "pymeshlab": {
+      "available": true,
+      "opengl_decimation_ok": false,
+      "before_faces": 10000,
+      "boundary_edges": 4130,
+      "non_manifold_edges": 0,
+      "connected_components": 241,
+      "surface_area": 4.5386,
+      "after_decimate_faces": 10000,
+      "elapsed_s": 0.56
+    },
+    "xatlas_qa": {
+      "rc": 0,
+      "elapsed_s": 0.98,
+      "faces": 10000,
+      "non_manifold_edges": 0,
+      "pedestal": false,
+      "uv_before_pct": 16.5,
+      "uv_xatlas_pct": 59.16,
+      "uv_xatlas_overlap_pct": 0.0
+    },
+    "rig_qa": {
+      "rc": 0,
+      "elapsed_s": 1.91,
+      "bone_count": 53,
+      "joints_outside_bbox": 0,
+      "max_joint_to_mesh_dist_ratio": 0.1936,
+      "unweighted_verts": 0,
+      "edge_stretch_p99": 1.52,
+      "edge_stretch_max": 4.604,
+      "min_floor_drift_m": -0.003,
+      "max_floor_drift_m": 0.008,
+      "total_clips": 9,
+      "dead_clips": [],
+      "gltf_validator_errors": 0
+    }
+  },
+  "glx_info": [
+    "OpenGL renderer string: llvmpipe (LLVM 22.1.2, 256 bits)",
+    "OpenGL version string: 4.5 (Compatibility Profile) Mesa 26.2.4-1ubuntu1~26.04.1"
+  ],
+  "total_elapsed_s": 5.53
+}

@@ -1,6 +1,11 @@
 {
-  "available": false,
+  "available": true,
   "opengl_decimation_ok": false,
-  "error": "import_failed: No module named 'pymeshlab'",
-  "elapsed_s": 0.0
+  "before_faces": 15000,
+  "boundary_edges": 10218,
+  "non_manifold_edges": 0,
+  "connected_components": 1010,
+  "surface_area": 1.3698,
+  "after_decimate_faces": 15000,
+  "elapsed_s": 0.96
 }
