@@ -1,0 +1,75 @@
+{
+  "file": "08_death_knight_finished.glb",
+  "file_mb": 3.34,
+  "vertices": 11447,
+  "faces": 12000,
+  "watertight": false,
+  "winding_consistent": true,
+  "boundary_edges": 9192,
+  "non_manifold_edges": 0,
+  "likely_pedestal_base": true,
+  "bounds_size": [
+    0.6949,
+    1.0,
+    0.6473
+  ],
+  "existing_uv": {
+    "has_uv": true,
+    "uv_occupancy_pct": 23.92,
+    "uv_area_sum_pct": 15.74,
+    "estimated_overlap_pct": 0.0,
+    "out_of_bounds": false
+  },
+  "xatlas_reunwrap_test": {
+    "faces": 12000,
+    "uv_verts": 13215,
+    "uv_occupancy_pct": 74.8,
+    "uv_area_sum_pct": 63.7400016784668,
+    "estimated_overlap_pct": 0.0,
+    "out_of_bounds": false
+  },
+  "textures": [
+    {
+      "baseColorTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "metallicRoughnessTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "normalTexture": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "occlusionTexture": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "gltf_info": {
+    "embedded_images": 3,
+    "materials": 1,
+    "material_features": [
+      {
+        "name": "M_08_death_knight_PBR",
+        "base_color_tex": true,
+        "mr_tex": true,
+        "normal_tex": true,
+        "ao_tex": true,
+        "emissive_tex": false
+      }
+    ],
+    "skins": 0,
+    "joint_count": 0,
+    "animation_count": 0,
+    "animations": []
+  }
+}

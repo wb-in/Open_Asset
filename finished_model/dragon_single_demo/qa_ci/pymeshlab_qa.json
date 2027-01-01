@@ -1,0 +1,6 @@
+{
+  "available": false,
+  "opengl_decimation_ok": false,
+  "error": "import_failed: No module named 'pymeshlab'",
+  "elapsed_s": 0.0
+}
