@@ -1,0 +1,29 @@
+{
+  "id": "344_env_344_weapon_rack_4x2",
+  "name": "344_env_344_weapon_rack_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/344_env_344_weapon_rack_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "344_env_344_weapon_rack_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 202720,
+    "triangles": 405452,
+    "bytes": 7298928
+  },
+  "models": {
+    "344_env_344_weapon_rack_4x2_hunyuan.glb": {
+      "filename": "344_env_344_weapon_rack_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7298928,
+      "vertices": 202720,
+      "triangles": 405452
+    }
+  },
+  "lastSyncedUtc": "2027-01-02T08:35:12.744129+00:00"
+}

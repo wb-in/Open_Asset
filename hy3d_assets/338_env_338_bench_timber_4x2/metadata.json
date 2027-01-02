@@ -1,0 +1,29 @@
+{
+  "id": "338_env_338_bench_timber_4x2",
+  "name": "338_env_338_bench_timber_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/338_env_338_bench_timber_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "338_env_338_bench_timber_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 321284,
+    "triangles": 642608,
+    "bytes": 11567568
+  },
+  "models": {
+    "338_env_338_bench_timber_4x2_hunyuan.glb": {
+      "filename": "338_env_338_bench_timber_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 11567568,
+      "vertices": 321284,
+      "triangles": 642608
+    }
+  },
+  "lastSyncedUtc": "2027-01-02T08:35:12.743803+00:00"
+}
