@@ -1,0 +1,29 @@
+{
+  "id": "356_env_356_pillar_broken_4x2",
+  "name": "356_env_356_pillar_broken_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/356_env_356_pillar_broken_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "356_env_356_pillar_broken_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 276036,
+    "triangles": 552543,
+    "bytes": 9943812
+  },
+  "models": {
+    "356_env_356_pillar_broken_4x2_hunyuan.glb": {
+      "filename": "356_env_356_pillar_broken_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 9943812,
+      "vertices": 276036,
+      "triangles": 552543
+    }
+  },
+  "lastSyncedUtc": "2027-01-02T11:08:17.746234+00:00"
+}

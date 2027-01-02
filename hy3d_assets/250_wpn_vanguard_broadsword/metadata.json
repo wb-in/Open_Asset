@@ -11,19 +11,19 @@
   "previewFile": "preview.jpg",
   "primaryModel": "250_wpn_vanguard_broadsword_hunyuan.glb",
   "previewStats": {
-    "vertices": 49637,
-    "triangles": 99274,
-    "bytes": 1787720
+    "vertices": 30148,
+    "triangles": 60296,
+    "bytes": 1086188
   },
   "models": {
     "250_wpn_vanguard_broadsword_hunyuan.glb": {
       "filename": "250_wpn_vanguard_broadsword_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 1787720,
-      "vertices": 49637,
-      "triangles": 99274
+      "sizeBytes": 1086188,
+      "vertices": 30148,
+      "triangles": 60296
     }
   },
-  "lastSyncedUtc": "2026-12-29T20:16:12.948345+00:00"
+  "lastSyncedUtc": "2027-01-02T11:08:17.745442+00:00"
 }

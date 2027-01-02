@@ -1,0 +1,29 @@
+{
+  "id": "366_env_366_cage_iron_4x2",
+  "name": "366_env_366_cage_iron_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/366_env_366_cage_iron_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "366_env_366_cage_iron_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 401530,
+    "triangles": 803272,
+    "bytes": 14458488
+  },
+  "models": {
+    "366_env_366_cage_iron_4x2_hunyuan.glb": {
+      "filename": "366_env_366_cage_iron_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 14458488,
+      "vertices": 401530,
+      "triangles": 803272
+    }
+  },
+  "lastSyncedUtc": "2027-01-02T11:08:17.746556+00:00"
+}

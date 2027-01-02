@@ -11,19 +11,19 @@
   "previewFile": "preview.jpg",
   "primaryModel": "252_wpn_double_greataxe_hunyuan.glb",
   "previewStats": {
-    "vertices": 99298,
-    "triangles": 198592,
-    "bytes": 3575464
+    "vertices": 58126,
+    "triangles": 116248,
+    "bytes": 2093352
   },
   "models": {
     "252_wpn_double_greataxe_hunyuan.glb": {
       "filename": "252_wpn_double_greataxe_hunyuan.glb",
       "engine": "Hunyuan3D-2mv-Turbo",
       "textured": false,
-      "sizeBytes": 3575464,
-      "vertices": 99298,
-      "triangles": 198592
+      "sizeBytes": 2093352,
+      "vertices": 58126,
+      "triangles": 116248
     }
   },
-  "lastSyncedUtc": "2026-12-29T20:16:12.948521+00:00"
+  "lastSyncedUtc": "2027-01-02T11:08:17.745618+00:00"
 }

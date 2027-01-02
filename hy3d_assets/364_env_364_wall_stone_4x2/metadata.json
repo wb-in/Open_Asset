@@ -1,0 +1,29 @@
+{
+  "id": "364_env_364_wall_stone_4x2",
+  "name": "364_env_364_wall_stone_4x2",
+  "owner": "Tamal Mitra",
+  "copyright": "Copyright (c) 2026 Tamal Mitra \u2014 All Rights Reserved",
+  "sourceRepo": "wb-in/Hy_3d",
+  "vaultFolder": "hy3d_assets/364_env_364_wall_stone_4x2",
+  "engine": "Hunyuan3D-2mv-Turbo",
+  "textured": false,
+  "sourceFile": "source.png",
+  "previewFile": "preview.jpg",
+  "primaryModel": "364_env_364_wall_stone_4x2_hunyuan.glb",
+  "previewStats": {
+    "vertices": 202606,
+    "triangles": 405206,
+    "bytes": 7294608
+  },
+  "models": {
+    "364_env_364_wall_stone_4x2_hunyuan.glb": {
+      "filename": "364_env_364_wall_stone_4x2_hunyuan.glb",
+      "engine": "Hunyuan3D-2mv-Turbo",
+      "textured": false,
+      "sizeBytes": 7294608,
+      "vertices": 202606,
+      "triangles": 405206
+    }
+  },
+  "lastSyncedUtc": "2027-01-02T11:08:17.746458+00:00"
+}
